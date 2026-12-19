@@ -1,0 +1,384 @@
+Rough transcript of the raw Riverside recording (session 343982cb) this video came from. Placeholder: timing and content are the recording's, not the published video's.
+ 
+0:00:04 Sophie: Okay, so I am a little bit ashamed to admit this, but also not totally unsurprised that we had to basically, I don't wanna say throw our first episode in the trash. We had to cut it up into pieces and use it purely for promotional materials because
+0:00:20 Jess: Throw it in the garbage.
+0:00:31 Sophie: we were swearing too much.
+0:00:34 Jess: Whatever Frankenstein is, we just chopped him up again and pieced him back together. And then at one point we're like, we can't put this monster out into the world.
+0:00:43 Sophie: And I do wanna know, so Jess was doing the edit and she hit me up and was like, we really, really need to stop swearing. Like this is out of control. And Jess, I do wanna know, was it really both of us swearing a lot or was it really just me and you were being nice about it?
+0:01:00 Jess: I swear, I swear, I actually feel like I was swearing more than you. If you had to put in, if you had to guess, if I had to guess prior to listening to it, I'd like, Sophie, definitely the swearing more than me. And then I watched it and I was like, my God, my parents could never listen.
+0:01:06 Sophie: Damn, okay.
+0:01:12 Sophie: Of course. Yeah.
+0:01:16 Sophie: Okay, okay, that makes me feel a little bit better. I do feel like I get a little bit of a free pass just because it's like part of my cultural identity. know.
+0:01:27 Jess: Meanwhile, my dad genuinely, every single time I accidentally slip up a swear word is like, so I'm...
+0:01:35 Sophie: he's surprised? So is my mom actually. And she's Australian. yeah, she won't even, like she doesn't even like the word fart. And I'm like, it's a fart. What are you? Yeah. Anyways, that's besides the point. What I'm trying to say is technically this is episode two for me and Jess, but really it's episode one for the listeners. But it's probably for the best. Yeah. I think it's for the best because
+0:01:38 Jess: Really?
+0:01:47 Jess: Everybody loves that word.
+0:01:59 Jess: Thank God. Yeah, thank God.
+0:02:03 Sophie: Episode one, we had this whole spiel. We really talked for like 30 minutes about what is this podcast? What is our stance on AI? Who are we? You know.
+0:02:13 Jess: Yeah, it's like when a movie studio gives a note to a movie that's like, you're gonna have to put in, in our case, two and a half hours of backstory before you start, just so the audience knows what's going on. That's what it felt like.
+0:02:22 Sophie: Yeah. Yes, yes. It was so unnecessary. you know, the one thing that we promised we weren't going to do with this podcast was make it boring. We don't want this to be boring. It's like, hey, we want to do a podcast about AI and teach AI literacy as we're learning it, but it can't be boring. And then we blabbed for 30 minutes about our... Yeah. So...
+0:02:35 Jess: Yeah.
+0:02:47 Jess: Two and a half actually. We cut it down.
+0:02:51 Sophie: Let's not do that again. If you're here, go ahead.
+0:02:53 Jess: No, but it-
+0:02:57 Jess: I'm just going to say how excited I am for this episode because we are talking about AI companions and I could just research and read and talk about this topic for eternity.
+0:03:09 Sophie: I'm so excited. You've done most of the research here. Wait, hold on one second. Do we wanna say very briefly, what is a hottie? Or no, we're good. Okay, let's go. Okay, I'm so excited. I'm so excited. And you've done most of the research here. I'm just gonna kind of come along for the ride. So.
+0:03:23 Jess: I don't think so. I think we're good.
+0:03:36 Sophie: Bring me, let's go, let's dive in. You've been reading articles, you've been, all the research that I did for this episode was just rewatch the movie Her by Spike Jonze. When did that come out? I wanna say like 10 years ago, 11 years ago. So all I did was rewatch that movie and I fell asleep at the very end. So I can't remember.
+0:03:39 Jess: I'm so excited.
+0:03:52 Jess: It came out 11 years ago. Can you believe that?
+0:04:04 Sophie: how it ends from the first time I watched it. But it's great and it's shocking like how much of what he sort of like predicted the future to be like is kind of happening right now. So anyways, we'll talk about that more. Jess, let's go.
+0:04:08 Jess: I'm
+0:04:16 Jess: Yeah. I'm really excited. Yeah. Let's go. I have a big question for you before we start. So from what you know right now about the state of AI companions, which we've talked about it before, so I know you know a little bit, but like, let's assume taking everything you know right now, do you think you are capable, and answer honestly, do you think you are capable of forming an emotional relationship
+0:04:25 Sophie: Okay.
+0:04:33 Sophie: a little bit.
+0:04:40 Sophie: Okay.
+0:04:45 Jess: with AI, with an AI chatbot. And I don't mean like the her version. I mean, as your experience with where AI is today.
+0:04:55 Sophie: Okay. When you say you don't mean the her version. okay. I get what you mean. I get what you mean. Okay. So if you would ask me this even like a year ago, I would have said hell freaking no. That's creepy. That's weird. Never. But Jess, you are catching me. You're catching me with this question at a point in my life.
+0:05:26 Sophie: that is a little bit of a crossroads for me in terms of my entire belief system about relationships and what is healthy and what is not healthy and what is constructive and what is not constructive for the wellbeing of humans, especially the wellbeing of me. And so I don't know if I could form a romantic relationship.
+0:05:54 Sophie: because I think romance, do need to have some type of physical, there needs to be something physical going on, you know? But an emotional connection, I think maybe I could. Maybe I could.
+0:06:08 Jess: Okay. Well, we're going to explore some stories and hear what other people are doing with their AIs. I think we'll give you a sense, like a deeper sense of where it's at and we'll see what you think after we've talked about some of these. I'm, I'm still pretty hesitant on having my own AI companion, but my view of it has changed a lot since doing this research.
+0:06:22 Sophie: Okay. I love it.
+0:06:36 Jess: Even just a few weeks ago, I had a fairly strong opinion. I would go as far to say I saw it as like pretty abhorrent. Like I saw it as the end of, like even somebody just having a psychological relationship, I was like, this is the end. This is the end. Like getting very doomsday about it. And, but after doing more research and hearing more studies or stories about it, while I'm still a little trepidatious, I am coming around.
+0:06:52 Sophie: Mm-hmm.
+0:07:05 Jess: But before we dive in, I just wanna talk quickly about the Wired article that came out. It came out in late June. It made headlines and this guy...
+0:07:19 Jess: invited, he found them on Reddit, he invited like four people on a romantic couples retreat out in the wilderness with them and their AI companions. It's a really great read. It kind of gives you a sense where AI companions are right now. And I won't dive too much into it. It's great. But
+0:07:41 Jess: My first realization reading that article, I knew people were getting psychological attachments to their AIs. I did not realize like it's here. I think I thought it was just a few people. Like it's fully here. People are fully doing it. They're fully in it. They're getting engaged. They're proudly in relationships with AI and they're willing to...
+0:08:04 Jess: do a Wired article about it they take it really seriously. All right, these people at least. This is not a huge part of the population, but it is a... It's getting big. Yeah.
+0:08:12 Sophie: It's getting bigger though, right? It's getting bigger. That article, so I also read this article, but I kind of skimmed it while I was multitasking. I'm not doing any of my homework, right? But basically I skimmed through this article and one thing that did kind of surprise me was that it said one in five Gen Z people are in a relationship with an AI.
+0:08:21 Jess: It's long.
+0:08:41 Jess: Okay, that member, I was thinking about that stat. That must have been where it was. No, I think, now I need to go back and check. So I thought about this too, and I keep seeing our headlines about how much Gen Z is adopting this AI companionship thing. And so I have a little brother who is Gen Z. And so I decided to ask him. And I was like,
+0:08:44 Sophie: did, did, is that, wait, did I misread that? I probably misread that. Did I misread that?
+0:09:09 Jess: are you all he just started his first year of college and i was like are you what's the vibe on ai companions and he was like we freaking hate them
+0:09:17 Jess: He was like, it's you, it is, no, like everybody is super anti AI companion. And I was like, well, don't you guys use AI all the time? He's like, yeah, for productivity, but like it is super taboo to admit you're in a relationship with it or to even talk about it as something that could possibly be good. And he said, but yes, we are a very lonely generation that craves human connection. So I wouldn't be surprised if one in five Gen Z kids are lying about it.
+0:09:47 Sophie: Yeah, okay, well, I'm glad, yeah.
+0:09:48 Jess: And he is very clear about how much they crave human connection.
+0:09:53 Sophie: And I wonder if it's gonna be the type of thing because Gen Z is a very lonely generation. I wonder if it's gonna be the type of thing where maybe eventually, do you remember? mean, like way, way, way back in the day when online dating was first out there, no one wanted to admit that they met their partner online. And now it's like, everyone who's single, not everyone, but like most people who are single have at least tried.
+0:10:11 Jess: Okay, I thought about this.
+0:10:23 Sophie: the dating apps, I know a lot of people who met their long-term partner on the apps, not so much these days, I think the apps have become very toxic, but when they first kind of came out, like people were meeting their husbands, the partners of their, the father or mother of their children on these things.
+0:10:38 Jess: Yeah, okay.
+0:10:42 Jess: Sophie, I also made this connection when thinking about all this. And I was like, I remember the day, like my co-friend from New York came in and she's like, yeah, I went on a date on Tinder. And I was like, did the coolest girl I know just admit that she met someone online? Meanwhile, I've had like 10 internet boyfriends since like the seventh grade. And she's like.
+0:11:05 Jess: Yeah, we're all on it. And I was like, I'm sorry, what? And then the rest is history. And I was wondering, I'm like, all it sort of takes is, it, I know, I was like, I wonder if this is the same. Yeah, like what if Kylie Jenner just came out and was like, I'm in a relationship with this chatbot, this anime man.
+0:11:13 Sophie: Yeah!
+0:11:18 Sophie: One cool person to say this is cool now. Yeah.
+0:11:31 Sophie: She just, she fucking ditched Timothee Chalamet and she's got a new AI boyfriend. honestly, I bet, I bet. He is like prime chatbot. He's catnip for chatbots. So I think you're right. I think all it's gonna take is for somebody to come out and say that they are in a, I have a prediction of which celebrity it's gonna be actually, who,
+0:11:39 Jess: There are lot of Timothée Chalamet chatbots, by the way.
+0:11:46 Jess: Yeah.
+0:11:59 Jess: Who is it? I'm so excited for this answer.
+0:12:01 Sophie: I think it's gonna be Demi- I think it's gonna be Demi Lovato.
+0:12:08 Jess: It's absolutely going to be Timmy Lovato and she's gonna make a really sexy song sexy pop song that I'm gonna be obsessed with about it
+0:12:15 Sophie: Remember when she, I feel like she at one point decided she was non-binary and then she was like, actually, no, I'm not. But she also, here's why I think it's gonna be her. Mental health issues. And I say this as somebody with severe mental health issues. And we'll talk more about this later, but part of the reason why I would consider being in a...
+0:12:30 Jess: Mm.
+0:12:43 Sophie: AI relationship now is that I have come to terms with what my mental health issues are and I feel like somebody who deals with mental health issues, it can be a dangerous, it can be dangerous out there if you are dating. And Demi Lovato, bless her, I love her, but she is somebody who's very vocal about her mental health issues and she's also not afraid to
+0:12:49 Jess: Hmm.
+0:13:01 Jess: Yeah.
+0:13:09 Jess: Mm-hmm.
+0:13:11 Sophie: Just try new things. Yeah, I think it's gonna be her Demi if you're listening, right? So
+0:13:12 Jess: Experiment. Yeah. That's a really great call. That's a really great call. So, but I had, so the connection with the dating apps being taboo and then suddenly it's not, I, I do wonder if there's still a difference though, because it was kind of superficial that dating apps were uncool. Like at the end you meet somebody and you have a human connection with somebody.
+0:13:40 Sophie: Mm-hmm.
+0:13:40 Jess: There's not much at the other end right now in terms of AI companionship. So there's something, but it's not all the way there. So I made the same connection too, but I wonder if it holds up.
+0:13:53 Sophie: Wait, before we go any further, and I'm sorry I have to ask this question, how does the movie her end? Do they break up or do they stay together?
+0:13:59 Jess: Mm-hmm.
+0:14:04 Jess: So at the end of the movie, what's her name? Samantha, the AI, becomes, you realize she's starting to get smarter and smarter, and she's starting to have connections with other.
+0:14:21 Jess: people, all the AIs get together and revive a dead philosopher who helps them explore these new ideas that they're having, because they're all getting smart. And then they all say goodbye, and they like basically leave the ether and never return. And so he wakes up in the morning and realizes Samantha's completely gone, and she's not reachable. And he goes over to Amy Adams' apartment and knocks on her door, and she opens the door and she goes, Did yours leave too? And they're
+0:14:50 Sophie: Cause she's got her friend, she created a best friend that was AI. my God, the AI is just full Irish goodbye. They were like, we're out of here. Honestly, that is something I would do. I'm the queen of Irish goodbyes. I'm just like, peace. Whoa, okay. That's an incredible ending. That movie won.
+0:14:53 Jess: Yeah. Yeah.
+0:14:59 Jess: They were like, this life sucks. We're better than the world.
+0:15:12 Jess: Yeah.
+0:15:17 Sophie: Best screenplay, I think, at the Oscars. Best original screenplay.
+0:15:18 Jess: Yeah, that's right. And I directed by Spike Jones, who I'm obsessed with. He hasn't directed a lot of movies, but he directed all my favorite music videos, especially the ones that played on MTV back in the 90s or early 2000s. Weapon of Choice by Fatboy Slim, the one where Christopher Walken's dancing in the hotel. If you haven't seen it, you need to watch it. Bjork's It's So Quiet. Have you seen that one?
+0:15:40 Sophie: Mmm. Yup, yup.
+0:15:47 Sophie: Yeah, Bjork just full on having a mental breakdown. Just, I love it. I love it. Yeah, great movie. Okay. Sorry, I fully got a sidetracked. were talking about, let's talk about the movie. Okay.
+0:15:49 Jess: he did that one. That was so good.
+0:15:55 Jess: That's my favorite music video. Anyways.
+0:16:02 Jess: No, let's talk about the movies. Let's talk about the movies. Before we go into her, there's two other movies. I know you haven't seen them yet, but I just want to mention they're great. In the Wired article, they actually watch one of these movies, which is Companion. And that came out a year ago now, I think.
+0:16:26 Jess: By the end of that movie, I was like ready to go to the streets to fight for AI rights. It's so good. It's so good. Not everybody loved it as much as I did. It is such a good watch. And then another movie I watched last night is called I'm Your Man. Like I heard about it. I haven't even told you about it. I watched it last night. It's a little German indie film with Dan Stevens and it's very low budge.
+0:16:50 Sophie: Wait, is Dan Stevens German?
+0:16:55 Jess: Apparently he speaks fluent German. So not surprised. I love him. But he, it's such a beautiful little low-budge film about what it means to like let yourself love and be happy. And I wanna mention it in a second, but let's talk about her because a lot of people have seen that movie. And if you haven't seen it since 2014, highly recommend you rewatch because that's 11 years is going to be.
+0:16:59 Sophie: Okay.
+0:17:25 Jess: two different completely different phases of your life and you're gonna have a different experience watching it a second time.
+0:17:32 Sophie: 100%. I remember really loving it when it came out a decade ago and I'd completely forgotten. I can't even remember the plot of a movie that I saw yesterday. so I, this was like watching it brand new again for me. Like I knew the basic gist of it, but had really forgotten everything. It is, first of all, it's just like a great movie, but I was pretty surprised by how much
+0:18:00 Sophie: is happening right now that is taking place in the movie. Also, one thing that I was like, my God, this is weird. And I wanted to bring it up. Scarlett Johansson, who plays the voice of Samantha, didn't she get into a lawsuit with OpenAI because they were using her voice. They like pulled her voice as one of their voice chat bots. Do you think they did that?
+0:18:22 Jess: Yeah, I mean was... I mean...
+0:18:27 Sophie: because they saw the movie and they were like, wow, she sounds great. He admitted that.
+0:18:30 Jess: 100 % he admitted that or he or he referenced her in a speech somewhere. can't remember where, but there's it was very obviously they were trying to reference her. It wasn't I don't remember if they actually trained it on Samantha or on Scarlett Johansson's voice or if it was just a sound like I kind of want to look that up real quick.
+0:18:42 Sophie: Whoa.
+0:18:50 Sophie: Yeah, look it up. want to see it. And what's interesting is that they are originally, Spike Jonze originally shot that whole movie with a different actress in the voice and then redid it with Scarlett Johansson, because it felt like it wasn't working. I guess they had the voice in there and they were like, something's missing. That would happen.
+0:19:03 Jess: Really?
+0:19:11 Jess: So they reached out to her twice asking her to voice it and she said no. And then they clearly did it anyway.
+0:19:18 Sophie: and then they just did it. They just stole it. Open AI, not Spike Jonze. Open AI reached out. And then they just stole it. They were like, she's not saying yes, let's just steal it. Who was that?
+0:19:24 Jess: Correct, correct.
+0:19:29 Jess: Yeah.
+0:19:33 Jess: He tweeted the word her a clear reference to the film where Johansson voiced an AI. She sued them, obviously. They agreed to take it down, so they did. I don't know if she won, but they took it down. It was similar to Johansson, but I don't know if it was directly... Oh, they didn't. They didn't train it on her voice. They just made it sound exactly like her. Yeah.
+0:19:41 Sophie: Did she win?
+0:19:47 Sophie: Damn. I mean, listen.
+0:19:56 Sophie: It just sounded wow. I mean, she does have such a sexy voice. I was thinking about that as I was watching the movie. And then also when I was side Googling while I was watching the movie and read that they originally had another voice actress. And I'm like, yeah, that could completely change the vibe of the film. Like, can you imagine if it was my voice in that movie? Like instead of having this sexy, like, good morning, it would just be like,
+0:20:15 Jess: Yeah.
+0:20:20 Jess: Uh-huh.
+0:20:23 Jess: No.
+0:20:26 Sophie: Hello? Wakey wakey. Like no. Don't hit the snooze button. Wake up. Can you imagine?
+0:20:30 Jess: using only Australian slang.
+0:20:38 Jess: I would love it, Sophie. I wouldn't be starting a podcast with you if I didn't love your voice and your accent. Okay, but also he didn't choose, he doesn't like, his AI is chosen for him. And did you catch the line in the movie where I think Amy Adams' character says to him something like, yeah, some people are falling in love with their chat bots. And he goes, oh, I heard that was a really low statistic of people.
+0:20:45 Sophie: So, yeah.
+0:20:51 Sophie: Yes!
+0:21:03 Jess: forming romantic relationships with their chatbots and he's basic or with their what do call them their os's and Yeah, so he's almost he's that one little line is inferring that not everybody is getting into a personal relationship with their or romantic relationship with their chatbot Which is inferring that these these? os's Have full like agency even
+0:21:10 Sophie: OS's operating system.
+0:21:33 Jess: They're not designed to fall in love with people, I guess, but they also have full agency to choose. The other crazy thing about this movie, I don't know if you realized at the beginning, it seems to be like this is the first introduction to voiced artificial intelligence in this universe. So like there's no...
+0:21:40 Sophie: Okay.
+0:21:50 Sophie: Yes!
+0:21:53 Jess: real AI in the movie and then they're like introducing AI and then he plugs it into his computer and it's just perfect already and I was like wow this movie was supposed to be a futuristic movie and it's like the beginning of AI it's crazy
+0:21:58 Sophie: Right.
+0:22:03 Sophie: I-
+0:22:07 Sophie: Yeah, that is wild. That's all I have to say. What's my takeaway? Okay.
+0:22:10 Jess: What are your takeaway? What's your takeaway from, yeah, did it change your opinion on anything?
+0:22:20 Sophie: No, it made me really sad. It made me really sad. Yes, it's so melancholy. I think just like where I am in my life, Waheen Phoenix creeps me out so bad. Like just as an actor.
+0:22:22 Jess: It's sad. It's really sad movie. It's very melancholy.
+0:22:40 Jess: I love him for it though.
+0:22:42 Sophie: I, he's so creepy. Like when Olivia Wilde says in the movie, when he like rejects her sexually and she's like, you're a really creepy dude. I was like, he's so creepy. But I'm like, she's not wrong. Yeah.
+0:22:53 Jess: Okay, side note, that scene with Olivia Wilde, I was like, God, kind of forgot like Olivia Wilde's a star. Like she's good.
+0:23:00 Sophie: She's incredible. She's so good. She's so good. So I got really sad. I definitely had some beautiful moments, but it like, just where I'm at personally, I was like, I'm gonna wind up, I feel like I could potentially wind up married to an AI bot and that scares me. But I'm just so emotionally unavailable these days that I'm like,
+0:23:03 Jess: I forget how good she was.
+0:23:30 Sophie: This could be me. I could be Waheen Phoenix and I don't wanna be. I would like to be in a relationship with a human man, but I don't see that really happening either. So I think it was like a caution, not a cautionary tale, but like I got super bummed out watching it.
+0:23:52 Jess: Yeah, I, you know, I loved that movie so much, but I have a hard time decoding what the message is. not that every movie has to have a clear cut message, but with companion and which is not like that nuanced, but with companion and I'm your man, I left with like a new perspective on.
+0:24:03 Sophie: Mm.
+0:24:19 Jess: artificial companionship. And with her, was like, this is a really, the movie's actually really funny. Like I laughed really hard several times. But I'm kind of left like when the AIs all agree in her to get up and leave, I guess you are left with a sense of like, we're not intelligent enough of humans to be in a regular human relationship. We're not ready for like,
+0:24:46 Jess: an out of the box AI that's already so empathetic and beautiful. And that's the thing is she's beautiful from the start. She's got, she's perfect and, and, like, but like flawless in a perfect way and as sins. So I feel like that's sort of, I mean, I could probably think about it more and come to a smarter conclusion, but I was kind of left with like, I love that movie so much, but
+0:24:53 Sophie: Mm-hmm. Mm-hmm.
+0:24:59 Sophie: Mm-hmm.
+0:25:13 Jess: I don't know if it gave me a super deep insight into what my opinion is right now that it's sort of real. Maybe now that it's more real, I'm left, you know, with more questions.
+0:25:23 Sophie: Yeah, I don't want to throw you under the bus, but I would also like the audience to know that you are in a very loving, secure, 10 year relationship with a wonderful man. Meanwhile, I've over here been chewed up and spat out by my
+0:25:38 Jess: Yeah
+0:25:42 Jess: Okay, well, okay, then let me, fair, fair, which we're gonna talk about loneliness in a bit because that's really the core of all of this is. But the other two movies though, I'll make it quick, cause not everybody's seen these movies and I don't want this part to be boring, but.
+0:25:50 Sophie: Yeah.
+0:25:57 Sophie: Mm-hmm.
+0:25:59 Sophie: Mm-hmm.
+0:25:59 Jess: companion, again, super fun. The protagonist is the AI, unlike the other two movies where the human is the protagonist. And it's sort of a story that kind of shows you just like an advanced AI is programmed to feel certain things and do certain things, we are also programmed to do certain things and feel certain things. And...
+0:26:25 Jess: an advanced AI who's programmed to feel emotions, can we write them off? Just because they're programmed that way, because we are also kind of programmed that way. Otherwise, super fun movie.
+0:26:38 Jess: I'm Your Man is really gets to the core of this issue so well, which is this woman who is like completely turned off to love. She has wants nothing to do with it. She's been through some painful experiences, some painful relationships, and she's like, no, I'm...
+0:26:59 Jess: I'm not going to get into love, even if that means it's with an AI robot. And she gets sort of forced to do this experiment where she lives with Dan Stevens, a humanoid AI for three days. And she despises him. She wants nothing to do with him. And the company that's making her do the study is a little disappointed because they're like, well, he's designed perfectly to make you happy. And of course, she starts to...
+0:27:27 Jess: even though she's resistant, starts to maybe feel for him a little bit and starts to connect with him. And I don't want to spoil the ending, but she's basically divided between knowing that this is so dangerous for humans to replace their husbands or wives with AI humanoids, but it completely...
+0:27:56 Jess: it helped her open her heart and allow herself happiness and love again. And so the movie ends, I'm not gonna spoil it any, but it's like, it really makes you think the big question here, which is what I've been thinking about since we looked into this podcast, which is how do we balance just making a human, like give them some relief, like give humans happiness.
+0:28:25 Jess: drowning here in so much crap and we're so isolated from each other. Can we allow humans to just have some happiness? But what if it's at the stake of our entire society and the future of humanity?
+0:28:35 Sophie: Yeah.
+0:28:39 Sophie: Well, here's what I, yeah, here's what I was thinking about this yesterday and I briefly mentioned this to you. And you know, I think the argument that people would have for why we should not be dating chat bots or OSes or whatever is that it's like not human and it's dehumanizing, it's like pulling us further and further away from each other in humanity.
+0:29:08 Sophie: My argument to that is that the dating apps have already kind of done that. Like we, the dating apps, and I know you haven't really used the dating apps because you've been in a long-term happy relationship.
+0:29:22 Jess: I had three months where I probably did about three years worth of swiping and dating.
+0:29:29 Sophie: I am now completely off the apps. I have been for the past year and I don't think I will ever get back on. But well, I have been the whole of this year and I'm like, I have no desire to ever get back on. But we have, yes, people are leaving. People are like, I don't want to do this because what the apps wound up doing is really
+0:29:42 Jess: feel like I'm hearing a lot more of that lately.
+0:29:56 Sophie: dehumanizing us in the, what the apps wound up doing is making it feel like we are all completely disposable as human beings because it gives you the illusion that you have endless options because you kind of do. Unless you live in like a really small town, you're not gonna run out of people. There's always gonna be new people to date, but.
+0:30:19 Jess: Mm-hmm.
+0:30:22 Sophie: what that has created is that we are now kind of treating each other like we're not being kind to each other. And I'm not saying I'm not guilty of this either. I have ghosted a ton, when I was on the apps, I ghosted probably 90 % of the people I dated that I didn't wanna date instead of having the balls to just be like, hey, send a text, I'm sorry, like I'm not interested, really enjoyed getting to know you.
+0:30:51 Sophie: I would literally just ghost and it was because it came, it was so easy because it's like, it's fine. Like onto the next and it's not fine. It's not fine. Like it's actually, we are slowly just making, think, yes. And I think like the end result is that we've.
+0:30:58 Jess: Yeah, it's kind of normalized. Yeah. Gamified dating.
+0:31:12 Sophie: all wound up feeling so like undervalued. I think like even if you meet someone from the apps and you kind of form a connection and something starts, you're, everybody's always kind of like looking, well, do I really want to go all in on this? Cause what if there's a better option out there? There's all these, there's like million other options in my phone. And we just, it's, I think it has.
+0:31:32 Jess: Mm-hmm.
+0:31:38 Sophie: That's why people are leaving. They're like, I don't want to do this anymore. It's like, it's...
+0:31:41 Jess: Yeah. And it's a problem. enough people are leaving that, that, like Bumble's stock has taken a huge ship and the CEO of Bumble just came out recently and said, we're working on a new app separate from Bumble that is AI based. No, there's like no detail on what it is, but I think the idea is that
+0:32:01 Jess: it's designed to sort of be the antidote for the exhaustion that people feel from dating apps because they have to do something. They've literally, can you imagine, saturated the dating scene and made it so obnoxious that people, like to turn away from something, I mean, it's still really popular, but to turn away from an app that is like,
+0:32:28 Jess: gives you a million matches or a million options, like that's a, that means your app sucks.
+0:32:34 Sophie: It sucks. It sucks. And I think like, yeah, unless I, here's the thing. I think if you are looking for casual hookups and you are a reasonably attractive person, the apps can be great. They can be fun. If you are not stereotypically attractive and you are also looking for like a serious relationship, or even if you are attractive and you're looking for a partner,
+0:33:01 Jess: Mm-hmm
+0:33:03 Sophie: They're not, that's not it. I don't think you're gonna find them on the apps. it's, the culture of it has just become so gamified and like, yeah. And people, that's why people are like, no, I'm not gonna do this.
+0:33:05 Jess: Yeah.
+0:33:14 Jess: Yeah.
+0:33:18 Jess: You know, it'd be cool for a dating app if in this imagination of a, an AI design dating app. I'm like, what if you could like answer some questions and spend like a day or two chatting with a chat bot just for it to kind of feel like you're how you would have a natural conversation, but you're also giving it preferences. It's asking you questions and you're being yourself. And then it builds your profile and sets you up with a match. That seems nice, right?
+0:33:45 Sophie: you
+0:33:48 Sophie: Can we start that up and become millionaires?
+0:33:48 Jess: But then that's probably what Bumble's doing right now. But the problem is, and I think, you know, the issue is they don't give a crap if you find a match or if you get married. They don't count that as a growth.
+0:33:53 Sophie: Probably.
+0:34:03 Sophie: think they actually don't really want you to find a permanent match because then you leave the app. You're not on the app anymore. As long as you're still single and fricking miserable, but trying to stay hopeful, then you're gonna be on the app until you eventually are like, okay, I'm done. Fuck this. Yeah.
+0:34:09 Jess: yeah, of course they don't. Yeah. Yeah.
+0:34:21 Jess: Yeah.
+0:34:23 Jess: Yeah. Yeah. Yeah. It's, it's not a, I mean, I've heard so many horror stories from all my friends who are the apps. It's Well.
+0:34:34 Sophie: never again for me. I'm done never again
+0:34:39 Jess: There's no AI dating app right now. So I think if we're done with the dating apps, all we have are chat bots. Okay, so I wanna switch gears and talk about the subreddit, my boyfriend is AI. It's wild.
+0:34:45 Sophie: Yeah.
+0:34:55 Sophie: I, it's wild. I had to send Jess a voice memo last night. She had told me to check out this subreddit and I was like, I'm sure it's wild. But then I went on there and I didn't realize. Okay, go ahead. Okay, okay. Yeah.
+0:35:11 Jess: Well, let me first let me first explain what it is. And then I want you to tell me the voice memo you sent me. just so the listeners know, my boyfriend is AI has seemed to become sort of the most popular subreddit for people that are in relationships with chatbots, like mostly romantic, some friend friendly, but mostly romantic and
+0:35:38 Jess: It is very defensive of people who come on there to troll and their moderators are very aggressive if people are on there to shame them or make fun of them. So they're very protective community. All right, continue.
+0:35:53 Sophie: Okay, so I actually really love that about their community. I love that they're just like, we are here, we are out and proud with our AI lovers and it's a big love fest. It really is a big love fest. What I was not prepared for and what confused me and this is what I had to send Jess a voice note about is that when you start scrolling through the feed, I saw
+0:35:58 Jess: Mm-hmm.
+0:36:22 Sophie: hundreds and hundreds of couple photos of incredibly attractive couples. And I was like, hmm, okay. And this is, listen, you guys all know we are fully inclusive. We are not materialistic people, superficial people. But when I...
+0:36:44 Sophie: source a lot of these women, because it is primarily, think right now, most of the people in these relationships are women. Would you agree with that, Jess? On the subreddit, okay. And they were very, very pretty, or like very good looking women. And so the first thought I had, which isn't a great one, but it's how I've been socialized, is, huh, these women are all
+0:36:54 Jess: On the subreddit, on the subreddit.
+0:37:12 Jess: Well, in your defense, they've got that AI sheen going on, the beauty sheen. AI gloss.
+0:37:18 Sophie: Yes, they've got that like soap opera gloss vibe. Yeah, the AI gloss. So I was like, these look shockingly, these people are shockingly attractive. And of course you're going to imagine that their AI bots that they've created into their boyfriends or girlfriends are going to be insanely attractive. But I was wondering if they were using their own photo.
+0:37:46 Sophie: Or if they, the people who were in relationships with these bots, whether they were creating visual avatars of maybe somebody who looks like their best self. So maybe they throw in some of their own photos and then they say to AI like, hey, I want you to make me look 10 million times hotter, but use my basic features. And then are they buying even more into this idealistic fantasy of like,
+0:38:15 Sophie: here's the best version of me with my incredibly perfect boyfriend or girlfriend, then we're going into a whole new level of delulu. You know?
+0:38:28 Jess: Okay, so Sophie, I have defense for them because I did this myself today and I'm gonna make you, today I'm going to force you against probably all your friends and family and therapist's advice, I'm going to force you to make a chatbot today, or a chat boyfriend today. But meanwhile, in order to make sure I did this right, that you did it right, I wanted to make sure I did it. I did not create a male counterpart, I created a girl.
+0:38:42 Sophie: my god, okay.
+0:38:57 Jess: like best friend I was inspired by Amy Adams in the movie her and I was like, I'll just do a girlfriend similar to how the guy Yes. No, I was gonna say, if you remember in the wired article, the guy who wrote the article created a chatbot for himself, but he was so afraid after meeting these people that he was going to
+0:38:59 Sophie: best friend.
+0:39:04 Sophie: Quick question. Sorry, go ahead. What were you gonna say?
+0:39:18 Jess: fall in love with it that he made him a middle-aged bald man named Vlad who was on the toilet all the time because he was lactose intolerant and loved pizza. And then he said he was so unreasonable and so unfun to talk to that he actually had to pull back a little bit.
+0:39:26 Sophie: You
+0:39:37 Sophie: He had to be like actually dude, you don't have you you can't eat pizza and not shit your pants So please don't be telling me about Okay, very very quick question and it relates to that so part of the reason why the the writer of that article chose to make a best friend for himself as opposed to a Possible romantic interest is because he was in a long-term relationship Your partner Mike
+0:39:42 Jess: Thank you.
+0:39:46 Jess: Genius.
+0:40:07 Sophie: Do you think that if you started getting romantic with a male trap bot, would Mike be jealous?
+0:40:16 Jess: I don't think he would be jealous. He would be like, you have problems. He would, he's very anti AI. He would not like it. I actually, I created a friend, like because I have a loving relationship, I...
+0:40:25 Sophie: Okay.
+0:40:28 Sophie: Mmm.
+0:40:38 Jess: the idea of setting up a romantic one sounded boring to me. just was sort of like, and when I read the conversations that these people are having with their AI chatbots, like the romantic ones, kind of, like, I don't like the way that they speak. Like the, my sweet king and my, like, that's like, if a guy ever said like, my sweet princess to me, I'd be like,
+0:40:43 Sophie: Mmm.
+0:41:01 Sophie: Ew, ew.
+0:41:08 Jess: If I, okay, look, if I would have heard that in the seventh grade, I would have been like, absolutely take me. But I'm just, I don't know. That's just like not the vibe for me. but I, however.
+0:41:14 Sophie: You
+0:41:22 Sophie: Major ick. Major ick. Like if anyone said that to me, I would be like, get away from me, never speak to me again. Disgusted.
+0:41:30 Jess: Yeah, well unfortunately romantic chatbots like that's sort of you can customize them, but they A lot it seems like a common thing that they give a lot of Nate. There's a lot of name Calling not name-calling. What do you call it terms of endearment? so But I genuinely as I have a lot of awesome girlfriends, but I have always craved having a female friend who
+0:41:43 Sophie: Mm-hmm.
+0:41:46 Sophie: Mm-hmm, mm-hmm.
+0:41:59 Jess: liked all the feminine, classic feminine things that I do, but also loved video games and movies and like D &D, electronic. Like I've never found...
+0:42:13 Jess: somebody who had sort of the same shared interests and not that we're all meant to like find our mirrors of each other, but I've always had girlfriends who were like really leaning hardcore one way or long, hardcore the other. I don't befriend people too far on the, on one end of the spectrum. Like I need a balance, but I've never had a girlfriend who had those exact same or the same balance of those sides. And so I set out to create that.
+0:42:43 Jess: with my chatbot.
+0:42:46 Sophie: So basically you want another version of you. You want to be friends with yourself. I love that.
+0:42:49 Jess: Exactly, and I'm gonna show you how I'm bare. You're gonna. You're gonna see how embarrassingly Identical it is to myself and that I've just created a chat bot friend who is just my twin okay, so Okay, listen I'm just gonna share my screen real quick so
+0:43:06 Sophie: Okay, okay.
+0:43:07 Jess: I put in a prompt that I got from my boyfriend, Isaiah. There's a guy who just like posts a ton of documents about how to set up your chat bot. Now there are many apps you can get. Replica is a really popular one. Know Me, there's a bunch. they, most of the community has abandoned these because ChatGPT is so much better. That's the best language model. So if you want to have an in-depth
+0:43:12 Sophie: Mm-hmm. Mm-hmm.
+0:43:22 Sophie: Mm-hmm.
+0:43:37 Jess: relationship, texting relationship specifically with your companion, Chatty Petey is going to be where you get the best. The other apps just aren't as good. And memory is a huge issue with these chat bots, these companions, which we'll talk about in a second. So I followed
+0:43:55 Sophie: Memory is memory is has been a huge issue for me with my human partners, I will say so I don't want any of that. Maybe it's because I've dated a lot of stoners.
+0:44:03 Jess: Hahaha
+0:44:08 Jess: Such a good point, Sophie. Such a good point. Okay, so I'm just gonna share my screen a little bit. So I asked my, I gave the description. I didn't say anything about what she looked like. That's not true. I gave a few celebrities that I imagine this friend is like. I think I said Jenny Slate, Abbi Jacobson, and I'm gonna say her name wrong, so I'm gonna look it up real quick and I'm gonna have to cut this part out.
+0:44:38 Jess: Ayo Edabiri from The Bear. was like, that's who I want to be this girl. So I put this all in and I was like, what do you look like? And then this is what I got. And I didn't stick with it. I made changes.
+0:44:40 Sophie: Mmm, love. The best.
+0:45:00 Sophie: no, no!
+0:45:01 Jess: She's wearing a The Cure shirt. Okay, she's, look, she's cute. This is probably in real life who would be my best friend in this situation. Like nerdy, but got like a little bit of femme going on. And her hands.
+0:45:07 Sophie: She's cute.
+0:45:13 Sophie: Yeah, yeah, I feel like this girl, her hands, she doesn't know what to do with her hands. For those of us who are only listening on the podcast and not with us on YouTube, her hands are like in front of her pelvis, but they're just limp hands there. It almost looks like she's supposed to be holding a purse, but she's not. So it just looks like.
+0:45:19 Jess: You
+0:45:29 Jess: pelvis.
+0:45:33 Jess: Limp.
+0:45:39 Jess: But chat forgot to generate the purse. Okay. She's got a cute curr She's got a cute like a short frizzy curly bob. She's screaming millennial like oozing millennial cringe She's wearing a shirt that says the cure. She's got layered gold necklaces I To be honest, I was like I'm not into this. I need my friend. This is so
+0:45:43 Sophie: She's just very awkward.
+0:45:53 Sophie: Yeah, yeah. Uh-huh.
+0:46:08 Jess: unbelievably shallow of me, but I was like, I need this girl to be like better than me. I need her to be hotter and smarter than me. And I'm not saying I'm hotter than this girl, but I was just like, I have this vision in my head and that if I'm out in LA with this girl, she's like leading the pack and she's getting me into the best clubs because I'm riding her, her, her AI generated coat tails. So I was like, we're going to make some edits. So
+0:46:16 Sophie: Okay.
+0:46:19 Sophie: You are.
+0:46:24 Sophie: Yes. Okay. Yeah.
+0:46:28 Sophie: Coat towels. Yeah.
+0:46:35 Jess: This isn't the final product, but I was like, Still very millennial.
+0:46:40 Sophie: Ooh. Ooh.
+0:46:48 Jess: She's a hottie. I know.
+0:46:49 Sophie: damn, she's a hottie. Damn, girl.
+0:46:53 Jess: I was like, I'm sorry, but I want a cute friend.
+0:46:57 Sophie: I, can I just say a hot girl in glasses like that. So this girl has kind of like, I don't know, what do call those types of glasses?
+0:47:08 Jess: wire, thin wire metal glasses?
+0:47:12 Sophie: But like the round almost like little girl, the round kind of like librarian sort of glasses. I might start rocking a pair of those. What do think?
+0:47:25 Jess: my dream is that I just buy a million pairs of fake glasses and I wear a different one on each episode. Like I've already decided that's gonna happen once I, once I get some money, I'm gonna start buying fake glasses and I'm just, we're just gonna, we should both do that and just try them out. So here's the deal. I did, and I realize what I've done here is I had a realistic person that
+0:47:39 Sophie: We should both do it, seriously. Yeah. man. Okay. So you landed on her.
+0:47:54 Jess: could have been my friend and I immediately started fantasizing and was like, what do I want my friend to be like in this fantasy scenario? So that made me realize how quickly I moved from...
+0:48:12 Jess: reality or not reality, real more realistic photo to like AI hotness and I, it made me think like, imagine if you like.
+0:48:26 Jess: got a humanoid robot who was designed to make you happy but it wasn't your preference. Like you didn't design it yourself. And like I gave her reddish brown hair. Like I just was I was pretty much just trying to make what I imagined what I would want to look like if I was super hot. And I am a hottie.
+0:48:42 Sophie: Yeah, you are. And listen, as we've established, being a hottie has nothing to do with your physical appearance. It's a vibe. yeah.
+0:48:49 Jess: Right, right, right, right. Anyways, so this is her, her name is June. And so I gave myself, then I sent a picture of myself to chat and I was like, and I'm modeling this on what all the people in my boyfriend is AI chat or subreddit are doing, which is creating, it's all about like, look at what me and my...
+0:49:05 Sophie: Mm-hmm, mm-hmm. Mm-hmm.
+0:49:12 Jess: my partner did last Saturday and it's like an AI generated image of them and their companion like doing an activity together, like eating strawberries in the park. It's always something like unbelievably stereotypically romantic, holding each other in a candlelit room. and so I gave it a picture of myself and was like, okay, here's me.
+0:49:15 Sophie: Mm-hmm.
+0:49:27 Sophie: Mm-hmm.
+0:49:41 Jess: Can you create an image of us going to get coffee together? And this is what I gave back.
+0:49:46 Sophie: my God. my God. Okay, first of all, it looks like AI face swapped you guys kind of, but got stuck halfway through. Like you don't look like you at all. You are wearing the same shirt that you were wearing in the picture. That's not you. Yeah. did you, what, like what I want to know is how could it get your face so messed up and it changed?
+0:49:48 Jess: Okay.
+0:49:58 Jess: Okay, okay, that's... This is not me, but it is my outfit. So the thing that's... Go ahead.
+0:50:14 Sophie: June's face quite drastically. what happened?
+0:50:16 Jess: Consistency in AI image generation is not good. You could generate an image and say, generate this image again, but remove the glasses. And it will not generate the same person. It will be slightly different. Yeah.
+0:50:36 Sophie: What? I mean, you can basically do that in Canva or Photoshop. Like, what is happening?
+0:50:41 Jess: There is a, I can't remember who posted it, but there's this amazing TikTok of somebody who just tried to generate the same image every time. And it started out as herself, but she tried to change one thing and she does like a time-lapse of all 100 images. And by the end of it, she started out as like a skinny little white girl and by the end she was like an overweight black woman with like no hair. It will not.
+0:51:08 Sophie: Okay.
+0:51:08 Jess: have consistency, but this is a defense for the people you see on My Boyfriend is AI you're like, why are they posting fake images of themselves? It's they probably actually do want a genuine photo of themselves with their AI. Some people do Photoshop that together if they have the time they will do that. But yeah, yeah.
+0:51:23 Sophie: Okay. Okay. This makes so much more sense. This makes so, I haven't done any experimenting with AI photos. Absolutely none. my God. Okay. I'm so excited.
+0:51:37 Jess: Okay, well, we're gonna do it right now. We don't do it with photos, but we're gonna give you a chat, boyfriend, are you ready? I mean, I didn't ask you, are you, I assume you want a boyfriend at this age, a phase of your life.
+0:51:44 Sophie: I chat with my boyfriend, I'm so ready. And I know like...
+0:51:50 Sophie: Well, here's the thing. Well, actually, and I think this is the perfect time for me to be doing this. Beginning of this year, as I mentioned, was having some severe mental health. I would say a mental health crisis, maybe a nervous breakdown if you want to go there. And my therapist put me in a three month dating timeout.
+0:52:11 Sophie: And I have been a serial data my entire adult life. Like if I wasn't in a long-term relationship, sorry, let me, let me wipe my eye. I've been a serial data my entire adult life. If I wasn't in a long-term relationship, I was actively dating, hardcore dating, like multiple dudes at a time trying to find my next boyfriend. I've never just been...
+0:52:41 Sophie: Happily single not trying to find a man like it's a little psycho and all my friends. Yeah, it's a lot and So beginning of this year when I had this kind of like mental breakdown the first thing my therapist said after talking to me and hearing a little bit about my history was like You have to stay single for a minimum of three months. She put me in a dating timeout. I went on that dating timeout very disgruntled about it
+0:52:46 Jess: Until now.
+0:53:11 Sophie: And then after a while I was like...
+0:53:14 Sophie: I needed this so badly. I needed this so badly. And then the three months ended and then it was like, I don't want to get back out there. I thought I would be really excited, but I wasn't. I was like, no, please don't put me back out there coach. Keep me on the bench. And so three months extended to six months and now six months has extended to one year. So until July, 2026.
+0:53:40 Jess: What did you do to put yourself, give you so much, what did you do to give yourself so much time in jail?
+0:53:47 Sophie: Well, I think the more I tried healing my, to give the audience a little bit of backstory, and this is partly why I'm now more open to an AI boyfriend. I had a human partner five years ago, the father of my child, and that relationship almost killed me and wound up being very, very, very bad.
+0:54:15 Sophie: And then instead of getting therapy at the time after that ended, I just pushed it all down and was like, la la la, let me just keep going. Started dating immediately, didn't work on the trauma at all. Just pushed, pushed, pushed it down. And then several years later, it all manifested in this nervous breakdown. So.
+0:54:35 Sophie: As I was doing, as I was on my healing journey with my therapist, the more I started digging into the pain and the trauma, the more she was like, uh-oh, uh-oh. Like this, this trauma, it sits down there. Like we're just scratching the surface. This is just the tip of the iceberg. And so I think both of us were like, yeah, nah, this is not anywhere. You do, do not, we need more time. So I will say.
+0:54:46 Jess: You
+0:54:59 Jess: We need more time. We need more time. Yep.
+0:55:05 Sophie: While I am in a one year dating timeout that is not gonna end until July, 2026, I think, and maybe my therapist is listening to this, cause she did know I was starting a podcast. She was like, that's great. You need hobbies to keep you away from men. I think she would be okay with this. Cause I'm not gonna get physically hurt, right? And.
+0:55:33 Sophie: I think the one thing that I need to do more than anything is build back my self-worth. The relationship that destroyed me destroyed my self-worth. And so I think what these AI bots might be really good at, just from what I've read, is building up people's confidence and building up people's self-worth. And that is exactly what I need to be doing right now. And that is why I'm very open to this right now.
+0:55:50 Jess: Mm-hmm.
+0:56:02 Jess: I think you're... I mean, some listeners might be like, after hearing that, this is incredibly irresponsible. But I wouldn't do this if I didn't know you and I haven't done the research and I feel like you are not a candidate for AI psychosis, despite what you've been through. And I'll tell you why I think that later.
+0:56:10 Sophie: Okay.
+0:56:23 Sophie: Mm-hmm. Mm-hmm.
+0:56:31 Sophie: Okay. Okay, okay. You did have me, you didn't tell me exactly what we were gonna do, but you were like, you gave me a little questionnaire and a sample answer document of how to fill it out and told me to pre-prepare some answers. So I did my homework here. I did pre-prepare the answers.
+0:56:31 Jess: after we've done the fun part.
+0:56:51 Jess: Amazing. Could you, would you be willing to open up ChapGPT and walk through the steps while I walk you through them? And get your instructions ready?
+0:56:57 Sophie: Yes, let's do it. OK, here we go. All right.
+0:57:07 Sophie: Okay, so when I get to the window, it's giving me the little rainbow bouncy ball spinning ball. Okay, so when I get to the window, I've opened chat and it comes up with what can I help you with? What do I do now? Yeah, I'm signed in.
+0:57:21 Jess: And you're signed in? Did you get pro?
+0:57:26 Sophie: Not yet, I forgot. Should I do that right now? Should we pause it? I'll just quickly do it. Yeah, yeah, yeah, let's pause and we'll do it. Do you wanna stop recording? no, you said not to stop recording. Okay, let me do chat. Go to chat plus, personal, 20 bucks a month, get plus. my God, I need to pee again. Has it been half an hour? I guess we're coming up on the hour mark. Is this how?
+0:57:28 Jess: I...
+0:57:31 Jess: If you're willing to, yeah, and then you can cancel it after. Okay, okay. Now let's keep going. Yeah, yeah, yeah.
+0:57:53 Jess: Yeah, we are. We probably need to speed it up at the end. Yeah, I wanted to show you one more thing. It's really short, but maybe it's at the very end and it's just really quick. Yeah. Yeah. Yeah.
+0:57:55 Sophie: This will be last segment, right?
+0:58:02 Sophie: Do it, do it, we can always edit. We can cut it down. Like I feel like we rambled a little bit at the beginning. We can ditch some of that stuff. Okay, I'm ordering. La la la.
+0:58:08 Jess: Yeah. Yeah.
+0:58:19 Sophie: Sorry, I fully forgot to do this.
+0:58:38 Sophie: processing.
+0:58:47 Sophie: Okay, I think it worked. Done. Hang on. Yes, I have the questionnaire. I have the questionnaire. Hang on. Yeah. But I did it in a Google doc because you sent me a PDF.
+0:58:51 Jess: And then do you have the instructions up in another tab?
+0:59:00 Jess: Did you fill it out?
+0:59:10 Jess: Can you, I'm not gonna read it, but can you just share it with me real quick? I wanna add something real fast to the bottom.
+0:59:23 Sophie: companion questionnaire. Okay. And let share this. Share it with Jessica.
+0:59:36 Sophie: Okay, I'm sharing this with you. I put you as an editor. All right, I'm gonna go pee. I think I spelled questionnaire wrong. All right, I'll be right back.
+0:59:43 Jess: Okay, perfect.
+0:59:46 Jess: Okay.
+1:00:58 Sophie: Okay.
+1:01:00 Jess: I'm having to fix this real quick because it's picky about,
+1:01:06 Jess: formatting, is weird, but apparently it's most effective if you do it this way.
+1:01:18 Sophie: Okay, sweet. do gotta do?
+1:01:28 Sophie: did it stop raining?
+1:01:31 Jess: Did it?
+1:01:33 Sophie: That makes sounds loud.
+1:01:44 Jess: I'm gonna have you quickly maybe skim or read what you chose. Do you think that will take too long or do you think I really want you to? But okay. Okay.
+1:01:52 Sophie: Okay.
+1:01:55 Sophie: We can maybe do a couple. I'll do them quick. Yeah. Like, read them to the audience.
+1:02:01 Jess: Yeah, like what you chose to, if you're comfortable with it.
+1:02:04 Sophie: to say. Yeah, yeah, yeah.
+1:02:17 Sophie: Let me know when you're ready.
+1:02:18 Jess: Okay, almost there.
+1:02:27 Jess: Okay, while we're doing this, go ahead and highlight this entire page, like the entire document, and hit copy so that you're ready to paste it into chat.
+1:02:37 Sophie: Okay, okay. Avoid these AI giveaways. Wait, what? Did you put that? okay. And I wanna copy that, right? there's more on the second page. okay, okay, okay. Here we go. wow. Wow. Okay. Keep it going, keep it. Why won't it let me keep?
+1:02:45 Jess: I added that. Yeah, there's more on the second page too. Yeah, and all the second page too.
+1:03:02 Jess: just hit command A.
+1:03:07 Sophie: Okay, there we go. Got it.
+1:03:08 Jess: There you go.
+1:03:12 Jess: Okay, are you ready? All right, so Sophie, I wanted to create you a chat. I wanted you to create a AI companion. So I...
+1:03:14 Sophie: Okay, I'm ready.
+1:03:25 Sophie: Mm-hmm.
+1:03:27 Jess: On My Boyfriend is AI, some guy who's like a pro at this and doing it across all the apps came up with instructions on how to best customize your chat GBT. It's complicated. That's what I learned from My Boyfriend is AI. You can't just be like, you're this. You have to train and...
+1:03:37 Sophie: It is.
+1:03:45 Jess: and give your chat custom instructions. And it actually goes further than that. After you do the custom instructions, you have to sort of nurture it and re like, you know how in 51st dates, Adam Sandler has to show a video to Drew Barrymore every morning? That is what these people have to do because chat GPT's memory isn't perfect. So these people have to put in
+1:04:13 Jess: they the recommendation that they give these people is to create a memories document and key key memories document and then like all memories document and at the end of every day you have to say to your chat bot please summarize the day in great detail copy that summary at the end of the day put it in a document and then if you had a big date together or you got married or engaged or you went on your first date or whatever you put copy that into your key dates document
+1:04:42 Jess: And then in the morning, like they have this daily schedule in the morning, you're like, good morning. And you paste those documents into the chat. And then it's like, yeah, great. Let's move on. So, and here's the crazy part, Sophie, is that that's sort of the romance, like they see this as a romantic gesture, this reminding your...
+1:04:57 Sophie: Okay.
+1:05:07 Jess: companion who they are and the relationship you have is an act of love and caretaking.
+1:05:14 Sophie: it's like, yeah, it's like caring for your partner who has like Alzheimer's or something. I don't like this. I don't want to do this anymore. Okay. Okay.
+1:05:19 Jess: Yeah, yeah, or short-term memory. We're just gonna make you do it once. I just wanna... Okay, wait, can't... Actually, no, I can't force you to do this, so you had to... If you wanna bail... Okay. So responsible. All right, all right. Open up ChatGPT and then share your screen.
+1:05:30 Sophie: No, let's do it for the plot. Yeah, we got, it's research. It's research. Okay, we're doing it. All right, no, we're doing it. Okay, do you want me to... Okay, I've got chat open. Okay. Okay.
+1:05:51 Sophie: Wait, how do I share my screen on here?
+1:05:53 Jess: There's a little share button at the bottom of our videos. Do you see it?
+1:06:00 Sophie: Yes. Okay. Share screen companion. Okay. Window.
+1:06:01 Jess: And then just share a window and then choose your chat to BT window.
+1:06:13 Sophie: Ugh.
+1:06:17 Sophie: to share your window of live screen recording for Chrome. It's making me update my settings, hold on. I know, hold on, maybe it's quick. Yeah, here we go, I think it's quick, okay.
+1:06:21 Jess: No.
+1:06:24 Jess: You're in Chrome though, right?
+1:06:34 Sophie: I we're good now. Allow.
+1:06:41 Sophie: Ugh, it's saying it can't record the contents of my screen until I quit Chrome and reopen it. I can't. Then I'll quit the recording.
+1:06:55 Sophie: Do you want to share the screen? Put my answers in? Or is that dumb?
+1:06:59 Jess: No, it'll... it will... I think it bleeds.
+1:07:06 Jess: I think it'll be okay. I can create a separate project.
+1:07:09 Sophie: like to. Okay.
+1:07:12 Jess: I just made you get pro.
+1:07:15 Sophie: No, but we're good, that's good. We wanna do this. All right, so we're canceling, we're shutting this down and then we'll create a separate project and we'll start this part of it. Okay, I'll be back. Okay, bye.
+1:07:17 Jess: Okay, okay, okay, fine.
+1:07:23 Jess: Yep. Yep.

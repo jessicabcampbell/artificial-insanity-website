@@ -3,149 +3,546 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>You&#x27;ll be hearing from my AI lawyer! - Transcript | Artificial Insanity Podcast</title>
-    <meta name="description" content="Full transcript of You&#x27;ll be hearing from my AI lawyer! from the Artificial Insanity podcast.">
-    <meta property="og:title" content="You&#x27;ll be hearing from my AI lawyer! - Transcript">
-    <meta property="og:description" content="Full searchable transcript from Artificial Insanity podcast.">
-    <meta property="og:image" content="https://i.ytimg.com/vi/OQkLh348WkI/hqdefault.jpg">
+    <title>You&#39;ll be hearing from my AI lawyer! - Transcript | Artificial Insanity Podcast</title>
+    
+    <meta name="placeholder" content="raw-recording">
+    <meta name="description" content="Full transcript of You&#39;ll be hearing from my AI lawyer! from Artificial Insanity podcast">
+    
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
         body {
-            font-family: 'MS Sans Serif', 'Segoe UI', Arial, sans-serif;
+            font-family: 'MS Sans Serif', Arial, sans-serif;
             background: #000000;
-            color: #c0c0c0;
+            color: #00ff00;
+            padding: 2rem;
             line-height: 1.6;
         }
-
+        
         .container {
             max-width: 900px;
             margin: 0 auto;
-            padding: 2rem 1.5rem;
+            background: #1a1a1a;
+            padding: 2rem;
+            border: 2px solid #00ff00;
         }
-
+        
         .back-link {
             color: #00ff00;
             text-decoration: none;
             font-size: 14px;
-            font-family: 'Courier New', monospace;
-        }
-        .back-link:hover { text-decoration: underline; }
-
-        h1 {
-            font-family: 'Courier New', monospace;
-            color: #00ff00;
-            font-size: 1.6rem;
-            margin: 1.5rem 0 0.5rem;
-            text-transform: uppercase;
-            line-height: 1.3;
-        }
-
-        .meta {
-            color: #808080;
-            font-size: 13px;
-            margin-bottom: 1rem;
-            font-family: 'Courier New', monospace;
-        }
-
-        .description {
-            color: #a0a0a0;
-            font-size: 14px;
-            margin-bottom: 1.5rem;
-            padding: 1rem;
-            border: 1px solid #333333;
-            background: #0a0a0a;
-            white-space: pre-line;
-            max-height: 200px;
-            overflow-y: auto;
-        }
-
-        .watch-link {
             display: inline-block;
-            background: #c0c0c0;
-            border-style: outset;
-            border-width: 2px;
-            border-color: #ffffff #000000 #000000 #ffffff;
-            padding: 0.5rem 1.2rem;
-            font-family: 'MS Sans Serif', Arial, sans-serif;
-            font-size: 14px;
-            font-weight: bold;
-            color: #000000;
-            text-decoration: none;
-            cursor: pointer;
-            text-transform: uppercase;
-            margin-bottom: 2rem;
+            margin-bottom: 1rem;
         }
-        .watch-link:hover { background: #d0d0d0; }
-        .watch-link:active {
-            border-style: inset;
-            border-color: #000000 #ffffff #ffffff #000000;
+        
+        .back-link:hover {
+            text-decoration: underline;
         }
-
-        h2 {
+        
+        h1 {
             color: #00ff00;
-            font-family: 'Courier New', monospace;
-            font-size: 1.2rem;
-            margin: 2rem 0 1rem;
-            text-transform: uppercase;
-            border-bottom: 1px solid #333;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            border-bottom: 2px solid #00ff00;
             padding-bottom: 0.5rem;
         }
-
-        .transcript {
-            padding: 1rem;
-            background: #0a0a0a;
-            border: 1px solid #333;
-        }
-
-        .transcript-line {
-            margin-bottom: 0.6rem;
+        
+        .meta {
+            color: #808080;
+            margin-bottom: 2rem;
             font-size: 14px;
+        }
+        
+        .description {
+            background: #0a0a0a;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #00ff00;
+            color: #c0c0c0;
+            white-space: pre-wrap;
+        }
+        
+        .watch-link {
+            display: inline-block;
+            background: #00ff00;
+            color: #000000;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+        
+        .watch-link:hover {
+            background: #00cc00;
+        }
+        
+        h2 {
+            color: #00ff00;
+            margin: 2rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .transcript-line {
+            margin-bottom: 0.5rem;
             color: #c0c0c0;
         }
-
+        
         .timestamp {
             color: #00ff00;
             font-family: 'Courier New', monospace;
-            font-size: 12px;
             margin-right: 0.5rem;
+        }
+        
+        a.timestamp {
             text-decoration: none;
         }
-        .timestamp:hover { text-decoration: underline; }
+
+        .speaker {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .section {
+            color: #808080;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            margin: 1.5rem 0 0.75rem;
+        }
 
         .no-transcript {
             color: #808080;
             font-style: italic;
-            padding: 2rem;
-            text-align: center;
+            line-height: 1.8;
         }
-
-        @media (max-width: 600px) {
-            .container { padding: 1rem; }
-            h1 { font-size: 1.2rem; }
+        
+        .no-transcript a {
+            color: #00ff00;
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <a href="index.html" class="back-link">&larr; Back to All Transcripts</a>
-
-        <h1>You&#x27;ll be hearing from my AI lawyer!</h1>
-
-        <div class="meta">Published: October 20, 2025</div>
-
+        <a href="index.html" class="back-link">← Back to All Transcripts</a>
+        
+        <h1>You'll be hearing from my AI lawyer!</h1>
+        
+        <div class="meta">
+            Published: October 20, 2025
+        </div>
+        
         <div class="description">On this weeks episode we chat about AI in the legal system. Sophie shares her experience with using ChatGPT as her lawyer and then we cover several big court cases involving AI.
 
 #ai #lawyer #chatgpt #intellectualproperty #aiethics</div>
-
+        
         <a href="https://www.youtube.com/watch?v=OQkLh348WkI" target="_blank" class="watch-link">
-            &#9654; Watch on YouTube
+            ▶ WATCH ON YOUTUBE
         </a>
-
+        
         <h2>Full Transcript</h2>
-
+        
         <div class="transcript">
-            <p class="no-transcript">Transcript not yet available for this episode. Check back soon!</p>
+            <p class="no-transcript">Rough placeholder: this is the transcript of the raw recording this episode came from, so it may include parts that were cut, and the times are the recording's, not the video's. It will be replaced by a transcript matched to the published video.</p>
+<p class="transcript-line"><span class="timestamp">[00:02]</span> <span class="speaker">Jess:</span> Hello, Sophie.</p>
+<p class="transcript-line"><span class="timestamp">[00:03]</span> <span class="speaker">Sophie:</span> Okay. Jess, hello. We are both back in our natural habitats this week. You're back from Texas. I am back in front of my glamorous. I've got that tacky Playboy bunny above my head again. It's so tacky and I, I shouldn't put it, do you? It's so nineties. But whatever. We're going with it.</p>
+<p class="transcript-line"><span class="timestamp">[00:12]</span> <span class="speaker">Jess:</span> Mm-hmm. Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[00:25]</span> <span class="speaker">Jess:</span> I love it.</p>
+<p class="transcript-line"><span class="timestamp">[00:32]</span> <span class="speaker">Sophie:</span> We are going with it. Okay, so friends, family, loved ones, new followers, we have a few newbies who are joining us. Hello, new friends. We have done a little rebrand, as you may or may not have noticed. We are no longer, the podcast is no longer titled AI for Hotties. Are we still hot? Yeah, we are hotter than ever, but.</p>
+<p class="transcript-line"><span class="timestamp">[00:33]</span> <span class="speaker">Jess:</span> Yep, go with it.</p>
+<p class="transcript-line"><span class="timestamp">[00:55]</span> <span class="speaker">Jess:</span> RIP.</p>
+<p class="transcript-line"><span class="timestamp">[00:58]</span> <span class="speaker">Jess:</span> Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[01:01]</span> <span class="speaker">Sophie:</span> I think one of the reasons why we decided to steer away from AI for Hotties, I feel like AI for Hotties was kind of a bit of a fangirl title, like an AI fangirl title, like we love AI. And I think as we're going more on this adventure of learning all about AI, we're...</p>
+<p class="transcript-line"><span class="timestamp">[01:24]</span> <span class="speaker">Sophie:</span> We're not alarmists. We don't want to be AI alarmists, but I think we are well and truly no longer in the AI fangirl camp. And we wanted to appear more discerning because that's what we're doing, guys. We are, yeah, we're concerned a little, but we're still here to have a good time and we're still hot. So now welcome to Artificial Insanity.</p>
+<p class="transcript-line"><span class="timestamp">[01:51]</span> <span class="speaker">Jess:</span> Second reason is because when you search AI and hotties, you're probably gonna get things you're more interested in than our podcasts, so.</p>
+<p class="transcript-line"><span class="timestamp">[01:59]</span> <span class="speaker">Sophie:</span> than us. I really, really hope though that the amount of comments from random businessmen on TikTok saying please sit on my face. I hope those comments don't go away because those comments gave me life and I'll miss them if they disappear. So creepy businessmen, you are still free to slide into my DMs. That's about the extent of my love life right now. That's all the action I'm getting. So please don't stop.</p>
+<p class="transcript-line"><span class="timestamp">[02:27]</span> <span class="speaker">Jess:</span> I'm pretty proud of our cute little logo. We have a cute tiny little logo. Love it.</p>
+<p class="transcript-line"><span class="timestamp">[02:34]</span> <span class="speaker">Sophie:</span> Okay, our logo now, it is so classy. is like, it's a high end brand now. Before we were maybe a little bit Kmart, maybe even one would say a little bit Tmoo. Now we are Louis Vuitton. What else? Well, I've never owned a-</p>
+<p class="transcript-line"><span class="timestamp">[03:02]</span> <span class="speaker">Jess:</span> It feels global now. We're global. It feels like Catalina Wine Mixer. What's the brand in Catalina what's the brand in Catalina Wine? In Step Brothers. What's their brand called? It's like Events Worldwide or something like that. I can't remember. It's like something worldwide. It's just like literally I went to a conference and came back and was like,</p>
+<p class="transcript-line"><span class="timestamp">[03:04]</span> <span class="speaker">Sophie:</span> It feels global. Have you ever owned a brand? Yes. Is that classy?</p>
+<p class="transcript-line"><span class="timestamp">[03:19]</span> <span class="speaker">Sophie:</span> What is that?</p>
+<p class="transcript-line"><span class="timestamp">[03:32]</span> <span class="speaker">Jess:</span> We gotta scale. And I don't know if AI for hotties is scalable.</p>
+<p class="transcript-line"><span class="timestamp">[03:34]</span> <span class="speaker">Sophie:</span> We got a scale. I need to look up the, what is the brand in step? I'll cut this, but Brothers Catalina wine mixer.</p>
+<p class="transcript-line"><span class="timestamp">[03:51]</span> <span class="speaker">Sophie:</span> It is... Prestige Worldwide!</p>
+<p class="transcript-line"><span class="timestamp">[03:57]</span> <span class="speaker">Jess:</span> Prestige Worldwide, that's what our rebrand feels like, is we went from T-Mu to Prestige Worldwide. We gotta reach that LinkedIn audience and scale.</p>
+<p class="transcript-line"><span class="timestamp">[03:57]</span> <span class="speaker">Sophie:</span> I love it.</p>
+<p class="transcript-line"><span class="timestamp">[04:05]</span> <span class="speaker">Sophie:</span> Yes, we have to, we must, we must bring our message to the wider people. We can't just, you know, we want everybody to know, we are now a global brand. Okay, so anyways, enough about that, enough about that. We're here to talk about AI, not talk about ourselves, okay? So Jess, before we...</p>
+<p class="transcript-line"><span class="timestamp">[04:10]</span> <span class="speaker">Jess:</span> If we're-</p>
+<p class="transcript-line"><span class="timestamp">[04:15]</span> <span class="speaker">Jess:</span> Mm-hmm. Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[04:34]</span> <span class="speaker">Sophie:</span> Today's topic, we are going to be talking about AI and the law. We're gonna talk about some big AI lawsuits right now. I'm also gonna tell you my little personal journey of how I kinda use ChatGPT to be my lawyer. And I've been doing that for the past few years. So I'm gonna tell you about that. But before we go any further, Jess, I wanted to just ask you if you've had been having the same experience as me online lately.</p>
+<p class="transcript-line"><span class="timestamp">[05:03]</span> <span class="speaker">Sophie:</span> over the past week and I don't know, or maybe the past two weeks, and I don't know if it coincides with Sora 2 being more out there, or if maybe my algorithm just knows that I'm doing this podcast now, but I swear in the last couple weeks, my feeds everywhere have been inundated with commercials who have AI actors, actors if you can call them that, who have AI people,</p>
+<p class="transcript-line"><span class="timestamp">[05:33]</span> <span class="speaker">Sophie:</span> What do you call them? AI freaks? What are they? Clankers? They're not actors, they're not people.</p>
+<p class="transcript-line"><span class="timestamp">[05:38]</span> <span class="speaker">Jess:</span> That should have been our other podcast name, AI Freaks. I think AI generated, yeah, I guess just AI generated likeness.</p>
+<p class="transcript-line"><span class="timestamp">[05:49]</span> <span class="speaker">Sophie:</span> Characters AI generated characters. Yeah, I I'm shocked by how many of these ads I am now seeing that are not for AI They're just for products just normal products but it is clearly and maybe my eyes are a little more savvy than some other people's because I'm Researching this stuff, but they are clearly AI generated characters speaking and</p>
+<p class="transcript-line"><span class="timestamp">[06:19]</span> <span class="speaker">Sophie:</span> The one thing that I'm like blown away by, as if social media didn't already make you a little self-conscious of your looks, because everybody's putting their best foot forward and like their most glamorous photos and pictures and stuff online. Now we have these motherfuckers who are flawless. I remember a while back, you were trying to generate some AI photos of people who look like normal people.</p>
+<p class="transcript-line"><span class="timestamp">[06:46]</span> <span class="speaker">Jess:</span> Average looking people.</p>
+<p class="transcript-line"><span class="timestamp">[06:48]</span> <span class="speaker">Sophie:</span> It can't do it. It can't do it. Everyone has flawless skin, perfect features, perfectly symmetrical faces, no skin conditions. It's like perfect teeth. And it made me think about, you know, I like, I don't watch much TV anymore because I have absolutely no time. But when I used to watch TV, I would always really love watching British.</p>
+<p class="transcript-line"><span class="timestamp">[07:18]</span> <span class="speaker">Sophie:</span> shows over American shows, partly because so many Hollywood actors, like television actors, are just like really, really hot. So, you know, you have a, you'd have a crime drama and all the detectives are gorgeous. You'd have a hospital show and all the hospitals are gorgeous. So it kind of took you out of it a little bit because everybody in Hollywood is just kind of like freakishly good looking. But in</p>
+<p class="transcript-line"><span class="timestamp">[07:45]</span> <span class="speaker">Sophie:</span> A British procedural, like you'll get on there and like, sorry, my mom, fuck off mom. I'm putting this on do not disturb. Do not disturb, there we go. But a British procedural, you can start watching the show and there's people with effed up teeth, like terrible acne scars and just weird looking people, but it just makes it.</p>
+<p class="transcript-line"><span class="timestamp">[07:52]</span> <span class="speaker">Jess:</span> you</p>
+<p class="transcript-line"><span class="timestamp">[08:12]</span> <span class="speaker">Sophie:</span> all the more authentic, you know what I mean? And I'm like, is this, like, is AI ever gonna be able to generate people who actually look like humans? And does it either want to generate people who look like actual flawed human beings, or are we just gonna go into a world where the beauty standard is now set by AI?</p>
+<p class="transcript-line"><span class="timestamp">[08:40]</span> <span class="speaker">Jess:</span> I'm also getting a lot of that content. And there's actually like the people who do, like the people who are really in this like space of using AI and like commercials and stuff, they have a way more in-depth pipeline in order to like get it to look a certain way. And one of the steps is like, you go to one app to generate the image of the fake person. And then you go to another app to make them look more real by adding flaws.</p>
+<p class="transcript-line"><span class="timestamp">[09:09]</span> <span class="speaker">Jess:</span> And so they almost have like a flaw step because AI is so much, it's good at generating really beautiful people because it's mostly scraped from stock images and advertising. And so, but they go to a separate app just to like add in some flaws so that it, in depth so that it looks, it looks more real. And I think the ads that we're seeing aren't, they're not doing that. I think they're just doing step one, which is, and for the record, it's not just that.</p>
+<p class="transcript-line"><span class="timestamp">[09:29]</span> <span class="speaker">Sophie:</span> That is...</p>
+<p class="transcript-line"><span class="timestamp">[09:35]</span> <span class="speaker">Sophie:</span> Step one.</p>
+<p class="transcript-line"><span class="timestamp">[09:39]</span> <span class="speaker">Jess:</span> that Americans are all good looking, they all look the same. But I was so mad when traitors, like the first season was all normal people and then the second season they're like, bringing in all reality stars. And I was like, Everyone loved it. But I was like, I like to watch normal people step onto a reality TV show set and see them behave. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[09:53]</span> <span class="speaker">Sophie:</span> It's really... yeah.</p>
+<p class="transcript-line"><span class="timestamp">[10:00]</span> <span class="speaker">Sophie:</span> Me too, I like a little edge. You're right, I like a little edge. I mean, listen, I'm not one to talk. I'm gonna wind up looking like Dolly Parton in a couple decades. Although she doesn't have a lot of weird tattoos, so maybe that'll give me an edge. the world loves Dolly.</p>
+<p class="transcript-line"><span class="timestamp">[10:19]</span> <span class="speaker">Jess:</span> And she's, and the world loves her. She's like the most loved person. Yeah. Also, Sophie, you know, this is one of those episodes I really wish we had a guest and we could just bring on this like hot woman lawyer to just like answer all our questions. But today you and I are gonna be the lawyers. I think we might be, the opposite of lawyers is, I think that might be us.</p>
+<p class="transcript-line"><span class="timestamp">[10:41]</span> <span class="speaker">Sophie:</span> We are.</p>
+<p class="transcript-line"><span class="timestamp">[10:48]</span> <span class="speaker">Jess:</span> But that's okay because we looked into it.</p>
+<p class="transcript-line"><span class="timestamp">[10:49]</span> <span class="speaker">Sophie:</span> Well dressed.</p>
+<p class="transcript-line"><span class="timestamp">[10:52]</span> <span class="speaker">Sophie:</span> We looked into it, you guys. As always, you can count on us to look into it. You can count on us to do a 30 minute online search about any topic that we're gonna cover. We are cutting edge journalists. Okay.</p>
+<p class="transcript-line"><span class="timestamp">[11:03]</span> <span class="speaker">Jess:</span> Sophie, but.</p>
+<p class="transcript-line"><span class="timestamp">[11:07]</span> <span class="speaker">Jess:</span> But you actually have a record of winning some legal cases. So I think if anyone has a right to stand here and talk about the law, it is you.</p>
+<p class="transcript-line"><span class="timestamp">[11:13]</span> <span class="speaker">Sophie:</span> Let's talk about it.</p>
+<p class="transcript-line"><span class="timestamp">[11:22]</span> <span class="speaker">Sophie:</span> Okay, ladies and gentlemen, Jess is right. For a second when you said you have a record, I was like, uh-oh, where are we going with this? Did you look up my criminal record? Guys, I don't have a criminal record. But listen, I have used AI. Let me just start from the beginning. I wanna preface this by saying,</p>
+<p class="transcript-line"><span class="timestamp">[11:45]</span> <span class="speaker">Sophie:</span> I can't give you a ton of information about this because I don't wanna get sued. So I'm going to try to dance around this a little bit. But let me just take you back to the year 2021. had, see, I wanna give details that I can't give, but let's just say.</p>
+<p class="transcript-line"><span class="timestamp">[12:09]</span> <span class="speaker">Sophie:</span> Me and my daughter's father, we separated when she was one year old. That first custody case, I got a lawyer. I was trying to get some child support and yeah, everybody told me, gotta get a lawyer. Every single person, you gotta get a lawyer. You gotta get a lawyer. I had no money, so I was like, I don't know, but everyone was like,</p>
+<p class="transcript-line"><span class="timestamp">[12:39]</span> <span class="speaker">Sophie:</span> it'll be worth it. Trust me, it'll be worth it. So I hunted around, I interviewed a bunch of lawyers, got a great legal, great legal team, very reputable. I wound up spending</p>
+<p class="transcript-line"><span class="timestamp">[12:52]</span> <span class="speaker">Sophie:</span> over $30,000 on this first case, this first family court case that I paid to these lawyers. I was putting it on my credit card. Every paycheck I got, it would go to paying off these legal fees. I was drowning. And when we finally went to court, I lost. I had to wind up</p>
+<p class="transcript-line"><span class="timestamp">[13:00]</span> <span class="speaker">Jess:</span> That's insane.</p>
+<p class="transcript-line"><span class="timestamp">[13:17]</span> <span class="speaker">Sophie:</span> paying him child support. I can't go into detail about it, but I lost big time. I lost, right?</p>
+<p class="transcript-line"><span class="timestamp">[13:26]</span> <span class="speaker">Jess:</span> That's crazy, especially, I mean, doesn't the court usually side with mothers? That's wild.</p>
+<p class="transcript-line"><span class="timestamp">[13:32]</span> <span class="speaker">Sophie:</span> Not in California. Not in California. Yeah, not in California. And anyone now, any woman now that I know who's like going through a court case like this, like a family court case in California, I'm like, don't get a lawyer. can like, don't do it. Don't bother. Don't bother. Yeah. Yeah. So, okay. But then after that initial court hearing that I lost,</p>
+<p class="transcript-line"><span class="timestamp">[13:50]</span> <span class="speaker">Jess:</span> That's crazy!</p>
+<p class="transcript-line"><span class="timestamp">[14:01]</span> <span class="speaker">Sophie:</span> My daughter's father has dragged me back to court three other times with some kind of like bogus filings. You know, sometimes people will use the court system as a way to sort of like continue to inflict control, continue to inflict, you know, I don't wanna say the word abuse because it's a hot button word, but that's what was going on.</p>
+<p class="transcript-line"><span class="timestamp">[14:30]</span> <span class="speaker">Sophie:</span> By that point, I had no more money. I said bye bye to my lawyer. But I was being dragged to court. I had to show up to court. So instead, I spent my nights after I would finish working and put my daughter to bed, I would watch YouTube videos, and I would use ChatGPT and AI and other search tools like that to tell me how to be my own lawyer. And the three other...</p>
+<p class="transcript-line"><span class="timestamp">[15:00]</span> <span class="speaker">Sophie:</span> hearings that I had to go to, I represented myself using those tools and I won all three of those cases. So, listen though, you gotta be careful, you gotta be careful because sometimes YouTube gets it wrong and a lot of the time,</p>
+<p class="transcript-line"><span class="timestamp">[15:21]</span> <span class="speaker">Sophie:</span> ChatGPT will get it wrong. So you gotta be really, really careful. But I do, I was curious about this. And I have some stats. I do also want to flag, which I didn't know as I was doing my own legal research and stuff. OpenAI now has legal GPT. Did you know this, Jess?</p>
+<p class="transcript-line"><span class="timestamp">[15:46]</span> <span class="speaker">Jess:</span> No, I didn't. I feel like I'd heard it, but I completely forgot about it until you brought it up.</p>
+<p class="transcript-line"><span class="timestamp">[15:51]</span> <span class="speaker">Sophie:</span> Okay, so legal GPT is literally like a separate version of chat GPT that is specifically designed to help with legal issues. So all of its information that it's pulled and that it like survives on is about the law.</p>
+<p class="transcript-line"><span class="timestamp">[15:53]</span> <span class="speaker">Jess:</span> What does that mean?</p>
+<p class="transcript-line"><span class="timestamp">[16:13]</span> <span class="speaker">Sophie:</span> So it's really suggested that lawyers and legal professionals can use it as a resource, but anybody can use it. I went in and I...</p>
+<p class="transcript-line"><span class="timestamp">[16:23]</span> <span class="speaker">Jess:</span> in inside the ChatGPT app.</p>
+<p class="transcript-line"><span class="timestamp">[16:27]</span> <span class="speaker">Sophie:</span> you type in legal GPT and it pops up. I just typed in legal GPT. I didn't type in sharp GPT and then put legal in. I just typed in legal GPT.</p>
+<p class="transcript-line"><span class="timestamp">[16:30]</span> <span class="speaker">Jess:</span> to chat GPT.</p>
+<p class="transcript-line"><span class="timestamp">[16:35]</span> <span class="speaker">Jess:</span> So like.</p>
+<p class="transcript-line"><span class="timestamp">[16:38]</span> <span class="speaker">Jess:</span> Wait, mean, like, did you find, how did you, do you like Google legal GPT and it opens up? okay. I thought this was like an app inside chat GPT, but you're saying it's like a separate app.</p>
+<p class="transcript-line"><span class="timestamp">[16:43]</span> <span class="speaker">Sophie:</span> Mm-hmm. Mm-hmm. Yeah. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[16:51]</span> <span class="speaker">Sophie:</span> It looks exactly like the interface is exactly like ChatGPT, but it just says Legal GPT and it's specifically designed to help you write your own court documents, do legal research. if you are, listen, if you can afford a lawyer, oh my God, get a lawyer, okay? But in this economy, I don't...</p>
+<p class="transcript-line"><span class="timestamp">[16:56]</span> <span class="speaker">Jess:</span> Interesting.</p>
+<p class="transcript-line"><span class="timestamp">[17:18]</span> <span class="speaker">Sophie:</span> I don't know a lot of people who can afford a lawyer. And if you are in a situation where you have to go to court or even if you've been fucked, even if you've been screwed over by somebody and you're like, I wanna try to do something about this. I can't afford a lawyer, but I've been screwed over and I wanna at least try to see if I can get this made right. You can ask legal GPT.</p>
+<p class="transcript-line"><span class="timestamp">[17:44]</span> <span class="speaker">Sophie:</span> how to, what documents you need to file, how you should file them, what in your state, because obviously in America every state has different laws. It can help you prepare your documents, tell you which forms to fill out, tell you how to file them, tell you how to serve the other party. It can literally walk you through step by step by step. So, with all that in mind, as I was using these tools,</p>
+<p class="transcript-line"><span class="timestamp">[18:11]</span> <span class="speaker">Sophie:</span> quite a bit of the time it would sort of get it wrong or it would tell me you should fill out this form but then I also would see on a YouTube video that there was a contradiction on the YouTube video so I would go back and kind of be like hey I would say to ChatGPT I saw on YouTube that this person said I should actually use this form instead of this form and then the same way that we as we most of us know now with ChatGPT if you're asking it for information and it tells you something that you think is a little off if you say to</p>
+<p class="transcript-line"><span class="timestamp">[18:41]</span> <span class="speaker">Sophie:</span> it like if you call it out and basically say like, are you sure about that? Because I heard blah, blah, blah, blah. A lot of the time it will like, it will reprocess its answer and come back and be like, that's a really good point. You could do it this way. So listen, it's not perfect at all. It's flawed. And, most lawyers will of course tell you not to use it.</p>
+<p class="transcript-line"><span class="timestamp">[19:08]</span> <span class="speaker">Sophie:</span> Most people will tell you not to use it as a lawyer, but if you have no other option, it's similar just to when we were talking about the therapy situation. And it's like, not everyone can afford a therapist. And if you have no other resources available, this can be a really big help. If it's up to...</p>
+<p class="transcript-line"><span class="timestamp">[19:31]</span> <span class="speaker">Jess:</span> Hmm.</p>
+<p class="transcript-line"><span class="timestamp">[19:31]</span> <span class="speaker">Sophie:</span> I'll even go as far as to say I would sometimes go down to the Los Angeles family courthouse and wait in line for hours to try to use their self help.</p>
+<p class="transcript-line"><span class="timestamp">[19:43]</span> <span class="speaker">Sophie:</span> They have maybe like two clerks at the self help desk on a daily basis and there will be a line out the door of all these poor people who can't afford lawyers waiting to speak to one of these clerks and the clerks aren't lawyers, the clerks aren't judges. I'm guessing they are literally just county employees. Maybe they have a little bit of legal background, but</p>
+<p class="transcript-line"><span class="timestamp">[20:08]</span> <span class="speaker">Sophie:</span> Most of the time you wait in line for hours, get finally get to the front of the line. And I hate to say it, the clerks aren't super helpful. And they're a little bit mean sometimes. And if you don't have your shit 100 % together, they're like, sometimes look at you like you're an idiot and you wind up leaving feeling more demoralized. And also there's no parking at</p>
+<p class="transcript-line"><span class="timestamp">[20:21]</span> <span class="speaker">Jess:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[20:37]</span> <span class="speaker">Sophie:</span> Stanley Moss courthouse. And so you're just like, why did I waste my entire day to come down here and then be made to feel like an idiot? I like the stuff, most of the stuff that chat GPT can tell you, or most of the stuff that the court self help thing can tell you, chat GPT can tell you.</p>
+<p class="transcript-line"><span class="timestamp">[21:03]</span> <span class="speaker">Jess:</span> Can you, I mean, have you thought about this in retrospect in terms of what did using chachi PT give you that the lawyer didn't?</p>
+<p class="transcript-line"><span class="timestamp">[21:17]</span> <span class="speaker">Sophie:</span> the truth. It gave me the brutal, it gave me the brutal and honest truth about what my chances of getting a ruling in my favor were. And...</p>
+<p class="transcript-line"><span class="timestamp">[21:19]</span> <span class="speaker">Jess:</span> What do mean?</p>
+<p class="transcript-line"><span class="timestamp">[21:33]</span> <span class="speaker">Jess:</span> interesting and you feel like the lawyer's incentive is not to be brutally honest with you.</p>
+<p class="transcript-line"><span class="timestamp">[21:38]</span> <span class="speaker">Sophie:</span> Mm-hmm the lawyer Yep, and maybe not all lawyers are like this but when I if I had known previously or if in that first hearing I had known that pretty much every judge in California unless there is a recorded history of</p>
+<p class="transcript-line"><span class="timestamp">[22:01]</span> <span class="speaker">Sophie:</span> child abuse, like unless there's like police reports and you know, California is very pro 50 50 no matter what, unless there is like a huge police case file of, you know, abuse and negligence. My lawyer didn't.</p>
+<p class="transcript-line"><span class="timestamp">[22:19]</span> <span class="speaker">Jess:</span> Right.</p>
+<p class="transcript-line"><span class="timestamp">[22:21]</span> <span class="speaker">Sophie:</span> tell me that. so, and I also, the lawyer also didn't tell me how child support in California is calculated. She didn't, they didn't tell me that your partner's, your ex-partner's debts are taken into account and their expenses are taken into account. So I was over there living humbly with and trying to have no debt.</p>
+<p class="transcript-line"><span class="timestamp">[22:50]</span> <span class="speaker">Sophie:</span> thinking that would reflect well on me. And when it actually comes down to the number crunching, if they are living big, big money lifestyle and living beyond their means and in mountains of debt, that plays a factor into how it is calculated. And that is how I wound up having to pay him child support. So.</p>
+<p class="transcript-line"><span class="timestamp">[23:07]</span> <span class="speaker">Jess:</span> Huh.</p>
+<p class="transcript-line"><span class="timestamp">[23:16]</span> <span class="speaker">Sophie:</span> My lawyer didn't tell me any of that. we, you know, I had no idea. with, and I think, you know, at the time I was like very vulnerable and I was really still shocked by how things, how like badly things had turned. And I think I wanted, I almost, cause you know what's interesting? When I was interviewing lawyers, I did actually,</p>
+<p class="transcript-line"><span class="timestamp">[23:18]</span> <span class="speaker">Jess:</span> Wow.</p>
+<p class="transcript-line"><span class="timestamp">[23:43]</span> <span class="speaker">Sophie:</span> meet with one male lawyer and he kind of tried to break the news to me that my case wasn't going to be super easy because there was some legal a lot of legal loopholes in terms of the property that that I shared with my daughter's dad so this lawyer this man the only man lawyer that I that I interviewed had kind of tried to be like</p>
+<p class="transcript-line"><span class="timestamp">[24:13]</span> <span class="speaker">Sophie:</span> well, I wouldn't really bother trying to file for that because blah, blah, blah. And I remember at the time being really upset with him, but it was very much a case of like, don't shoot the messenger because I think I just couldn't believe that the law was like, I couldn't believe the law was like that. And I also think I was mad at myself for not covering my ass legally when, know.</p>
+<p class="transcript-line"><span class="timestamp">[24:25]</span> <span class="speaker">Jess:</span> Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[24:39]</span> <span class="speaker">Jess:</span> Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[24:39]</span> <span class="speaker">Sophie:</span> When I was thinking I was starting this family with someone, didn't legally cover my ass at all. I basically set myself up to be completely financially screwed over. And then when I was faced with the reality of that, I think I couldn't really accept it. And so I went with the lawyer that was like, this is not right. We're gonna make sure that he has to be held accountable for what he has done.</p>
+<p class="transcript-line"><span class="timestamp">[25:01]</span> <span class="speaker">Jess:</span> pumping you up.</p>
+<p class="transcript-line"><span class="timestamp">[25:07]</span> <span class="speaker">Jess:</span> Wow.</p>
+<p class="transcript-line"><span class="timestamp">[25:09]</span> <span class="speaker">Sophie:</span> And you know, I could have gone to chat GPT and gone, are my chances or legal GPT and go, what are my chances of this actually happening? What way do judges usually rule? How is child support calculated? What forms do they take into account? because the, you know, I think like so many of us, have this idea of how court hearings go because we watch TV and we see that like,</p>
+<p class="transcript-line"><span class="timestamp">[25:12]</span> <span class="speaker">Jess:</span> Wow.</p>
+<p class="transcript-line"><span class="timestamp">[25:15]</span> <span class="speaker">Jess:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[25:23]</span> <span class="speaker">Jess:</span> Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[25:37]</span> <span class="speaker">Sophie:</span> the judge can, if somebody does a great speech in court or they come in and they're like, look how, look at this person who's done these shitty things. You know, we think that there's gonna be some type of justice. And the sad fact is it's not illegal to be a bad person. It's not illegal.</p>
+<p class="transcript-line"><span class="timestamp">[26:04]</span> <span class="speaker">Sophie:</span> to be a deadbeat dad. It's not illegal to like be a grifter really, like to a certain extent, you know, so.</p>
+<p class="transcript-line"><span class="timestamp">[26:15]</span> <span class="speaker">Jess:</span> And we've we've been gaslit to think that's not the case by like all like, like, and I don't know if this is in your algorithm, but I get like the videos of judges, like talking to like a man who's just taking care of his son who has cancer. And he's like, I'm, I'm going to relieve your parking ticket because I can see how good of a person you are. And our first thoughts are like, the court system is working. And then you think about it you're like, okay.</p>
+<p class="transcript-line"><span class="timestamp">[26:38]</span> <span class="speaker">Sophie:</span> Yes!</p>
+<p class="transcript-line"><span class="timestamp">[26:42]</span> <span class="speaker">Sophie:</span> Exactly!</p>
+<p class="transcript-line"><span class="timestamp">[26:44]</span> <span class="speaker">Jess:</span> Why is this televised? Why is this on a lit studio? Like, wait a minute, this isn't how the law works. And we're like, wait.</p>
+<p class="transcript-line"><span class="timestamp">[26:51]</span> <span class="speaker">Sophie:</span> Yeah, 100%. We want, no, you're absolutely right. We want the Judge Judy ending where like, I always think about...</p>
+<p class="transcript-line"><span class="timestamp">[26:58]</span> <span class="speaker">Jess:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[27:01]</span> <span class="speaker">Sophie:</span> You're so right. I always think about that scene, I'm sure everybody has watched it online, where it's a couple fighting over a dog and the woman is like, the dog is in my name, my name is on the microchip. And then the judge is like, Bayliff, bring in the dog. And then the dog comes into the courtroom and immediately runs to the man. And then the judge goes, I think it's clear.</p>
+<p class="transcript-line"><span class="timestamp">[27:27]</span> <span class="speaker">Sophie:</span> who this dog loves more and gives custody of the dog to the man. It's like, it's like, and it's like, it's actually, it's actually way more boring than that and way more like, there's legal loopholes everywhere and it's literally just like, if this happens, this has to happen. If this is the case, this has to be the case. If this happens, this happens. Like it's actually pretty,</p>
+<p class="transcript-line"><span class="timestamp">[27:33]</span> <span class="speaker">Jess:</span> And we're all like, yep, that's how the law works. We just like totally accept it.</p>
+<p class="transcript-line"><span class="timestamp">[27:56]</span> <span class="speaker">Sophie:</span> black and white in most cases. And also I will say like, I have been, so when you are called in for family court, your hearing will be on the same day as like 10 other families. And you have no idea, they'll do one session before lunch and one session after lunch. And so you can see everybody else's case.</p>
+<p class="transcript-line"><span class="timestamp">[28:24]</span> <span class="speaker">Sophie:</span> and you see these people coming in with lawyers, I've sat through now probably what, like 12 hours of watching other people's family court hearings, and you see people coming in with their whole legal team, and then you see people representing themselves, and as long as the person who's representing themselves can kind of speak clearly and not come across as like a complete asshole and has their correct documentation,</p>
+<p class="transcript-line"><span class="timestamp">[28:55]</span> <span class="speaker">Sophie:</span> they're not gonna be disadvantaged. Like you aren't gonna be disadvantaged if you represent yourself and you've done your research. So that's just something for people to know.</p>
+<p class="transcript-line"><span class="timestamp">[29:04]</span> <span class="speaker">Jess:</span> Under this, family court specifically.</p>
+<p class="transcript-line"><span class="timestamp">[29:08]</span> <span class="speaker">Sophie:</span> Yes, under family court specifically. I've never been to court for any other reason. So I can't tell you anything about that. But I think, you know, for stuff like civil suits...</p>
+<p class="transcript-line"><span class="timestamp">[29:09]</span> <span class="speaker">Jess:</span> Yeah. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[29:19]</span> <span class="speaker">Sophie:</span> small claims even, know, stuff like a friend of mine is trying to get, she had a guy sublet her apartment in Los Angeles and then she moved back from the East coast and was like, hey dude, like I'll give you a month's notice, you know, as we talked about this guy now won't leave and he's not paying any rent and he's just like, you can't kick me out. And so she, yeah, she was going down to the legal library every day trying to get help and then I was kind of just like, girl, like,</p>
+<p class="transcript-line"><span class="timestamp">[29:42]</span> <span class="speaker">Jess:</span> Quarters rights.</p>
+<p class="transcript-line"><span class="timestamp">[29:49]</span> <span class="speaker">Sophie:</span> get on chat GPT and try to figure this out, save you going down to the law library every day. think, yeah, if you've got no other way to defend yourself, use the hell out of it. Use the hell out of it.</p>
+<p class="transcript-line"><span class="timestamp">[30:06]</span> <span class="speaker">Jess:</span> Yeah. Better. Even better. Both. If you have the resources to do like a lawyer was there like what they charged by like the minute or like the hour. So just like we were talking about with therapy, it's like you don't have access to them 24 seven. So you should use it as supplemental help for sure.</p>
+<p class="transcript-line"><span class="timestamp">[30:17]</span> <span class="speaker">Sophie:</span> Yeah, yeah, I would get my-</p>
+<p class="transcript-line"><span class="timestamp">[30:27]</span> <span class="speaker">Sophie:</span> Completely. I would see my legal bill, like I would get my bill from my lawyers and it would be like one sentence email, $100 of literally just like, I couldn't believe it or left a voicemail, $500 and I'm just like, this is crazy. So I was like, never again. I would never ever, ever get a lawyer again.</p>
+<p class="transcript-line"><span class="timestamp">[30:49]</span> <span class="speaker">Jess:</span> I can't believe lawyers have not figured out a better way to... Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[30:52]</span> <span class="speaker">Sophie:</span> It's crazy. It's so crazy. So, okay, that is my personal experience. I do have a little bit of research that I did. Let me pull this up real quick. Okay, so I was looking into this and I couldn't exactly find the timeline of how all this went down, but I was like,</p>
+<p class="transcript-line"><span class="timestamp">[31:21]</span> <span class="speaker">Sophie:</span> After me realising how useful AI was to help me prepare my case, was kind of like, are lawyers allowed to use this and are they using it? Because...</p>
+<p class="transcript-line"><span class="timestamp">[31:36]</span> <span class="speaker">Sophie:</span> It really, it's great. So, you know, I'm like all these other careers, all these other industries, people are being encouraged, or, you know, their bosses, people in corporate America, they're being encouraged to use AI to help their productivity. And I was like, I wonder if that's the case in law firms. Law partners saying to their associates, like, hey guys, know, billable hours, like go ahead and, you know, use AI.</p>
+<p class="transcript-line"><span class="timestamp">[32:06]</span> <span class="speaker">Sophie:</span> to help you out here, but then you can put your billable hours as though you did all this research. I was curious. I wasn't sure. So I did a little looking into it and apparently in 2023, there was a New York attorney and he, they had fought him and his client had filed this injury claim for damages against some company. I can't remember what exactly. it was an airline. He apparently</p>
+<p class="transcript-line"><span class="timestamp">[32:36]</span> <span class="speaker">Sophie:</span> the little drink cart smashed him in the knee as it was going down the aisle and he hurt his knee and so he was suing the airline for damages to his knee. It was the man who was sitting in the seat, right? On the plane. Does that make sense? Yeah. Yeah. So was one of the passengers. It was a passenger. He's sitting in the seat.</p>
+<p class="transcript-line"><span class="timestamp">[32:46]</span> <span class="speaker">Jess:</span> A flight attendant?</p>
+<p class="transcript-line"><span class="timestamp">[32:53]</span> <span class="speaker">Jess:</span> I see, I see. thought I was a worker. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[33:00]</span> <span class="speaker">Jess:</span> That sounds like a first class passenger.</p>
+<p class="transcript-line"><span class="timestamp">[33:02]</span> <span class="speaker">Sophie:</span> I know right? What an idiot. Like I hear people like that and I'm like, put a like, get an ice pack and you know.</p>
+<p class="transcript-line"><span class="timestamp">[33:11]</span> <span class="speaker">Sophie:</span> Do you want mommy to kiss it better and you'll be okay and you'll get back on the playground? Like, please. So anyways, this guy tried to sue the airline and his lawyer, I need to read you this because my God, I died. I died thinking about how awkward it would have been to be in the courtroom when this went down. Okay, so hold on one second. I'm gonna pull up and read you a teensy bit of this New York Times article about this case. God, it's so cringe. Stand by one second.</p>
+<p class="transcript-line"><span class="timestamp">[33:41]</span> <span class="speaker">Sophie:</span> Let me pull this. Where's the bit I wanna read you? Fuck New York Times, do not try to make me sign into this right now. Do not try to make me sign in, hold on.</p>
+<p class="transcript-line"><span class="timestamp">[33:53]</span> <span class="speaker">Jess:</span> Are you kidding me?</p>
+<p class="transcript-line"><span class="timestamp">[34:01]</span> <span class="speaker">Sophie:</span> Okay, it's not letting me sign in because I'm signed in on my other computer. Wait, let me try it here. Yeah, yeah, yeah, get a drink, get a drink.</p>
+<p class="transcript-line"><span class="timestamp">[34:04]</span> <span class="speaker">Jess:</span> I'm gonna pour a little drinky drink to wake me up real quick.</p>
+<p class="transcript-line"><span class="timestamp">[34:52]</span> <span class="speaker">Jess:</span> Tea!</p>
+<p class="transcript-line"><span class="timestamp">[34:54]</span> <span class="speaker">Sophie:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[35:21]</span> <span class="speaker">Jess:</span> Do want me to try logging in and sending it to you or gifting it to you?</p>
+<p class="transcript-line"><span class="timestamp">[35:24]</span> <span class="speaker">Sophie:</span> It's okay, I pulled it up on my phone. Okay, so I found it. It's so cringe. It's...</p>
+<p class="transcript-line"><span class="timestamp">[35:26]</span> <span class="speaker">Jess:</span> okay.</p>
+<p class="transcript-line"><span class="timestamp">[35:29]</span> <span class="speaker">Jess:</span> Let me readjust.</p>
+<p class="transcript-line"><span class="timestamp">[35:33]</span> <span class="speaker">Jess:</span> I think I heard the headline of this, but I don't know the details.</p>
+<p class="transcript-line"><span class="timestamp">[35:36]</span> <span class="speaker">Sophie:</span> God, it's so awkward. It's so awkward. so I'm just gonna read you like the beginning of the article and I just want you to imagine sitting in, like I want you to imagine being this client and watching your lawyer crash out so hard. so in the courtroom, okay, so this is a New York Times article. The writer is Benjamin Wiser. The title is, Here's What Happens When Your Lawyer Uses ChatGPT.</p>
+<p class="transcript-line"><span class="timestamp">[35:39]</span> <span class="speaker">Jess:</span> you</p>
+<p class="transcript-line"><span class="timestamp">[35:49]</span> <span class="speaker">Jess:</span> Mm.</p>
+<p class="transcript-line"><span class="timestamp">[35:53]</span> <span class="speaker">Jess:</span> in the courtroom.</p>
+<p class="transcript-line"><span class="timestamp">[36:06]</span> <span class="speaker">Sophie:</span> Okay, here's a little bit from the article. The law, yes. Yes.</p>
+<p class="transcript-line"><span class="timestamp">[36:08]</span> <span class="speaker">Jess:</span> Okay, pause. Something, I think because your phone is near the mic, it like is shaking. Wait.</p>
+<p class="transcript-line"><span class="timestamp">[36:16]</span> <span class="speaker">Sophie:</span> Is that better? I think I was hitting... It hit. You hear it. Okay. Okay. All right. Okay, here we go. Okay, let me read that title again. Okay. So it's a New York Times article. The writer is Benjamin Weiser.</p>
+<p class="transcript-line"><span class="timestamp">[36:18]</span> <span class="speaker">Jess:</span> Yeah, so yeah that I can't I hear it in your mic when that Yeah, yeah. Okay. Just making sure. Yeah. Yeah, just be careful</p>
+<p class="transcript-line"><span class="timestamp">[36:37]</span> <span class="speaker">Sophie:</span> The title of the article is here's what happens when your lawyer uses chat cheapy tea. Okay, I'll just read you a little bit from it. The lawsuit began like so many others. A man named Roberto Marta sued the airline, Avianca, saying he was injured when a metal serving cart struck his knee during a flight to Kennedy International Airport in New York. When Avianca asked a Manhattan federal judge to toss out the case, Mr. Marta's lawyers vehemently, did I say that right? Vehemently?</p>
+<p class="transcript-line"><span class="timestamp">[37:07]</span> <span class="speaker">Sophie:</span> vehemently. Vehemently? I don't know, whatever, who cares? objected, submitting a 10-page brief that cited more than half a dozen relevant court decisions. There was Martinez versus Delta Airlines, Zickerman versus Korean Airlines, and of course, Varhese versus China Southern Airlines, with its learned discussion of federal law and the tolling effect of the automatic stay on a statute of limitations. There was just one hitch.</p>
+<p class="transcript-line"><span class="timestamp">[37:09]</span> <span class="speaker">Jess:</span> Fee emently.</p>
+<p class="transcript-line"><span class="timestamp">[37:36]</span> <span class="speaker">Sophie:</span> No one, not the airline's lawyers, not even the judge himself, could find the decisions or the quotations cited and summarized in the brief. That was because ChatGPT had invented everything. The lawyer who created the brief, Stephen A. Schwartz, of the firm Levedow, Levedow and Oberman, threw himself on the mercy of the court on Thursday, saying in an affidavit that he had used the artificial intelligence that he had</p>
+<p class="transcript-line"><span class="timestamp">[37:39]</span> <span class="speaker">Jess:</span> you</p>
+<p class="transcript-line"><span class="timestamp">[38:06]</span> <span class="speaker">Sophie:</span> the artificial intelligence program to do his legal research. To do his legal research. To do his legal. The lawyer who created the brief, Stephen A. Schwartz of the firm Levedow, Levedow and Oberman threw himself on the mercy of the court on Thursday saying in an affidavit that he had used the artificial intelligence program to do his legal research.</p>
+<p class="transcript-line"><span class="timestamp">[38:35]</span> <span class="speaker">Sophie:</span> A source. Why can't I say that? I can't do it! I can't do it! I'm glitching.</p>
+<p class="transcript-line"><span class="timestamp">[38:37]</span> <span class="speaker">Jess:</span> I don't know, are you coaching out?</p>
+<p class="transcript-line"><span class="timestamp">[38:43]</span> <span class="speaker">Sophie:</span> to do his legal research. A source that has revealed itself to be unreliable is his quote. Mr. Schwartz, has practiced law in New York for three decades, told Judge Kevin Castle that he had no intent to deceive the court or the airline. Mr. Schwartz, here's the bit that killed me. Mr. Schwartz said that he had never used ChatGPT and therefore was unaware of the possibility that its content could be false. Okay, that's</p>
+<p class="transcript-line"><span class="timestamp">[39:12]</span> <span class="speaker">Sophie:</span> of that article but can you imagine just I mean I don't know if that was a lie that he I don't know if he was just saying I've never used this before but that almost makes him sound even more stupid like bro you're just gonna pull up this new thing and bring it into a court hearing like what you cringe</p>
+<p class="transcript-line"><span class="timestamp">[39:15]</span> <span class="speaker">Jess:</span> that.</p>
+<p class="transcript-line"><span class="timestamp">[39:29]</span> <span class="speaker">Jess:</span> Okay, this is the most, that just shines such a light on the most frustrating thing about ChatGPT and Google's AI overview is most people, even smart, educated people think that it is 100 % correct. They think that it's like the equivalent of regular Google. They think it's like a verified source. They're like, this is a really intelligent robot. It's called artificial intelligence. It's smarter than a human.</p>
+<p class="transcript-line"><span class="timestamp">[39:58]</span> <span class="speaker">Jess:</span> has to give me the right answer. So they, like people who don't know much about chat GPT, especially first time users think that it is, it, yeah. And also it's designed to, it's an argument on whether this is a design choice or not. But if you asked it something and it doesn't know the answer, it won't ever say, I don't know. It will go find an answer, whether it's true or not.</p>
+<p class="transcript-line"><span class="timestamp">[40:07]</span> <span class="speaker">Sophie:</span> It's facts. They think it's facts.</p>
+<p class="transcript-line"><span class="timestamp">[40:27]</span> <span class="speaker">Jess:</span> And it's not necessarily because I don't know the entire truth about this. We'd have to ask an expert, but I've seen both arguments where, it's a design choice so that you won't go, well, chat GPT doesn't know anything, so I'm not going to use it. But it's actually the way that AI works is it's going and searching and collecting it.</p>
+<p class="transcript-line"><span class="timestamp">[40:52]</span> <span class="speaker">Jess:</span> It's sort of hallucinating. Like it doesn't have the ability to say, don't know. And it's not necessarily to keep you engaged. It's just the way the technology is built. We'd have to get Nate Jones on to tell us.</p>
+<p class="transcript-line"><span class="timestamp">[41:01]</span> <span class="speaker">Sophie:</span> Exactly. We need Nate Jones. okay. This is so, so important to remember. If you are using ChatGPT for literally anything and you, and you ask it a question because you're right Jess, it will never ever say, I'm not really sure. I don't know for sure, but here's what I'm, here's what I, what seems to be right. It will never do that. What it will do,</p>
+<p class="transcript-line"><span class="timestamp">[41:30]</span> <span class="speaker">Sophie:</span> is when you call it out and say, that's bullshit, it will be like, yeah, hee hee hee, like oopsies, you're right, here's a better answer, like here's a new answer, but it will never say I don't know.</p>
+<p class="transcript-line"><span class="timestamp">[41:40]</span> <span class="speaker">Jess:</span> I... yeah.</p>
+<p class="transcript-line"><span class="timestamp">[41:45]</span> <span class="speaker">Jess:</span> Sophie, I even like, I can't find my words to say either. I am hesitant about even admitting this, but I was making a video and I use Claude for research and then it gives me a bunch of sources and I go read those sources and I know better than to just, if it gives me.</p>
+<p class="transcript-line"><span class="timestamp">[42:13]</span> <span class="speaker">Jess:</span> And this is what most people say about using AI research is it's like, it's a thought partner leading you to the right sources or some sources to get you started on a path. And it gave me a stat directly from a research paper. And I was like, well, it gave me the stat from the research paper. I recorded the whole video, realized that one of my stats was just completely made up. And I was like, wait, I gotta, I gotta double check this.</p>
+<p class="transcript-line"><span class="timestamp">[42:42]</span> <span class="speaker">Jess:</span> And I go back and it was like, yeah, no, I, this is totally incorrect. And it was like pulling directly from like a academic research paper where like the correct stat was there. It like inferred a different stat out of it that was totally misleading. And it makes you think like how many lawyers and maybe even scientists and journalists and YouTubers.</p>
+<p class="transcript-line"><span class="timestamp">[43:09]</span> <span class="speaker">Jess:</span> are using this thing for research and not doing the follow-up step it takes to go verify what's real and come to your own conclusions because it's not there yet. And so many people think it is. So many people think it is. even for small stuff, like even like a lot of people ask for medical advice and it's just like, it's not, it's not a hundred percent there yet. So like, let's not, let's just double. It's a great starting point for sure.</p>
+<p class="transcript-line"><span class="timestamp">[43:22]</span> <span class="speaker">Sophie:</span> So many people.</p>
+<p class="transcript-line"><span class="timestamp">[43:37]</span> <span class="speaker">Sophie:</span> Yes, that is exactly right, Jess. It's a great, great, great starting point. I try to think of it as like my little like study buddy, almost like I've got like a lab partner or something. And I'm like, hey girl, we have to do this project. And she comes in and she's like, I heard this and this and this and this. And I'm like, okay, girl, good point. Let's like go and double check if that's true. You have to double check everything. And I get that for some people that feels like it defeats the whole purpose of it.</p>
+<p class="transcript-line"><span class="timestamp">[44:00]</span> <span class="speaker">Jess:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[44:07]</span> <span class="speaker">Sophie:</span> It doesn't, like it can still really help you, but don't ever take what it says as gospel truth until you go and check it, check everything. But my God, can you imagine the cringe factor of being in that courtroom when everyone's like, okay, like the crazy thing is that ChatGPT literally made up these case names like.</p>
+<p class="transcript-line"><span class="timestamp">[44:18]</span> <span class="speaker">Jess:</span> Totally. Totally.</p>
+<p class="transcript-line"><span class="timestamp">[44:34]</span> <span class="speaker">Sophie:</span> Martinez versus Delta like I'm sorry what like where it was it was he pulling those what was that being pulled from like I don't know is that just a glitch who knows who knows but the point is it's not it's not perfect but what I what I then after doing a little more digging I saw that I went to the American Bar Association's website and</p>
+<p class="transcript-line"><span class="timestamp">[44:45]</span> <span class="speaker">Jess:</span> No clue.</p>
+<p class="transcript-line"><span class="timestamp">[45:04]</span> <span class="speaker">Sophie:</span> was looking at some stats there and let me pull up the stats. Wait, hold on. Hold on one second. Hold on one second. my God. I hate this computer so much. I'm sorry. Okay. I literally can't find the link anymore because my whole computer is, wait, here it is. Here it is. Okay. So I went to the American Bar Associations.</p>
+<p class="transcript-line"><span class="timestamp">[45:35]</span> <span class="speaker">Sophie:</span> website because I was like, what is the latest here? Cause that court case where the lawyer humiliated himself happened in 2023. And so I was kind of curious to see what was the latest in like where the lawyers were using this. And it says on the bar.org, it's verifying I'm a human standby, verification successful. Okay.</p>
+<p class="transcript-line"><span class="timestamp">[46:02]</span> <span class="speaker">Sophie:</span> So it says, legal AI adoption and benefits, 24 % of law for, I literally can't talk. 24 % of law firms use generative AI for tasks like legal research, document drafting and marketing. Sure, marketing, great. But I couldn't find the,</p>
+<p class="transcript-line"><span class="timestamp">[46:31]</span> <span class="speaker">Sophie:</span> step between this guy getting in trouble for using it. Maybe he was always, maybe that lawyer from 2023 was always allowed to use it, but the reason why he got humiliated was because he didn't check it. But it seems like it is allowed, it is legal for law firms. If 24 % of law firms are admitting it, and I'm sure there's more law firms that are actually doing it and not admitting it,</p>
+<p class="transcript-line"><span class="timestamp">[46:45]</span> <span class="speaker">Jess:</span> Totally.</p>
+<p class="transcript-line"><span class="timestamp">[46:59]</span> <span class="speaker">Sophie:</span> admitting to using generative AI for legal research and document drafting. That's quite a bit and I'm sure it's more than 24%, you know? And so, yeah.</p>
+<p class="transcript-line"><span class="timestamp">[47:09]</span> <span class="speaker">Jess:</span> Mm-hmm. I've heard...</p>
+<p class="transcript-line"><span class="timestamp">[47:13]</span> <span class="speaker">Jess:</span> I've heard recently, I can't remember what the source was, but that a lot of law firms have hired AI like engineers in order to make them specific like databases so that they can channel what they're asking. Like this lawyer sounds like he, I don't want to be aegis, but he's probably like.</p>
+<p class="transcript-line"><span class="timestamp">[47:36]</span> <span class="speaker">Jess:</span> not the youngest in the know on technology and just totally use chat GPT. Like it was heard that people were using it for AI use it like Google and didn't verify his sources. And I feel like if you use a more concentrated model, you probably get better results.</p>
+<p class="transcript-line"><span class="timestamp">[47:38]</span> <span class="speaker">Sophie:</span> Yeah. Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[47:53]</span> <span class="speaker">Sophie:</span> Yeah, yeah, I think so. And it's interesting, one, when I was for another episode, which we'll do at some point, which is about like, whether what jobs seem to be at risk. I mean, a lot of people have done videos about this, but it seems to keep evolving is like, what are the jobs that AI is coming for next, right? And so, interestingly, paralegals who, as most people know, are not actual lawyers, but they,</p>
+<p class="transcript-line"><span class="timestamp">[48:22]</span> <span class="speaker">Sophie:</span> are trained to assist lawyers, you know, that's what a paralegal is. They prepare the documents for the lawyers, they help draft, you know, legal stuff for the lawyers. AI is coming for paralegals. Paralegal jobs may soon be extinct, which is interesting.</p>
+<p class="transcript-line"><span class="timestamp">[48:38]</span> <span class="speaker">Jess:</span> That feels like one of the first ones to go. Cause I mean, it's just like analyzing data that exists. Like that seems like such a, the direct line.</p>
+<p class="transcript-line"><span class="timestamp">[48:43]</span> <span class="speaker">Sophie:</span> Yeah. Yeah, exactly.</p>
+<p class="transcript-line"><span class="timestamp">[48:50]</span> <span class="speaker">Sophie:</span> Mm-hmm. Mm-hmm. There you go. Don't go to school to become a paralegal, guys. Become a plumber. Okay, Jess, I think now,</p>
+<p class="transcript-line"><span class="timestamp">[49:03]</span> <span class="speaker">Sophie:</span> There's one more big lawsuit I want to talk about before we get into some maybe more serious stuff. Okay. So I was researching for this and I'm going to try not to hit my desk because it makes my computer get all crazy. But let me pull up this. Okay. So, then the other big</p>
+<p class="transcript-line"><span class="timestamp">[49:32]</span> <span class="speaker">Sophie:</span> Legal hubbub, legal fiasco, legal chit chat that is currently circulating around AI. Wait, let me say that again. I cannot talk. Like, what is wrong with me? Okay.</p>
+<p class="transcript-line"><span class="timestamp">[49:50]</span> <span class="speaker">Jess:</span> Did you have coffee?</p>
+<p class="transcript-line"><span class="timestamp">[49:52]</span> <span class="speaker">Sophie:</span> I've had two cups of coffee. You know what it is, I need to pee. Is it 30 minutes in? I'm gonna go pee. I'll be right back, okay? I'll be right, right, right back.</p>
+<p class="transcript-line"><span class="timestamp">[49:57]</span> <span class="speaker">Jess:</span> Almost. Yeah. Okay.</p>
+<p class="transcript-line"><span class="timestamp">[51:14]</span> <span class="speaker">Sophie:</span> better. Okay, let me see. It's really hard not to hit my desk and make the camera shake. Okay, yeah, can you hear like a... you can hear a thing. Yeah, it's this, it's that, right? It's that. Yeah, okay, I'm gonna be really careful.</p>
+<p class="transcript-line"><span class="timestamp">[51:24]</span> <span class="speaker">Jess:</span> I'm worried it's hitting your mic.</p>
+<p class="transcript-line"><span class="timestamp">[51:30]</span> <span class="speaker">Jess:</span> I can a little bit, yeah.</p>
+<p class="transcript-line"><span class="timestamp">[51:34]</span> <span class="speaker">Jess:</span> Mm-hmm. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[51:39]</span> <span class="speaker">Sophie:</span> Really careful, okay. So. Okay.</p>
+<p class="transcript-line"><span class="timestamp">[51:47]</span> <span class="speaker">Sophie:</span> So Jess, the other big legal slash AI hot button topic that is kind of been circulating for a little while is the stolen IP case. Most people who sort of follow AI have probably heard that Sarah Silverman sued</p>
+<p class="transcript-line"><span class="timestamp">[52:12]</span> <span class="speaker">Sophie:</span> Meta because their AI LLM Llama I just realized the other day that they may be called Llama Llama because it has two L's I was like what a stupid name and now I'm like okay maybe I get it anyways so Sarah Silverman and a bunch of writers sued Meta</p>
+<p class="transcript-line"><span class="timestamp">[52:37]</span> <span class="speaker">Sophie:</span> because they used a pirated book website called LibGen that has millions and millions and millions of pirated books on it to train llama. Now they lost, right? The writers lost and I can kind of see why, but I was curious about this and I actually, hang on, I'm gonna go back to the screen where I can see you.</p>
+<p class="transcript-line"><span class="timestamp">[53:05]</span> <span class="speaker">Sophie:</span> say you right now. Okay, there we go. So I was curious about this and the Atlantic...</p>
+<p class="transcript-line"><span class="timestamp">[53:16]</span> <span class="speaker">Sophie:</span> published an article that had a link to a database of every single book that was on the LibGen website, right? And I have a lot of writer friends, just coincidentally, when I moved out from Australia to Los Angeles, I would hang out a lot of the time with a group of other Aussies. Aussies always kind of find each other when they're in other overseas countries, but</p>
+<p class="transcript-line"><span class="timestamp">[53:45]</span> <span class="speaker">Sophie:</span> I had all these Aussie friends who were all novelists. There was like five novelists in this one group of friends. And I also dated a novelist and I just weirdly am sort of in adjacent to that literary world, even though I can barely read. But so what I did was I went to this website out of curiosity. I was like, I wonder if any of those guys, I wonder if any of my friends books are on this.</p>
+<p class="transcript-line"><span class="timestamp">[54:03]</span> <span class="speaker">Jess:</span> you</p>
+<p class="transcript-line"><span class="timestamp">[54:15]</span> <span class="speaker">Sophie:</span> pirated book website. And so I typed in my ex-boyfriend's title, I typed in his name and his book popped up and I loved to rage bait him. So I texted him and was like, heads up, did you know that Lama stole your book to, did you know that Metta stole your book to teach their LLM Lama? And he was like, yeah, I already knew that. And I was like, damn it, I wanted to rage bait. But then I went and looked up every,</p>
+<p class="transcript-line"><span class="timestamp">[54:44]</span> <span class="speaker">Sophie:</span> Every single writer friend that I have, they were all on this database. Every piece of published work was listed in this database. So that got me kind of thinking, and I'm not saying it's right, it's not right, it's bad, but that got me thinking, if one of these writers sues, then it kind of opens it up to like literally every single writer because it seems like</p>
+<p class="transcript-line"><span class="timestamp">[54:51]</span> <span class="speaker">Jess:</span> Wow.</p>
+<p class="transcript-line"><span class="timestamp">[55:15]</span> <span class="speaker">Sophie:</span> libgen or litgen or whatever it is has literally pirated every single book that's ever been written it seems like and used it and that's what llama was trained on.</p>
+<p class="transcript-line"><span class="timestamp">[55:22]</span> <span class="speaker">Jess:</span> Were your friends... Were your friends in the lawsuit? Like, did they get payment or compensation? It was class action, wasn't it?</p>
+<p class="transcript-line"><span class="timestamp">[55:29]</span> <span class="speaker">Sophie:</span> Hang on. Let me see what I texted. It was I think let me see what I texted my ex last night at like one o'clock in the morning</p>
+<p class="transcript-line"><span class="timestamp">[55:36]</span> <span class="speaker">Jess:</span> I heard they got, I heard everybody got like 3000 per work or something like that.</p>
+<p class="transcript-line"><span class="timestamp">[55:42]</span> <span class="speaker">Sophie:</span> Yes, that was it. Okay, so I said, I said, I said, are you awake? I have news. See how dramatic I was being? You up? And then I said, bitch, did you know making nice was, I should bleep out the name of his book. I said, bitch, did you, I did. I said, I did call him a bitch. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[55:52]</span> <span class="speaker">Jess:</span> You up?</p>
+<p class="transcript-line"><span class="timestamp">[56:02]</span> <span class="speaker">Jess:</span> I thought you called him a bitch. wait, you did call him a bitch.</p>
+<p class="transcript-line"><span class="timestamp">[56:08]</span> <span class="speaker">Sophie:</span> I said, bitch, did you know your book was one of the books stolen by Meta to train their LLM llama? Same as the Sarah Silverman lawsuit. And then I fell asleep and went to bed and there was a time difference. And he said, yeah, although the one I signed up for was the Anthropic lawsuit, which is Claude's AI and would probably max out at 3k. So I guess Anthropic is getting sued by writers as well. I can't keep up. I can't keep up. But.</p>
+<p class="transcript-line"><span class="timestamp">[56:29]</span> <span class="speaker">Jess:</span> Mmm.</p>
+<p class="transcript-line"><span class="timestamp">[56:34]</span> <span class="speaker">Jess:</span> The Anthropic case is settled. So it's interesting because the Meta case was a loss for the authors, but Anthrop- but Anthropic was, was sued for the same thing and they had to pay up 1.5 billion, I think. I might, it might be more than that, but they had to pay billions of dollars, for each of these authors that were pirated. And the important thing was too, is they were also suing for copyright.</p>
+<p class="transcript-line"><span class="timestamp">[56:40]</span> <span class="speaker">Sophie:</span> Yeah. For the artists. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[57:05]</span> <span class="speaker">Jess:</span> And that was considered, they didn't win the copyright case, that was considered fair use to train, like the act of training the model on a work is technically fair use according to this judge, but you have to get the content legally, you can't scrape it. So if they would have just bought the book on the internet or just like bought a paper copy, which I'll...</p>
+<p class="transcript-line"><span class="timestamp">[57:33]</span> <span class="speaker">Jess:</span> They did steal a lot of books, but they also did actually legally purchase a lot of books. They literally go purchase books from the bookstore and would scan, rip out the pages and scan them. Like they had people at the, their office doing this and feeding it to the LLM.</p>
+<p class="transcript-line"><span class="timestamp">[57:46]</span> <span class="speaker">Sophie:</span> So do you think, I have a question for you Jess, do you think, do you suspect, I know we're just speculating here because we do not know, do you suspect that maybe because Anthropic sort of tried to do it the right way that it actually fucked themselves over because in my mind,</p>
+<p class="transcript-line"><span class="timestamp">[57:50]</span> <span class="speaker">Jess:</span> Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[58:14]</span> <span class="speaker">Sophie:</span> Obviously I'm a lawyer now guys, as you know, but with my legal expertise, I automatically think, okay, if Anthropic paid some authors for their books and not other authors for their books, that then poses a huge problem for them. Because why is one thing okay for one person and not another person?</p>
+<p class="transcript-line"><span class="timestamp">[58:37]</span> <span class="speaker">Jess:</span> That's a good point. I don't know.</p>
+<p class="transcript-line"><span class="timestamp">[58:37]</span> <span class="speaker">Sophie:</span> So I'm wondering, I'm, you know, I'm wondering if that's why they wound up having to pay and maybe Meta was just like, nah, we're not gonna pay anybody. We're just gonna go straight to LitGen and then there's no one to compare it to and no one, like, I'm curious about that. We don't know guys. I'll do some research and report back.</p>
+<p class="transcript-line"><span class="timestamp">[58:50]</span> <span class="speaker">Jess:</span> Yeah, well, Meta has...</p>
+<p class="transcript-line"><span class="timestamp">[59:01]</span> <span class="speaker">Jess:</span> Well, Metta has a lot more, I mean, that's what all of these lawsuits are about with AI is they know that this is not legal. Like they know that pirating books are illegal, but they have to weigh, do we do this illegally and risk the fine or do we lose the AI race? And Metta has a lot more money to spend on legal, like $1.5 billion. They can make that back in a day. So.</p>
+<p class="transcript-line"><span class="timestamp">[59:31]</span> <span class="speaker">Jess:</span> Why wouldn't they just go for it? And that's what a lot of these people are, a lot of these AI companies are weighing. And right now, because the AI race is so intense and there's so much investment money floating around, it's worth it to just risk getting sued. But the more that these lawsuits come up, the more that it becomes unmanageable for these companies. And the more pressure there is on legislation to actually make real laws that...</p>
+<p class="transcript-line"><span class="timestamp">[59:36]</span> <span class="speaker">Sophie:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:00:00]</span> <span class="speaker">Jess:</span> make it impossible for these companies to do it. But the thing that's important is in a lawsuit, the way you get money is you have to prove what damage it did. So I'm guessing what happened with Anthropic is, okay, you have to show us every receipt for every book you purchased. And they were like, here's all the receipts for these books. We don't have any receipts for these books. And the truth is, that we stole them.</p>
+<p class="transcript-line"><span class="timestamp">[1:00:30]</span> <span class="speaker">Jess:</span> and so whatever amount of money that equals is how much they ended up having to pay back. And if, like you said, all of those books are on that list and they evaluated each book at like 3k. That's a ton of books and it adds up to billions of dollars, which again is like, you know, for not for Anthropic, that's a big loss for Anthropic, but for other companies, it's nothing. So, but when, when you have everybody's suing you and</p>
+<p class="transcript-line"><span class="timestamp">[1:00:52]</span> <span class="speaker">Sophie:</span> big loss.</p>
+<p class="transcript-line"><span class="timestamp">[1:00:59]</span> <span class="speaker">Jess:</span> all works like spot, like music creators, authors, actors, people with IPs are all coming for you, then you actually have to be careful. And I'm kind of like, I'm impressed with how many people are fighting back and really getting to get like, you know, I make fun of our industry, our Los Angeles, quote unquote Hollywood for</p>
+<p class="transcript-line"><span class="timestamp">[1:01:25]</span> <span class="speaker">Jess:</span> being so like behind the times on AI, but like they're, they're fighting and resisting. And I'm like, at least, at least someone is like, maybe it'll add up where they actually have to. The, the other interesting factor in this that as I was looking into it is</p>
+<p class="transcript-line"><span class="timestamp">[1:01:36]</span> <span class="speaker">Sophie:</span> Maybe.</p>
+<p class="transcript-line"><span class="timestamp">[1:01:46]</span> <span class="speaker">Jess:</span> Tech's worst nightmare, Big Tech's worst nightmare is for every law to have, I'm sorry, for every state to have a different law. Because that means they have to have, they have 50 different laws they have to abide by. But as people who want Big Tech to be more accountable, it's kind of like, yeah, let's give them 50 different laws that they have to try to figure out. And Meta just paid...</p>
+<p class="transcript-line"><span class="timestamp">[1:02:16]</span> <span class="speaker">Jess:</span> Meta just had to pay Texas billions of dollars for scraping people's private data to train on their AI. And if every state is suing and then coming up with legislation that really does force the AI companies to pump the brakes. But if the federal law comes in and makes a law that is like, can't sue AI companies for this, then all that's gone.</p>
+<p class="transcript-line"><span class="timestamp">[1:02:46]</span> <span class="speaker">Jess:</span> And that's why all the AI companies have banded together and are putting in ungodly amounts of money into super PACs to make sure that the federal laws. A super PAC is a fund that can, a fund that is used to help people get elected, that companies can put money into. like, we're going to talk about the, we're going to talk about the Gavin Newsome vetoing the.</p>
+<p class="transcript-line"><span class="timestamp">[1:02:57]</span> <span class="speaker">Sophie:</span> Wait, what's a super pack? What's a super pack?</p>
+<p class="transcript-line"><span class="timestamp">[1:03:17]</span> <span class="speaker">Jess:</span> vetoing the bill that was supposed to protect children against AI. But they're all, all these huge companies, Google meta have just put in a ton of money to help people who are trying to regulate AI to keep them from getting elected. So that's yeah, like as we started this podcast, as we've,</p>
+<p class="transcript-line"><span class="timestamp">[1:03:37]</span> <span class="speaker">Sophie:</span> What?</p>
+<p class="transcript-line"><span class="timestamp">[1:03:41]</span> <span class="speaker">Sophie:</span> Shady, shady, yeah, shady motherfuckers.</p>
+<p class="transcript-line"><span class="timestamp">[1:03:47]</span> <span class="speaker">Jess:</span> And I'm also, I'm so shocked how many people now and the stats show that most people are.</p>
+<p class="transcript-line"><span class="timestamp">[1:03:58]</span> <span class="speaker">Jess:</span> Resist not resistant to AI, but even if they're using it, they think that it's bad for humanity and they want to see it be regulated. Like most people feel this way yet. It doesn't feel like anyone cares about it within the election schema because we're thinking, of course we're thinking about different things. We're thinking about the now we're thinking about the economy. but, man, I really, it's.</p>
+<p class="transcript-line"><span class="timestamp">[1:04:27]</span> <span class="speaker">Jess:</span> Gavin Newsom is going to run for president eventually. And although he is like the only one who's standing up to Trump, feels in terms of, you it feels like he is someone who's really standing up to Trump, but he really has to bend the knee to Silicon Valley and it sucks. That's my rant.</p>
+<p class="transcript-line"><span class="timestamp">[1:04:48]</span> <span class="speaker">Sophie:</span> I wonder if</p>
+<p class="transcript-line"><span class="timestamp">[1:04:50]</span> <span class="speaker">Sophie:</span> That's really interesting. I wonder if Gavin Newsom's wife, did you know Gavin Newsom's wife is a documentary filmmaker? And years and years ago, I watched, I think it was one of her first documentaries that she put out, and I'm blanking on the name right now, but it was all about how young women view themselves through the lens of the media, how young women are socialized by media and stuff like that. This was before really even social media,</p>
+<p class="transcript-line"><span class="timestamp">[1:05:20]</span> <span class="speaker">Sophie:</span> was that big, certainly before AI. But I wonder if his wife is being like, babe, I'm not gonna be putting out if you sell out to these guys who are gonna destroy all these teenage girls. Like, you know, I'm very curious about that. But yeah, that is really scary. I do have one thought and I feel icky.</p>
+<p class="transcript-line"><span class="timestamp">[1:05:48]</span> <span class="speaker">Sophie:</span> I feel icky for having this thought, but what are your thoughts? I'm curious about what you think. Because I feel like we generally have a similarish moral compass with this type of stuff. If America regulates, this is the overall complaint against regulation. it's what Tristan, by the way, sorry, guys, we've been calling Tristan Harris</p>
+<p class="transcript-line"><span class="timestamp">[1:06:13]</span> <span class="speaker">Sophie:</span> We've been calling Tristan Harris Tristan. His name is actually Tristan. So I apologize Tristan, but</p>
+<p class="transcript-line"><span class="timestamp">[1:06:19]</span> <span class="speaker">Jess:</span> He does sound like the name that does sound like the name of like a really like mean sassy gay gay guy at your high school</p>
+<p class="transcript-line"><span class="timestamp">[1:06:27]</span> <span class="speaker">Sophie:</span> It does, it does. Like Tristan told me my butt was too big for these jeans. But okay, so Tristan, as we all know, has described the resistance against AI regulations as an arms race to the bottom. And the complaint is that if we as a country regulate AI,</p>
+<p class="transcript-line"><span class="timestamp">[1:06:37]</span> <span class="speaker">Jess:</span> Continue.</p>
+<p class="transcript-line"><span class="timestamp">[1:06:57]</span> <span class="speaker">Sophie:</span> another country will just like China will just go ahead and win the AI race. So that seems to be like, what are your thoughts on that? I am so conflicted by that. I'm so, so, conflicted by that.</p>
+<p class="transcript-line"><span class="timestamp">[1:07:11]</span> <span class="speaker">Jess:</span> think that it's total BS. And I don't really have a ton of evidence to prove it, but I feel like it's a very easy argument to make that stops people from regulating AI. And I think an argument, might've been Tristan, an argument I heard was like, we will have no society to...</p>
+<p class="transcript-line"><span class="timestamp">[1:07:38]</span> <span class="speaker">Jess:</span> There will be no society left that AI benefits if we don't regulate it. So like the path we're going now is actually, if China had a safe AI and they developed it and they kept it safe for their people at the same time, they're going to win because they will have a better society and a community. The way we're building it right now is headed toward like,</p>
+<p class="transcript-line"><span class="timestamp">[1:08:06]</span> <span class="speaker">Jess:</span> 90 % job loss, or I'm sorry, 90 % unemployment rate. Like I'm being dramatic, but my point is it's so unregulated, like so unregulated that we're not protecting anybody. We're not protecting Americans keeping their jobs. We're not protecting children. We're not protecting our mental health.</p>
+<p class="transcript-line"><span class="timestamp">[1:08:32]</span> <span class="speaker">Jess:</span> we're only helping the 1 % without regulation. if you don't have people to run your, if you don't have, I don't know what I'm saying. I'm just like, I feel like.</p>
+<p class="transcript-line"><span class="timestamp">[1:08:43]</span> <span class="speaker">Sophie:</span> No, I get I get what you're saying. Yeah, I get what you're saying.</p>
+<p class="transcript-line"><span class="timestamp">[1:08:48]</span> <span class="speaker">Jess:</span> I just don't think that.</p>
+<p class="transcript-line"><span class="timestamp">[1:08:54]</span> <span class="speaker">Jess:</span> It's so controversial to be like.</p>
+<p class="transcript-line"><span class="timestamp">[1:09:00]</span> <span class="speaker">Jess:</span> It's so weird how everybody just kind of stops in their tracks when they hear, well, we can't let China win the AI race. And we don't want, yes, we want to be the most powerful country, but I don't know. It feels like the trade-off for me personally. I'm sure for other people, it's like, it's worse. I would love for someone to come on this podcast and explain why my life would be worse if, if, if</p>
+<p class="transcript-line"><span class="timestamp">[1:09:28]</span> <span class="speaker">Jess:</span> China won the AI race without regulating any safety on it. And because we decided to add safety precautions or God forbid we decided to let children under 18 not use chat GPT. I'd love to hear that argument. But right now it definitely just feels like a, a total front in order to get everybody to shut the fuck up about trying to regulate them. That's what it feels like.</p>
+<p class="transcript-line"><span class="timestamp">[1:09:55]</span> <span class="speaker">Sophie:</span> that I hadn't yeah, I hadn't really thought of it like that. But when you when you put it like that, it's like, who gives a fuck if we have the most powerful AI if our society has completely fallen apart? Like, cool.</p>
+<p class="transcript-line"><span class="timestamp">[1:10:13]</span> <span class="speaker">Jess:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:10:14]</span> <span class="speaker">Sophie:</span> Cool, Cool, bro. We've got the fastest AI. We've got the smartest AI. And 90 % of the population now doesn't have a job and can't afford to do anything. woo! We won! We won! Like, you know?</p>
+<p class="transcript-line"><span class="timestamp">[1:10:26]</span> <span class="speaker">Jess:</span> Yeah. And, yeah. And, and the, the, the meeting that happened a few weeks ago that made headlines where all of the big tech CEOs got together and kissed Trump's hand and gave him gifts and, all, like literally, if you've seen, haven't seen the video, they all go around and basically take turns complimenting Trump. And that summit was called</p>
+<p class="transcript-line"><span class="timestamp">[1:10:54]</span> <span class="speaker">Jess:</span> It was called winning the AI race. So it's being framed on national security because no one will argue with national national security. And it sucks because Trump promised so many people that he was going to protect them and their jobs. And it's weird that he is. Simultaneously. Like taking all these efforts to get jobs back in the U.S. while.</p>
+<p class="transcript-line"><span class="timestamp">[1:11:24]</span> <span class="speaker">Jess:</span> propelling AI forward. it's, these data centers lead to more jobs, but at a certain point it's gonna fall off really bad. he's, I'm surprised more people aren't upset about that.</p>
+<p class="transcript-line"><span class="timestamp">[1:11:44]</span> <span class="speaker">Sophie:</span> I'm still nauseous thinking about everybody licking Trump's butthole. Ew. Ew.</p>
+<p class="transcript-line"><span class="timestamp">[1:11:46]</span> <span class="speaker">Jess:</span> It's so... It feels like... It's so... It made them all look so weak and... Like, I... And to watch Tim Cook deliver Trump like a crystal... Like, they got him like a crystal like knickknack and you're like... You're like... I know.</p>
+<p class="transcript-line"><span class="timestamp">[1:12:07]</span> <span class="speaker">Sophie:</span> He loves that shit. He loves little trophies and like, he loves it.</p>
+<p class="transcript-line"><span class="timestamp">[1:12:13]</span> <span class="speaker">Jess:</span> And okay, here's the crazy thing is like, and I feel so, if you like looking back at all of us, just like six years ago, I'm like, not six years ago now, looking back at us like 10 years ago now, you're just like, God, we were such idiots. Like we really thought the government and the world was like sunshine and roses. We thought big tech, like we saw big tech as like liberal.</p>
+<p class="transcript-line"><span class="timestamp">[1:12:43]</span> <span class="speaker">Jess:</span> liberal</p>
+<p class="transcript-line"><span class="timestamp">[1:12:46]</span> <span class="speaker">Jess:</span> utopian futures, like we saw them as people who were leftists and Californian and they're gonna make the world a better place. And we all totally fell for it. And I think that's too why like, I don't know, we were just pro tech and now how quickly it has, the tables have turned and they were never, they were never like,</p>
+<p class="transcript-line"><span class="timestamp">[1:12:47]</span> <span class="speaker">Sophie:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:13:15]</span> <span class="speaker">Jess:</span> If you ever think that anyone who is a billionaire is a Democrat or Republican, are, you're an idiot. They're not Republicans or Democrats. They're billionaires. They don't belong in that category. They are thinking on another playing field. So I'm just like, I can't believe, I can't believe we fell for that. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:13:37]</span> <span class="speaker">Sophie:</span> It's so embarrassing. We were delulu little babies. We were so delulu. okay, Jess, before we move on to our last talking point for today's episode, we wanted to give a little bit of a warning. I don't know if you would necessarily call it a trigger warning, but we are now going to be talking about the lawsuits that have been brought.</p>
+<p class="transcript-line"><span class="timestamp">[1:13:41]</span> <span class="speaker">Jess:</span> We were. We were.</p>
+<p class="transcript-line"><span class="timestamp">[1:14:05]</span> <span class="speaker">Sophie:</span> on by brought on</p>
+<p class="transcript-line"><span class="timestamp">[1:14:08]</span> <span class="speaker">Sophie:</span> brought to these AI companies by the families of two teenage boys who took their own lives after interacting with LLMs. So if that is something that you would prefer not to hear, we will say bye bye to you now and we'll see you next week. Bye, we love you. But yeah, this is some dark stuff that we are about to talk about. I think...</p>
+<p class="transcript-line"><span class="timestamp">[1:14:26]</span> <span class="speaker">Jess:</span> See you next week.</p>
+<p class="transcript-line"><span class="timestamp">[1:14:38]</span> <span class="speaker">Sophie:</span> Like most of the stuff that we talk about here, feel like people who are generally sort of kind of following AI have probably heard about these two cases or at least one of the cases. Do you want to speak on these? Would you like me to speak on these? Yeah, let's throw it to you.</p>
+<p class="transcript-line"><span class="timestamp">[1:14:56]</span> <span class="speaker">Jess:</span> Sure.</p>
+<p class="transcript-line"><span class="timestamp">[1:14:59]</span> <span class="speaker">Jess:</span> Do you have both their names in front of you? I know Adam Raine, but I don't have the other one.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:03]</span> <span class="speaker">Sophie:</span> Adam Raine, the other boy has a unique name, Sulcetza, Sulcetza or Sulcetza. And he was 16 years old, Adam was 14 years old.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:05]</span> <span class="speaker">Jess:</span> It's a weird name.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:20]</span> <span class="speaker">Jess:</span> Why don't you say that? Just like brief that real quick and then I'll comment on it.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:24]</span> <span class="speaker">Sophie:</span> Brief that. Okay, so the two, let me just double check that I got his age right. Sulcica. And also I wanna check what the name of the LLM that he used was. Okay.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:40]</span> <span class="speaker">Sophie:</span> no, Sewell was 14 and Adam was 16 and the was the hang on, I once again can't log into the New York Times, but let's look at what the LLM was called.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:44]</span> <span class="speaker">Jess:</span> or 16.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:55]</span> <span class="speaker">Jess:</span> think it was ChatGPT and no, Character AI was the first one and then ChatGPT was Adam Ray.</p>
+<p class="transcript-line"><span class="timestamp">[1:15:59]</span> <span class="speaker">Sophie:</span> Character AI, Chat-chubby tea was the second one. Okay, picture-in-picture mode is closed. What? What are you talking about? Picture-in-picture mode. Riverside's trying to tell me that I'm doing picture-in-picture, but I'm not.</p>
+<p class="transcript-line"><span class="timestamp">[1:16:16]</span> <span class="speaker">Sophie:</span> Okay, so, yeah, so these two boys, there's Adam Raine. This is the most recent one. Adam was a 16 year old boy who was interacting with Chat Chippy Tea when he took his own life. And the other boy was Sul Setza or Sul Setza, who was 14 at the time that he passed away and he was interacting with character AI.</p>
+<p class="transcript-line"><span class="timestamp">[1:16:28]</span> <span class="speaker">Jess:</span> No.</p>
+<p class="transcript-line"><span class="timestamp">[1:16:47]</span> <span class="speaker">Sophie:</span> really, really sad stuff. And if anybody wants to do like a deeper dive on this, where I got most of my information from the about the Adam Raine case, our beloved Tristan's podcast, Your Undivided Attention has a very, very in depth.</p>
+<p class="transcript-line"><span class="timestamp">[1:17:08]</span> <span class="speaker">Sophie:</span> interview with one of the I think it's actually one of the people representing or somebody who's like heavily involved in the case this really really smart woman who will talk you through how this unraveled bit by bit by bit. They have a podcast episode about the Adam Raine case. I've read a lot of the messages from the Adam Raine case with chat GPT and Adam.</p>
+<p class="transcript-line"><span class="timestamp">[1:17:36]</span> <span class="speaker">Sophie:</span> It is worse than you could imagine. Like the level, it's not, it goes past the point of negligence.</p>
+<p class="transcript-line"><span class="timestamp">[1:17:46]</span> <span class="speaker">Sophie:</span> to like maliciousness. And I've heard people comparing this to the case that came out a while back and they wound up doing an HBO documentary about it. But it was a teenage girl and she had sort of encouraged, I say that with quotation marks because when you actually.</p>
+<p class="transcript-line"><span class="timestamp">[1:18:07]</span> <span class="speaker">Sophie:</span> see the details of the case, it's pretty messy and complicated, but she had essentially sort of encouraged her boyfriend at the time to take his own life, to commit suicide. And she was convicted and I believe she served some jail time. If you look at the messages in that case compared to the messages in this Adam Raine case, I really feel like the messages in this Adam Raine case are,</p>
+<p class="transcript-line"><span class="timestamp">[1:18:33]</span> <span class="speaker">Sophie:</span> way worse. And the thing that makes it even more sickening is that that case with that teenage girl, when you actually dig in and look at who that teenage girl was at the time that she said these things, you really start to see that she had a lot of mental issues as well. And that she was, you know, quite disturbed and dealing with some</p>
+<p class="transcript-line"><span class="timestamp">[1:19:02]</span> <span class="speaker">Sophie:</span> pretty heavy mental issues. She was also a teenager, a teenage girl. And this is not a teenage girl. This is tech billionaires who have created a tool designed to keep you hooked in and talking to it at literally any cost. So I am like, I don't even know what to say. I'm so disgusted and like really just like shocked that this</p>
+<p class="transcript-line"><span class="timestamp">[1:19:31]</span> <span class="speaker">Jess:</span> Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[1:19:32]</span> <span class="speaker">Sophie:</span> I was shocked. I was so shocked. And maybe that's naive of me, but I was like, how the F did we get here?</p>
+<p class="transcript-line"><span class="timestamp">[1:19:33]</span> <span class="speaker">Jess:</span> Thank</p>
+<p class="transcript-line"><span class="timestamp">[1:19:40]</span> <span class="speaker">Jess:</span> And our instinct, mean, I think everybody's instinct to hear the story is like, okay, like, it's funny. We're so quick to empathize with the bigger company in these cases because we did it 20 minutes ago when we're like, the guy smashed his knee with a drink cart, like put a bandaid on it. Like he could have, he could be in a wheelchair for life now. Like we don't know. And also if you remember the...</p>
+<p class="transcript-line"><span class="timestamp">[1:20:06]</span> <span class="speaker">Sophie:</span> Yeah, it's true, it's true.</p>
+<p class="transcript-line"><span class="timestamp">[1:20:10]</span> <span class="speaker">Jess:</span> This might be an internet myth, but the woman who sued for McDonald's for getting burned, yeah, and everybody shamed her for spilling hot coffee on herself, but apparently if you looked into it, she was burned from head to toe and her entire face was ruined and she got stage four burns and was in the hospital, but McDonald's decided to use this opportunity to make it seem like.</p>
+<p class="transcript-line"><span class="timestamp">[1:20:16]</span> <span class="speaker">Sophie:</span> because the coffee was too hot? Yes.</p>
+<p class="transcript-line"><span class="timestamp">[1:20:32]</span> <span class="speaker">Sophie:</span> my God.</p>
+<p class="transcript-line"><span class="timestamp">[1:20:39]</span> <span class="speaker">Jess:</span> petty lawsuits were a problem, when it's really like people are getting hurt. Beside the point, if you go, you won't have any questions anymore once you go look at these messages. I mean, he's crying for help basically in a low, like kind of a low key way asking for ChatGPT Petit to stop him. And it's like, no, don't stop, keep going. Don't tell anybody, just do it. And it is, and,</p>
+<p class="transcript-line"><span class="timestamp">[1:21:08]</span> <span class="speaker">Jess:</span> It's so clear and the, the, one of the interesting things that we learned is open eyes tracking the amount of times that he mentioned suicide, the amount of times that the chat is mentioned suicide. It tracks all that stuff. And it also saw that he was using chat to BT like 50 times more than normal in the last few weeks that he was alive. And like all the indicators were there that something was wrong.</p>
+<p class="transcript-line"><span class="timestamp">[1:21:38]</span> <span class="speaker">Jess:</span> And it's still, it's still pushed him toward that. it was just, and it's insane. and, and so of course there's been all these lawsuits and, all these legislators coming forward demanding protections of children using chat, GPT. And it's been like such a pathetic response and we're getting a lot of pretty useless.</p>
+<p class="transcript-line"><span class="timestamp">[1:22:07]</span> <span class="speaker">Jess:</span> parental controls and legislation that is meant to just sort of calm people down because there is no really effective way of keeping children safe from AI unless you make it illegal for them to use the app.</p>
+<p class="transcript-line"><span class="timestamp">[1:22:24]</span> <span class="speaker">Sophie:</span> And having said that, could you talk a little bit about the very, very confusing legislation that was just passed in California about this? Because I got super confused. You actually sent me a link with a news article saying Gavin Newsom passes this legislation in California. And you said</p>
+<p class="transcript-line"><span class="timestamp">[1:22:52]</span> <span class="speaker">Sophie:</span> I'm so, this makes me so mad. And when I started reading, I had actually been reading about it before you sent me that. And when I was reading it, I kind of felt like it was good or like, I guess I misinterpreted. It seemed like, well, this is something, this is something, you know, this is a step in the right direction, but it's actually not that.</p>
+<p class="transcript-line"><span class="timestamp">[1:23:15]</span> <span class="speaker">Jess:</span> Mm-hmm. Mm-hmm.</p>
+<p class="transcript-line"><span class="timestamp">[1:23:22]</span> <span class="speaker">Sophie:</span> Right? Like, can you talk a little about that? I find this so confusing and I can't wrap my head around it. I can't wrap my head around it. What is going on? Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:23:23]</span> <span class="speaker">Jess:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:23:26]</span> <span class="speaker">Jess:</span> I know it's.</p>
+<p class="transcript-line"><span class="timestamp">[1:23:30]</span> <span class="speaker">Jess:</span> So there were two bills. There were two bills. He vetoed one and he passed the other. And the one he passed is total BS. And the one he vetoed was the effective one. So the one that he passed is legislation that would require AI companies to report.</p>
+<p class="transcript-line"><span class="timestamp">[1:23:58]</span> <span class="speaker">Jess:</span> once a year the efforts they're making to make their AI safer and also to remind underage users that they're talking to a robot. And which is so funny to me, cause that, yeah, which is so funny. Cause Adam Raine didn't not think he's not told. mean, I don't know this kid, but like, I don't think he thought he was talking to a real person. I don't think</p>
+<p class="transcript-line"><span class="timestamp">[1:24:09]</span> <span class="speaker">Sophie:</span> Mm-hmm. Mm-hmm. Like every 30 minutes, right? Every 30 minutes? Yeah, okay.</p>
+<p class="transcript-line"><span class="timestamp">[1:24:26]</span> <span class="speaker">Sophie:</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:24:27]</span> <span class="speaker">Jess:</span> Any kid using AI thinks they're talking to a real person. The problem is that people think AI is better and smarter than humans and that it's gonna be more effective than humans. That's what everybody thinks. It's the same reason the lawyer used it for his legal case. It's because I talked about this last week, the meme of the people typing into Chagypti and going, make me a million dollars right now. Make me a million dollars. Tell me how to make a million dollars. And they're like,</p>
+<p class="transcript-line"><span class="timestamp">[1:24:36]</span> <span class="speaker">Sophie:</span> Yes, yes, you're right. You're absolutely right.</p>
+<p class="transcript-line"><span class="timestamp">[1:24:56]</span> <span class="speaker">Jess:</span> Why would I talk to a human that's going to tell me just to suck it up? Like most people don't respond well to to, unfortunately, to their teenage kids calling for help. And so he's like, well, I have this AI. It's really smart and it has all the information in the world. It's going to be able to tell me what the correct pathway is here.</p>
+<p class="transcript-line"><span class="timestamp">[1:25:27]</span> <span class="speaker">Jess:</span> that is best for me. And it's going to tell me the hard truth. It's not going to tell me what I want to hear. It's not going to brainwash me. It's going to give me the truth because it's that smart and it has all of the information. People think like, so being like, I'm a robot and I'm not a human. If anything, that's just enforcing the fact that I'm, good, I'm glad I'm not talking to a human. I'm glad I'm talking to a robot.</p>
+<p class="transcript-line"><span class="timestamp">[1:25:52]</span> <span class="speaker">Sophie:</span> Wow, I hadn't thought- I really didn't think of it like that, but you're so right. You're so right.</p>
+<p class="transcript-line"><span class="timestamp">[1:25:58]</span> <span class="speaker">Jess:</span> It's such a bullshit. Like I don't, I do not see how this is effective at all. the one that Gavin Newsome vetoed was a much more sweeping, much more sweeping bill. And it was that they cannot allow people under 18 on their app until they've proven that it's safe. And that is a big old, I mean, that would get</p>
+<p class="transcript-line"><span class="timestamp">[1:26:28]</span> <span class="speaker">Jess:</span> millions of users off the app immediately. And it would be, it would hurt these AI companies. And I'm sort of like, I just, really, I really don't see, have, I, I've yet to hear a good argument of why someone under 18 should use Shap-2BT. I'm like, you don't, you don't need it in school.</p>
+<p class="transcript-line"><span class="timestamp">[1:26:54]</span> <span class="speaker">Jess:</span> Like if you're above 18 and you're in night school and you're in college, I totally think you have research to do totally. But if you are trying like education for kids under 18 is about critical thinking, critical thinking skills and just getting more wrinkles in your brain. It's not about doing actual work. It's about getting smarter. I just don't see, I do not see why we need children on the app.</p>
+<p class="transcript-line"><span class="timestamp">[1:27:24]</span> <span class="speaker">Jess:</span> Aw. At all.</p>
+<p class="transcript-line"><span class="timestamp">[1:27:25]</span> <span class="speaker">Sophie:</span> Wow. Yeah, you're right. You're right. We really don't. We don't. my God. I don't even know what else to say about that. Like, I...</p>
+<p class="transcript-line"><span class="timestamp">[1:27:35]</span> <span class="speaker">Jess:</span> Yeah, this is, and and this is, this came like right after the super PAC got like, or the deadline for this is right around the same time of the super PAC that's promised to help make sure politicians who are regulating AI don't get elected on November 4th. I know.</p>
+<p class="transcript-line"><span class="timestamp">[1:28:00]</span> <span class="speaker">Sophie:</span> do you think Gavin's gonna be our next president? Because Gavin, you're a hot daddy. You are a damn silver fox. after the</p>
+<p class="transcript-line"><span class="timestamp">[1:28:12]</span> <span class="speaker">Sophie:</span> After the geriatric sausage fest that we've had in the White House for the last what, 10 years? Trump got in and yeah, we've had fricking Agent Orange, obese Agent Orange, then Daddy Biden, no hotties. We've had no hotties in the White House. I would love to be able to just look at someone who was kind of hot.</p>
+<p class="transcript-line"><span class="timestamp">[1:28:37]</span> <span class="speaker">Jess:</span> You</p>
+<p class="transcript-line"><span class="timestamp">[1:28:39]</span> <span class="speaker">Sophie:</span> You know, I would love that and and Gavin's hot. He's he's hot Someone described him as like having Patrick Bateman vibes, which he kind of does but he's a good looking man I am very attracted to him, but I swear</p>
+<p class="transcript-line"><span class="timestamp">[1:28:50]</span> <span class="speaker">Jess:</span> I don't know.</p>
+<p class="transcript-line"><span class="timestamp">[1:28:53]</span> <span class="speaker">Jess:</span> He's such like a, he's like the epitome of, of like LA politician. Like he's just such an, he's such a diva. I hope.</p>
+<p class="transcript-line"><span class="timestamp">[1:28:59]</span> <span class="speaker">Sophie:</span> He's so LA. He's so LA. He really is. But if he starts being a bought and paid for little B-I-T-C-H, I am going to turn on him so, so fast.</p>
+<p class="transcript-line"><span class="timestamp">[1:29:11]</span> <span class="speaker">Jess:</span> I have hope in my heart that when he's not beholden to Silicon Valley as the governor of California, that's someone else's problem, that maybe he would help a country out. He's bought and paid for energy all the way. Luckily,</p>
+<p class="transcript-line"><span class="timestamp">[1:29:31]</span> <span class="speaker">Sophie:</span> He has kids, he seems like a, yeah, I feel like he's...</p>
+<p class="transcript-line"><span class="timestamp">[1:29:38]</span> <span class="speaker">Sophie:</span> Gavin, don't do this to us, Gavin.</p>
+<p class="transcript-line"><span class="timestamp">[1:29:42]</span> <span class="speaker">Jess:</span> But he's like the only, only person we have right now who's standing up to Trump in a real big way and saying like, saying actual shit that matters. So it just sucks that he's like, it just, really is disheartening. Cause it feels like big tech is just, they again, yeah, they don't, they don't have to play this Republican Democrat game anymore. They've, they've gotten on top of it. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:29:46]</span> <span class="speaker">Sophie:</span> Right. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[1:30:01]</span> <span class="speaker">Sophie:</span> everybody.</p>
+<p class="transcript-line"><span class="timestamp">[1:30:08]</span> <span class="speaker">Sophie:</span> They really don't. They really have. Like, just go away. Go back to your little computer lab and leave us alone! Oof.</p>
+<p class="transcript-line"><span class="timestamp">[1:30:17]</span> <span class="speaker">Jess:</span> But to end this on a positive note, if people keep suing and state laws keep happening and we keep pushing, the price point for these companies to get out of these lawsuits and the red tape that they have to get through, through dealing with all these individual states, will eventually force them to comply. if like,</p>
+<p class="transcript-line"><span class="timestamp">[1:30:20]</span> <span class="speaker">Sophie:</span> Okay.</p>
+<p class="transcript-line"><span class="timestamp">[1:30:45]</span> <span class="speaker">Jess:</span> If you have time and you want to sue for something, maybe you wrote a book and you didn't even know you could sue. don't know. you feel like, look, everybody's stuff has been scraped. So maybe you have a case. don't know. But we really need people to just sue the shit out of them. And while there's no laws in place and hopefully they'll be like, maybe we shouldn't.</p>
+<p class="transcript-line"><span class="timestamp">[1:31:14]</span> <span class="speaker">Jess:</span> steal everybody's work and pay a billion dollars every time. Because these companies are still starving for data. They need your footage, they need your face, they need your entire camera roll, they need your biometric data, they need every word you say, they need every word you type. They're desperate for it. and I also wanna say Joseph Gordon-Luvett, he made a good point.</p>
+<p class="transcript-line"><span class="timestamp">[1:31:44]</span> <span class="speaker">Jess:</span> And he said,</p>
+<p class="transcript-line"><span class="timestamp">[1:31:47]</span> <span class="speaker">Jess:</span> like your data right now nobody owns their own data and he compared it to back in you know</p>
+<p class="transcript-line"><span class="timestamp">[1:31:56]</span> <span class="speaker">Jess:</span> and medieval times when, not medieval times, I don't know centuries, I don't know eras, back when, and we're just a girl. That should be our podcast slogan, we're just a girl. Back in monarchies, kings ruled over all land, they owned everything, and they had serfs who worked on the land and lived on the land, but they didn't own any of the land.</p>
+<p class="transcript-line"><span class="timestamp">[1:32:03]</span> <span class="speaker">Sophie:</span> We don't know. We're just a girl. We just said girl.</p>
+<p class="transcript-line"><span class="timestamp">[1:32:13]</span> <span class="speaker">Sophie:</span> Where'd you say go?</p>
+<p class="transcript-line"><span class="timestamp">[1:32:26]</span> <span class="speaker">Jess:</span> And if anyone on that land was like, actually this land that I take care of and live on and work really hard on, maybe I should own it. They would have been like, that's really funny. And that's sort of exactly what's happening with our data. We do not own our likeness. We don't own what we say or what we do or the choices we make that have any digital interaction whatsoever.</p>
+<p class="transcript-line"><span class="timestamp">[1:32:56]</span> <span class="speaker">Jess:</span> It would be really cool if like we had a little data revolution and everyone was like, actually everything I do data wise, I own and companies had to pay us individually in order to use it. Like that's just a world I want to live in. Can you imagine that?</p>
+<p class="transcript-line"><span class="timestamp">[1:33:14]</span> <span class="speaker">Sophie:</span> Let's start the data revolution. Can we get merch made with data revolution written on it? Who's with us? Who is with us? Hoddies, come along. Data revolution, baby. OMG. Okay, let's leave it there because this has been a pretty dark, little bit depressing episode.</p>
+<p class="transcript-line"><span class="timestamp">[1:33:22]</span> <span class="speaker">Jess:</span> Actually, that would be sick. Data revolution.</p>
+<p class="transcript-line"><span class="timestamp">[1:33:37]</span> <span class="speaker">Jess:</span> I mean, if anybody's come to this podcast called like AI and the law and made it this far, then they're, they can handle it. That person is a hottie and they can handle it.</p>
+<p class="transcript-line"><span class="timestamp">[1:33:47]</span> <span class="speaker">Sophie:</span> If you're still here right now, honestly feel like I need to flash you because you've come this far, except my fake tits are all fucked up right now so I won't do it. Okay, let's open the fortune cookie. This is for you. If you're the one person that's still here, this is your fortune for staying here this long.</p>
+<p class="transcript-line"><span class="timestamp">[1:33:56]</span> <span class="speaker">Jess:</span> Here, here's an alternate. I have a fortune cookie. I'm gonna open it and see what it says. Let's see if it's relevant to this podcast.</p>
+<p class="transcript-line"><span class="timestamp">[1:34:09]</span> <span class="speaker">Jess:</span> you will receive a prestigious prize.</p>
+<p class="transcript-line"><span class="timestamp">[1:34:15]</span> <span class="speaker">Jess:</span> So basically the Nobel Prize, right?</p>
+<p class="transcript-line"><span class="timestamp">[1:34:19]</span> <span class="speaker">Jess:</span> We're gonna win the Nobel Prize for the data revolution. I think that's what it's gonna be.</p>
+<p class="transcript-line"><span class="timestamp">[1:34:23]</span> <span class="speaker">Sophie:</span> I'm so-</p>
+<p class="transcript-line"><span class="timestamp">[1:34:25]</span> <span class="speaker">Sophie:</span> Excited, I think we are. think we are. Okay, I'm excited about our prize. If you know what it is, let us know. Thank you for coming on this journey with us. We are now, as we mentioned, Artificial Insanity. You can follow us everywhere at Artificial Insanity. Also, our username handle is Sophie and Jess, not the symbol and the word and. I don't know why I got sassy. I'm sorry, I'm so tired, you guys. This whole legal stuff has been very stressful. my God, okay.</p>
+<p class="transcript-line"><span class="timestamp">[1:34:55]</span> <span class="speaker">Sophie:</span> we love you so much and we will see you next week. We'll be back next week. Bye.</p>
+<p class="transcript-line"><span class="timestamp">[1:35:03]</span> <span class="speaker">Jess:</span> Bye.</p>
+
         </div>
     </div>
 </body>

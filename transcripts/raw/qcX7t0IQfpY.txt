@@ -1,0 +1,332 @@
+Rough transcript of the raw Riverside recording (session 6e7d9158) this video came from. Placeholder: timing and content are the recording's, not the published video's.
+ 
+0:00:02 Sophie: Hello everyone. We are back. We have no freaking time to waste today. So I'm not even let's let's just freaking go. I yeah, I'm not even gonna say anything. I was about to be like blah blah blah, and I'm like, no, shut the f up. We don't have time for this shit. We got places to go. Really, I've just gotta go take my daughter to get a shot. And she's gonna hate that. So she'd love it if I was We have lives, people.
+0:00:07 Jess: Let's go, let's go.
+0:00:27 Jess: We have a life to live.
+0:00:31 Sophie: Despite what you may think, we are very in demand. okay, yes. We promised the people that last week that we were gonna talk about our argument against the AI bubble. sorry, I mean for the AI bubble. Like the reasons that we think that we are on the brink of the AI bubble. And listen, we're not the only ones saying this. There's plenty of people saying it. we're gonna talk a lot about Ed Zitron, who anybody who is
+0:01:01 Sophie: looking into anything about the AI world is knows Ed Zitron as like the king of AI haters. He's been saying for years that this is all bullshit. It's all hype. it it's like he just thinks it's all just completely overhyped and that no one should worry about it because it's just gonna be a big emperor's new clothes type situation. so we're gonna dig into all of that today.
+0:01:31 Sophie: Jess, where do we begin?
+0:01:34 Jess: First, I just gotta quickly plug.
+0:01:37 Sophie: yes Jess Jess cheated on me, you guys. Just kidding. She subbed in. She subbed in on another podcast and I wanna hear the I haven't heard it yet. so tell me.
+0:01:41 Jess: Oops.
+0:01:47 Jess: Yes, it comes out Saturday, so that means the 13th. So it'll be out by the time you're listening to this. But a friend of ours has another podcast called Slop World. I'm so jealous of their title that they got Slop World, such a good title. And the topic was how AI is just completely taking over the job market, which we've covered before, but they are...
+0:01:55 Sophie: Mm-hmm, mm-hmm.
+0:02:03 Sophie: Great title.
+0:02:16 Jess: Bad news, Sophie, they're way more organized than we are.
+0:02:20 Sophie: What? How is that possible? They're not they're not doing their outline 30 minutes before they record? That's crazy.
+0:02:27 Jess: No, they have an entire outline that's like perfectly finessed. Their episodes are 20 minutes long. They're like, it's great if you want a 20 minute episodes that are just like, you know, really hone in on one topic instead of what we do, which is like bitch rant gossip for like an hour and a half and then desperately try to get it down to an hour.
+0:02:45 Sophie: Yeah, we yap. Yeah. Guys, we actually usually record for two hours and then I have to trim down. It's and it's mostly me just just yelling curse words and I just have to cut huge chunks out.
+0:02:52 Jess: Yeah!
+0:03:00 Jess: And me just saying everything I could possibly know and so that nobody can poke holes in my argument from any direction or I'll kill myself. But go check it out. Again, they're called Slop World and it was exciting. We're getting our feet wet on guests and collabs, which we have, gonna have the busiest summer of our lives with all of the guests and collabs that we have coming up. So.
+0:03:09 Sophie: Yeah. Yeah.
+0:03:27 Jess: please stick around and check those out.
+0:03:30 Sophie: Cause we've got like a full we've got like a full roster of guests for our AI in Hollywood mini series. I'm like I'm looking at some of these people that we're interviewing and I'm like slightly intimidated. I'm of course going to go into these interviews with the confidence of a mediocre tech bro, a doge bro. I'm gonna go in with the confidence of a doge bro. but
+0:03:35 Jess: Yeah, yeah, which I'm so excited about.
+0:03:44 Jess: Yeah.
+0:03:56 Sophie: Yeah, so I mean I'm very curious to see how you vibe with another host. And if it's better vibes than you and I have, I will do something to act out. I'll act out in some way. Protest behavior.
+0:04:11 Jess: Don't worry. When it's only 20 minutes and the pod is really organized, you don't have time to fuck up like we do. So it's just two different audiences, I think, but they're really great. Check them out. Okay. Before we go into AI bubble burst mode, I have to say, am I screaming? Cause I have headphones on and I feel like I'm screaming. Okay.
+0:04:18 Sophie: Survive. Yeah. Got it.
+0:04:22 Sophie: Okay.
+0:04:32 Sophie: No, sounds good to me, but I always scream so my level of volume is not normal. I can always turn I always turn myself down in the edit and post, so I can do that to you if needed.
+0:04:38 Jess: Okay.
+0:04:45 Jess: Okay, great. I should keep up my energy anyways. Before we get into AI bubble burst mode, I'm going to quickly go through what's been going on this week because so much has happened. Anthropic basically came out and called for a global AI pause, which if you also...
+0:05:07 Jess: understand the conversation around AI, there is this terrible vicious cycle that all these AI frontier labs and even good hearted researchers are in, which is like, if we don't do this, a bad, another bad actor will, and they all think they're the hero. And I really, even though I do believe Dario has a lot of, Dario Amadei, the CEO of Anthropic, has a lot of his own evil ways, I do think that
+0:05:34 Jess: He genuinely comes from a place of wanting to make safe AI, but the only way he does, like he's, he's having to live two truths and it's gonna send him to his grave early. I think, it's gonna drive him nuts. because if you do really give up, if you're just like, I, I, I'm not going to participate in building AI. Like Sam Altman's going to do it. So choose your fresh hell. Like that's pretty much our options.
+0:05:46 Sophie: Yeah.
+0:06:01 Sophie: Mm-hmm. Mm-hmm.
+0:06:04 Jess: And the only way and Tristan Harris, Tristan Harris, who we talk about a lot, who leads center of humane technology, he always says the only way to do the only way to solve this is to get the entire globe to agree to pause and slow down, similar to, nuclear bombs. Like we got to set some global standards and some global rules. so he came out and basically was just like, we are about to get.
+0:06:32 Jess: recursive self-improvement. Recursive self-improvement is when artificial intelligence can train itself. It can improve itself. And he says, we're at the brink. And when that happens, we're cooked. He's saying this right after filing for an IPO. So I can't be, let me turn on Do Not Disturb.
+0:07:01 Jess: I can't be a hundred percent sure that that none of us can be a hundred percent sure that he's, it is really that close. I don't feel like it is, but some days I do, some days I don't. I think we're all in that same boat. And then he releases Mythos 5 and Fable 5, which are both extremely powerful AI models. Now, Mytho, what is it called when you chop off like...
+0:07:31 Jess: You de-claw like a dangerous animal.
+0:07:37 Sophie: decor dangerous animal, I think.
+0:07:38 Jess: Yeah, I guess. Like he basically nerfed. He, uh, you don't do that to animals. Uh, they nerfed Mythos 5, like, so you can't have certain biological and chemical or cybersecurity conversations. It'll just cut you off. Um, because they're so convinced that people are going to be able to like destroy the world with it. Uh, I used Fable 5. It did kind of blow my mind. Doesn't mean I think it can replace jobs. 50 % of white collar jobs are solve everything. I just think that it was.
+0:07:42 Sophie: Nerfed. Okay.
+0:08:10 Jess: just more powerful than the previous ones. and then again, I also said they filed for their IPO. at the same time, the white house, so backing up this week or a few weeks ago, Trump was supposed to sign an AI executive order, to bring in more safety measures, to AI models that are coming out and everyone was behind it. And he backed out last minute.
+0:08:38 Jess: So like we almost did something and then he bailed. and then he went back and said to Congress, all right, you guys need to get a law in order to, block state AI laws. So there's just this constant, and this is all before all of this, Trump tried to issue an executive order to put a moratorium on all state laws. And now he's going back to that. It's just like going completely back and forth on.
+0:08:38 Sophie: Mm-hmm.
+0:09:06 Jess: how to handle AI, our government cannot fucking deal with it. But now they're big. Go ahead, go ahead.
+0:09:11 Sophie: And the other thing, not I don't wanna cut you off, but the other thing is, lest we forget, just up like a month ago, Dario and Trump had major beef over them saying that they weren't that the the Department of War wasn't allowed to use Claude or wasn't allowed to use their AI to make autonomous weapons and do mass surveillance on
+0:09:25 Jess: Yes.
+0:09:40 Sophie: the American citizens. So it's a fucking mess. It's a fucking mess.
+0:09:46 Jess: Nobody knows what to do and it really feels like you know, we joked at the beginning of this podcast like we're gonna be a Congress but I'm sometimes I'm like doesn't like Do you want to call me like I could help like? Because you guys don't fucking know what to do
+0:09:56 Sophie: Yeah, we could we we're just we're just a couple of girls, but we could help you guys out. What like it's hard. yeah, like it's so messy. They have no clue
+0:10:06 Jess: They don't know. Well, the truth is they probably do, but they don't know who to serve because it's, they're going back and forth because the public who votes for them hates this and big tech owns the government. They're at a complete like detente because not as a detente, they're at a complete standstill because
+0:10:23 Sophie: Mm-hmm. Yeah.
+0:10:31 Jess: They won't get voters before the midterms if they do something shitty, if they don't regulate AI, but they don't want to choke Beatek. But the thing is, is now the Senate is reviving a push to block AI state laws, but in order to do that, you have to have a federal law, right? Or you have to have a federal plan. If we're going to ban state laws, we got to have a federal plan. But this federal plan, which we got to get into on another episode, is just all kids safety online.
+0:11:01 Jess: laws and I can't speak to this but if you go watch Taylor Loren's channel she's a huge she's really really against like safety or like identity verification online and she talks about all of the absolute total backfire if we handle online safety the way that we're attempting to right now and
+0:11:17 Sophie: Mm.
+0:11:31 Jess: It's actually, there are children's safety law advocacy groups that lobby against it. So it's like, they're trying to disguise anti, they're trying to disguise a federal AI law as a kid safety act. And that's not what we need to basically keep humans from going extinct. So it's like ridiculous.
+0:11:36 Sophie: Mm-hmm. Mm-hmm.
+0:11:54 Sophie: And unfortunately, unfortunately, if they want to disguise something, wrap up a a steaming turd in a pretty little bow and try to get people to jump on board. The fact of the matter is, and we talked about this last week, most people do not know very much about AI. So if you try to tell them, hey, this is going to protect your children from the dangers of AI, they're probably gonna think, great.
+0:12:24 Sophie: I I'll I'll vote for it. What where do I where do I sign? What box do I tick? and it's yeah, it's sneaky as fuck.
+0:12:25 Jess: Yup.
+0:12:32 Jess: Yeah, it's just an absolute wreck. As they say on Great British Break-Off, absolute disaster. Okay. Are you ready to talk about the bubble burst? I'm going to speed run. So just pause me if you got to pause me.
+0:12:46 Sophie: Let's go pop pop pop.
+0:12:53 Sophie: I'll raise my hand if I have a question. Okay. Okay. I'll but yeah, there we go. Okay. Got it.
+0:12:54 Jess: Okay, please raise your hand if you have a question and I will try to get to you in an orderly fashion. Just bang on your mic so I go deaf. All right. A few things you need to know that is just important context just to give you a frame of mind. If you didn't already know, we are at the precipice of several big IPOs. SpaceX just IPO this week at $1.77 trillion evaluation. Breaking records.
+0:13:24 Jess: SpaceX has included XAI. So Grok, their chatbot, is the chatbot of XAI. He put that under SpaceX and that's because XAI is failing. So he had to loop that into SpaceX and now he IPO'd. just so you get an idea of how stupid this is, the IPO talks about going to Mars. Anthropic just filed for their IPO.
+0:13:51 Jess: They're valued at $965 billion. OpenAI is expected to fall right behind with $852 billion. So we're getting ready for three of the biggest IPOs in history. Not to mention that Elon Musk basically changed the rules of what it takes to IPO in order to make all of this work. And if you bother reading the IPOs or watching a bunch of TikToks of people explaining them to you, you'll start to get an idea.
+0:14:21 Jess: that there's lots of money being moved around at the very last minute in order to make sure that these guys look like they're not bleeding money, which they are. Okay. So you do have to ask yourself, like that's the reason this bubble bursting conversation is important. It's because maybe you're thinking about buying a stock and look, have, we obviously are not financial experts. If anything,
+0:14:29 Sophie: Mm.
+0:14:39 Sophie: Mm.
+0:14:50 Jess: You should just skip ahead.
+0:14:53 Sophie: Just know that I am poor and I have never invested in the stock market.
+0:14:55 Jess: Yeah.
+0:14:58 Jess: Just know that I've recently put in a very low amount of money into a robotics fund and it is failing. So don't, this is not investment advice. This is just the information we have that we've put together. So yes, yes. Okay. We're going to try to frame this conversation in a somewhat, structured way. But again,
+0:15:14 Sophie: Just facts, baby. It's just facts.
+0:15:27 Jess: I have to read this quote from Ed Zetron, our Lord and savior when it comes to professionally hating AI. He is our bubble burst God. has a very popular newsletter called Where's Your Ed At? And he releases a haters guide to the bubble burst, the AI bubble burst. This is from one of his newsletters. No matter how horny or flaccid you are for the potential of AI, it must grow and it is
+0:15:57 Jess: it must grow at an astonishing unstoppable rate from here until the end of time to be anything close to worthy of its costs.
+0:16:10 Jess: Any thoughts before I move on?
+0:16:13 Sophie: I mean he's right. He's right. I all I'll say is because you're talking very fast, which I love, because I know we don't have a lot of time, but and we're trying to get across so much information. And but I also know a lot of our listeners are not super duper duper tech savvy, maybe not financially savvy. And I think the one point that I just want to put out there for any
+0:16:43 Sophie: Dumb blondes such as myself is I think the main point we want to realize is we have never seen investment like this before ever. The world has never seen a technology where people are pumping, they're gambling. Like I'm trying to think of like a metaphor to use, right? It's like they are putting all their fucking chips.
+0:17:09 Sophie: On red. They're going to the ATM, they're taking out their 401k, they're mortgaging their house, and they're going to the to the table and saying everything on red. And if it's black, that it's over. It's over and it's bad. Anyways, carry on.
+0:17:28 Jess: Yeah.
+0:17:31 Jess: And I would argue that gambling is on a roulette table is more stable because you know, have a 50 % chance of getting a win back. I would argue this is like, have no, you have no real information to tell you whether this is going to work out or not. okay. So if you could, like, if you could sum up again, we could talk about
+0:17:46 Sophie: You're right. You're right. No.
+0:17:53 Sophie: my god.
+0:18:00 Jess: this forever. Ed Zitron can put out a newsletter a week about this topic and never run out of things to say. So we are getting, we're leaving out a lot of information. And if you want the data, the evidence, Ed Zitron puts all of it in his newsletter. He links to all of it. He does more, he does reporting and then he does cross, what do you call it? When you cross check, he cross checks everything.
+0:18:27 Jess: and he's doing more in-depth reporting than a lot of these financial analysts are.
+0:18:33 Sophie: One thing I'll say just to hype up Ed Zitron even more is that when you hear him speak, he sounds like the type of person who is so, I don't want to say arrogant, but he's so passionate and comes in and he's shit talking. He curses more than I do. He's British. and he just shit talks it so much that he gives off the vibe that maybe he doesn't have facts to back it up.
+0:19:02 Sophie: Like he gives off the vibe that he's just a shit talker, but then he comes with all the facts. And it's quite it's quite disarming, really, because he doesn't seem like the type of guy who's gonna have facts to back up his stuff, and then he's got numbers, literal numbers for everything. So really like we can't really we can't hype him up enough. We're fangirls to the max.
+0:19:05 Jess: Yeah.
+0:19:29 Jess: Yeah. Yeah. okay. So if you could sum up all of the arguments on why the AI bubble might burst, it's basically comes down to this. Hyperscalers. Those are like Google, Amazon, Microsoft, the people with all the cash. They're going into massive amounts of debt.
+0:19:52 Jess: People with a bunch of cash, company, the richest companies are going into massive amounts of debt to fund data centers because they believe that AI's capabilities will improve so much and the demand for AI will be so high that it will earn back their spend and much more. And the key to that is that they're betting on AI's capability to improve because right now we know...
+0:20:22 Jess: that it's not good enough to have an ROI or return on investment, which we're going to get into in a second. Before we do, know we basically are like, we kind of feel like the bubble is about to burst, but I wanted to stop and take a second and ask you like, where you are at with feeling like the bubble is going to burst. Like, do you really genuinely think that like it's going to pop in a grand fashion and we'll be like in 2008 all over again? Not that.
+0:20:50 Jess: we were anything but like lost souls into like, I didn't fucking have a savings account. Like I didn't give a shit about all the unemployed people or the housing crisis. But do you think that, do you really think that's gonna happen again?
+0:20:58 Sophie: Yeah.
+0:21:01 Sophie: Yeah.
+0:21:08 Sophie: So let me let me tell you the journey I've been on like just within the last few weeks, okay? I was very, very passionately on the s side of thinking, yes, this AR this AI bubble is bursting. It's only a matter of time. Even though I didn't know all the stats, I was just like, this doesn't add up. What is like there's just there's no evidence yet. and then
+0:21:38 Sophie: Several weeks ago, we put out a clip from our data center video where we were sort of talking about the bubble bursting, and it was just a short clip, but people started going psycho about it. And and there were so many people arguing, and you know, it was literally comments like, The only bubble that's gonna burst is your breast implants, and I was like.
+0:21:53 Jess: Eww.
+0:22:06 Sophie: How dare you? You cannot see below here. Who are you watching? Who are you where where are you getting your information, sir? Have you spoken to my doctor? but I So then I started thinking, usually I'm the type to be like, haters gonna hate F off. Like, but I was like, did we am I, am I just like, you know, do I not know what the fuck I'm talking about?
+0:22:07 Jess: You can't see this.
+0:22:13 Jess: you
+0:22:35 Jess: Mm-hmm.
+0:22:36 Sophie: And so then I sort of backed up for a little bit and was like, I don't know. I don't know. Now, in the last few weeks since we posted that video, there now I'm seeing the signs coming back. So for me, the biggest sign is the fact that, and we've we've talked about this a bit before, so apologies if I'm repeating myself, but the fact that,
+0:23:05 Sophie: corporations have now gone from having their tokens completely subsidized by the AI companies to having to pay per token. I do have some of the stats on that. Do you wanna stand by while I pull up those stats or should we just keep going? Do we need stats? All you guys Okay, okay. Okay. So let's keep going then. But the but I
+0:23:26 Jess: I'm gonna pass it to that to you in a bit.
+0:23:35 Sophie: I now feel like just in the last few weeks, there are a bunch of signs that weren't necessarily there before. And you know what the main signaling factor for me is, just from a pop culture sort of standpoint? Ed Zitron, our forefather, you was sort of a fringe cuckoo, crazy guy. Like he was on the fringe of media, right? And people were sort of like,
+0:23:46 Jess: What?
+0:23:53 Jess: Uh-huh.
+0:24:05 Sophie: He's he's he's out there. He is letting his freak flag fly. In the last two weeks, I have seen Ed Zitron on MS Now. He's been on Prof. Markets. He's been Bloomberg. He is all over mainstream media. And that to me is like that's oopsie daisy. Yeah, oopsie.
+0:24:19 Jess: Bloomberg, that was a big one.
+0:24:29 Jess: Oopsie. Yeah, we let Ed on the show. Yeah. I didn't think about that. I didn't think about like, I'm watching him on Bloomberg. shit. Like this is not just like a side pod anymore. Like this is him. And he doesn't have a podcast, which like, you got to give a shout out to a guy that just doesn't have a podcast at this point.
+0:24:34 Sophie: Yeah. Yeah.
+0:24:53 Sophie: Wait, isn't his podcast better offline? Or is that just him talking? Yeah. He doesn't he doesn't have a video cut that. Cut. Cut. Cut. Keep it moving.
+0:24:56 Jess: yeah, you're right. Sorry. Oops, cut that.
+0:25:05 Jess: Okay, okay, okay, okay. All right, so we're gonna structure this conversation on the main arguments against the AI bubble burst. And then we're going to, I keep saying against, like, look, we're all against the AI bubble bursting. I don't really want the, I mean, I don't know. I know. I don't want us to go into a recession, but I also don't want it to succeed. So maybe I don't even know which one.
+0:25:20 Sophie: No, people want it to burst. People want it to burst.
+0:25:28 Sophie: Yeah.
+0:25:30 Sophie: I think just like we say in recovery a lot of the time, you gotta hit rock bottom in order to really make the change and turn the sh turn the shit around. And I kind of think stuff is already so bad. We're in late stage capitalism. We might as well hit rock bottom. And I say that as a privileged white lady who has family who can put me, house me and my child in their basement if shit really gets bad. And I know a lot of people don't have that.
+0:26:00 Sophie: So I don't when I say I kinda wanna hit rock bottom, I don't fully mean that in the way that I want people out on the street and dying and all that stuff. I don't want anyone to die. But I really think we have to fucking change the system. We have to get the oligarchs out of politics. We have to, we have to move into a more socialist democracy. like
+0:26:27 Sophie: I i shit is so bad, we might as well just fucking put it all out there now and so we can start fixing it.
+0:26:33 Jess: Yeah. And one argument you could say is that because of the AI race, researchers who have previously been paid to just research and progress AI and make more efficient and better AI and safer AI have been taken off those tasks and put on just building stronger, better current models that we have. and that was how it was before the AI race. Like DeepMind was just spending on
+0:26:59 Jess: research, not just like all trying to make Gemini. And so you could argue that if the bubble burst, would, there, the race would go away and we could focus on that, like slow down AI cause or the pause AI cause and try to build safety AI, say safe AI. If everybody suddenly just like, didn't see much profit in it until there was progress in the technology. that's being really optimistic, and still pessimistic at the same time.
+0:27:28 Jess: The worst case scenario is that the bubble doesn't burst. AI is amazing. And then, it really does start learning itself and improving itself. And we all go extinct. And that's a kind of used to be a funny joke and now is becoming like a very serious movement. and a very serious theory among the best top AI researchers. So anyways, lots to think about.
+0:27:54 Sophie: Shout out Karen Howe, who just flagged the fact that they all have their bunkers in New Zealand. So, yeah.
+0:28:02 Jess: If Ed Zetron is our dad and Karen House absolutely our mom. And I hope they adopt us. Okay. All right. Here is the first main argument that people say when you try to talk about the AI bubble is going to burst. And Sophia, I'm going to pass it to you after this, but the first main argument is you can't deny that AI is
+0:28:31 Jess: incredible. And yes, yes, it can make some mistakes, but humans make mistakes and you can't deny its capabilities, especially in coding. So how do we argue against that?
+0:28:48 Sophie: Stand by please. Have to pull up my chord notes from my script.
+0:29:03 Sophie: Fuck you. Claude I here it is, okay.
+0:29:19 Sophie: Beep bit beep. Alright. Chats. AI bubble burst speculation for podcast. That's what I've called this chat. wait, hold on. What let me read exactly the question you told me I'm supposed to talk about. So you said my argument, Uber, this is where I'm gonna talk about the CEOs, right? Got it.
+0:29:35 Jess: yeah.
+0:29:42 Jess: Yeah, your argument is sort of framed around even at its current incredible capabilities, it's still not enough to generate a profit or replace jobs.
+0:29:47 Sophie: Yeah.
+0:29:51 Sophie: Yeah, okay, got it, got it, got it. Okay, I've got my stats. I'm ready to go. I can't see the recording screen. I'm looking at my stats. Do I look okay? Okay, all right. Okay, so Jess. I think, and even our dad, even our daddy Ed Zitron admits this. Yes, they're AI can do a lot of really cool shit and that
+0:29:54 Jess: Okay.
+0:29:57 Jess: Okay. Okay. Yes.
+0:30:17 Sophie: no technology has ever been able to do before. There are certain things that it is really good at. reading documents, data, working with data, coding, stuff like that. Yes, it is very good. But what we're being sold is that it's going to be basically kind of amazing at most things, possibly everything, at least 50% of things. So here are a few stats
+0:30:47 Sophie: and this is coming from CEOs of big, big, big companies as to how like helpful or how it's the return on investment, right? Is it actually benefiting companies that much right now? and here's how we know it's not. companies just recently moved, I'll cut out the bit I said before. So companies moved from flat fee AI subscriptions.
+0:31:14 Sophie: To token based billing in the first quarter of 2026. And suddenly, very quickly, the CEOs started realizing, uh-oh, this shit is so expensive. Like, so expensive. Uber, for example, this is the this is the case that most people are citing. And I think this was one of the first signals of possible bubble bursting. So Uber burned through its entire 2020.
+0:31:43 Sophie: Uber burned through its entire 2026 AI budget by April. Microsoft pulled clawed code licenses from multiple divisions. and Meta, who had an internal token usage leaderboard, has now pulled that. IBM, the vice president of IBM, sorry, vice chairman of IBM, Gary Cohn, called it an era of massive overinvestment.
+0:32:09 Sophie: Saying that the return on investment has not been nearly as high as people might think. Only 14%. I need to say that less psycho because I don't want this to wind up like the Data Centre video. Okay. Okay. Guys, only 14% of CFOs say that they can see clear measurable returns on their AI investments. 14%?
+0:32:24 Jess: You
+0:32:37 Sophie: is like r really bad. It's really bad. It's really bad. and
+0:32:39 Jess: Yeah, for how expensive it is too. And also there's no way to really measure that. So if they're saying that, they're like guessing.
+0:32:47 Sophie: Yeah, yeah. They're guessing. They're guessing. but the fact that like they're now that they don't have their unlimited subscription and they can't go to the all-you-can-eat buffet, and they're being charged per shrimp cocktail, and they're like they're like, we need to go on a diet. Like, we cannot be doing this. so those are the main sort of stats. Like, it's it also let me
+0:33:15 Sophie: another thing I want to point out. So there was a report that came out by Price Waterhouse Coopers. It's a 2026 AI performance study. it included 1,217 enterprises from 25 different sectors. And it found out that nearly three quarters of AI's economic value is captured by just one-fifth of organizations.
+0:33:41 Sophie: Only 12% of CEOs are reporting that AI has delivered both cost, both cost savings and revenue benefits. A lot of fancy financial terms here, but you guys are getting the gist. It's not paying off. global AI software spend is projected at 2.59 trillion in 2026. Yet 94% of engineering leaders say key ROI metrics are still missing.
+0:34:11 Sophie: so basically the overall finding it from this price waterhouse this PWC report is that companies are pointing at sorry, companies pointing AI I don't even know what that's I'm not even gonna say it. I'm not even gonna say it. And finally, do you want me to say this stuff about Mark Cuban and his his prediction? So this is really
+0:34:28 Jess: You
+0:34:37 Jess: I forgot about that one. What was that again?
+0:34:40 Sophie: Yeah so basically like all signs are like these very well respected I don't know if they're well respected, but like very smart businessmen, business big, big, big CEOs, right, from huge companies are now coming out and saying this isn't really working for us. In fact, it's really like draining our funds and we're realizing this is not feasible. Mark Cuban, who is like one of the most well-known business
+0:35:10 Sophie: Moguls, I think is one of the guys on Shark Tank, has come out. He recently came out and said that while he thinks AI is legit, he doesn't believe that it's fake. He actually is like, yeah, this is a great technology. However, he thinks it's gonna go down exactly like the search engine bubble did in like the dot com boom. So to give you guys a little bit of to go back in time a little bit.
+0:35:39 Sophie: And see how that shook out. there are a bunch of search engines. And at the end of it, Google won. Okay. Google has like the majority of people using their search engine. Bing, you guys heard of that little cutie? Bing has one to two percent. And DuckDuckGo, which I'd never even heard of. Have you heard of DuckDuckGo?
+0:36:04 Jess: Oh, yeah. I always say I'm going to use it and then I just go to Google instead. It's a very, very, has a very good reputation of not tracking you and not, but it's just not a good, it's good of a search engine, unfortunately.
+0:36:08 Sophie: What is it? It's
+0:36:13 Sophie: Mm.
+0:36:17 Sophie: Yeah. So that has half a percent. So Mark Cuban's essentially saying like, yes, AI is good and it will be a technology that we will use for probably a bunch of different things in the future. But right now, these companies and the investment that is pouring into all of these companies, first of all, only one of he's saying only one of these companies is gonna prevail. So it can't be it can't be all of them.
+0:36:46 Sophie: I personally think it'll be anthropic, but it can't be all of them. one of them is gonna be the Google of this. And so whether that company winds up sort of it it's just like all these signs are like this, the the I've said it before, the math ain't mathing. There's so many problems with so many different areas of this, and finally, big business bros are admitting it.
+0:36:59 Jess: Mm-hmm.
+0:37:13 Jess: Yeah. And the crazy thing about the search engine analogy is that Google is right now willing to completely override their cash moneymaker, their Google search engine to replace it completely with AI. Like that's, that's where they get all their cash and they're willing to completely override it on this bet. They're willing to completely risk their business on this bet.
+0:37:42 Jess: It's just insane.
+0:37:43 Sophie: It's wild. They probably think, look, we won we won last time, we could win again.
+0:37:48 Jess: Yeah. But if a winner does take it all, like, they still have to be able to meet the demand. anyways, we'll get to that in a second. I'm going to talk more about that in a second.
+0:37:55 Sophie: Exactly, exactly. They can win, but they're still not gonna be able to give a return on investment to people who want to purchase the tokens in the way that it's going now. Like it's it's there's that that's the thing. It's like this is so hard to explain because there's so many problems in so many areas. Like every layer you peel back the onion and you're like, wait a second, that's that doesn't add up either. Now this doesn't
+0:38:15 Jess: layers. Mm-hmm. Mm-hmm. Yeah.
+0:38:24 Jess: Yeah.
+0:38:25 Sophie: Like it's a mess. It's a mess.
+0:38:28 Jess: I'll also mention that unemployment, despite, if you live in Los Angeles, the unemployment rate feels like 99%. But for the rest of America, except for the demographic of young graduates, the unemployment rate is stable, which doesn't feel like that's the case because the economy is so bad, but it is. And at the same time, Dario Amadei is releasing
+0:38:37 Sophie: Yeah.
+0:38:57 Jess: Mythos 5 and telling everybody that AI is about to just completely destroy us while at the same time rolling back his statement that it's going to replace 50 % of white-collar jobs and now saying, it's just going to replace all the CEOs, by the way, are rolling back their replacing jobs comment statements that they've been making for the past year because they're all trying to go public and now they're being like, it's just tasks that it's replacing. Okay, well, it's just tasks then it isn't worth
+0:39:26 Jess: what you're saying it's worth. But also mythos.
+0:39:27 Sophie: Yeah. Yeah. They've scr the story like it doesn't add up. Sorry, keep going.
+0:39:33 Jess: Also Mythos 5 is too... Mythos is too dangerous to release to the world yet no but no... I don't see J-Jobz not be seeming to get replaced.
+0:39:44 Sophie: Yeah, which is it? Like which one is it, guys? Choose your story. Like stick to your story, cause right now your story's all over the place.
+0:39:47 Jess: Yeah.
+0:39:51 Jess: Yeah. Yeah. It's not, it's not adding up. And I think we just keep waiting for it too. And it just, hasn't happened yet, despite all the models getting better and better. Okay. Here's the second argument that everyone has against the AI bubble. Companies always lose money before they can earn it back. Amazon lost money for nearly a decade, which is true.
+0:40:17 Jess: Amazon lost over like 16 years, lost like $3 billion total. And if you, that's 5.5 billion at today's, if you add, adjust for inflation. So 5.5 billion. to put that into perspective in 2026, Amazon is spending that roughly every 10 days. So just like, just put that into perspective.
+0:40:43 Sophie: That's the th yeah, I think that is what is so hard for people to understand. It's like I didn't realize how much a billion dollars was until somebody on TikTok made a video with jars of like marbles or something, and they were like, here's a thousand dollars, here's a hundred thousand dollars, here's a million dollars, and here's a billion dollars. And I was expecting a billion to be a little more than a million, and then it was like
+0:41:09 Jess: You
+0:41:11 Sophie: He pours in the marbles and the marbles are flooding the whole room and I was like
+0:41:16 Jess: If you want to know how much a billion dollars looks like, you should go see Obsession. And that's for all the fans.
+0:41:23 Sophie: I s I'm I still need to go see it. I'm desperate. Don't don't even talk about it. Stop. Okay.
+0:41:25 Jess: You gotta go see something. I'm sorry. I'm sorry. Okay. Okay. Sorry. I'm obsessed with obsession. Okay. So that just puts that into perspective for you. So stop using the freaking Amazon argument because this is not the same thing. This is everybody going into debt, not just one company. Okay. In addition, hyperscalers, again, those are like the big, big companies like Google, Amazon, Microsoft. They're borrowing.
+0:41:54 Jess: to the point of where banks are starting to choke and they're starting to make trades so that they're not holding on to as much risk. they're, yes, it's, I think it was Reuters who reported this, that it's starting to look like thousand crisis. Banks are starting to be like, okay, maybe we should load off some of this risk because we're taking on a lot of it.
+0:42:03 Sophie: I didn't know this I didn't know this
+0:42:24 Sophie: How do they load it off? Or sorry, are you about to get to this? 'Cause I am
+0:42:27 Jess: I'm not, it's, I'm not going into that. It's like really complicated financial stuff. It's like, we're going to loop in all the risk to this thing and then we're going to hand it off to these people and then we're going to trade this. it's like very complicated stuff. don't understand. But they're also now companies are also selling off equity because debt is getting harder to obtain. So you're going to see, you've already seen, you're about to see a bunch of sell-offs from these big hyperscalers.
+0:42:37 Sophie: my god.
+0:42:57 Jess: And it's reported that when you start to see this, that's because debt is getting harder to acquire because the banks are giving away so much money.
+0:43:07 Sophie: So they're selling shares? Is that what they're doing? I'm so confused.
+0:43:09 Jess: It's called like an, don't ask me questions. I don't know the answers. It's like an equity dump. you do, you sell, I don't know. You're going to have to not ask me that because I don't, You sell off from the inside to make extra cash so you can afford.
+0:43:25 Sophie: Okay, okay, okay. T B D T B D.
+0:43:31 Sophie: Okay. It's like mortgaging it's like taking out like a l like a loan on your mortgage or something or like borrowing against your home or something, is it? Like your
+0:43:40 Jess: It's more like selling your assets so that you can get extra money. So it's like a sell-off, equity sell-off is what they call it. But that's what happens when debt starts. It's a sign that debt is harder to come by.
+0:43:45 Sophie: My god.
+0:43:55 Sophie: Who
+0:44:01 Sophie: Is this not like exactly the type of thing that happened in two thousand eight? Like the like
+0:44:06 Jess: It is. The problem is that with the housing crisis, housing prices went down and I think they're thinking, well, that's not going to happen with AI. Like AI is not going to lose its value. But we don't know that for sure. for the past decade, these big tech companies, like they were just known for
+0:44:22 Sophie: Mm.
+0:44:25 Sophie: Yeah.
+0:44:35 Jess: never needing to borrow money. They had a ton of cash and they made so much profit that they paid cash for everything. And for over a decade, these companies generated enough cash to fund all of their operations. I already said that. In 2025, five of these big tech companies borrowed $121 billion from investors. That's more than four times their 28 billion yearly average between
+0:45:05 Jess: 2020 and 2024. So they're borrowing four times as much as they used to. And that's accelerating. And Morgan Stanley and JP Morgan project that the tech sector may need to borrow as much as $1.5 trillion over the next few years to finance AI and data center construction. So that is an insane amount of money. debt is how this whole thing, like debt is the beginning of how all this shit crashes down, obviously.
+0:45:35 Sophie: my
+0:45:37 Jess: Yeah. And this doesn't even include the smaller companies that are at the bottom layer or that are in another layer of all of this, like CoreWeave, know, these companies that do the data center build outs, Oracle. So an example, CoreWeave, they borrowed billions of dollars using the computer chips themselves as the guarantee. I said, this sounds like totally AI. Hold on one second.
+0:45:44 Sophie: Mm.
+0:45:47 Sophie: Mm-hmm.
+0:46:08 Jess: Okay, so CoreWeave is one of these examples of these smaller companies that are in this tech stack. And they alone reported $21.6 billion in total debt at the end of 2025. And they're backing these computer chips, which again, we got in a lot of trouble for talking about this on TikTok, but the AI chips drop in value really fast. So...
+0:46:29 Sophie: Mm-hmm.
+0:46:36 Jess: I won't go past that so we don't get yelled at and screamed at. The biggest thing is like when I was like the chips lose value and everybody's like, they can replace them. You idiot, they can replace them. okay, sorry.
+0:46:53 Sophie: all the all the angry video game guys who are like I have GPUs that I've been using to game with for ten years in my mom's basement. You don't know what you're talking about. Women should not have podcasts. Mm.
+0:47:12 Jess: Yeah, they're going to love this episode. All right. So that's that. The next argument that you always hear are there are there are always winners and losers in attack race. So like someone will win and it'll be fine. And I just want to be clear. The argument here is that everyone will be a loser. This is not because like you said, one winner could take it all if they do.
+0:47:14 Sophie: Ha ha ha.
+0:47:27 Sophie: Mm-hmm.
+0:47:40 Jess: like arguably the bubble might not burst because yeah, a lot of companies will lose money and they'll have to lay off people. yeah, there will be a, it'll be painful, but the economy will still be up and running because one company is, generating it alone, which is also really scary. Like if one winner takes us all, we are so fucked from a societal perspective.
+0:48:05 Sophie: I do want to say one more thing about that winner takes all argument.
+0:48:11 Sophie: Eat and I I might be literally just saying exactly what you said, but I'm really struggling with all these numbers today. And I am like, I I I am honestly struggling a little bit to keep up. Like I'll just be honest. It this is really it's so many numbers, it's so many stats. All I know is it's really bad and the numbers are not what they should be in order for this not to burst. But let's just slow it down for one little second so I can catch up.
+0:48:24 Jess: It's a lot.
+0:48:41 Sophie: Let's say all the let's say it's anthropic, okay? Let's say everybody else loses and anthropic is like, we are going to be the AI company that gets all the business. Everyone else is gonna and and all the investors who were investing in Grok and OpenAI and all these other companies are like, all right, we're all gonna back Anthropic now. They're the winner.
+0:49:12 Sophie: Even if they get all the backing from the other investors, what we know is that it doesn't matter because the our the return is v is not even near as much as it should be. Like
+0:49:33 Jess: I don't think you can have a winner take it all unless that happens. Like, I think the only way a winner takes it all is if AI does prove to be profitable and then somebody captures it. Like that's, and squeezes it out. Like Google figured out, we can get people on, we can advertise to people and we can squeeze all these different operations into that force people to our search.
+0:49:46 Sophie: Mm.
+0:49:53 Sophie: Right, right. Mm hmm. Yeah.
+0:50:01 Sophie: So there might be a winner. I'm trying to summarize it for the dum-dums like me. There might be a winner, but the prize is maybe not gonna be that much of a big deal. Like it might be like it might be like, okay, let's say there's a main AI company. they can continue to operate and sell AI to people with tokens. They're
+0:50:16 Jess: What do mean?
+0:50:31 Sophie: That product of selling AI to people for the price of tokens is not that great. And maybe not that many people will buy it. Some people will buy it, but maybe not that many people will buy it. So the product, the winner of this AI race, if AI itself doesn't turn out to be this huge money maker, there can still be an AI winner, but the race might not be that much of an impressive race.
+0:51:00 Sophie: Does that make sense?
+0:51:00 Jess: I don't, yeah, but I disagree because I don't think you can win in any capacity if your product isn't profitable. So I feel like even if it all fail, if the bubble burst, there will still be AI companies. Yes, but I feel like you can't sustain trillions of dollars in data center build out. One company can't sustain trillions of dollars of compute when there's not enough to ban because it's not worth the squeeze.
+0:51:06 Sophie: Right, okay. Yeah. Okay, yeah.
+0:51:18 Sophie: Right.
+0:51:28 Sophie: Mm-hmm. Mm-hmm. so you disagree with Mark Cuban?
+0:51:33 Jess: I do think that if it doesn't burst, a winner will take it all. But if, even if it does burst, I think it'll reform itself and then eventually that will happen again. And that'll win. I do agree that if AI is successful, that a winner will take it all. And I feel like the bubble is gonna burst and then it's going to slowly reform and then someone will be like.
+0:51:45 Sophie: Okay.
+0:51:59 Sophie: Yeah.
+0:52:00 Jess: some there will be some mutation that comes out of it that's able to
+0:52:02 Sophie: Yeah. But you also you also just said in order for it to be successful at this point with all the investment that's gone into it and all the debt that they're in, in order for them to consider it a successful business plan, it basically does need to take over the world, pretty much.
+0:52:24 Jess: Yeah, exactly. You're right. I mean, I'm just saying once it's all bad, it's all bad. Moving on, moving on. Okay. So the other, this is my favorite argument because it's my favorite arguments to talk about because it's not about facts. It's about opinions. Why would experts in this field bet on this if it wasn't capable? Clearly they know something that we don't.
+0:52:28 Sophie: This is terrible! This is terrible Moving on, moving on, moving on.
+0:52:53 Jess: And this one is open for thought because you can't, you can't really measure this. The only thing I will say is that the AI we're getting now is the best. We're not waiting for, you could argue that this isn't true, but not really waiting right now for an AI, research development.
+0:53:16 Jess: for AI models to catch up with an AI research to about big AI breakthrough that hasn't, we haven't seen come through in the models yet. So it is really true that experts in this field, I believe that they are completely betting on that. It'll get better based on breakthroughs that don't exist yet. What Ed Zitron says, we're such Ed Zitron worshippers.
+0:53:41 Sophie: We are We love you and citron.
+0:53:46 Sophie: We are disgusting little stands. We're stands. Like we need to calm down.
+0:53:47 Jess: We're kind of gross. Yeah. But he says this and I genuinely believe it. And it's hard to believe because we really can't fathom a CEO being wrong about. I mean, we should be able to, but like, I feel like when we see CEOs on social media, we're like, you don't know what you're talking about. But when you hear me say they don't know what they're talking about, it's a little harder to believe.
+0:54:16 Jess: But CEOs truly don't understand what it takes to do every single job at their company. And they probably have no idea what it takes for anyone at their company, except for themselves. And we've talked about this before too, that like CEOs are the first people to say that AI is amazing. And that's because they're mostly ideas guys. And...
+0:54:25 Sophie: They have no idea. No idea.
+0:54:32 Sophie: Mm-hmm.
+0:54:44 Jess: AI is perfect for them because they can have a thought partner. They can explore ideas. They can explore options. All they have to do is talk and they get results. That's AI is perfect for a CEO. A CEO's idea is just to think about solutions and an AI is great at bouncing ideas back and forth. That's not the same for the rest of a workforce. And I do, and there's a lot of articles on this.
+0:55:14 Jess: like you could several, there have been several, sub stacks and articles about like CEO AI psychosis specifically. I've seen it myself and I feel like, it is absolutely a part of why experts in the field believe that it's going to be life changing. top of that, we see
+0:55:43 Jess: All technology is this perfect linear, what do call this?
+0:55:51 Sophie: Plain line
+0:55:58 Sophie: Dance move. The robot.
+0:55:59 Jess: I'm like Nazi salute. Yeah. No. This perfect linear progression upward that is just, if you've, know, it's just going to keep getting better and better and better and better until it's over. And I don't think we have to fully believe that about this. And if you look at some of the AI research, like it's not perfect and it still has a lot of problems.
+0:56:07 Sophie: Mm-hmm.
+0:56:27 Jess: The last thing I'll say about this is...
+0:56:36 Jess: Shit, what was I gonna say? you can't measure.
+0:56:43 Jess: task perfectly, and you can't measure a perfectly. So nobody has this answer. And I know there's been a lot of graphs and a lot of charts that these AI frontier labs have put out, basically being like, these are going to be the most impacted and these are going to be the least impacted. But I just, as someone coming from both of us coming from long careers and operations, we have the benefit of, you know, kind of
+0:57:13 Jess: being like specifically our job is to know everyone else's job. So we have that unique perspective of like in order to do our jobs well, we kind of have to almost pretty much know how to do everybody else's. And that's the only way we succeed as producers and line producers specifically. Like if we want our production to succeed, I need to know everybody's process. I need to know how hard it is for every, actually.
+0:57:27 Sophie: Mm-hmm.
+0:57:38 Sophie: Mm-hmm.
+0:57:42 Jess: As I'm thinking about this, we know the weight of every task of every person on our crew, because when we say, hey, how much do you charge? We got to know if we're getting ripped off. Yeah. Yeah. How many hours is this going to take you to finish? We needed to know, you a fat, are like, and that will help us decide, are you fast? Are you slow? And when I see
+0:57:50 Sophie: Mm-hmm. Yeah.
+0:57:54 Sophie: Ripped off or a good deal, yeah. Mm-hmm.
+0:58:08 Sophie: Mm-hmm.
+0:58:12 Jess: the tasks that AI can do, it's so amazing at so many things, but I have yet to see it kind of step out of its summarizing and analyzing and document making to do the contextual operations required to really fully, fully see a task from end to end. A task to me is not just doing the task, it's receiving it, communicating it, delivering it, revising it in a...
+0:58:42 Jess: real world situation and I just feel like it's not able to do that yet and it needs real world information and logistics in order to succeed. Any thoughts on that?
+0:59:00 Sophie: Not really. I mean, for me, this all just keeps coming back to two options. And my brain is having to simplify all of this because it's I'm so overwhelmed right now. There's so many, there's too many numbers, there's too many statistics, but but my brain is simplifying it by going, okay, Sophie, this all comes back.
+0:59:27 Sophie: To like two options, and those options are either AI is not gonna be as powerful as everyone thinks it is for a reasonable price, because it can be powerful, it can be super freaking powerful, but if nobody can really afford to use it, no one's gonna be using it, like you know.
+0:59:51 Jess: Mm-hmm.
+0:59:53 Sophie: it it it can be super super powerful, but if you don't integrate it into society properly, what's the frickin' point, right? So either it's not as powerful as they're saying it is, and it kind of just like it still exists, but the bubble does burst and a lot of people lose a lot of fucking money. Maybe there's a stock market crash or whatever. but
+1:00:18 Sophie: then maybe one company emerges or a few companies emerge and it is a pay by you know people have to then companies have to then go okay do I want to pay this amount of tokens to use this technology for what it is capable of doing and maybe it does get smarter and it's an ongoing thing of like you know it's like any other subscription
+1:00:40 Sophie: Adobe, like, Adobe added this now, and but they're jacking up the price another 15 bucks. Do I want to pay it? Maybe. Maybe I'll pause my subscription. Blah blah blah. That means a bubble will burst because there's too much debt at this point. The other option is that it is all powerful and it can take over everyone's jobs and do the most incredible stuff.
+1:01:10 Sophie: possible and somehow all these companies who've put all this debt, all these investors who've put all this debt get super fucking rich. Like even more rich, right? Like their debt just turns into so much money and we all lose our jobs. that I think is gonna cause humanity to crash because the world
+1:01:35 Jess: Yeah, the world order will be completely destroyed, more so than it already is.
+1:01:39 Sophie: The world order will be completely destroyed. People will start the the the the people will revolt. It will be like pff let them eat cake France times where everybody was killing the rich people, but it will be like that on crack. Like it will just be like total backlash. They'll have to run to their bunkers and then I think they'll get into their New Zealand bunkers with all these people banging on the door and they'll be like
+1:02:08 Sophie: What are we gonna do now? We're bored. You know what I mean? Like, it's it's just like I I really do think that the bubble bursting is the best case scenario for humanity. Like, yeah, the stock market will probably crash. It will be really bad for a hot second. But just like the the mortgage crisis thingy, which we were just little babies when that happened, the it'll
+1:02:10 Jess: Yeah
+1:02:12 Jess: So, yup.
+1:02:20 Jess: Yeah.
+1:02:36 Sophie: it'll maybe build back better. it'll maybe, you know, like I just I I I don't I don't see but like seriously I'm like, how does the bubble not bursting benefit anybody? Because you're i i this all just comes down to it it's either
+1:02:44 Jess: Isn't it crazy that that's our two lots in life, basically?
+1:02:58 Sophie: This bubble has to burst in some capacity or this technology is so powerful in order to pay back all of this debt. It has to take everyone's jobs. It has to okay.
+1:03:08 Jess: Wait, there's a third option. All billionaires and Elon the trillionaire decide to stop being greedy and share the equity of AI with the human race. You didn't even consider that.
+1:03:19 Sophie: Ha ha ha.
+1:03:31 Sophie: They would never, I've said this before, they don't even wanna pay their taxes. They don't even wanna pay their fucking taxes. Like they're not gonna do it.
+1:03:41 Jess: By the way, Bernie says 50%. We should have all human should have, Americans should have a 50 % in AI equity. I forgot to say the beginning of the pod, but he came out and he said 50 % is the only fair option. Okay, I gotta get to this last argument because we gotta wrap up and I'm gonna speed it up, but I'm not gonna say as much as I have to say here. Okay, the last argument, which is important is the AI is gonna get better. Like.
+1:03:54 Sophie: Ooh Okay, okay. We gotta wrap up. Okay. Let's go. Let's go. Yeah.
+1:04:06 Jess: Yes, like it's not profitable now. It's going to be, it's just going to get better. That's how technology works. I want to first point to Sarah Hooker. She is an AI researcher. Karen Howe pointed this out. She did a great paper on how bigger is not always better. So we are racing to build all of these data centers, yet she's proving that the real progress in AI is through making more efficient models.
+1:04:34 Jess: And she shows, she did a study and she shows a graph that, it shows the evidence that small AI models are now routinely beating models 10 to 20 times their size, because what actually drives progress isn't just a bunch of GPUs and a data center. It's better quality training data. So she's proving like we're all racing to, to build out these a million data centers, but really like scaling laws don't hold up very well.
+1:05:04 Jess: Scaling laws are just the idea that if that is bigger is better. If you just build more data centers, the model will get better. But she proves in her paper, that's not necessarily the case. the one caveat to that, that most people would argue is Jevons paradox. which is basically that for all of history, technology has proved that when something gets more efficient and cheaper to use demand, just
+1:05:33 Jess: either stays the same or grows. So, and this has been the, this has been true with coal, steam, LED bulbs, they got cheaper and more efficient. So demand actually increased. And so you could argue, okay, maybe we'll make models more efficient. We talked about the other week that like we saw someone generate a video, AI generated video on their phone while being in airplane mode. Like,
+1:06:01 Jess: they're able to do these things that used to take a ton of compute locally on machines and that will happen. There's two things about this. If that's true, that means all of the extremely powerful GPUs that we're paying for right now might not be needed. And the second thing is that I don't necessarily think this has to be true. Just because it's a paradox doesn't mean and it's happened on other
+1:06:30 Jess: technologies doesn't mean this one, it is true for this one. In the past with coal and steam and LED bulbs, those are simplified standalone products that got more efficient and became cheaper and yes, got more demand. don't necessarily think that AI is going to be, I mean, if you think about it like this, there is a bunch of AI companies that had AI chatbots handling customer service.
+1:06:59 Sophie: Mm-hmm.
+1:07:00 Jess: And they all went awry. And so they had to take them all down. think Salesforce is one of those. There's a several that have put out AI. Yeah. That I've put AI chat bots for customer service and then had to take them back because people would fuck with them or they would hallucinate and had really bad experiences. If an AI customer service chat bot becomes really cheap, are you going to get it back? Your shitty AI chat bot back that hallucinates to your customers just because it's cheaper? No.
+1:07:06 Sophie: Clawna, yeah.
+1:07:11 Sophie: Mm-hmm.
+1:07:16 Sophie: Mm-hmm.
+1:07:29 Jess: You don't do it because it's bad. And so it's not reliable. It's not deterministic. So I feel like coal, that's pretty deterministic. An LED bulb, that's deterministic. Steam, that's pretty deterministic. I feel like this doesn't apply to AI because you can't, it doesn't just, it's not like a utility to me. It's too complicated for that. And I just don't feel like it fits into the
+1:07:29 Sophie: Mm-hmm.
+1:07:33 Sophie: Mm, okay. Okay.
+1:07:42 Sophie: Mm-hmm.
+1:07:53 Sophie: Mm.
+1:07:58 Jess: Jevons paradox. So I feel like just because AI will get more efficient doesn't mean that it's going to live forever.
+1:08:07 Sophie: Mmm.
+1:08:14 Jess: Okay. Um, we got to wrap this up. I did want to, I did want to say, so I'm going to just tell the world this. We've talked about this behind closed doors, but I'm going to say it out loud because I think it's important that the people know some housekeeping. We're going to try something where we use the pot. You can cut this if we don't end up doing this, but we want this pod to be for the deep dives, right?
+1:08:27 Sophie: Do it.
+1:08:35 Sophie: Mm-hmm.
+1:08:40 Sophie: Mm.
+1:08:40 Jess: And we know that like we were starting to find ourselves designing this podcast for clips. And what happens when we do that, it doesn't allow us the space to go deep because guess what? People on Instagram and TikTok fucking hate nuance and they hate deep dives. They're like, put the food in the spoon and shove it down my throat. And if you have anything to say about it, I will swipe. So...
+1:08:52 Sophie: Mm-hmm.
+1:08:58 Sophie: They hate it. They hate it.
+1:09:05 Sophie: Mm-hmm.
+1:09:09 Jess: We want this pod to be for deep dives. So we're gonna try where we, the pod you're listening to now is the deep dive. If you want the short fun clips that just talk about today's news and you wanna just stay up on today's recommend following us on Instagram and TikTok or our reels on YouTube. Those will be separate. We're gonna be just talking about today's headlines and those. And we're not gonna talk about those on the pod because.
+1:09:36 Jess: We want to save this space for the people who want to hear us chat and want to hear the nuance and get the deeper conversation. So just know that you'll find that here in the full episode. again, TikTok and Instagram for our shorter stuff. Doesn't mean we won't clip stuff from the pod. Just, you know, that's what we're going to try to put our focus on going forward.
+1:09:55 Sophie: Well said. That's what we're doing. Guys, now that we now that we're getting a bit of a following on Instagram, we have to turn that into a whole other operation. So as soon as we are hitting stop on this record, we're going to record our reels. So don't be shy. Come on over there. If you're not on our Instagram, come on over there. And you can get in the comments and tell the guy that said my breast implants are gonna burst.
+1:10:25 Sophie: Tell him he is creepy. He is creepy. I last thing I'll say. Jess, he's so creepy. Jess told me I'm not allowed to fight with people in the comments. So what I did was I made a private account that has nothing to do with ha ha. I made a private account that has nothing to do with artificial insanity. And anybody who says anything mean to us, I friend request them from my private account. Just so I can keep tabs.
+1:10:30 Jess: That's so creepy.
+1:10:41 Jess: Sophie!
+1:10:54 Jess: So that's so unhinged.
+1:10:58 Sophie: I just wanna know who these people are And some of them are out n some of them are not. Some of them are like men who are like I'm out here being pretending to be a great guy. Actually some of them seem from just looking at some of their pages, I'm like, some of you guys seem awesome. why are you being so mean to me? And then I'm like, this is probably this is probably explains a lot about my dating history.
+1:11:02 Jess: Most of them are faceless men with dogs. That's what it is.
+1:11:24 Jess: You know, I've always wanted to make a reality show, you know, not to catch a predator, but call it to catch a troll and go find people who are saying shitty things online and then go interview them.
+1:11:31 Sophie: Yes.
+1:11:36 Sophie: Yes, that's such a great idea. The problem is they all anytime I've ever DM'd one of our trolls and been like, hey, I'd love to talk more with you about your feedback for me. Like even in a nice way, of like, hey, we'd love to discuss you calling me out. They go silent immediately. Immediately. As soon as you're like, hey, you wanna say something? Here's the microphone. Suddenly they're like, they don't want to speak.
+1:11:38 Jess: Yeah.
+1:11:53 Jess: Yeah.
+1:12:03 Jess: Yep, yep. That's why I had to catch them in the wilds.
+1:12:04 Sophie: So, anyways, I'm petty as fuck. Yeah. I love it. I love it. I love it. I love it. okay, you guys, we're gonna go record our reels. Bye!
+1:12:14 Jess: Let's go. Bye.
+1:12:18 Sophie: my god. Okay, let's just keep recording. Mine are so short. What I'm gonna do is. yeah, we can do that.
+1:12:20 Jess: Okay. Wait, please, I'm begging you. Can we stop and start? Because it'll take me forever to download. I downloaded the whole episode, yeah.
+1:12:28 Sophie: yeah, yeah, yeah. Yep, yep. Let's drop and start. Okay.

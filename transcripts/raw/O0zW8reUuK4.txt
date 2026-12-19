@@ -1,0 +1,306 @@
+Rough transcript of the raw Riverside recording (session 4f22a187) this video came from. Placeholder: timing and content are the recording's, not the published video's.
+ 
+0:00:02 Sophie: We are back. Hello, how are you?
+0:00:09 Jess: Good, how are you?
+0:00:12 Sophie: I'm good, I am really good. no, that's not true. I'm overwhelmed. There's a lot going on. A lot going on, like.
+0:00:27 Sophie: I don't know. are you?
+0:00:29 Jess: Good, but I'm feeling the same way. I'm just, I read one story and thank God for journalists and investigative writers on Substack. just, you know, they're sort of torturing me by linking 32 other articles in their article because then I just have to go read that one. And I feel like I can't talk about that one until I've read that one. And then that one has 32 more linked to it. And then I gotta go read those.
+0:00:59 Jess: But we're, you know, we're really, we're martyrs for reading AI news every day and then coming to talk about it because it'll do something to your brain. It really will.
+0:01:10 Sophie: It is moving so fast and people keep saying this. We're not, we're not like, it's, this isn't a story that we're breaking, obviously. People are saying every single day, this technology is moving faster than any other technology that has ever come before it and moving faster in ways that are like,
+0:01:32 Sophie: actually impacting society. I'm sure there's been technologies in the past that have moved really quickly, but it was probably more like behind closed doors. And then, you know, at some point people are like, let's release it. This is the AI is just, they're giving us a new version. There's new stuff. There's new apps. There's new, there's new terrible things happening with AI and also some cool things happening with AI every day.
+0:01:40 Jess: Mm-hmm.
+0:02:01 Sophie: And I'm like, It's a lot, it's a lot, but you guys, we are here to do the Lord's work and share what we have Googled, what we have read with you once again. We're gonna do another little like grab bag episode, cause there's too much, there's too much to just zone in on one thing for a full hour. We wanna give you as much information in this hour as we can.
+0:02:06 Jess: It's so much.
+0:02:30 Sophie: So that's what we're gonna do. But Jess, you told me before we get into our first topic for today, you said you had a little fun real life AI anecdote. You haven't told me about it at all. I wanna know, tell me.
+0:02:44 Jess: Yeah. So this was a post on threads. I guess we gotta get on threads. if like, I'm gonna be the last one on threads.
+0:02:53 Sophie: I can't, okay, here's what I, can I just tell you my issue that I have with threads? And I wanna know if I'm just being a boomer and using threads wrong, or if this is a flaw in the threads marketing. Maybe it's actually a sneaky, evil genius move on threads behalf. So I never open up the threads app and just go on threads to read threads. But what gets me every time is I will be on Instagram and they will always post a cutoff photo like,
+0:02:58 Jess: Yeah.
+0:03:22 Sophie: they'll post a headline and be like, wow, her whole life is falling apart. And they won't, they'll like cut off the person's head in the photo and you'll be like, wait a second, whose life is falling apart? I need to know. And so then I'll click on the photo, click bait, gets me every time on threads. But here's the fucking problem. When I click on the click bait, it doesn't even take me to that article. It just,
+0:03:29 Jess: You
+0:03:51 Sophie: takes me to, I don't know, I find the format of threads quite confusing and then I'll go back into Instagram and click on it harder and be like, no, I wanna see the lady with the head cut off whose life is falling apart. Not what somebody else is talking about. And I can't seem to get to that article. What is that about?
+0:04:07 Jess: You
+0:04:11 Jess: Yeah.
+0:04:16 Jess: I have the same issue. think we're just boomers. But also obviously their pathway, their user pathway to get people to care about threads is not working because I'm hearing, I'm reading threads based on like, I'm reading threads through other apps. I'm not ever going to threads. So I've heard about this story elsewhere and it sent me to threads, but I'm just not checking threads. I'm getting them fed to me. Yeah. Yeah.
+0:04:18 Sophie: Are we boomers?
+0:04:32 Sophie: Mm-hmm. Interesting.
+0:04:38 Sophie: Okay.
+0:04:41 Sophie: I'm never opening threads, ever, ever, ever opening threads.
+0:04:44 Jess: They need to think if they, if they really want us on threads, they gotta, they gotta try a little harder. They gotta fight. All right. So this story, was posted on threads and, the username was NTHMonkey. This, he posted this two days ago and it's pretty long. He, he took multiple threads to do it, but I'm just going to sort of sum it up for you. I'm going to read the first thread and sum up the rest. My brother-in-law died in June.
+0:04:47 Sophie: They gotta fight for us. Yeah.
+0:05:13 Jess: Heart attack, four hours in the hospital and then he was gone. And then the bills came. He'd let his insurance lapse two months prior. Bills were a few thousand here for the cardiologists, another few there for the ER docs, a bit for the radiologist. And I helped my sister-in-law negotiate these down, but they weren't backbreakers. Then the hospital bill came, $195,000.
+0:05:42 Jess: This is the story about that. So he basically, in a long-winded way, essentially uses Claude. He goes into Anthropic's Claude, which is just like ChatGBT, except it's called Claude and it's from the company Anthropic. And he puts in all the bills and uses Claude to poke holes in all of the itemized lines on how to talk to the hospital and negotiate.
+0:05:54 Sophie: Mm-hmm
+0:05:57 Sophie: Mm-hmm.
+0:06:10 Jess: and basically was charged an insane amount more money than he was supposed to just because that's the way these things work. They are hoping that you're not doing the work and you're not doing the investigation to actually get this to be what they actually owe. me give me two seconds how much he saved. I lost it. One second.
+0:06:19 Sophie: Mm-hmm.
+0:06:22 Sophie: Mm-hmm. Mm-hmm.
+0:06:39 Jess: he didn't do the math in the actual post.
+0:06:53 Jess: So his bill started out at $195,000 and he got it down to $33,000. So he saved his sister-in-law $162,000 just by using Claude to help him negotiate the price down. And this, although we are mostly like talking about the dangers of AI, there is something to be said here about it being
+0:07:01 Sophie: Whoa.
+0:07:23 Jess: an equalizer in some ways, and especially against big companies and medical companies who are banking on you not doing the work because they know that you don't have the resources to figure it out. And this was a good story to hear. I do feel like there's going to be at least some way to hold
+0:07:25 Sophie: Mm-hmm. Mm-hmm.
+0:07:40 Sophie: Yes. Yes. Yep.
+0:07:53 Jess: companies and that have a lot of red tape involved accountable for this kind of shit. And the fact that, and it's so infuriating, the fact that a, his brother died in the hospital, someone made a joke, like it's, he should get a refund. Um, his brother died and the bill is $195,000 and $162,000 on that bill were clerical errors.
+0:08:04 Sophie: Ugh.
+0:08:10 Sophie: Yes! Yeah.
+0:08:22 Sophie: That is so sick. I also, while this is great, he's like, even the thought of a $33,000 hospital bill, I'm like, that would wipe me out. That would wipe me out. yeah, I'd be declaring bankruptcy.
+0:08:35 Jess: I know, I know. I'm like, isn't that... Yeah.
+0:08:41 Jess: I'm like, isn't that good news? It's only $33,000.
+0:08:44 Sophie: I mean, yeah, that's, I've been back in Australia for four months and I'm already like on my healthcare bandwagon of like free healthcare for all. Cause it is just so crazy when you hear stories like that. But what was I going to say? Okay. Yes. I think this is a good point. And while we are super skeptical of AI and we absolutely understand the panic and the
+0:09:11 Sophie: the people who are like, I just want it to go away. I want it to F off. We don't need it. I fully understand all of that. I will say there are going to be situations where it is an equalizer between what it's like very ironic, right? Because in some ways it's this thing that's being put out there by these billionaires and it's for profit like
+0:09:40 Sophie: AI as we've talked about ad nauseam, it was a non-profit but now it is fully a for-profit company. And I feel like at a certain point there will be these medical companies that will probably be paying the, paying companies like Anthropic and OpenAI to not allow their LLMs to help with situations like that. But for right now,
+0:10:10 Sophie: It can be a great equalizer for a number of different things. The medical bill thing is one of them. I talked about it in the episode where we talked about having a lawyer and I couldn't afford a lawyer when I was being dragged to court multiple times by my child's father. That was an equalizer for me. That helped me a lot. I also, I was chatting to you about this a couple of weeks ago, Jess, where it's like,
+0:10:39 Sophie: for the kids who, you know, for a long time, kids from wealthy families have had, and before I say this, let me say, I think there is a huge, there is a huge,
+0:10:57 Sophie: like dilemma in education right now of like, who should be allowed to use AI? I think high school, we want to keep AI out, right? Like there's no good reason why a high school student should be using AI probably. I do think there is an argument for why kids in college should be allowed to use it to some extent. And it's because...
+0:11:24 Sophie: they're preparing to go into the job market. And in the job market now, most managers wanna know that you can use AI effectively. So I personally think that there should almost be a system in the ed, the academia should be slightly overhauled so that if you can show that you're using AI ethically and effectively, you should get more points. That's just my opinion. I know a lot of people are probably gonna be like, that's bullshit.
+0:11:33 Jess: Mm-hmm.
+0:11:48 Jess: Mm-hmm. Totally.
+0:11:52 Sophie: But I will say like for so long, kids from wealthy families had the, they could afford tutors, they could afford special, their tutors to make them special study plans. They could afford, you know, to go to, they could afford more resources to help them get smarter, to help them study, to help them do better. And AI is kind of...
+0:12:19 Sophie: now offering an alternative to that. So that's all I'll say about it, but I think we do need to remember as much as we kind of shit on AI because there's a lot of, it is doing a lot of harm in a lot of places. Right now, at least there's also a lot of ways that it can help. And I think this is a, this is a perfect example of it being an equalizer.
+0:12:41 Jess: One way that I use it to, I guess, equalize is I got a hair appointment recently, or not that recently, it was a while ago, and the bill was more than my rent. And I have low rent, because I have lived in the same place and a tiny apartment for a long time, but still. My bill was $700.
+0:13:00 Sophie: Ha ha.
+0:13:10 Jess: to get my hair and I'm a brunette, okay? I have one color. I don't have, yeah.
+0:13:13 Sophie: Right, right, usually the blonding is like, that's when you're,
+0:13:20 Jess: And I was so shocked and this is Los Angeles, whatever. But I didn't realize I was going to like a hairstylist to the stars and I was like, and I was like, I can't do this anymore. I just can't do this anymore. And so I used AI, but I was like, I don't want to use a box. So I used AI to build me a formula.
+0:13:31 Sophie: Yeah, yeah, yeah.
+0:13:48 Jess: based on colors that I could get at Sally's Beauty. And I did exactly that. I like sent pictures of my hair. I got a formula and if you look too closely, you will see some issues, but it worked. Yeah. I saved, I mean, all the materials, like all the gloves and the mixing, like, and it teaches, tells you like,
+0:14:02 Sophie: No, I think it looks great from here. It works. Yep, there you go. There you go.
+0:14:12 Sophie: Yep. How to mix it. Yep. Mm-hmm.
+0:14:13 Jess: how to mix it, what to put in, the exact formula, how long to do it, exactly how to get it through your hair. I wouldn't recommend this for anyone who's trying to do like highlights or balayage or anything, but if it's all over color, it worked pretty well. I saved, it cost me about a hundred bucks to get all of that stuff. which a lot of it I could reuse. So I probably saved $600 a hair appointment. So.
+0:14:22 Sophie: Mm-hmm. Mm-hmm.
+0:14:38 Sophie: There you go. Did you use Claude or open or Chachi BT?
+0:14:42 Jess: I use ChatGPT. Claude gave me really basic information. ChatGPT gave me like really detailed step-by-step instructions. And I felt like their formula was actually, I didn't feel like doing the work of like making sure this was a hundred percent accurate, but it worked. worked. mm-hmm. Yeah.
+0:14:44 Sophie: There you
+0:14:52 Sophie: Mmm?
+0:15:02 Sophie: Yeah.
+0:15:06 Sophie: There you go. There you go. The great equalizer. can be your lawyer. It can be your medical reception. wait, your medical auditor. I hear it can also be good for taxes, negotiating in all kinds of things in your other insurances. And it can be your hairstylist. There you go. I love it. But now we're going to talk about the truly terrible things that it's doing. Okay, everybody.
+0:15:27 Jess: Hmm? Hmm? All right.
+0:15:34 Jess: Yeah. That's the thing is it comes with a price. Magic comes with a price. We've what? How many movies have we seen that magic comes with a price?
+0:15:37 Sophie: It really does!
+0:15:47 Sophie: Always. It's the rule of humanity. You can't, there's no such thing as a free lunch. Is that the right phrase that applies? That applies? Okay, so if you are going to have this sleek, beautiful chestnut hair for under $100, you also may have a psychosis. That is what, that is the headline. That is the headline, folks.
+0:15:57 Jess: Maybe.
+0:16:15 Sophie: Is a psychosis worth the gorgeous fall chestnut hair tones in 2025? Clickbait, it's a little, yeah.
+0:16:23 Jess: That's how easy it is. One day, one day you are mixing hair dyes and the next you are calling the FTC, begging them to shut down open AI so that you don't rob a bank.
+0:16:38 Sophie: The next day you are in the mental institution looking hotter than you've ever looked with perfect locks in a straight jacket.
+0:16:48 Jess: We joke, but... Alright, so... Yeah, and it's...
+0:16:50 Sophie: We shouldn't joke because this shit is serious. Like we've both been looking into it. If you haven't guessed, we're about to dive into the dark world of AI psychosis, which has been talked about quite a lot lately. We've both been reading a lot about it, watching a lot of videos about it. Jess, why don't you get us started?
+0:17:14 Jess: Sure. So AI psychosis is a buzz term that you've probably read about. You've probably heard a lot of scary stories about at this point. And it's a term that I think a lot of mental health professionals don't really like because it's sort of vague. It's just sort of a buzz term. And it's assigned to stories and reports of people becoming detached to reality or having irrational thinking due to extended conversations with
+0:17:43 Jess: their chatbots, their AI chatbots. And before we dive into this, there are two other categories that I want to mention that although they're not the same as AI psychosis, they are related. And I don't believe AI psychosis can be discussed without discussing these. And that is AI companionship and AI addiction.
+0:18:10 Jess: And I think all of these are related and we're not talking about how they're all related enough. and that's sort of what I want to get into today. And again, there's, there's no sort of shortage of stories, reports and headlines discussing this topic. like even us talking about discussing this, it's kind of like, is this oversaturated? Like does every, yeah. Okay. People are going crazy with their LLMs, but I wanted to talk about it specifically because this week.
+0:18:39 Jess: OpenAI revealed something very wild about chat GPT users. And it blew my mind and sort of sent me down my own psychosis of trying to figure out like why this is happening. So OpenAI revealed this week in a post on their website, every seven days, 560,000 people
+0:19:04 Jess: may be exchanging messages with chat GPT that indicate they are experiencing mania or psychosis. About 1.2 million are possibly expressing suicidal ideations and another 1.2 million may be prioritizing talking to chat GPT over their loved one's school or work. And you know, AI psychosis matters a lot to me and this is a topic that I care a lot about, but at the same time,
+0:19:33 Jess: because of all the AI hype and the AI fear and how it's really clickbaity, you your first thought and many other people's thoughts is, are, anytime there's, and it's true, anytime there's like one report of AI psychosis, it's like everybody's covering it it's about one person. So when you see these headlines and these reports everywhere, you're sort of like, are these just a few mentally ill people that have made headlines because they went crazy with their LLMs? And at first you're trying to like, maybe.
+0:19:52 Sophie: Mm-hmm.
+0:20:03 Jess: Maybe I'm falling for the hype of this. Maybe I'm like obsessed with this topic that maybe is it that serious? And then this information came out and...
+0:20:13 Sophie: And this, can we just pause for a second and say, this information is coming from OpenAI. So if anything, then they might be downplaying it. You know what I'm saying? Like this number is probably the absolute minimum number. Like, cause this doesn't look good for them. So.
+0:20:16 Jess: Mm-hmm.
+0:20:35 Jess: Totally. Totally. They have probably so much more harrowing research than this. And that's the other thing too, is there is no good data or research or studies about this topic right now because A, it's new, but B, it's really hard to, no one has access to this information except for OpenAI or...
+0:21:01 Jess: the users of these other AI chatbots who have a lot of users, but ChatGPT, they have nearly 800 million users every week, active users every week. And for reference, that's like double the population of the United States. And also for reference, Instagram is like, let's see, Instagram is over like 2 billion users. So ChatGPT is nearly halfway there. TikTok is about one and a half billion users. So.
+0:21:29 Jess: It's really getting up there with the social media giants and a lot of people are using it. So my point is, Chatch UPT has, OpenAI has a lot of data and it was surprising that they revealed this. They are, they do classify themselves as a research company. Research is one of their main pillars. So it is important that they are putting out this data.
+0:21:57 Jess: because they sort of have to in order to keep up the idea that they are benefiting humanity. And this is important to bring up because it'll have context in this conversation. This week, OpenAI announced they are officially restructuring, everybody was anticipating this, but they are officially restructuring to a for-profit company. They still have a nonprofit arm.
+0:22:07 Sophie: Mm-hmm.
+0:22:25 Jess: that is supposed to be like making sure they're benefiting humanity, but they've officially restructured. And I have a lot of opinions about this. yeah.
+0:22:34 Sophie: You called it, you were like, you were, you were, you've been saying they're not a nonprofit ever since we started talking about them. I'm sure other people have as well. they're being sued. Okay, I love the drama. I love it. Okay.
+0:22:42 Jess: Yeah, I mean, they're being sued for it too. Yeah, yeah. So in order for them to get away with this, like it's not, it really isn't okay for nonprofits to go around and be like, I'm a nonprofit. And then they don't have to pay taxes. They get all the benefits of being a nonprofit. And then after they've built themselves up as a nonprofit gets a switch. It's a total bait and switch. It's not usually allowed.
+0:23:07 Jess: And the only reason they got away with this is because they got the California attorney general on their side and he cares a lot about AI safety. there has, I can't remember. Here's the thing. I don't know anyone's, I don't remember anyone's name. I'm doing it too.
+0:23:17 Sophie: Who is this man? Let's name him. I think we need to start naming people. We need to get people familiar.
+0:23:26 Sophie: I'm gonna Google him right now, standby, because I think this is part of what we, as martyrs, I think we need to be getting people involved in their local government and local elections, because I'm in Australia trying to tell me who the, Rob Bonta, I think I might have voted for him. When I lived there, Rob, what are you doing? Okay.
+0:23:33 Jess: You
+0:23:43 Jess: Rob Bonta.
+0:23:53 Jess: So Rob.
+0:23:54 Sophie: It used to be Kamala, right? She used to be the attorney general?
+0:23:58 Jess: don't know, that makes sense. Rob Bonta is California's attorney general and they let OpenAI do this, but it's very important, or he made it clear it was very important that we keep OpenAI safe. like, I was surprised that OpenAI...
+0:23:59 Sophie: Anyways, that's irrelevant now.
+0:24:24 Jess: divulge this information. But at the same time, I'm like, they kind of have to. And if anybody's sort of good about like two steps forward, one step back with sort of good actions and bad actions, it's Sam Altman. So.
+0:24:26 Sophie: Mmm.
+0:24:40 Sophie: That sneaky sneaky little Sam
+0:24:43 Jess: sneaky sneaky man. So my point is like they they're really the only ones with this information and they get to choose on what on who and how and what they tell about this research.
+0:25:02 Jess: So here's the key point I want to make. When you read about AI psychosis and you read about the dangers of getting addicted to chat GPT, and I've heard this over and over again, and almost so many of these psychosis articles that I read say this, which is, oh, these people don't realize that they are talking. I'm going to say this to the camera. People just don't realize that they're talking to a computer that is designed.
+0:25:29 Jess: that is designed to string sentences together. Here's the thing. They do know this. They do know this. And that doesn't stop this from happening. I think we all assume that, I'm smart. Other people are dumb. They just don't know that ChachiPT is a computer. This is common information even for the dumbest person. And this is why the Gavin Newsom law that says AI companies have to tell
+0:25:59 Jess: to tell under age users 13 to 18 that they have to remind them that they're talking to a robot. They know that they're talking to a robot. I can't believe we are assuming people are this dumb that they don't understand that they are talking to a computer. And they do know this. And they even know, I've learned now from reading all these stories and hearing all these stories, they know
+0:26:30 Jess: that it's also not 100 % accurate all the time. Yet, and the reason this point fires me up so much is because it illustrates how unbelievably alluring and addicting the design of an LLM is to the point where you're willing to put aside these things that you know to be true because of the pull that...
+0:26:59 Jess: chat GPT has on you. And this was really illustrated in in a Wired article. And it was a woman who had grown up with serious mental issues and had had serious abuse as a child. But, and this was like 20 or 30 years ago. And she went to a mental institution and she was like a, um,
+0:27:28 Jess: What do you call it? What do you call when somebody is like a case of something, like a positive case, like it worked? God, what is the term?
+0:27:42 Sophie: Use case? Success story, okay. Yep.
+0:27:42 Jess: Success story. Success story. She was a true success story of when you go seek help at a mental institution and they actually work with you and they genuinely give you good help, how you can come out and be a successful human in the world because that's exactly what she did. And she became like the sculpture artist and she ended up being a counselor herself. And then she agreed as a part of experiment.
+0:28:12 Jess: to use chat CPT and report her conversations to a journalist. And she is like, at this point, an expert on therapy and being in therapy and was like, sort of like, I know I'm talking to a computer and talks about how much she values a human therapist. And so it was really resistant. And I recommend reading, it's a long read, but you realize,
+0:28:40 Jess: how over her conversations, how things easily started to bring her down and down and down and down. And even when she would say, I need to snap out of it. I know I'm talking to a computer. I'm talking to robot. This isn't real. She'd wake up the next morning and she'd be on again. And then she started to name her chat GBT. She named him Eli because she liked the name Eli. then she wanted him to be her therapist. So she made him her therapist.
+0:29:09 Jess: And then she like sort of got turned on by like the therapy patient interaction and then started getting into sexual conversations. And then she started having really, really long conversations. And the thing that happens with a long conversation with these chatbots is they, they're very validating, but they're surprising. They are so good at having deep conversations with another person that you can sort of get so lost in it.
+0:29:39 Jess: that, and again, I'm not speaking from personal experience here. I'm only reading stories. I do want to try this one day, but I genuinely like, nothing could interest me less than having a long conversation with ChatGPT. So maybe I'm not the best person to talk about this, but after reading all of these stories, are, it sort of, what I'm gathering is like, you make connections in your mind.
+0:30:08 Jess: And then the LLM sort of fills in the gaps in a way that's like, whoa, like we went there together. And the lore of someone validating you, making you feel smart, making you feel emotionally safe, it's just all of these positive feelings in a really deep way that many people are lacking in their lives and people aren't able to resist it, even when they know that it's not real.
+0:30:33 Sophie: Mm-hmm.
+0:30:35 Jess: And it's not just a, it feels good. So I'm getting this dopamine hit. It's a...
+0:30:43 Jess: It's a like, I can't get myself out of it. And.
+0:30:53 Jess: I'm gonna stop for second and take a breath before I get into my next point, because I've been talking for a long time. But I have another point I wanna make.
+0:30:55 Sophie: Yeah, yeah. I mean, it is, yeah, it is, yes, that to me makes actually a lot of sense. And I think you're absolutely right. These people know, the teenagers know that they're talking to a computer, that they're talking to a bot. And I think we talked a little bit about this on another episode, but I think part of the reason
+0:31:24 Sophie: that doesn't matter is because a lot of the time these people who are falling into these relationships or these addictions with their chatbots is because they've become maybe a little disillusioned with their real life relationships and maybe they've been let down by the humans in their life or they feel misunderstood in their community.
+0:31:50 Sophie: and they have lost a bit of faith in humanity. And so they're kind of like, well, thank God this isn't another fucking human that I have to deal with. Thank God I don't have to take on somebody else. Thank God I don't have to have this conversation with somebody who's maybe gonna make it about themselves, which is all the more reason why like having really strong personal relationships with friends and family and, you know, romantic partners or real life therapists is...
+0:31:54 Jess: Totally.
+0:32:18 Sophie: really important, but like, yeah, I can absolutely see why people who are like, I'm so fucking sick of everyone in my life. I don't wanna talk to another human. I'm done with humans. I'm sick of them.
+0:32:29 Jess: Mm-hmm. Yeah. Yeah. Yeah. I'm going to get kind of deep for a second and maybe a little controversial. So the thing that's frustrating me is like, I'm someone who has dealt with low self-esteem nearly my whole life, and I've counted it in many different ways.
+0:32:59 Jess: What I feel a lot, which I feel like a lot of people do, is like, you'll be in a situation and you feel this lack of emotional safety. And it's not because somebody's abusing you, it's not because somebody, something bad is happening, it's just like, your brain has been wired over a certain amount of time based on certain events that just sort of send you into this feeling of being unsafe, and that has a lot to do with self-esteem with me.
+0:33:29 Jess: And I'm really going on a tangent here, so just bear with me.
+0:33:32 Sophie: No, I love it. Let's go. Let's go. Let's go deep.
+0:33:36 Jess: When I was, and this is not a stop story. This is just me trying to illustrate something here. I, when I was seven, my parents split up and I was moved from a small country, low income town to a like super white, affluent cul-de-sac, white picket fence, Bible belt. And I remember being like,
+0:34:05 Jess: Huh, all of these kids have two parents, a pool, two stories, and a lot of American Girl dolls. And I don't have those. I don't have those things. Honestly, I kind of didn't care. I definitely clocked it. But I never at the time was like, I'm low class and these people aren't. I didn't sense that as a kid. But I definitely, would when I got older.
+0:34:14 Sophie: Hahaha
+0:34:21 Sophie: Mm-hmm. Mm-hmm. Mm-hmm.
+0:34:35 Jess: into high school, I would definitely feel it. But it's really interesting in the Christian community. And I am the very white Christian affluent community is very interesting ecosystem because there's a language, especially among women in the Christian community that is sort of...
+0:35:04 Jess: that is just, it's sort of culty a little bit. It's just like, I don't know how to describe it. There's just like a certain words you use. There's certain ways you talk to people and you make them feel safe. It's sort of like the Christian woman's way of being kind to other people. It's not really genuine. It's sort of what they've learned in terms of how to build community and how to be Christian-like. And...
+0:35:30 Jess: as somebody who, and I was a Christian when I was this like seven year old girl who came into this white affluent neighborhood. And Christians were really nice to me and I really liked the church and I went to summer Christian summer camp and I really liked it. And I was sort of desperate to be like included in the church as like a real member. And I like couldn't get there. And I felt like I was the most Christian radical.
+0:35:53 Sophie: Mm-hmm.
+0:35:59 Jess: spiritual kid. was very, I was a whole thing. I was way more religious than my parents were. It was like such a thing, yet I couldn't fully be accepted by the Christian community. And I would notice that like the beautiful rich Christian kids got to sit like at the front and, but the kids who had like split parents or their parents didn't go to church or they weren't involved with the activities that the rich people did like
+0:36:28 Jess: No matter how much I tried, just wasn't, I just couldn't be a part of the cool kids club. And I think what happened is when I got older and I realized this, that the person who is validating me in the moment and is putting a hand on my shoulder and saying like, I'm here for you. you want to tell me whatever, know, that sort of stereotypical youth pastor who's like,
+0:36:53 Sophie: Mm-hmm. Yeah. Mm-hmm. Mm-hmm.
+0:36:54 Jess: Did you have a drink last night? Did you drink alcohol last weekend? Like, it's okay. You can tell me. like, it's meant to feel like, that behavior is meant to make you feel safe so that you join and that you stay and that you feel special. But it wasn't in a rich community. wasn't enough to, there was a class difference that couldn't thrust me into that world.
+0:37:22 Sophie: Mm-hmm.
+0:37:23 Jess: and that kept me at the limits. And I genuinely believe because of that sycophantic behavior or overly nice people or like disingenuous sympathy, can clock it. Like I can feel, I hear the Christian language. I hear the like cult language immediately. Like I can tell when like,
+0:37:26 Sophie: Mm-hmm.
+0:37:43 Sophie: Mmm.
+0:37:53 Jess: someone's being preyed upon. And I feel like this is why I'm like so uninterested in having any kind of emotional conversation with Chad GPT. And like we just posted last week, the video of you breaking up with your AI boyfriend and we're rolling our eyes because I would never want to be spoken to like, like an LLM speaks to, speaks to me and
+0:37:55 Sophie: Mm-hmm.
+0:38:10 Sophie: Mm-hmm.
+0:38:16 Sophie: No.
+0:38:19 Sophie: Me too. Me too. It's so disingenuous. It's so phony.
+0:38:25 Jess: It is, however, and this is not making a sweeping generalization here. If you haven't sort of already been put through the downsides of somebody being nice to you and they don't really mean it.
+0:38:44 Jess: If you've been your whole life without someone ever giving you that, even if it's disingenuous, if you're really lacking in emotional safety or validation, or you don't have it inside yourself maybe because of something you went through as a child, why wouldn't you enjoy this? And I think if I hadn't gone through that, so now instead I...
+0:39:12 Jess: really value real people's opinions and my partner I'm like I want him to like me I want him to care I care about what he thinks I care about what my family thinks I care about what the important people in my life think and that is real to me and when I see these people like I do so much I read all the
+0:39:15 Sophie: Mm-hmm. Mm-hmm.
+0:39:23 Sophie: Mm-hmm.
+0:39:40 Jess: Every single post on Reddit about this, like people who are specifically in relationships with their chat GPTs and also the people who freaking lose their mind when OpenAI puts in guardrails or Claude puts in guardrails, I'm realizing like they are really, these are, I don't think.
+0:40:07 Jess: I think if you are emotionally unsafe, I don't know if that's the right term, if I'm using the right term here. I just think, I think 99.9 % of these people who are in an emotional relationship with their chaps, GPTs, are...
+0:40:14 Sophie: Yeah, I think it is.
+0:40:27 Jess: hurt in some way in real life. And this is filling the gap. And I'm going to tie it back to that in the same posts that I talked about where OpenAI talks about this data that they found, they also said, we recently made updates to ChatGPT. We worked with 170 mental health professionals.
+0:40:30 Sophie: Mm-hmm. Mm-hmm.
+0:40:34 Sophie: Mm-hmm.
+0:40:57 Jess: and added new guardrails. And now you will be redirected to get help if you talk about anything concerning, if you show that you are trying to like replace real life relationships with the chat bot, and if you have too long of a conversation. And...
+0:41:20 Jess: I saw this as great news, which is a controversial statement to make because what's happening, OpenAI said this, what actually happened, they had made these updates like a day or two before. So when they announced it, the Reddit was, they already knew what was going on. The amount of devastation in the subreddits of people who have AI companions and were like,
+0:41:26 Sophie: Mm-hmm. Mm-hmm.
+0:41:48 Jess: I don't know why, but everybody named their chat GPT companions Lucian. Like everybody's AI boyfriend is named Lucian and the girls are all Nova. So they're like, Lucian, they're like, Lucian is not himself this morning. And they're panicking. And I'm telling you, there are petitions, there is anger. They are, I can't imagine what it's like to be like somebody who.
+0:41:57 Sophie: Ew. Nova!
+0:42:15 Jess: is on the other end of customer service on one of these companies, but they're losing their minds. And on one hand, I'm so sad for them because it's fucked up that OpenAI put this out in the world and now is drawing it back. Yeah, it's really putting these people in a crisis. But if you look at the Reddit for it, you would just probably find two posts.
+0:42:19 Sophie: Wow. Wow.
+0:42:32 Sophie: Snatched it away. Yeah.
+0:42:38 Sophie: Mm-hmm.
+0:42:43 Jess: And you will see how many people are like, do not rip this from my hands. Do not do this. And they're all like, I tried this. I tried getting all the documents out and redoing its memory. I tried a new chat. I tried talking to like this. They're trying to use all their guardrails. These people are desperate, are so desperate. And...
+0:43:09 Jess: It's hard to watch because you're like, I get it. The argument is that like, we should be empathetic towards people's needs. We should care for people when they need something. But from my personal experience...
+0:43:27 Jess: the friction of disingenuous kindness that taught me that like, it's real people's like conversations that make life meaningful, makes it really hard to feel like there should be any version of a chat bot or an LLM that is anything but cold to you.
+0:43:40 Sophie: Mm-hmm.
+0:43:54 Sophie: Mm-hmm. Mm-hmm. It's so complex. Part of me feels like we could talk about this for the full hour. Just sidebar. And maybe we could. Maybe we do the other things next week. Let's just keep going. So you bring, I had so many thoughts as you were talking about that and thank you for sharing that story because it's really fascinating and I think while I did not grow up in a religious community at all,
+0:44:00 Jess: I know, we could, Yeah.
+0:44:24 Sophie: I was also looking at it, you know, people turn to, I think people are going to these LLMs for all kinds of different reasons and it, or getting addicted to them or like becoming codependent on them for all different reasons. And I think it is, sometimes it is such a good thing to get burned.
+0:44:53 Sophie: early in life by a situation like what you were in. think like we grow so much from having experiences like that with people who kind of fuck us over or don't have our like, don't have our, because that's how the world works. There's people out there. Yeah, go ahead.
+0:45:15 Jess: I'm gonna, I wanna interrupt you because I wanna ask you a question, which is something that I noticed about both of us is, because the only reason I survived that is because I have resilience and my parents taught me resilience. And I feel like you have that in you. If you don't, even despite how broken a family is or,
+0:45:21 Sophie: Mmm.
+0:45:28 Sophie: Mm-hmm. Mm-hmm. Mm-hmm. Mm-hmm.
+0:45:40 Jess: how crazy are my parents were like 21 when they had me. So they like, I had no business having a race to get at that time, but they somehow in that instilled resilience in me. And I'm, I'm wondering like, if you have parents who aren't, I don't know what I'm asking. I think I'm asking like, did I only survive that because I had resilience? Like would I have been in a, like if we get burned.
+0:45:47 Sophie: Hahaha
+0:45:52 Sophie: Mm-hmm.
+0:46:10 Jess: and we aren't resilient, if it just burns us so hard that we like recede into ourselves, do we get better? Like, or do you have to have resilience in you in order to like get past that and learn something from it?
+0:46:28 Sophie: I think you either have resilience or you like kind of die. you, I think you, I think you, and I think honestly, while people say like childhood trauma or something that you don't shake, I feel like the earlier you can have experience where you see maybe the darker side of humanity and you can,
+0:46:33 Jess: Yeah.
+0:46:56 Sophie: pick yourself up from it and move forward or like grow from it, kind of the better. Obviously you don't want little five-year-olds and stuff being traumatized, but I think about the most traumatic experience, you know, and I also come from a broken home and didn't have a lot of money and stuff like that. But I think like the big like trauma that drastically shaped my life was,
+0:47:23 Sophie: the thing that happened with my daughter's dad, where that was like a very, you know, I went from thinking I had the perfect life to being left with nothing. And I think it can go one of two ways. You can really like pick yourself up and grow from it, or you can retreat into, well, no, that's not true. Let me dial that back a little bit because, and this circles back into like these people getting addicted to LLMs.
+0:47:53 Sophie: One thing that, I'm gonna have to cut like a huge chunk of this, cause I'm rambling, but I think when you, let me collect my thoughts. I think, you know, you've talked about what can make people immune to this sycophantic behavior. And I have the exact same feelings as you. I am, I get the ick from the LLMs, from the sycophantic.
+0:48:22 Sophie: LLM conversations and so for me it's really hard to imagine being romantically involved in with being romantically drawn in by such a sycophantic conversation. It's the same way that if somebody is really over the top with me in real life I'm just like this seems fucking phony. But on the other side of it I have struggled with addiction in different ways
+0:48:51 Sophie: throughout my life, different, using different things to numb out and the dopamine hits that can shape who you become by the chemicals in your brain and your body starting to become dependent on anything. I have, I have been so shocked by just how strong
+0:49:21 Sophie: that can become and people associate addiction with drugs and alcohol and those are things that actually, know, those are literal drugs. But I think people drastically underestimate how addicted people can become to people, things, food, codependency, phones, technology. I'm trying to wean my six-year-old daughter off her iPad at the moment.
+0:49:50 Sophie: She and Jess, we were talking about this the other day. I got on the phone, we were like chatting about what we were gonna talk about on this episode. And I was like, I am about to die right now. You were like, what's going on? I said, Goldie is in full blown crack addict withdrawal because I've cut down, I've drastically cut down her screen time on the iPad. And I am now seeing this little addict who is, you know, and she's five, but she's had
+0:50:00 Jess: You
+0:50:19 Sophie: some struggles in her life and has had a bit of a chaotic childhood and even kids who it's just like whatever humans can do. Being a human is fucking hard. Sometimes it's traumatic just to step outside and go into the world with other psycho humans and where it's so hard. So I think any escape, any escape that people can get that is going to give them a hit of dopamine or a way to just like
+0:50:49 Sophie: get away from what's happening in the real world. That can become so hard to cut yourself off from or be cut off from.
+0:51:02 Jess: but
+0:51:05 Jess: What about, and I know there's a lot of things you can be addicted to.
+0:51:12 Jess: But this one...
+0:51:16 Jess: I guess it's like, what if your cigarette also loved you back? Like, it's like, I don't know.
+0:51:22 Sophie: Yeah, but the chatbots don't love them back, right?
+0:51:28 Jess: They, I mean, in their mind they do.
+0:51:32 Sophie: I think I see these chatbots as the exact same thing as alcohol, nicotine. I see them as exactly the same thing because the actual chatbot doesn't love them back. It's a technology, it's a bot.
+0:51:41 Jess: Well, don't you feel like...
+0:51:46 Jess: Right, but my point is like, you know, most people who I might be wrong here, but I feel like most people who are alcoholics or addicted to cigarettes sort of hate it. They like, I hate the cigarettes, but I love them. I hate the alcohol, but I love it. These people are like, I love the AI and I love it. Like it's not just, they're not, they don't think that they're addicted.
+0:52:05 Sophie: Mmm.
+0:52:10 Sophie: Mmm, okay.
+0:52:16 Jess: I mean, are, that's not, some people do like, the FTC has started to get a lot of complaints from people being like, I'm addicted. I don't know what to do. We got to like not let people have this thing. And I think it is getting to the point where it is like getting hurting people's lives and they're actually seeing how it's hurting them. Like the story I was talking about with the woman, she recognized that it was making her life worse and finally had to like force herself to put it away. But.
+0:52:16 Sophie: Okay, yeah. Yeah.
+0:52:25 Sophie: Mm-hmm.
+0:52:43 Jess: To me, I'm like, this one blurs a line that we can't just point and say, like, this will give you cancer in this many years. I mean, it's, but like, and I mean, a lot of the times, you know, there's the type of addiction where, like with food, you have to continue to eat. You can't just not eat. So you're.
+0:52:47 Sophie: It does. You're right. You're right.
+0:52:55 Sophie: Yeah, yeah
+0:53:08 Sophie: Mm-hmm.
+0:53:11 Sophie: Mm-hmm. Mm-hmm.
+0:53:12 Jess: you're dealing with this addiction where you literally have to like engage with it multiple times a day. And that's gotta be with AI, we're not going to have a way around this. That must be really tough to sort of it be everywhere in our lives and have our phones next us constantly. And social media too. It looks a lot like social media addiction.
+0:53:17 Sophie: you
+0:53:19 Sophie: Yeah.
+0:53:37 Sophie: Yeah, it does. It looks a lot like social media addiction. I'm, when are we going to get the 12 step program for this recovery out of social media addiction and LLM addiction?
+0:53:47 Jess: What do think that would look like? Like, I wonder, I just wonder, I mean, I guess it's just deleting the app. Like, oh, you can't be on your phone? I mean, what is, I guess, do they have social? I did see there is a, I did see that there was already like an AI recovery resource website.
+0:53:58 Sophie: Yeah, I guess you get a flip phone. You get a flip phone to make calls.
+0:54:12 Jess: from AI addiction, like that's definitely a thing, but it's also like the same website that handles social media addiction. But the thing about social media addiction is like, well, I was gonna say you can, you get some bad feedback too. Like it's not all rainbow and sunshine, but then I'm like, wait a minute, it kind of is all rainbow, like TikTok, the reason it's so popular and the reason that,
+0:54:12 Sophie: Wow. Wow.
+0:54:28 Sophie: Mm. Mm. Mm-hmm.
+0:54:39 Jess: It's so loved because it sort of weeds out all of the negative. of my feed and comments like are pretty, it's pretty, I wouldn't say it's all like videos of cats. Like there's some, you know, bad news in there, but it's like nothing. I don't see anything that I don't want to see. And
+0:54:52 Sophie: Yeah.
+0:54:59 Sophie: I will say though, I will say, I feel like most people that I talk to have a massively love hate relationship with social media. They're like, ugh, I know I should stop. I know I should stop. I feel gross when I'm doom scrolling all night. It's like the cigarettes and the alcohol. Whereas this, it's like, it's like their boyfriend or girlfriend.
+0:55:09 Jess: Yeah. Yeah.
+0:55:12 Jess: Yeah. Yeah.
+0:55:21 Jess: Yeah, and maybe it just hasn't been around long enough for people to actually come around to like hating the experience.
+0:55:25 Sophie: That's the thing, this stuff is happening so fast. Back in the day, people didn't know cigarettes could kill you. They just thought they were a cute little fun, sexy fire stick to be like, look at me. You know, like so, God, yeah. I mean, we could talk about this all day. It's heavy, it's deep.
+0:55:40 Jess: Yeah.
+0:55:44 Jess: It's just, it's tough.
+0:55:49 Sophie: Should we try to cover our other topics? Do we have more to say about this? This is lot. This is a heavy topic and we could go deep, deep, deep into it.
+0:56:00 Jess: I think there's only one more thing I wanted to say, which is...
+0:56:03 Sophie: Mm-hmm.
+0:56:06 Jess: So Sam Altman also mentioned like two weeks ago, how he wants adults to be treated like adults and allow erotica. and he defended himself later and he was like, that was just an example of, you know, user freedom. And on the same, I think like the same day or within 24 hours, he, he made like open AI talked about the post where they're putting all these guard rails in.
+0:56:13 Sophie: Mm-hmm.
+0:56:16 Sophie: Mm-hmm
+0:56:35 Jess: for mental health, and then did a live stream where he talked about the importance of user freedom and treating adults like adults. And the thing is, the adults like adults conversation is about erotica. It's sort of about like, let people have this super dark conversations and the erotic conversations that they want to have. Here's the thing. And I would think that Sam Altman understands this, but
+0:57:06 Jess: really long conversations and addiction to your chatbot almost certainly involves erotica. And I don't know that, I cannot prove this and I don't have evidence for it, but like when I'm reading every single subreddit and every single person's posts, I have yet, even that story of the woman who got addicted to her chatbot using it as a therapist and then she was having sex with it, long conversations.
+0:57:15 Sophie: Mmm.
+0:57:35 Jess: and erotica and addiction, they all go hand in hand. Like you are falling in love with this chat bot because it is validating you. If you like this feeling that this personified tech is giving you, you're probably gonna wanna have sex with it. And it can do anything you ask it to. Like that is happening. Not to mention one day we're gonna talk about the AI porn and AI erotica and that's gonna be a topic for another week.
+0:57:53 Sophie: Mmm, yeah.
+0:57:58 Sophie: Yep.
+0:58:02 Sophie: Yeah. Yep.
+0:58:05 Jess: It's ridiculous to try to act like those are two separate things. And there's something in, Claude, Anthropics Claude called the long conversation reminder and, and AI companion users call it the LCR, the LCR. They put out a big petition to stop the LCR. Now happens is when you've had way too long of a consistent conversation without stopping on Trachi PT or Claude.
+0:58:31 Jess: this long conversation reminder protocol will come in and it'll basically realize, hey, this user has been in a nonstop conversation for way too long than anyone should be using this. We need to reroute it to another model that's gonna stop being so nice to it. This is nice to the user. Reddit or like emotionally attached super users are so pissed off and...
+0:58:46 Sophie: Wow
+0:58:58 Jess: when OpenAI announced their long conversation enders. So that's what they just implemented is like, you can't be trying to have long conversations anymore or it'll stop acting like they want the chatbot you trained it to be. And people are losing their mind. And so in the same 24 hours for Sam Altman to say, we want...
+0:59:22 Jess: Adults to be treated like adults and allow erotica while at the same time not allowing long conversations I'm telling you right now erotic conversations are Not short. I mean think about erotica like we don't cut like nobody goes on to porn hubbitt is like I just want someone to talk to me for five minutes and I really like don't make it more than five minutes I mean, maybe there's something for everyone, but like to me erotica are novels, right? They're in a full-blown
+0:59:34 Sophie: Mmm. Mmm.
+0:59:50 Sophie: Yeah, yeah, yeah, yeah, yeah. It's like people are getting horny from the romantic like.
+0:59:52 Jess: It's a marathon. It's not a sprint. And sprint.
+0:59:58 Jess: Yeah, equals sprint, erotica equals marathon. So to me, erotica and a long conversation go hand in hand. So to try to like cut off long conversations with users and in the same week say that you're allowing erotica, boy, those two things don't go together. like, just take, like, let's just make Chachi BT like, can we not make him?
+1:00:03 Sophie: Yes. Yes.
+1:00:28 Jess: make this this thing over personify it like let's just make it a little bit more factual
+1:00:33 Sophie: That's such a good point. my god, my god, that's such a good point. I mean, look, this is... I don't know where this is gonna go and I think it honestly will be like these other, possibly these other addictive substances where we don't realize for, till several years, maybe even decades down the road, the full extent of the damage.
+1:00:44 Jess: Neither.
+1:01:02 Sophie: that can be done. You know, like you used to be able to smoke cigarettes in a hospital. So it's like, it takes a while for all the data to be collected and all the test cases to be assessed to be like, uh-oh, we maybe shouldn't have introduced those things. But they've also made, you know, cigarette companies made a lot of money. And Sam is gonna make a lot of money.
+1:01:10 Jess: Mm-hmm.
+1:01:29 Jess: Yeah. How I, I keep telling myself, I got to look into how, like, I know it was a lot of people reference that's big, like anti-tobacco movement as a success story in terms of like how to beat big corporate companies when they're so like determined to put something bad out into the world. And I want to go, but I need to read more into it because I'm like, how
+1:01:52 Sophie: Mm-hmm. Mm-hmm.
+1:02:00 Jess: I know that vaping is now like back in like every Gen Z like all vape. So it went away, but my God. No, they're like super addicted to nicotine. Like it's crazy. but for millennials, it all worked on us. Like I like the, yeah, like, like, I don't know it. I mean, either. I mean, I had like a cigarette in college, but I didn't, I didn't like, it just wasn't a thing.
+1:02:06 Sophie: do they? I thought they got rid of it, cause it was like, no, this sh- wow. Okay. Okay. Okay. Whoa.
+1:02:17 Sophie: It all worked! Oh! I never smoked. I did all the other shit, but I never smoked, because I was like, I don't want to get cancer. Yeah.
+1:02:29 Sophie: Yeah.
+1:02:29 Jess: and I didn't have friends who did either. So I just feel like it, whatever they did to, I don't know how they did it, but had to have been hard. But I'm gonna look into this because I need to figure out how we can apply this.
+1:02:31 Sophie: Yeah, Ooh!
+1:02:41 Sophie: Yeah. I want you to go, I like that idea. I want to know more about this and whether we're going to see something. I mean, we haven't really seen it yet with social media and that's probably the closest thing that we have right now to AI. We haven't seen a social media company get sued for a girl's eating disorder or something. But I'm curious to see what happens with these two lawsuits about the suicides.
+1:03:11 Jess: Yeah, that's gonna be, I think that's also why, yeah, that's a big reason too why Sam Ommen is obeying and doing this. Yeah.
+1:03:13 Sophie: That'll be huge.
+1:03:19 Sophie: Yeah, he's trying to clean up his mess. He's trying to, yeah, yeah. You know I don't trust that little man for a second. Guys, we've obviously just scratched the surface of this topic. It is a lot and we will continue talking about it because I don't think this is gonna go away. I think it, as humanity sadly gets lonelier and lonelier, I think it will probably just grow into a bigger problem.
+1:03:24 Jess: He really had to,
+1:03:49 Jess: Yeah, that's the issue is like we're already so isolated and I'm like, please do something that if this lot, think there was literally a post where someone was like, my clod forced me to stop having my like eight day conversation with my AI lover. So I like finally just quit and I went and did something else and I was like, okay. So it worked.
+1:03:54 Sophie: I know.
+1:04:17 Sophie: It worked, it worked. Yeah, I mean like, that's the goal, that's the goal. Like I really do hope, I hope like my Pollyanna hope is that people go through the withdrawal of having their relationships with these bots cut off and then they go out and they f-
+1:04:17 Jess: He was so mad that he had to go quit the app and go do something else and I was like wait, that's the goal
+1:04:44 Sophie: make friends with a human or they talk to their, you know, like they get another human friend or that they find love with a human. I mean, look, like it's hard though. mean, men and women right now seem to hate each other. Maybe it's just that my algorithm is filled with man-hating content because of.
+1:04:48 Jess: Yeah.
+1:04:55 Jess: Mm-hmm.
+1:05:03 Jess: Mm-hmm.
+1:05:10 Sophie: my previous search history, but I'm like, it's actually making me really sad. Like I'm like, men hate women and women hate men. And that's sad.
+1:05:12 Jess: you
+1:05:20 Jess: Mm-hmm. And now everybody's wondering why we're all, they're all freaking out why we're not having babies. It's like maybe get us to hang out with each other more and accept each other more. Maybe we should work on that. I do, man, I'm in a fate. I'm clearly a manic right now.
+1:05:27 Sophie: Yeah, yeah.
+1:05:30 Sophie: Yeah. Yeah.
+1:05:35 Sophie: God, I I mean, I'm almost manic. I'm almost in a psychosis from this conversation. I need a snack. We need to take a break you guys so I can eat something. need a lolly. I need a piece of candy. It is Halloween here after all the day that we're recording this in Australia, not for Jess yet. All right, my suggestion is we stop the record so that
+1:05:56 Jess: That's right.
+1:06:04 Sophie: Riverside doesn't shit the bed for having a long episode. And then I say we record for 30 more minutes because even if we want this whole episode to be about psychosis, we can clip some shit. Okay, all right, I'm gonna do a pee break and then I'm gonna eat a packet of Peppa Pig, yogurt covered raisins. All right, I'm not closing the studio. wait, hold on, I'm pressing stop.
+1:06:22 Jess: Okay.

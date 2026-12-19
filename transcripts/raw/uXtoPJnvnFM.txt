@@ -1,0 +1,352 @@
+Rough transcript of the raw Riverside recording (session cda3c722) this video came from. Placeholder: timing and content are the recording's, not the published video's.
+ 
+0:00:02 Sophie: Jess, that was truly terrifying and I... Yeah, like I said, I can't take that on. Let's just move on right now. I can't deal with this right now.
+0:00:12 Jess: At least you can, at least somebody is like, proactively thinking about this versus Sam Altman, who is just sort of blindly moving ahead with no regard for maybe what should be thought about. So at least somebody's doing the work here.
+0:00:20 Sophie: will say. Yeah.
+0:00:31 Sophie: So I cancelled my Chat GPT Pro subscription and I am now exclusively using Claude, which was kind of annoying because all of my chat history was in Chat GPT. But I, you know I am Sam's number one enemy. I think I hate Sam.
+0:00:35 Jess: Whoa.
+0:00:57 Sophie: more than Elon Musk hates Sam, which says a lot because their bitch fight, their ongoing public bitch fight is truly incredible. I love it. I love it so much watching these ridiculous bazillionaires. wait, Elon's about to be a trillionaire. But I love watching them take jabs. It's so much fun. That's the only thing I like about Sam.
+0:01:25 Sophie: is that he keeps like saying the bitchiest shit. I love the petty fights. That is Sam's only redeeming quality is that he keeps bitch slapping Elon on the internet and it's so much fun to watch. But other than that, I have absolutely no respect for the man, Sam I'm talking about. Obviously I have no respect for Elon, he's disgusting.
+0:01:28 Jess: You love the petty fights. Yeah.
+0:01:50 Sophie: But Sam, who is the biggest wolf in cheats clothing and I'm telling you all right now, actually now is a perfect time for me to give the metaphor that I've wanted to put out in public for so long. I need to have my moment. Jess, I've already told you this, so you're just gonna have to suffer through it again. But anybody who watches true crime or even scripted crime shows, so think like.
+0:02:16 Sophie: Dateline is a true crime show, Law and Order, any type of like procedural where it's like a new case each week. You always have one of these red herring suspicious characters that you will follow. The audience will follow this character for I wanna say two thirds of the episode. The detectives will be going after this guy and it's usually like, okay, let's say the victim had a...
+0:02:43 Sophie: an ex-husband who was an alcoholic and he has like a history of domestic abuse and he's like posting mean shit about her on social media. He's the obvious choice. We're all like, of course he killed her. He's disgusting and he's like abusive. Like of course it was her. So two-thirds of the episode we're watching the detectives chase down this guy until suddenly at the in the final act it's revealed
+0:03:12 Sophie: Wait a second, it wasn't the obvious choice. It was the neighbor, the overly friendly neighbor who's pretending that he's helping the police and like organizing the search party before her body's found and like baking pies for the family. Elon is the ex-husband with the history of domestic abuse and substance abuse issues and Sam
+0:03:20 Jess: You
+0:03:42 Sophie: is the overly friendly neighbor who is actually the real killer. Sam Altman is the true villain of big tech and we all thought it was Elon and he is now, Sam is now revealing himself to be the ultimate wolf in sheets clothing villain. I'm gonna talk more about him in this episode but that's just part of my rant for today. needless to say.
+0:04:06 Jess: Well, I think that's a great segue into... Sorry, go ahead.
+0:04:11 Sophie: into this next story. Get me off my Sam. Get me off my Sam. No, all I was gonna say was I am away from chat GPT and all my shit is in Claude now. I will trust Anthropic every time over Sam. And that's not to say Anthropic I'm sure isn't doing some shady shit too because they're all doing some shady shit. But Anthropic, I will trust them every time over Sam. Every time.
+0:04:14 Jess: sorry, no, continue. Sum it up. Wrap it up.
+0:04:40 Sophie: End of end of rant.
+0:04:42 Jess: And Sophie, you're someone who you pick up, you pick up on vibes, you have an instinct and it's often proven to be right, regardless of if you have hard evidence or not. That being said, there is evidence of this and we've talked about it in previous episodes before. Sam, a group of people tried to get Sam, there is an ongoing court case with Sam Altman and recent, this is not a news story, but just,
+0:05:12 Jess: side note for a second, there is a court case going on where they interviewed a researcher who was at OpenAI and Seth Skever is his name. And he wrote a like really long document, I think, I want to say it was like 50 pages, maybe it was not that long, of all of Sam Altman's like misbehavior and nobody's seen it.
+0:05:39 Jess: He just talks about it in this court case, but nobody's seen the document and I am dying to see it. But it's apparently paints a picture. It apparently paints a picture of Sam Altman being just a manipulator and a liar whose goal is to sort of get people to buy in on something and then skedaddle before they realize it's not true. And if that comes to fruition with this AI bubble that's ever...
+0:05:44 Sophie: I- what I would-
+0:06:07 Jess: everybody's worried about then yeah, we're all in trouble. Which we, yeah. Yeah, but now he's too much in the limelight. Like the last time he did this with a company, it was a tiny company and nobody noticed. So this is different. yeah, well, that leads us into our next story. So to your point, Sophie, like Sam Altman is,
+0:06:12 Sophie: mean, entire economy is right. The entire US economy is writing, is writing on this.
+0:06:25 Sophie: All eyes on you, Sam. All eyes on you.
+0:06:35 Jess: Pretty calm and collected. He's not your typical CEO. People talk about, it's interesting because when you read about him, if you haven't seen any videos of him talking, if you read about him, you think like, man, this guy must be full of charm and charisma. He must be able to just sort of dominate a room when he's speaking. And then you see a video of him and you're like, wait, this guy? He's been cool. I've said this in a previous episode too, but he's been
+0:07:04 Jess: someone quoted saying like you could drop him on an island with a bunch of cannibals and come back in a few years and he would be their ruler and then you see him talking you're like
+0:07:12 Sophie: And that person was Peter Teal. The person who said that was Peter Teal who is also super- it wasn't Peter Teal? You said it was Peter Teal but it wasn't? You were wrong. Who was it? Corona. Okay. Okay. Some other creepy- Yeah, okay.
+0:07:16 Jess: It wasn't Peter Thiel. I said that. I said that and I was, I, correction corner, some other guy, some other dude, some other investor dude. But yeah, he, you hear him talking. He's like really just kind of like really calm and he kind of sits like with his shoulders forward and kind of hunched over and he's like,
+0:07:45 Jess: Yeah. And there's this meme that I love that we need to post every day at the same time. Like we just need to post it every day. And he's in court and you know, Sam Altman famously doesn't take a salary from open AI. Like he doesn't make, he doesn't have a, he gets medical insurance, but he doesn't get a salary. I don't know if that's going to change with the for-profit structure, but previously it's always been a nonprofit and he doesn't take a salary, but he also drives a Ferrari. He's an investor. He's been in an
+0:08:10 Sophie: Wait, so how does he, yeah, so what's going on there?
+0:08:15 Jess: He's been a company builder and an investor his entire life. in order to make, no, he doesn't have any equity and he probably will now that it's a for-profit, but for him, he's an investor. He's been in the VC world making millions. mean, he was way super rich before he became CEO of OpenAI.
+0:08:20 Sophie: So we take share like stock options and cashes them in.
+0:08:30 Sophie: Where's he get his money from?
+0:08:43 Jess: Not to mention probably some other dealings he has going on.
+0:08:46 Sophie: Now I hate him even more. I couldn't possibly hate him more. Like, wow, okay.
+0:08:53 Jess: So I guarantee you, he planned on, he knows that there is a long haul. I mean, if you think about it, you're already a millionaire and you have the choice to be the CEO of what could be the revolution of several lifetimes and you want to spread your seed or whatever. So, or I'm sorry, spread your legacy.
+0:09:20 Jess: And so yeah, it was a choice he made. And I think it's going to result in him being like, you know, Steve Jobs equivalent. And that's what he's going for, but he still has plenty of money. So he drives a Ferrari and this meme that I'm referring to, he's in court and some, he's being like pressed by, or it's like a hearing. He's being pressed probably by a Senator or something. And he goes, I do it because I love it. And he's like,
+0:09:50 Jess: I do it because I love it. And that's his energy. And you're just like, come on. So it was interesting to see that in the news this week, he made headlines because during a recent interview with a podcaster and someone who invests in OpenAI, name is Brad Gerstner.
+0:09:56 Sophie: Oh my God, I'm disgusted. Come on, bro, come on.
+0:10:17 Jess: On his podcast, he was interviewing Sam Altman and Satya Nadella, who is the CEO of Microsoft, who invests heavily in OpenAI since the very beginning. The interviewer asked, how can a company like OpenAI with $13 billion in revenue make $1.4 trillion of spend commitment? So the point is OpenAI is not making, they're spending.
+0:10:45 Jess: so much more than they have. And right now, you know, I learned this stat today, which I didn't realize. Last week we talked about how many people use ChatGPT, which are a lot. Only 5 % of those users pay for ChatGPT. So the rest are using the free version. And so they're having, and they've kind of plateaued on their user count. So...
+0:11:14 Sophie: Mm-hmm.
+0:11:14 Jess: They're not, they're not getting, they're not seeing a ton of revenue growth right now. So Sam had quite the reaction. I am gonna play this one so that you can see it. You didn't see the video, right?
+0:11:27 Sophie: I heard about this, I heard he got a little spicy. I heard about it. I haven't seen it. I'm just saving it. I was saving myself for you.
+0:11:36 Jess: Okay, great. Let's see if I can share this properly.
+0:11:45 Jess: We're gonna get faster at this. Here we go.
+0:11:53 Jess: Can you see this?
+0:11:55 Sophie: can see it.
+0:11:56 Jess: Wave at me if you can't hear it.
+0:13:40 Jess: Okay, so if you...
+0:13:42 Sophie: I love, I love what, wait you froze, can you hear me?
+0:13:47 Jess: yeah, I can hear you. Can you hear me?
+0:13:49 Sophie: Okay. I, yes, I can't see you, but I can hear you. I can see a shadowy figure. I love watching him get his knickers in a knot. First of all, he's wearing mascara and blush. I just have to call that out. He is giving JD Vance a run for his money with the eye makeup because he is wearing mascara.
+0:13:55 Jess: Sorry.
+0:14:05 Jess: Hahaha.
+0:14:15 Jess: Is he really?
+0:14:19 Sophie: Trust me, he is wearing mascara and blush. It's a cream-based blush. It's not a powder-based blush, but it is there. I hate him. He's giving, he is Elizabeth Holmes in drag. I'm telling you. It's giving fucking, Elizabeth Holmes could have done OpenAI. I, you know,
+0:14:31 Jess: I trust you.
+0:14:36 Jess: Totally and he's got yeah, I honestly Elizabeth Holmes could have done opening I
+0:14:49 Sophie: He has, I would also say he gives the vibe of that NXIVM cult leader guy except he also seems kind of asexual. He seems kind of asexual. Like I can't actually imagine him. Ew, maybe it's just cause I don't want to, I... Okay, I'm just gonna be doing mini rants about him throughout this entire episode. That's number two.
+0:14:57 Jess: just thought about that.
+0:15:01 Jess: Mm-hmm.
+0:15:15 Jess: Well, if you haven't heard Sam Altman talk, you may think that this was pretty mild, but for him, it's a big deal because he's... Yeah.
+0:15:23 Sophie: For him, this is huge. This is huge. And did you see the guy? Did you see the podcaster sort of back away from his microphone of like, damn bro. okay, I want, let me have one more teeny weeny rant. One more teeny weeny rant. I also think not only is he Elizabeth Holmes in drag, a snake oil salesman.
+0:15:31 Jess: Yeah.
+0:15:37 Jess: Yeah.
+0:15:51 Sophie: I also do think that he could be a robot and I am willing to go on the record today and start the conspiracy theory that he is a robot and that what we saw right there was him beginning to short circuit. And maybe they need to build a new model and do an exit interview with this version of Sam.
+0:16:12 Jess: Hahaha!
+0:16:20 Sophie: I'm telling you, I don't care. I'm gonna be the liberal Candace Owens starting conspiracies and going on the record. If it comes out that he is in fact a robot, I want everyone to know that I started this, okay? That's all.
+0:16:40 Jess: I can't wait to play this clip in five years and either just completely make fun of you or be like, you called it. My next story is a robotic story and it may immediately debunk your conspiracy theory, but we'll see.
+0:16:58 Sophie: Damn it! I'll hear the evidence. I'll hear the evidence. I'm open, you know, I'm open to, just because Candice Owens started her conspiracy theory about Brigitte Macron, the president of France's wife. Most of you may have heard this. She has been saying forever that Brigitte Macron is a man and that the man that she is, is her older brother.
+0:17:28 Sophie: except that brother is still alive and Brigitte and the brother have been in many, photos together at the same time and in public places together. So despite this strong evidence, Candice is standing by her conspiracy theory and still insisting that Brigitte is her brother. So no matter what evidence you throw at me today about robotics, I may just stand by my claims. So wish, we'll see.
+0:17:36 Jess: Mm-hmm.
+0:17:57 Jess: Look, if this is yours and Candice Owens is this that one, then Avril Lavigne being dead is mine. That's the one I'm clinging to. Wait, Sophie, you don't know about this?
+0:18:06 Sophie: Wait a second, what? What? I don't know about this. Avril Lavigne? Wait a second, pause. Okay, we need to pause this AI podcast to do a quick Avril Lavigne sidebar. If you don't wanna hear about this, we'll give you the time code to skip forward. I need to know what's going on with Avril Lavigne.
+0:18:21 Jess: Sophie.
+0:18:26 Jess: This is just, this really paints a picture about how isolated we are from each other in the digital world and how algorithms are causing us not to have the same information going into our brains because if you don't know this, then I'm alone in the world. There is a long, long-going conspiracy theory that the real Avril Lavigne died and that they found another girl who looks very similar to her and now.
+0:18:41 Sophie: Tell me!
+0:18:54 Jess: And I forget, is her name is like, they think her name is Caitlin or something like that. It cracks me up. And that she is the person because, and the whole backing behind this conspiracy theory is the fact that she was kind of like cool and talented and like rebellious and just sort of amazing. And then one day we woke up and she was like, sort of like a, like
+0:18:59 Sophie: What? What?
+0:19:21 Jess: Hot punk, Harajuku, ripoff, like dumb blonde. But there's people who have like doing full YouTube videos about all the evidence behind it and her voice has changed. Yeah, it's my favorite conspiracy theory.
+0:19:27 Sophie: Wow.
+0:19:36 Sophie: my God. Well, there goes my entire weekend. I have an essay due for my grad school course and now I'm gonna have to turn it in late because I'm gonna be on the internet all weekend watching Avril Lavigne conspiracy. So thanks Jess, you've just made me fail grad school. But anyways, God.
+0:19:50 Jess: I can't wait.
+0:19:54 Jess: It's, please, you should just turn in an essay on the Avril Lavigne conspiracy theory and see if they'll give you your counseling certificate. Okay. The last thing I wanna say about Sam Altman is that, what's the girl we like, Kara Swisher? Kara Swisher has,
+0:20:08 Sophie: my god! Okay, okay, carry on, carry on.
+0:20:20 Sophie: Yes, she's not really a girl. She's like an old lesbian, but I feel like Kara would be mad if she heard anyone call her a girl. So I just wanted to go on the record and say she's an old lesbian. Yeah.
+0:20:23 Jess: Okay, okay, yeah, she's a woman.
+0:20:29 Jess: Yeah, yeah. Clarify. Kara Swisher always says every accusation is a confession. And for someone like Sam Altman, who is very usually cool and collected, for him to freak out about this, you're kind of like, why are you freaking out about this? Yeah. Like if you're, I mean, he does say at the, he does say that in an interview, look, we're making a bet.
+0:20:49 Sophie: it's a tell. It's a tell. It is a tell.
+0:20:58 Jess: But at the same time, he really kind of, he totally mishandled it. This guy asked a fair question that many people have, which is, how are you making up for the fact that you're spending a lot more than you're making? That's just like an absolutely black and white fair question.
+0:21:12 Sophie: And the entire, and the entire, people are asking that because right now the entire US economy is being propped up by AI. If this crashes and this is all bullshit and this is, what was Elizabeth Holmes' company called? Fucking, it was a terrible, stupid name.
+0:21:21 Jess: Yeah.
+0:21:31 Jess: I always want to call it blood drop. That's not it. It's not.
+0:21:35 Sophie: Blood draw. God, what was it called? It had like a Greek God mythical, like a mythical, it wasn't NXIVM, that's the sex cult. OP, we have to look this up. Elizabeth Holmes. Elizabeth Holmes. Ferenos! Isn't that a character from Marvel?
+0:21:53 Jess: I'm so bad with names.
+0:21:58 Jess: Baranos.
+0:22:04 Jess: That's Thanos.
+0:22:05 Sophie: Theranos? Thanos? Thanos, okay, sorry. Thanos. Okay, Theranos. Okay, so, man, all our male viewers, we have a 99 % male viewership and they are going to come for me over that. I'm sorry guys, Thanos, my bad. Okay, if...
+0:22:27 Jess: I mean, the whole Thanos Marvel storyline is absolutely a metaphor for AI. So in your homework this weekend, after you're done looking into the Avril Lavigne conspiracy theories, you should watch Avengers Endgame because it's totally a metaphor for AI. Yeah, yeah.
+0:22:41 Sophie: You know I love a metaphor. You know I can't get enough of the metaphors. Okay, so if OpenAI is not another version of Theranos with a little bit more credibility, the whole economy, America is in big, big, big, big, big trouble. The whole country is in huge trouble. And then there'll be a ripple effect to the rest of the world. So people have a right to be concerned, Sam.
+0:23:05 Jess: Which is why it's, yeah, it's a totally fair question. And the fact that he responded so rudely is more concerning. It just adds more concern. Whether or not he has an answer, I get it. It's a bet. When people invest, they're betting. So that's fair. But the fact that he got so defensive is not good for, he needs,
+0:23:16 Sophie: Mm-hmm. Mm-hmm.
+0:23:22 Sophie: Mm. Mm-hmm.
+0:23:28 Sophie: Red flag, baby. Red fucking flag.
+0:23:31 Jess: He's got too much responsibility to be acting like that in an interview. Okay. For our next story, Coca-Cola released another AI generated holiday ad this year. They did this last year and they did it again this year. And, you know, everybody's pissed because it's, it's for all intents and purposes, fully AI generated. And this happened last year and everyone got really pissed.
+0:23:46 Sophie: Mm-hmm.
+0:23:57 Sophie: Mm-hmm.
+0:24:00 Jess: And then they did it again and everyone got really pissed. Sophie, did you get a chance to watch these? Yeah, yeah. Yeah. Yeah, yeah.
+0:24:03 Sophie: They're doubling down. I love it when someone doubles down really. Like I'm all about doubling down and then I'll just suddenly take back everything I said about something and be like, okay, I was wrong. But I love to double down for a while before I do that. Just in general.
+0:24:19 Jess: Yeah, yep. So that's what this feels like. It feels like a doubling down. so if you compare the new version to last year's version, it's definitely a case study and how far AI has come just in a year to remind that they just replicated the same commercial and it's a remake of like the classic version from the nineties. That's like, don't, I've watched these videos once and I cannot get this out of my head.
+0:24:26 Sophie: Yup.
+0:24:38 Sophie: Mm-hmm.
+0:24:47 Jess: holidays are coming holidays are coming holidays are coming it's i mean it's gonna blow my brains out but i like i'm singing it shit yeah and this year it's doesn't feel fun so apparently in order to get this version completed this commercial completed it took
+0:24:50 Sophie: Holidays are coming, holidays are coming. I know, I know. And they're not wrong, the holidays are coming. So, you know, they're not wrong.
+0:25:17 Jess: generating 70,000 shots. One source says that it was only five. One executive was like, we only need five people to make it. And then someone else was like, it was a staff of 100. So it's not clear. it, yeah, but it does sort of back up, you know, my, my constant preaching about how, if you want to use AI in your ads or your videos or your short films,
+0:25:29 Sophie: Okay, little discrepancy, slight discrepancy.
+0:25:47 Jess: It's an entire workflow that has humans involved. It's not a all-in-one box, but they are using fully. You can tell there's Google shots in here. You can tell there's sort of two shots in here. You can tell it's a mix and match. And if you're the average viewer, go ahead.
+0:25:59 Sophie: interesting. Do you know what my, sorry, I have one comment, one that was just my first, my first thing that I noticed. What I loved most about this commercial was the little thing on the end that said, the little thing that popped up at the end, the text that popped up at the end saying, give back this Christmas and recycle. I'm like, bitch.
+0:26:28 Jess: Okay, that was on the original one, right?
+0:26:29 Sophie: You're telling me that was in the AI one, I think. Wait, was it? I don't know. I thought it was on the 2024 one. I thought it was on that one. I was like, bitch, you're telling me to recycle my bottle of Coca-Cola. And meanwhile, how many towns water supplies did you turn brown making this commercial? Let's be honest here, people.
+0:26:33 Jess: It was? was- Wait, you might be right.
+0:26:54 Jess: Okay, so.
+0:26:57 Jess: That was only on the original one. Or wait, that was only on the 2021. Okay, so, you make a good point. So they've done this ad a million times. So they did one this year. They did one last year. Those were both AI, but they've also done this in 2020, the ad in 2020 that didn't use AI. And they also did it in the 90s. And there's no AI in the 2021, but it's...
+0:27:02 Sophie: it was? Okay. okay. Okay. Okay.
+0:27:27 Jess: It's just good to see like how the ad has progressed over time. And at the end of the 2020 ad only, there's a little PSA at the end that says, give back this year, please recycle. And that just sort of like paints a picture here on like where ads feel like they need to like live in the zeitgeist. And that was when we were all,
+0:27:51 Sophie: Mm-hmm.
+0:27:54 Jess: blaming ourselves for polluting the environment instead of big companies. that, give back this year, please recycle because it's your fault that the environment is hurting. Not our 80, 18 wheelers that we just showed you in this commercial. So you make a good point and, but.
+0:28:01 Sophie: Mmm.
+0:28:08 Sophie: Mm-hmm. Mm-hmm.
+0:28:14 Sophie: Yeah. Yeah.
+0:28:19 Jess: The reason I, you know, a lot of people are talking about this and a lot of people are mad because they're like hire artists, blah, blah, blah. I find it really interesting the fact that they got a lot of blowback last year and they, like you said, they doubled down on it. And if you've also been, we're obsessed with marketing. We're obsessed with people's ads. There's a world in which I wish that like we cared about advertising so little that.
+0:28:48 Jess: nobody gave a shit and companies would spend billions of dollars on advertising and we'd be like, cool. But instead we're all kind of obsessed with it. And Mariah Carey came out with her holiday ad this year with Sephora. And that's also getting a lot of backlash because it's not, I'm sure there's like some, you know, AI adjacent tools in there. It doesn't look good though.
+0:29:07 Sophie: Is that AI?
+0:29:17 Jess: It looks AI to me, but apparently it's not. It's just a terrible commercial. But it's scripted really bad. People still love it. It's gotten millions and millions of views already. But she is basically excited for Christmas. She does her famous line where she goes, that she says every year, where she goes, it's time on November 1st.
+0:29:44 Jess: And then she walks out into her dressing room and sees that her Sephora makeup has been stolen. And she looks over and Billy Eichner is leaving the room with Sephora bags and he's dressed as an elf. And she's like, who's the thief? And he's like, the elves are going on strike. I'm gonna pawn off this makeup so I can afford therapy. And she's like, you can't do that. And he's like, I'm canceling Christmas. And she's like, you.
+0:30:13 Jess: You can't cancel Christmas. And then she like kind of, I guess, flints off and then passes out Sephora makeup to all the little boys and girls from her Santa sleigh. It's very surreal. But people are mad. They're like, you scripted the elf on strike to say I'm selling this to afford therapy. And then and then you use the dog whistle. I'm canceling.
+0:30:40 Jess: Christmas or you can't cancel Christmas. And so people are mad. I'm just like, this feels more just like people being dumb and making an ad than it feels like appointed. Like I'm going to try to make like be smart about it. But after the Sydney Sweeney, like eugenics ad, it's sort of like, I think advertisers are realizing
+0:30:55 Sophie: Yeah.
+0:31:08 Jess: Damned if we do, damned if we don't, that's not the point. The point is to get people talking about the ad and that's all that matters. And if you're making people mad, you're generating better, I don't know. Yeah, yeah.
+0:31:10 Sophie: Yeah. Yeah. Yeah.
+0:31:16 Sophie: Yeah. Yeah.
+0:31:22 Sophie: Buzz, you're generating buzz. Yeah, totally. That Sydney Sweeney thing, like their stock went American, whatever the hell, their stock went way up because everybody was talking about it. I mean, honestly, quite frankly, they should have had Mariah Carey come out.
+0:31:34 Jess: Yeah. Yeah.
+0:31:44 Sophie: take a shit and hold it up and be like, look at my new Sephora lipstick, Merry Christmas. Like that, they should have just gone all in on just pissing people off. Like, I mean, my God.
+0:31:55 Jess: Yeah. And it's like this, and there's this, all this marketing stuff going on with rage bait. And I've fallen for it where I see a post on Reddit that I think is real and it's rage bait for a product. And it's like, there is more, and a lot of people are falling for it still. Like, and I've seen my parents fall for it. It's like,
+0:31:59 Sophie: What next?
+0:32:05 Sophie: Mmm.
+0:32:25 Jess: you think that you're engaging in a post that's not about a product and you are, and it's really tricksy because they, again, they've learned it's better to get a conversation going. And if you can, in this new Christmas ad, if you can get a buzz going, you can get a conversation going, you can piss people off, you can save a ton of money because you're using AI.
+0:32:52 Jess: you can start to get people to feel normal about AI generated commercials. Like it's a win-win and you impress the board for being a frontier and using end-to-end AI solutions for and saving money in advertising. it's sort of like probably the, like it's a terrible option, but like the sort of ethical advertising or the like.
+0:32:58 Sophie: Hmm.
+0:33:19 Jess: getting people behind your product because it's ethical is like not a thing anymore. Like pleasing people by sort of trying to be politically correct, I guess just either is just not the vibe in the Trump era or it wasn't profitable. It's just crazy.
+0:33:24 Sophie: Mmm.
+0:33:35 Sophie: Yeah. The vibe in the Trump era everywhere is just straight up rage. Like that's the vibe. It's just straight up rage. And as we're seeing, I mean, look at who the most effective Democrat, I mean, I'll leave Zoran out of this because I want to let him have his moment. And I think he's really hot and exciting. But
+0:33:44 Jess: Yeah, suppression. Yeah, yeah, yeah.
+0:34:01 Sophie: Look at Gavin Newsom, he's straight up rage baiting Trump and it's working. So like the vibe of 2025 is rage bait and it works every time.
+0:34:06 Jess: Yeah.
+0:34:11 Jess: Yeah.
+0:34:13 Jess: But isn't it interesting how whoever's in power, if it's, I mean, I've only been really paying attention to the world since Obama was president and then Trump. So I've only ever known that or that, but it is interesting how whoever's in charge, it really does trickle down to everything we see and feel. And sometimes it feels like we're projecting, but it's really not. the best example of this is I heard a,
+0:34:26 Sophie: Mm.
+0:34:32 Sophie: Mm-hmm.
+0:34:42 Jess: I heard a colleague tell me that she was in a big meeting, like a big investor meeting, and Trump had just won his second term. And he was like in a swivel office chair. And he was like, isn't it funny? He was like, yesterday I was like, Obama is amazing. We love Obama. I'm a Democrat. And then he swiveled around in his chair and he goes, and today I'm a Republican.
+0:35:11 Jess: And like, it just sort of, it like kind of clicked for me, like, like, what am I talking about? Like it does just because, it just trickles down and it does affect every individual based on who is in power and not just from laws being passed, certain laws being passed. It's sort of just like people feel when Republicans in power, people feel and executives feel more free to sort of kind of
+0:35:25 Sophie: Everything. Everything.
+0:35:40 Jess: you know, clap back at the opposite party and their advertising and how they communicate with the world. And another example is how all CEOs are finally like after years of trying to protect workers and offer, you know, more at home flexibility or paid meals or more perks or better hours. Now it's the opposite. It's like,
+0:35:44 Sophie: Mm-hmm
+0:35:50 Sophie: Yeah.
+0:36:09 Jess: Shut up and grind, which is an actual quote from a CEO. So it's, just really interesting. Nope.
+0:36:10 Sophie: Totally. Mm-hmm, mm-hmm. No more snack cupboard at work, you guys. No, no, no sun chips. It's pretzels only. That's it. That's all you're gonna get in the snack cupboard.
+0:36:23 Jess: Yep. I remember at our last job, it was actually before we worked together, Sophie, there was an employee who was in charge of the coffee. And one day we didn't have any coffee and she was like, we're not doing coffee anymore. And I was like, we don't have snacks? We have to have coffee. Like, come on. And this is K, we're talking Keurig. I'm not talking, yeah. I'm not talking about like an espresso machine here. I'm talking about like just a K cup. Can we get?
+0:36:36 Sophie: Ha ha ha ha ha!
+0:36:42 Sophie: Yeah, yeah, you want people to work? You want people to grind?
+0:36:52 Sophie: Absolutely wild. Yeah. Yeah. Oh boy. Oh! Um. Okay.
+0:36:52 Jess: and there was only like 20 people in the office. Like, can we just get 20 cake-ups? Like, ridiculous. Anyways. Okay, so yeah, it took a lot of people to make that ad. 70,000 shots. It's still taking a lot of work and it might look impressive, what you're seeing is the absolute limitation of what that ad can, what AI can really do, which is only that style.
+0:37:16 Jess: And if you look closely, you'll see issues. You'll see that the wheels look different on the trucks in every shot. You'll see that the style changes between the animals. You'll see that some things are funky. The average viewer probably doesn't care about that. But at the same time, like, yeah, like if Coca-Cola wanted to do a completely different style of this ad, they would have a hard time because AI can really only do certain things. so I do think...
+0:37:17 Sophie: Mm-hmm.
+0:37:22 Sophie: Okay.
+0:37:27 Sophie: Mm-hmm. I didn't notice. I didn't notice. At all.
+0:37:41 Sophie: That's interesting.
+0:37:43 Jess: If every company was doing this, we would be exhausted by this look very quickly and there would have to be another innovations. Like someone would have to innovate in order to create a new, more unique style and do something different because exactly what they did is sort of like the perfect style for AI. So to do anything different than this is gonna be a challenge.
+0:38:02 Sophie: Yeah.
+0:38:05 Sophie: That's interesting that you said that because to be honest with you, I watched the AI one and I was like, this is adorable. Look at all the little animals. They're so freaking cute. And also I will say, and I know AI is terrible for the environment. So this is kind of a bit of a moot point, but I have been on sets where we have worked with live animals.
+0:38:13 Jess: You
+0:38:18 Jess: Yeah.
+0:38:34 Sophie: And I always feel really sad for the animals. I'm like, they never asked to join showbiz. They didn't ask to be here. They'd probably rather be out having a good time. Same with kids. And it's like, I don't love animals being used even when they are not being harmed. So I was like, this is great. If you wanna do a Christmas commercial with a shit ton of...
+0:38:44 Jess: Same with kids.
+0:39:02 Sophie: woodland creatures and birds, you know, and a bunch of trucks. Do it in AI. But it's, I had no idea. I had no idea that this is really all AI can do right now in terms of how it looks.
+0:39:18 Jess: Yeah, it's pretty much the limit of, I mean, you can get creative with it, but, and use it. You can do a lot more if you would combine it with not just fully generated video, but if you want to do the full generated video, this is about as good as it's going to get. And there are a lot of small issues with it, but like you said, don't, people don't care. So we'll see what they do next year. Okay. So for,
+0:39:29 Sophie: Mmm.
+0:39:34 Sophie: Mmm.
+0:39:40 Sophie: Okay.
+0:39:43 Sophie: People don't care.
+0:39:49 Jess: Our last story, just kind of two in one, is about robotics. And we've been wanting to do a full episode on robotics. I find it super exciting. think quickly Sophie and I are going to eventually, we just wanna turn our Instagram into a robot fail meme account because it's, nothing makes a slap harder.
+0:40:11 Sophie: Okay. my God. My, for years, years and years, my guilty pleasure has been watching fail videos of supermodels walking in really high heels on the catwalk and their feet start wobbling and they fall down. I have loved those videos for years. I'm not a supermodel hater, but you have to be honest. That shit looks hilarious.
+0:40:40 Sophie: And no one gets really hurt. I don't like seeing people get really hurt, but these models falling on their heels, so funny. I think the robots falling and crashing out and doing terrible things is funnier than that. This is my new obsession. I saw this shit pop up. I watched this. I could not contain myself. I couldn't breathe. I was choking. It's so funny.
+0:41:10 Sophie: It's so funny, like...
+0:41:12 Jess: We're specifically talking about a video. I actually don't even feel like it went that viral. I feel like only you and I have seen this where it's, mean, yeah.
+0:41:19 Sophie: It should have gone more viral. We both posted it and it should have gone more viral. Are we the only ones who find this funny? There's another one that you haven't seen that is also so funny. My algorithm has started feeding them to me now and I could not be happier, but we'll play the one of the maid, the robot maid.
+0:41:25 Jess: It is how-
+0:41:43 Jess: The reason that, I think the reason that robot fail videos are so funny is the same reason that supermodel fail videos are supermodels walking on a runway in high heels and falling are also funny is because all the hype around AI and AI robotics is all super serious. And when you see the demos and the videos, it's like introducing Neo and it's like the sleek video and it's like,
+0:42:13 Jess: a shine over its black face and it's like super serious. And then the CEO is like, we've been working for six tireless years and this new model is revolutionary. And then cut to a video and it's just ramming its head into a mirror.
+0:42:35 Sophie: You're right! You're right! You are absolutely right. You are absolutely right. my god. So serious. There's no humor on the catwalk. Like, forget about it.
+0:42:39 Jess: And that's why supermodels are so funny too, is because they're like so serious and to see how it's. But it's so. It's so true because that it's the hype around. The hype around AI is so serious, yet what it actually delivers is way below the actual hype. And not that it's not amazing, it's just there's a big gap there and and.
+0:43:07 Sophie: Yeah.
+0:43:08 Jess: This is reflected in this recent news story, which a company called One X, the Silicon Valley company, they like made a splash, it's gone viral now, of them showing off their new humanoid home robot named Neo. And it's supposed to vacuum your floor, load your dishwasher, give you a glass of milk or whatever. And this video that the CEO posted, like,
+0:43:37 Jess: went viral because that's amazing. That's is somebody to do our chores finally here. And everybody was freaking out like, the future is here. Robots are here. And then you just take again, just take two seconds to like follow up and you will realize this video, the Wall Street Journal covered it and they had a journalist do a demo. And first of all, the funniest part is
+0:44:05 Jess: You're just watching this robot trying to close the dishwasher and it can't do it. It's like reaching for the hand, reaching for the lid and it's like, it's like, okay, okay. Okay, here we go, here we go. Nope, nope, nope. Okay, is it here? Is it there? Is it here? I got it, I got it, I got it. It's five minutes of that. Like straight up five minutes of that. And then finally it gets it and it's like, ugh. And it closes it and you're like, ugh. And then they're like,
+0:44:34 Jess: it's only $20,000 pre-order or 499 a month. And you're like, what? And then, then we pull back the curtain even further and you're watching this and you're like, okay, well, okay, it's got a little ways to go, but you know, it's still closing the dishwasher. That's better than not closing the dishwasher. And then the camera pulls back and there's a guy.
+0:45:00 Jess: next to the robot and a VR headset operating the robot.
+0:45:07 Jess: And you're like, wait, what? And so the demo that this journalist did is of a robot that is not yet fully operational on its own. And what they're saying is you can pre-order the new model that's gonna come out in 2026. And apparently you don't need somebody, it's called tele-operating. You don't need somebody to operate the robot for you in the it. That's physically in person.
+0:45:34 Jess: But if you get the robot, you have to agree for someone remotely to basically zoom into your robot's vision in your home and operate it. And I think they're sort of claiming right now that like the 2026 model won't need like 24 seven tele-operating, but someone who went into the company and like examined their current models, they like 90 % of the time need tele-operation. So.
+0:46:02 Jess: This whole video got everybody, so many people didn't look past this original viral video that just shows a humanoid robot vacuuming in your home. So we're getting, and that's the whole purpose of all this hype, of all this AI hype is like, just look at the five minute demo that makes you think a miracle is happening. This happens all the time with AI video generation. You think a miracle is happening and so you invest and you sign on because you don't want to be the last one in the race. And if you just take
+0:46:19 Sophie: Yeah.
+0:46:22 Sophie: Yep.
+0:46:27 Sophie: Mm-hmm.
+0:46:29 Jess: five minutes to look into this, you'll realize, we're not even close to that.
+0:46:35 Sophie: It's all smoke and mirrors. Yep. Wow. Wow. my God. I wonder if that'll be a new job controlling somebody's robot. What a bizarre like
+0:46:39 Jess: and then
+0:46:48 Jess: Yeah. Looking into somebody's house 24 seven. Like, why would you want that?
+0:46:52 Sophie: I'm being like close, okay, close the dishwasher. he's jerking off. Look away, look away. no.
+0:46:56 Jess: Yeah, it's already...
+0:47:00 Jess: sorry, I thought I was off the clock. Yeah, it's already weird enough to have a humanoid in your house to know that like actual human that you don't know. And the CEO addressed this, he's like, yeah, if you want a robot to do your chores, you're just gonna have to give up your privacy. And this came out just a few days before this news that was just on Tuesday.
+0:47:06 Sophie: You
+0:47:13 Sophie: Yeah.
+0:47:22 Sophie: man, wow.
+0:47:28 Jess: a Chinese company named Xping, X-P-E-N-G, they debuted their humanoid, Iron. And they did not advertise this as a robot that can do chores. The only thing that this robot can do that is so fascinating is that it looks just like it walks and is shaped and moves just like a human. Since you haven't seen this yet, I'm just gonna show you real quickly and then we will move on. So this one,
+0:47:51 Sophie: Yeah, let me see.
+0:47:59 Jess: is making a splash because the, ability to walk naturally is a big deal in the robotics world and the way that it's, it's shaped. So this, the ability for a humanoid robot to be shaped like this and to walk like this and have this many joints is a big deal in robotics. but that's about all it can do. Like I watched the whole like,
+0:48:28 Jess: intro like the whole demo for this and I was waiting for like the the I guess it's the CEO to like sort of talk about what this robot can do and it's like that's yeah all I can do is behave and walk like a real person which it actually looks like one of your super models on the runway and it kind of walks like it's in high heels
+0:48:40 Sophie: All it can do is walk around.
+0:48:47 Sophie: my God. I mean, this is very.
+0:48:52 Sophie: It does. It looks like the new Hermes full underwear line. you know, it's ridiculous. Or Skims. It looks like Skims. Like it looks like Kim Kardashian's Skims. It's very ex, have you seen Ex Machina? It looks just like the girl in Ex Machina. I...
+0:49:05 Jess: Well, so the totally it totally does
+0:49:15 Jess: Yeah. Yeah. Yeah.
+0:49:21 Sophie: This is so dumb. This is so dumb.
+0:49:25 Jess: And the other thing, like I was watching his talk to see where he would get at. And he was like, eventually you're gonna be able to pick the sex and the eye color. And then he shows a picture at the end, I don't think we're gonna see it here, but like of all these robots in like outfits and like everyday outfits. And one of them is in like a school girl outfit. And like the only use of this.
+0:49:48 Sophie: Eww. Eww!
+0:49:50 Jess: The only use of this humanoid right now is to generate, I mean, it is a big deal that it has got so many joints and it can move so well, but it doesn't have any real functionality yet that is useful to humans at least.
+0:50:00 Sophie: I hate that it has boobs. Like, of course he gave it boobs. Like, dude, come on. Grow up. Grow up. my God.
+0:50:06 Jess: Yeah, he made a male one too. That's yeah, I just again, it's like, don't want to I know that we're like, we're all obsessed with making like, human replicas. And I'm like, can we just make it a cute R2D2? Like, why does he I guess they want it to like have a bunch of hand joints, but still. guess. Yeah, so robotics blowing up.
+0:50:20 Sophie: Yeah, yeah!
+0:50:24 Sophie: Why so she can jerk him off? Disgusting. My god. My god. god, okay. All right. Okay.
+0:50:35 Jess: blowing up and that's it, that's it. That's all I got.
+0:50:42 Sophie: That's it. Jess, thank you for your tireless investigative journalism. I will kick us off our final segment, which is going to be a weekly thing, our AI literacy segment. Very quick. Each week, we're going to bring to you a word from the AI world that you may or may not know.
+0:51:11 Sophie: and we're gonna tell you what it means. So I will start. was originally looking, I went down a rabbit hole. It turns out once I look up one AI word, it tries to give me an explanation and tells me 10 million other words that I did not know. So I originally tried to look up, this is a word I've heard many, many, many, many, many times and I've never known what it means, Python.
+0:51:24 Jess: Yeah, I feel you.
+0:51:40 Sophie: I know that it's a snake, but like, I'm like, what does it mean in the world of AI?
+0:51:41 Jess: You
+0:51:45 Jess: I'm hearing this for the first time of what word you chose and I'm realizing that's the most fun part is what word did Sophie choose? Python, okay.
+0:51:52 Sophie: Yeah, also because you know, you know a lot more than me about AI. So I think probably the way that this is going to go as we continue on each week is that I'll be bringing in words for people who really barely know anything about AI and you'll maybe be bringing in words that are a little more advanced, but that's good. We want to reach the masses. No? Okay. Okay. Good. Good. Good. Okay. So
+0:52:13 Jess: think so. think this is good. I think this is so good. Okay, wait, tell me tell me tell me about Python.
+0:52:21 Sophie: I tried to look up Python and I typed into Google, what is Python? And then it said, it said, Python is a high level, versatile and beginner friendly programming language for it's known for its simple and readable syntax. It is used for a wide range of applications, including web development, data science, artificial intelligence and task automation. Python is interpreted.
+0:52:46 Sophie: meaning it doesn't need to be compiled before running, which makes the editing and testing cycle very fast. And then I went down a like a whole rabbit hole of like, what is coding? Because Python is used for coding, right? I did not know really what.
+0:53:14 Sophie: coding is, I mean, you had kind of like walked me through it, but before we go any further, I wanna cheat a little bit and write what is coding. I wanna just do two, a two in one, okay? Because I feel like a lot of people know the basic gist of what coding is, but if you are like me and you kinda know what it is and you also kind of don't,
+0:53:40 Sophie: I'm just going to read out what Google says and Jess, you can feel free to comment on this afterwards because I know you know you've done a coding course. Coding is the process of writing instructions for computers using a programming language which allows people to create software, apps, websites and other technologies. It's like writing a recipe for a computer providing a step.
+0:54:09 Sophie: by step guide for it to perform a specific task. These instructions are written in a language that the computer can understand, such as Python or C++, which I've literally never heard of, to make devices and software function as intended. So there you go. Python is like a recipe for a computer. Does that?
+0:54:33 Jess: Love it.
+0:54:37 Sophie: align with what you know to be coding in Python? Have you used Python? You used Python when you were coding?
+0:54:39 Jess: Yeah, yeah, and I think that it's.
+0:54:45 Jess: I've used Python in AI before, I haven't, like I never learned Python. I, for example, I told you about how I wanted to build a rotary phone, not a build, I wanted to reprogram a rotary phone to play music when you dialed certain numbers. And in order to do that, I had to put basically like a small computer chip inside the,
+0:55:15 Jess: inside the rotary phone. But in order to get a computer chip to work, you have to install code into it. And like there's a little plug and you plug in a cord to the chip. And on the other end of the cord, you plug it into your computer. You write a script that says, Hey, computer chip play music when I, when somebody dials these two numbers. But in order to tell the computer chip that you have to have code.
+0:55:22 Sophie: Mmm.
+0:55:25 Sophie: Mm-hmm.
+0:55:42 Jess: And I didn't know how to code. the thing with those types of a lot of those hobbyist projects are all Python because it's the most friendly to use in these situations. It's like the most, yeah, it's basic. And so I went to
+0:55:48 Sophie: Okay. User friendly. Okay. Okay. Does it have actual words? does it have actual words? Like, could you speak to me in Python like you could speak to me in French?
+0:56:02 Jess: no, but you do use words in it, but it's because you labeled something. like, let's say I was like, if I wanted to tell the com with code, I wanted to tell the computer chip when somebody dials the number 12 play this song, the code would probably look like, I mean, it's complicated. You have to call, you have to basically tell it, there's like libraries involved that you have to reference that help.
+0:56:31 Jess: kind of narrow down the context of what the code is trying to understand. And then you would say, you would have to label what your songs are called. Like maybe you labeled it song one, two, and there's a lot of labeling involved. like your file, coding works a lot like a file folder system on your computer. It's sort of like what you label those things matters and that's how your code is gonna understand.
+0:56:55 Sophie: Mm-hmm. Mm-hmm.
+0:56:57 Jess: what you're clicking on and what you're looking for is what you coded it to be, what you labeled your file to be. So if song number 12, or if this song is labeled 12 and this, the number pads are labeled one, two, three, four, five, six, seven, eight, nine, zero, like I have to put that into a certain structure. It's like, you couldn't speak it, but people know how to read it certainly. But this is why AI is amazing because I went to chat GPT and I was like, I need a Python script that
+0:57:00 Sophie: Okay.
+0:57:04 Sophie: Got it.
+0:57:20 Sophie: Okay.
+0:57:27 Jess: plays this song when somebody dials one two. And it gave that to me. And I had to troubleshoot a lot and go back and forth, but that's how I did it. Yes, yes, yes, yes, yes, yes. And I was able to achieve, and I, I know I love bragging about this, but I built this rotary phone based off my great...
+0:57:36 Sophie: Wait, is that vibe coding? Is what you did vibe coding?
+0:57:44 Sophie: This is incredible!
+0:57:50 Sophie: I love when you brag about it. You're so smart.
+0:57:54 Jess: uncle died and he loved music and he had all these CDs and they gave a bunch away all of a bunch of these CDs at his funeral. So I took a bunch and I was like, what am going to do with these? And he was such like an old timey like military man, like so Americana. I was like, love this man so much. His name was Rufus. And so was like, I want to do something special with these. So I was like, what if I got a rotary phone and like put instead of in the middle where like the plastic part is, put like his initial, like I got a sticker that had his initials.
+0:58:13 Sophie: great name.
+0:58:24 Jess: And I got all of those CDs and I uploaded them and I put them all labeled all in numbers. And I was like, Hey, chat, GPC, I have no idea how to do use electronics. I have no idea how to code. I really want to make this walk me through it. And it was hard. Like I had to go through, I had to use, I had to post on Reddit to figure out what certain parts were. It was like, I had to, it was really hard. took me a year.
+0:58:50 Jess: But I, at the end of it, I hand delivered his daughter a rotary phone that when she picks it up, it's my voice being like, you've reached the Rufus Music Memory phone line. Like I got it to, I had to code it to like play a recording. And then it was like dial any two numbers to hear a song from Rufus's library. And then you dial two songs and you get like, it was like all the cutest old timey songs that you can think of.
+0:59:19 Sophie: my God, was she just absolutely thrilled and blown away?
+0:59:20 Jess: And she, yeah, yeah. Like I got a, she shared it with the family and I got a big thank you note and it was really sweet. But it was like the most fulfilling project ever. And I was like, I never, ever, ever would have been able to do something like that if I hadn't used ChatGBT. And it was so fun. Yeah.
+0:59:26 Sophie: My God.
+0:59:40 Sophie: Yeah, that's fascinating. That is really fascinating. And this, guess, is also why entry-level jobs as coders are being eliminated, right? Like I listened, there was an episode of the Daily Podcast a few weeks ago, and it was all these kids who had been told, all these college grads, recent college grads who were like,
+0:59:56 Jess: Totally, Yeah.
+1:00:09 Jess: Mm-hmm.
+1:00:10 Sophie: Everyone said go to college for coding, do computer sciences and learn how to code and get an entry level coding job because there are so many of them and now those jobs are gone. They're gone.
+1:00:19 Jess: Yeah, yeah. Okay, I will say this though. This is my, if you are in operations at any level, like if you are like us, if you're a producer, like even if you're a creative producer, you're technically doing operations. If you are a manager of a marketing team, you're technically doing ops. Like if you are anywhere involved with operations, despite the fact that AI has taken over coding, you should take a beginner's coding course.
+1:00:28 Sophie: Mm.
+1:00:34 Sophie: doing ops, yeah.
+1:00:40 Sophie: Mm-hmm.
+1:00:43 Sophie: Mm-hmm.
+1:00:48 Jess: I, I, even though I don't know how to code, if you asked me to code anything, I couldn't do it, but I took a coding course during the pandemic and it rewires your brain to understand how the fundamentals of how any software system works or any system in the world works. And it opened up my brain so much to a point where I was, I wouldn't have been able to utilize,
+1:00:49 Sophie: Mmm... Mm-hmm. Mm-hmm.
+1:01:09 Sophie: Wow.
+1:01:19 Jess: vibe coding nearly as well, or do the other things I've done with vibe coding if I hadn't just taken, and I don't think you even need to take a second course, just the beginner's course. And it's kind of sucks and it's boring for people who don't care about coding, but you will be like, finally I finished that. And then when you go do something that's operational with the software or at work, you'll be like, okay. I like, I get it. The world makes sense now.
+1:01:29 Sophie: Got it.
+1:01:43 Sophie: Okay. Okay. I'm gonna do it. started last year. started, no, this year. no, last year. I started a machine learning course and I did it for a few weeks. That's so me to like go from zero to a hundred and I started it and I dropped out within maybe a month. I was like, this is so boring.
+1:01:55 Jess: You went from like, that's like level 100.
+1:02:08 Jess: that you went to level 10,000 computer science.
+1:02:14 Sophie: but I'm gonna go back, chill the F out and start with a beginner coding course. That is what I will do. Okay, Jess, what is your word?
+1:02:25 Jess: My word of the week is token. So have you heard of the word token? Really? I'm glad we talked. I'm glad we should have talked about it beforehand.
+1:02:29 Sophie: was gonna pick token. I was literally gonna pick token and then I started reading about it and I was like, I can't, I can't. So I'm glad you did it. It is, okay.
+1:02:47 Jess: It's complicated, but I'm gonna make it simple. Had you heard of the word token before we started this podcast or like?
+1:02:56 Sophie: You know what? I think I only heard about it like maybe yesterday when I was listening to Pivot and Scott Galloway mentioned, he was like, you all need to learn the word token, something token because yeah, because this is going to have a huge, I don't know. I wasn't fully listening. was.
+1:03:10 Jess: Really?
+1:03:17 Jess: What you're saying is it's important that we know what this word means.
+1:03:21 Sophie: Yes, yes. And I was like, I should write this down, but I was in the middle of doing something. And I didn't. But then today as I was like looking up terms, I was like, wait, he said something about token. Let me look that up. And then I changed to Python. So let's go tokens. What do you got? Tell us.
+1:03:38 Jess: I got you, Soph. I got you.
+1:03:43 Jess: All right, so if you haven't heard of the word token, if you go into pretty much any AI software, you might see this word. In the world of AI, tokens are the currency used in LLMs and other generative AI systems. These are how these big companies price the usage of their models. It is complicated, so I'm just gonna keep it basic, but.
+1:04:11 Jess: A token is the smallest unit of measurement that is processed by a generative AI model. you put in all, like when they train these models, these companies train these models, they put in a ton of data and then in the machine learning process, the models learn where all the patterns are. And those patterns, like when you shrink down, what is the smallest unit of a pattern? That's a token. And
+1:04:31 Sophie: Mm-hmm.
+1:04:39 Jess: It kind of, you can sort of simply break it down into like parts of words. And that's not really the important part. The reason that you should know the word token is because let's say you are at a company and you really want to use an AI software. You're like this software I think will be really impactful for my company or for my workflow. And then you go to see what the pricing is and it's like,
+1:04:45 Sophie: Mm-hmm.
+1:05:07 Jess: it's going to be $20 a month and you get 500 tokens a month. If you don't know what that means, you could be paying this $20. You can be like your company approves it, you pay $20 a month and you've used it two times and suddenly you're out of tokens for the month and you can't use it further. So tokens help you price, understand what am I getting out of this AI software.
+1:05:15 Sophie: Mm-hmm.
+1:05:35 Jess: And also it makes you sound like, know, what you're talking about when you're talking about like half the battle with AI right now in companies is just pretending like, you know, what's going on with AI because nobody else does. So if you can have this vocabulary and you kind of understand what it means, it's going to get you really far. So it's not just about using it. It's like, you should know what these words mean. If you are trying to show that you're being innovative at work. so.
+1:05:48 Sophie: Right. Right.
+1:06:05 Jess: When you input into ChatGPT and you say, summarize this report for me, when the amount of words you're typing out is going to translate to a certain amount of tokens. So let's just say you put in this and it equaled 20 tokens. Then the machine's gonna do some thinking and it's going to output a bunch more tokens. So like 50 tokens just to get you a result.
+1:06:30 Jess: And the reason that matters is because that's how much machine power is being used. That's how many, it's like how much calculations, how much energy are you expending from these GPUs in order to get your answer? Because that's what's costing money is the GPU spinning up in order to get you the best answer. Cause it takes a lot of energy and that's, that's what costs you. So adding the
+1:06:43 Sophie: Mm-hmm.
+1:06:50 Sophie: Wait, GPUs are the computer chips, right? GPUs are the computer chips. Yeah, okay. Okay. Got it, got it.
+1:06:53 Jess: That's correct. That's correct. Yep. Yep. That's what all the data centers are full of. So when you put in an input into ChatGPT, it's getting sent out to a data center and like a million GPUs are spinning up just to get you your answer. And the only way that the companies can decide how much money, like they decide, okay, the best way to figure out how to charge people for this is
+1:07:09 Sophie: Okay.
+1:07:20 Jess: how much energy it's expending. And the only way to really figure that out is to shrink this down into the tiniest unit possible, which is tokens. You can kind of just think tokens equals patterns, bits. And so there are what are called tokenizers. These models have tokenizers. So when you input something, it's actually counting. How many patterns do we have to process in this person's message that they just sent into the model?
+1:07:30 Sophie: Okay.
+1:07:34 Sophie: Mm-hmm. Mm-hmm.
+1:07:50 Jess: in order to generate an output. So the input and the output, the amount of tokens are added together and that's how many tokens you spent. You also might see the word credits used. Like when you and I use, we've used Opus Clip before, which is a podcasting clipping software. And it's like, I thought I had bought enough tokens for us to make more than three clips. And then it was like, you're out of credits. so credits are also, you'll see, if you're looking at a software and you see the certain amount of credits,
+1:08:07 Sophie: Yes.
+1:08:12 Sophie: Yeah. Right.
+1:08:20 Jess: that might actually, they might measure it a little bit differently. So you gotta be careful that's pretty much the same thing as tokens. But a helpful estimate is roughly 75 words equals a hundred tokens. And ChatGPT and Cloud are smart about this and they're not charging people tokens. So when you pay a monthly subscription, you're not buying a certain amount of tokens. They rephrased it so that you're like, you can only have a certain amount of
+1:08:27 Sophie: Mmm.
+1:08:33 Sophie: Okay.
+1:08:49 Jess: conversations for a certain amount of hours, which depending on what you're paying is more, which I think makes more sense because people like, it's not fair to have a customer try and measure how many tokens they plan on using. It's better to...
+1:09:03 Sophie: Yeah, that's what I can't, that's with Opus Clip, I struggled with that. I was like, what? Tokens? What is this, the fucking spring fair? you know? Like, what? Yeah!
+1:09:10 Jess: Yeah. Yeah. Yeah. Have a Chucky Cheese?
+1:09:20 Jess: It doesn't like, it doesn't feel like I'm at Chuck E. Cheese and I'm like, mom, you only gave me 20 tokens. Like, are we poor? I want to play more skee ball. So yeah, a token is essentially the unit of measurement and how they price out generative models. So image models, LLMs, all of that.
+1:09:23 Sophie: Yeah! Yeah!
+1:09:30 Sophie: Yeah, yeah.
+1:09:45 Sophie: damn. Ouchy, my brain hurts. okay, well guys, don't say we never taught you anything, all right? Don't come for us and say we never taught you anything. what a, that episode, damn. Jess, you really brought it. Really, really brought it. You guys, is that all we?
+1:09:47 Jess: So much to learn.
+1:09:59 Jess: Truth. Truth!
+1:10:11 Jess: So did you. We taught each other a lot today.
+1:10:13 Sophie: Is that all we had to do? Next week we're gonna be together in person. I'm flying to LA on Tuesday, one week. I fly to LA Tuesday. Yes, yes. I'm so excited to come back to LA, back to the chaos. my God. It is, it is, it's gagging for me.
+1:10:19 Jess: Week after next. wait.
+1:10:23 Jess: Well, we might be together for our podcast next week. Yeah.
+1:10:30 Jess: I'm so excited. So, LA's calling you. It wants you back so badly.
+1:10:39 Sophie: All right, you guys, we love you so much. Thank you to our new listeners. We're gathering you, we're collecting you, we love every single one of you. And we'll be back again and again and again and again. You can't stop us. Can't stop, won't stop. See you next time. Bye!
+1:11:03 Jess: Bye.

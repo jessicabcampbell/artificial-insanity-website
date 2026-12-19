@@ -1,0 +1,225 @@
+Rough transcript of the raw Riverside recording (session 41b6b9e2) this video came from. Placeholder: timing and content are the recording's, not the published video's.
+ 
+0:00:00 Jess: All right, my whiskey's here.
+0:00:02 Sophie: Her whiskey's here everybody. Are you gonna do a shot? What are you making?
+0:00:05 Jess: So I'm gonna I'm gonna make I'm gonna mix a quick drink don't judge me. got Jack Daniels I tried to get bullet but it The service fee there was like a service fee a bottle fee a delivery fee and a door dash fee and So I'm gonna do
+0:00:21 Sophie: come on now. Listen, no judgment, no judgment. Although whenever I get a whiff of Jack Daniels, it takes me back to being passed out in someone's front lawn in suburban Blue Mountains, Australia. Yeah.
+0:00:30 Jess: sends you back.
+0:00:39 Jess: Okay, I'm doing my sick mix of whiskey, La Croix, plain La Croix, bitters.
+0:00:44 Sophie: there she goes.
+0:00:48 Sophie: Okay. Ooh. That doesn't sound too bad.
+0:00:53 Jess: like a lot of bitters you're not supposed to do a lot
+0:00:59 Sophie: A lil' mixy mix. Ooh, I like that ASMR. Ahhhh! Love it! Ohhhh!
+0:01:01 Jess: ASMR? Wooden spoon ASMR? All right, now it's time to have fun talking about clod leaks.
+0:01:09 Sophie: Alright, let's go Claude Leakes. Whiskey everybody in the club getting tipsy. Doing whiskey. Okay, let's go. Let's go.
+0:01:20 Jess: brushing my teeth with a bottle of Jack. Okay. Claude leak. We heard about this and we were like, cool. What does it mean? Yeah. Shit leaks all the time in the tech world. Why does this matter? Well, I'm looking into this and I'm like, holy shit, this is interesting.
+0:01:28 Sophie: Claude Light.
+0:01:33 Sophie: What does it mean? Should we care? Should we care? That's all I need to know. Should we care? Yeah.
+0:01:48 Sophie: Really? Really? It seems like boring nerd shit.
+0:01:49 Jess: It is. It is. It is.
+0:01:54 Jess: No, no, I'm gonna I'm gonna try to comb through that okay
+0:01:59 Sophie: You gotta get, you gotta get me excited about it here. You gotta get me excited about this leak. Get me invested.
+0:02:02 Jess: All right, all right, all right.
+0:02:05 Jess: Just picture this, it's April Fool's Day, but it's real, there's no prank. It's 4 a.m. and a random ex-user cybersecurity researcher named Chaofan Xiao is scrolling through GitHub, scrolling through GitHub, I'll tell you about GitHub in a second, and he discovers...
+0:02:08 Sophie: Yes.
+0:02:16 Sophie: Uh-huh.
+0:02:24 Sophie: We love a fan. Big fan.
+0:02:34 Jess: He's a Claude, Claude code posts their packages. They post information basically that you can use to run Claude, Claude code with different softwares. And he's going through the code and he sees this one part of the code and he was like, boy, that shouldn't be there. Well, it turns out this little file is supposed to get removed before Anthropic posts anything about Claude code onto GitHub.
+0:03:02 Jess: And it wasn't, it was there. And this little file that's not even 52 megabytes, very small, has the entire secret sauce of Claude. Everything that makes Claude Claude is in this file here.
+0:03:21 Sophie: Okay, okay. Can we, can I ask a question? GitHub, I've heard of it many, many times, but I don't know exactly what it's for. I'm assuming it's to share code. Okay.
+0:03:23 Jess: We can, yep, yep, yep.
+0:03:29 Jess: Yes.
+0:03:37 Jess: Exactly. You can think of GitHub as like Google Docs for code. You can save versions. Like it's version tracking when you encode changes all the time and this tracks every single version. So if your code break, if your software just breaks and you're like, shit, like our entire software is down. We broke the code. We can, you can revert back to the previous version and a click of a button.
+0:03:44 Sophie: Okay.
+0:03:51 Sophie: Mm-hmm.
+0:04:06 Sophie: Mmmmm
+0:04:06 Jess: because you have stored all of your code on like a shared website, just like Google docs. yep, yep.
+0:04:14 Sophie: Question, question, you know how in Google Docs you have to grant access for other people to be able to see what you've uploaded or what you've created in there? Is that the same with GitHub? like, you, okay. So it's not like you upload something to GitHub and then anybody who's on GitHub can see it.
+0:04:26 Jess: Yes. Yep.
+0:04:35 Jess: Correct. And you can even make certain parts of it more secure than others. The company you and I used to work at, all of that code that's being, you know, that's up for sale is all stored on GitHub. Yeah. But a lot of people post things publicly. That's how we progress. That's how tech developers progress quickly is they share code open. And when you hear the words open source code, that means
+0:04:39 Sophie: Okay.
+0:04:46 Sophie: Yeah. Okay. Got it. Got it. Got it. Okay.
+0:05:00 Sophie: Mmm. Mmm.
+0:05:02 Jess: The code is just online for anyone to take and use and tweak and put in their own tech stack.
+0:05:06 Sophie: Mmm.
+0:05:12 Sophie: And open, sorry, I know I've got so many questions, but OpenAI used to put all their code on GitHub, right? Like OpenAI used to be an open source, like they used to share all of their code, I think, and then they stopped because they wanted to be a for-profit.
+0:05:15 Jess: No, no.
+0:05:31 Jess: Maybe they did do that at one point. would imagine they didn't. I didn't think they did because they've always been competing against Google.
+0:05:36 Sophie: Okay, maybe I got this. Okay, maybe I got this mixed up.
+0:05:41 Jess: Maybe I'm, I didn't, maybe I'm missing something, but I think for the most part they've been, Metta wanted to be open source for a while. And being open source is a strategy choice for a company. You can be open source and you know, if your model's good enough, then everyone will use it as the building blocks. And then you get to set the standard and you get to be the one who decides how, you know, the most popular AI model works. But.
+0:05:54 Sophie: Mm-hmm.
+0:06:03 Sophie: Mmm.
+0:06:12 Jess: they're all, meta went back to closed source and all the open AI, Anthropic, meta, Google, they all keep their code under wraps. It's an Anthropic you could argue has the most secret of secret sauce. It's, you know, it's not the most, profitable frontier AI lab, but they, their Claude code is such this like magnificent product.
+0:06:23 Sophie: Mmm.
+0:06:40 Sophie: Mm-hmm.
+0:06:42 Jess: that they obviously wouldn't want to just hand over the blueprint to their competitors and they just did with this leak.
+0:06:49 Sophie: Mm, mm. Mm-hmm.
+0:06:56 Jess: once it, once this like Twitter user posted, like that this was out, it spread like wildfire and all these rogue developers copied it immediately and uploaded their uploaded it to their own GitHub page. And, so, and at this point, this happened like a day ago and Anthropic has already issued several takedowns. There's like, you know, steps you can take to like cease and desist essentially.
+0:07:22 Sophie: Mmm.
+0:07:23 Jess: Insisting that users remove the stolen code, which is funny because coming from an AI company who insists that their data scraping isn't stealing. But some developers have gotten around this by taking the code, using other AI models to change, convert the code into a different coding language and then repurpose it into another model. So they've kind of already taken it, scraped, you know how you say like,
+0:07:30 Sophie: Okay.
+0:07:33 Sophie: Right, right.
+0:07:53 Jess: If it's not stealing, if you change like 20 % of the material or whatever, that's kind of what these people have done and already released products based on it. And in a lot of ways, this is a celebration for developers who feel that AI models should be democratized and open source, allowing them to like build anything they can imagine without limits. Like some people are like, this is like...
+0:07:58 Sophie: Yeah, yeah, yeah.
+0:08:14 Sophie: Mm. Mm-hmm.
+0:08:18 Sophie: Mm.
+0:08:21 Jess: this is just like set the playing field and now we can all just like run a marathon with this code instead of being limited by, you know, Claude's closed source model. Okay, so how did it leak? I find this fascinating. So there's no confirmation. We don't know for sure how it leaked. It could have been a, could have been corporate espionage. Well, if it was corporate espionage, it wouldn't have leaked publicly. I think that it, some, some,
+0:08:47 Sophie: Would corporate espionage mean someone inside Anthropic like leaked it?
+0:08:58 Jess: Yeah, but I think that if it was corporate espionage, they would have taken it and secretly given it to someone else. If you're publicly publishing it, then I feel like you're not hardly helping anybody. You're not helping one particular corporation get ahead. You're just leveling the playing field. So I think that it's more likely that this theory that Twitter users very quickly discovered.
+0:09:14 Sophie: Mm-hmm
+0:09:28 Jess: which is a cloud code recently acquired a company called bun, which is like a front end software, a front end just means like, it's not worth going to it. It's just a software they use. It's called bun. They acquired them recently and they use it to process their code essentially. And ex users discovered that people who use this software called bun have been posting this issue online being like, Hey,
+0:09:34 Sophie: Mm-hmm.
+0:09:42 Sophie: Okay.
+0:09:49 Sophie: Okay.
+0:09:58 Jess: Bunn isn't getting rid of our source code, our secret sauce before publishing it to GitHub. It's staying in there. And all these people have been inquiring about this issue. So it's most likely.
+0:10:06 Sophie: Okay.
+0:10:10 Sophie: So people, sorry, so just to confirm, so people who work at Anthropic as coders have been using Bunn and then have been going on X, which I guess X is where all the tech people communicate with each other, right? X is essentially the social platform for tech people have been saying on X, I'm using Bunn and Bunn is not doing its job of taking out
+0:10:39 Sophie: the source code so everyone like be careful is that
+0:10:42 Jess: They're not saying this on X, they're saying this on like troubleshooting threads. You you go to like look up something, an issue that with your iPhone and you see there's like a blog of people commenting. It's like that. So I think on GitHub or somewhere, all these duplicate issues of people being like, Bun is not removing my secret sauce from my code publish. Other people outside Anthropic also use Bun.
+0:10:49 Sophie: Okay, okay, okay. Yeah.
+0:10:54 Sophie: Right, right. Yep.
+0:11:06 Sophie: Mmm.
+0:11:10 Sophie: Mm-hmm, mm-hmm.
+0:11:11 Jess: So it's pretty clear that this issue's been going on with Bun and they use it anyway. And this is also interesting because Anthropic is constantly bragging about their cybersecurity, how strong they are in cybersecurity. They're the pinnacle of safety and just like that. Here's the other crazy thing. Okay, wait, sorry. I got ahead of myself. Okay.
+0:11:28 Sophie: Mmm. Mmm.
+0:11:39 Jess: That's like the leading theory on how it leaked, which if it's that easy, like it just, let's all remind ourselves. The fact that our country is now built on tech, tech is so fragile. A lot of our tech, I mean, a lot of it doesn't work, but a lot of it just does. And we don't question it. We use it and we don't know how it works, because we think it's really stable. It's really not. It's extremely fragile.
+0:11:43 Sophie: Mm-hmm.
+0:12:07 Jess: It can break in an instant. It can leak in an instant. It can be hacked in an instant. It's, it's, and this just proved Anthropic is not, not safe. They're not, they're not safe from this kind of thing. Okay. So here's the more interesting part to me. What did we learn from this leak? There's a lot of things that we learned, but I'm just going to cover the things that I think are the most interesting. We learned that Claude uses Axios.
+0:12:31 Sophie: Okay.
+0:12:36 Jess: I don't really know what that is, but it is like another part of their tech stack. It's a software. It doesn't matter. Axios was compromised by North Korean hackers literally the same day that the code was leaked. I don't think those two things are connected, but Axios was just hacked by North Koreans like the same day. So not only do we have this bun software that's got this major flaw.
+0:13:06 Jess: We've got another software that has a backdoor entrance that North Koreans like.
+0:13:14 Jess: You
+0:13:15 Sophie: Okay, okay, okay. I'm trying to keep up. I'm trying to keep up. Why?
+0:13:20 Jess: It doesn't, the gist is that it's like they're, they're vulnerable in multiple areas. That's the headline.
+0:13:24 Sophie: They're vulnerable. Do you, do you, and why do you think that the North Korea hack of Axios has nothing to do with the Claude being Claude code being leaked? Why do you think that has nothing to do with it?
+0:13:42 Jess: Because they were completely separate stories and ex users weren't putting it together. So I trust them that they're the they're the first one to put together a conspiracy theory and They weren't they weren't associating those two things It's possible It's not out of the question, but I probably if I knew the tech better I Could maybe draw a connection with regard. I might be able to draw a connection there, but I don't know
+0:13:58 Sophie: Hmm.
+0:14:03 Sophie: Ugh.
+0:14:12 Jess: I don't know.
+0:14:12 Sophie: So what, like, what do you think? Talk to me more. I need a little more like, should we be worried about this? Is this potentially, because as you said, the whole country right now and essentially a lot of other countries are being, but in particular the US stock market is being propped up by tech. the AI bubble that people have been going on about for months and months and months.
+0:14:42 Sophie: This is what we're talking about here. So seeing that this tech is so vulnerable, are you worried that like, what's the worst that could happen from this scenario basically? give me a worst case scenario and then give me a best case scenario.
+0:14:56 Jess: yeah.
+0:15:03 Jess: countrywide blackout. That's like, a worth case scenario.
+0:15:07 Sophie: Black out of, black out of what?
+0:15:10 Jess: Electricity. mean, think about it. Think about if all of your, all of Amazon Web Services went dark across the United States. Like we would have, that's essentially like the cloud is now on par with our electricity. I mean, not everything is via the cloud, but we, you know, if you,
+0:15:40 Jess: kind of think back to like, remember how you used to download Word onto your computer and use it as its own individual software and you never had to update it? Now, all these tech companies have switched over to wanting you to subscribe and use their software in a browser instead of downloading it. The reason for that, which that's called software as a service. When you have to subscribe and basically open your browser to use,
+0:15:46 Sophie: Uh-huh. Uh-huh. Yeah, yeah.
+0:15:56 Sophie: Yeah, yeah.
+0:16:10 Jess: A software, that's what they, you'll hear people refer to SaaS software as a service. And what you're doing is you're not owning anything anymore. And that's the, that's like the, the, you know, renting that's the, the basis of our economy and on our infrastructure. Now we don't own, own anything, but what happens is when you go onto a browser and you use word in your browser, you are.
+0:16:14 Sophie: Yep.
+0:16:28 Sophie: Mm-hmm. Mm.
+0:16:38 Jess: now speaking to a cloud server, everything you type in your browser, everything that you're getting on your Word doc is now being handed to you via the cloud. that, so you think of the reason they call it the cloud is because when you type into Google, that information goes up into the ether and then goes back down to a data center somewhere versus when you had it on your versus when you had it on your laptop, you weren't doing that. You weren't communicating outside your computer. You were
+0:16:55 Sophie: Mm-hmm. Mm-hmm.
+0:16:59 Sophie: Okay.
+0:17:02 Sophie: boy.
+0:17:08 Sophie: Okay.
+0:17:08 Jess: working locally. And, so now that data center can be bombed or taken down or hacked and you lose all access to everything that you do in the cloud. And we do everything in the cloud now. We don't, there's barely anything that doesn't require the cloud. So,
+0:17:30 Sophie: But for a nationwide black, and you're saying they could now be vulnerable to a bombing because they know where the... It's very confusing. They know where the data centers are. Okay. It's so confusing. But basically this could be absolutely terrible.
+0:17:40 Jess: data centers are. We'll get to that later. Yeah. I know, I know.
+0:17:51 Jess: Yeah, mean, imagine, I don't know, you could, luckily we have a lot of different cloud servers. We have a lot of different software, softwares right now. But you know, the goal is to make one bit, like we're gonna talk about this later, OpenAI's goal is to make one big super app so that you never have to use any other app again, just making it all more vulnerable. Like we have replaced the most important part of our.
+0:18:18 Jess: American infrastructure now is technology. is no longer the railroad. So we like, and it's just super fragile. mean, maybe you could rob a train, you could derail a train, but that wouldn't shut down your entire U S economy. Now we are like, we're trying to lump everything in the under, under one AI roof into these data centers and to these few monopolies. It makes us really vulnerable.
+0:18:23 Sophie: Mm-hmm, mm-hmm, mm-hmm.
+0:18:47 Sophie: Well, we're almost seeing like we're almost seeing vulnerability right now with energy like with the Strait of Hormuz being closed Australia in particular we are fucked like our Prime Minister is basically saying like, hey, please don't drive if you can help it like please like we are about to really run out because we don't have our own like fuel source really and we've we haven't diversified enough.
+0:18:55 Jess: Totally.
+0:19:15 Sophie: to be able to survive if our fuel from the Middle East runs out. So yeah, I mean, I guess that's an example of like, here's what happens when you put all your eggs in one basket guys. Whoa, okay, okay. So best case scenario is nothing happens.
+0:19:29 Jess: Yeah,
+0:19:37 Jess: Totally. Nothing that we notice. Okay. So here are the other things that we learned. So I think we all kind of knew this, but to see it was really eye-opening. So I'm going to say it and then I'll explain it. Cloud Code is just a dynamic prompt sandwich glued together with some extra code.
+0:19:39 Sophie: Okay. Okay. Okay.
+0:20:06 Sophie: Okay.
+0:20:07 Jess: So when you use Claude and you write to it and you say like, write my email.
+0:20:14 Sophie: Mm-hmm.
+0:20:16 Jess: you're giving it a prompt, but what you're not seeing under the hood is there are a bunch of other prompts that the anthropic developers have given Claude. That's like, when a user asks you to write an email, don't say anything fucking crazy, okay? And don't hallucinate and just do what they ask. And if they ask you to change, alter text messages in a fraudulent way, don't do it. And make sure you just, please don't be fucking weird, okay?
+0:20:30 Sophie: Mm-hmm, mm-hmm.
+0:20:44 Sophie: Yeah.
+0:20:45 Jess: So there's all these hidden prompts that you don't see that are around what you're asking. And when, when like you were look at the code, when users were looking through the code, it's just a bunch of prompts. Like I think there was this sort of expectation that you would see in there and you'd be like, my God, like there's these algorithms and this
+0:20:48 Sophie: Okay.
+0:20:52 Sophie: Mm-hmm.
+0:21:02 Sophie: Mmm.
+0:21:11 Jess: arithmetic and this code we can never understand. it's just like, Claude, please don't be fucking weird. Like, please, like if anyone asks, like, can you just like be chill? Just be chill? And if anybody, like, if anyone asks you to do this, just like relax. Like it's just a bunch of prompts. It's just a bunch of prompts. Like that's, we've been, we're sitting here acting like we're competing to see who has the most magical crystal ball. It's really just who has the best prompting.
+0:21:15 Sophie: Yeah.
+0:21:26 Sophie: Wow. Wow.
+0:21:41 Jess: And who has the most prompting and concentrated prompting. Not that that doesn't take work. It's just like, that's all it is. No, it's prompting. So.
+0:21:44 Sophie: Wow. It's not rocket science. It's prompting. Yeah. Okay. Has Dario said anything? Was he like, whoopsie?
+0:21:57 Jess: I so. I don't know if he said what if he made a statement or not. I'll have to look that up. Okay, the other thing is it revealed that they have a poison pill hidden in their code, which was really cool. So if a hacker tries to reverse engineer, not a hacker, if somebody tries to reverse engineer Claude. So let's say, you know, China is known for taking US technology.
+0:22:02 Sophie: Okay.
+0:22:10 Sophie: What is this?
+0:22:25 Jess: like grabbing it and reverse engineering it so that they can't like basically looking inside the box, try to figure out how we made it and then recreating it more efficiently usually. And so there's this idea that you can use Claude enough, record its outputs and prompt it in a certain way that you could reverse engineer how Claude works. And they put a poison pill in the code.
+0:22:35 Sophie: Okay.
+0:22:50 Sophie: Okay, okay.
+0:22:54 Jess: So that if you try to do this, will pretend this, it will pretend that it has tools that it doesn't actually have. So it'll be like the, the person trying to reverse engineer might think, Claude is using this secret tool. I'm going to use that. I'm going to put that in my code. And the thing is they don't actually work. They're like kind of, shitty, they're fake tools that don't exist so that your model
+0:23:21 Sophie: oooo
+0:23:21 Jess: when you try to reverse engineer and you try to output that model, will look, it'll be a shitty model because you have all this fake information in there.
+0:23:31 Sophie: Okay, so I'm trying to think of real life examples that relate more that I my brain can understand and what's popping into my head you can tell me if I'm on the right track here is like when bank robbers rob a bank and They the tellers give them all this cash, but the cash secretly has like some type of like ink Yeah, it has ink and then they track they're able to track them through the special ink. Is it sort of like that?
+0:23:52 Jess: ink yeah
+0:24:01 Jess: I don't think it's the, I don't think they can track backward, but it is like ruining your money so you can't use it. Yeah, that's a great example though. That's such a example. So that was very interesting. Okay. The last thing that I saw that really fascinated me was that it's got a frustration detector, which you could...
+0:24:09 Sophie: Rewriting. Okay, got it. Got it. Got it. Got it. Got Got it. Okay. Yeah, okay Okay
+0:24:29 Jess: I assume this about Claude, but I want to talk about it. I'm going to explain why I find this interesting. So it basically has all these words that like if the user is using these words, then, then, you know, then if we talked about encoding or if then if the user uses it literally was like WTF, WTH, what the fuck is going on?
+0:24:51 Sophie: Yeah.
+0:24:59 Jess: Why do you suck? Like it was like all these different phrases. It was like, if users use these words, then equals negative experience. If users use these words, then equals positive experience. That is basic coding. Okay, there's nothing magical about that. That is really basic fundamental coding. The same day, Claude releases
+0:25:17 Sophie: Uh-huh, uh-huh. Mm-hmm, mm-hmm.
+0:25:29 Jess: of this video. Our Anthropic releases this video. I meant to make you watch this before we started. Can I show you the first like 10 seconds of it? Okay, stand by, stand by.
+0:25:39 Sophie: Mm-hmm. Mm-hmm. Yep. Let's see it.
+0:26:05 Jess: I'm not gonna make you watch the whole thing. Just watch some of it. Could you hear it? That's it. One second. Okay.
+0:26:07 Sophie: Mm-hmm. Mm-hmm. Yeah, I can hear it. Yeah.
+0:27:06 Jess: Okay, that's all I'm gonna share because this video pisses me the fuck off Anthropic is fucking obsessed With making us feel like Claude is a human they they I swear to God All they fucking care about is making us think that Claude has a soul. They constantly are talking about
+0:27:11 Sophie: Mm-hmm. Mm-hmm.
+0:27:20 Sophie: Yeah. Yeah? Yeah?
+0:27:26 Sophie: Mm-hmm.
+0:27:28 Jess: they have a philosopher on staff. They're constantly talking about Claude's consciousness and like, is Claude alive? then they use, then they post this video that's like, we studied Claude's emotions and they show a human brain and they're like looking at it. They're like, it's like neuroscience tech. They release this on the same day that the code leaks and you can see that it's like,
+0:27:31 Sophie: Mm-hmm.
+0:27:36 Sophie: Yeah
+0:27:52 Jess: If a user says this, it equals happiness. If it says this, it equals sadness. And it fucking makes me livid because I'm like, God, it's like they are... And this, 100%. And this is the problem with... And if you watch to end of the video, they're like, we're not saying that Claude has emotions. We're just acting like it. But if you...
+0:27:52 Sophie: Literally just yeah Yeah, yeah
+0:28:03 Sophie: Yeah, it's embarrassing. Yeah.
+0:28:09 Sophie: It's fake!
+0:28:23 Jess: If it's, it's this weird, this is the problem with people are like, we shouldn't let AI frontier labs do all the research then they're because they're deciding what studies to do. And they're doing these types of studies that are like buzzy, make Claude feel human and magical. Like that's the goal. Make Claude feel like a real human, make Claude feel like it's got emotions and, and philosophy.
+0:28:46 Sophie: Mm-hmm. Mm-hmm.
+0:28:52 Jess: improve public opinion, make it think it has a soul, then to see the code just be like, if a user says I'm happy equals positive experience, I'm just like, God, we are really trying to fucking fool people here. Jesus, that makes me so mad. I'm full Ed Zitroning right now.
+0:29:11 Sophie: Yeah, yeah, yeah, yeah. You totally are, like, yeah, this was very ill-timed, this video, very ill-timed. And yeah, it's sort of, it's like more of this emperor's new clothes shit, like where you're just like, it's, you pull back the curtain and it's like, it's Wizard of Oz, know, like.
+0:29:38 Sophie: Whatever that fucking metaphor is. You pull back the curtain and it's just like, wait, this? This is it? That's not like, what? Yeah. man. Okay.
+0:29:39 Jess: Yeah, yeah, yeah. Yeah.
+0:29:45 Jess: Yeah. Yeah. I just, think, anthropic's obsession with anthropomorphizing, is that the word? Anthropomorphing? Anthropomorphizing? Whiskey. Is making, it is really dangerous. Really dangerous and irresponsible. And they're supposed to be the responsible ones. They've had this leak. They've like, are using...
+0:29:55 Sophie: god, I have no idea.
+0:29:59 Sophie: Haaaa
+0:30:04 Sophie: Mm-hmm.
+0:30:09 Sophie: Mm.
+0:30:14 Jess: vulnerable software is in their tech stack and they're pretending that cod is alive and it is just so irresponsible. Anyways, let's move on. Any final thoughts before we move on?
+0:30:23 Sophie: Mmm.
+0:30:26 Sophie: No final thoughts, except like, oopsie, how embarrassing. Who do you think did it? I know I already asked you this, but who do you think did it? Who do you think leaked it?
+0:30:31 Jess: Hahaha
+0:30:36 Jess: I think AI.
+0:30:40 Sophie: Wait, you think Claude itself?
+0:30:40 Jess: I think is, I think they're just AI. Yeah. I mean, I think they're just, they're, they're, the code is very clearly generated by AI because you can tell, especially because, I mean, everybody's using it to code now, but, there's something you can do in code where you leave comments and it's not part of the actual code that speaks to the computer. It's like code. It's like you write little notes.
+0:31:09 Jess: next to everything and it's for the developer to be like, this is what this code means. you know, in a block of code, a comment will be like, this code is to help the front page of the website look pretty. And it helps the developer understand what that code is for. But now they write comments for the, the AI writes the comments and the AI reads the comments. So it's like, the AI is reading its own code and just.
+0:31:09 Sophie: huh.
+0:31:15 Sophie: huh.
+0:31:22 Sophie: Mm-hmm. Mm-hmm.
+0:31:37 Jess: It's an endless circle of AI development. I think it's just sloppy work. We're in the era of move fast and break things, sloppy ass work. And this is what they get. This is what you get for being a fucking sloppy mess as I get drunk on my own podcast. Yeah.
+0:31:38 Sophie: Ohhhh
+0:31:53 Sophie: and our entire economy is like being propped up by these sloppy little robots, these messy little clankers.
+0:32:04 Jess: Sophie, slopconomy. Is that a word? Can we coin that? I really wanna be one of those people that coin, yeah, slopconomy? Slopconomy?
+0:32:10 Sophie: Let's coin it. Who coins a phrase? Yeah, con, slop conomy is the new and shitification. I love it. You should drink whiskey more and we can make a whole dictionary definition of terms. Slop conomy guys. Okay, we are in the slop conomy. Okay. My God, let's move on. I'm gonna be honest with you. That hurt my brain. I hope this next segment is a little easier to digest, but let's see. Let's see how we go.
+0:32:21 Jess: I know.
+0:32:26 Jess: All right, we're in the slap comedy.
+0:32:30 Jess: Let's move on.
+0:32:36 Jess: Yeah, yes, yes. Okay, so we haven't talked about OpenAI. I mean, we bitch about them all the time, but we haven't really had like a news story about them in a while. So I thought we'd do a quick catch up on what's going on with OpenAI because a lot has happened in the last two weeks. That's mainly because they are gearing up for a big IPO, an initial public offering. They are ready to go public because they want to bring in more money.
+0:32:44 Sophie: all the time.
+0:33:04 Jess: and they will bring in a lot when they go, when they IPO, but they wanna, in order to do that, you gotta get the public to believe that you are gonna pay them back dividends. So you gotta really work for it. The biggest, I think the most popular news that's been going on in last few weeks is that OpenAI announced they're shutting down Sora.
+0:33:04 Sophie: Mm-hmm.
+0:33:17 Sophie: Okay.
+0:33:33 Sophie: yeah, yeah, bye bye. Ding dong, Sora's dead, bye bitch. Listen, listen, I don't wanna gloat, but unlike the third episode that we ever did of this podcast, which wasn't that long ago, I went off, I went so off on this app and about how much of a piece of effing crap it was.
+0:33:41 Jess: Okay.
+0:34:04 Sophie: do you wanna, should we share? Just go back in time. Here's what I said. Here's what I said. Play the clip, play the clip, roll the tape. where did I put this? Okay, hold on, hold on. I added it in here somewhere. maybe I didn't. No? You have it?
+0:34:06 Jess: Yeah, you had strong feelings about Sora. Roll the clip.
+0:34:23 Jess: I have it. Or scroll down and look for the link under Sora.
+0:34:28 Sophie: there it is, there it is. Okay. I added one saying sore or rant and then another one saying worse sore or rant. So maybe let's try the one that was worse. Okay. Let's pull it. Let's pull it up. wait, hold on. hold on. Okay. Here we go. All right. Share my screen.
+0:34:36 Jess: You
+0:34:51 Sophie: screen?
+0:34:52 Jess: I love this one because it goes totally off the rails.
+0:34:54 Sophie: Oh, it goes so, it goes absolutely out of control. Okay, are ready? Are we ready? Okay. All right, let's go to, can you see this? I can't believe this one, they got 25 likes, but to be fair, we had like one subscriber at the time. Okay, here we go. Here we go.
+0:35:00 Jess: Yeah, yeah.
+0:36:33 Jess: Here it
+0:37:03 Jess: You
+0:37:13 Jess: No!
+0:37:16 Jess: 12 hours later.
+0:37:33 Jess: Wait, my favorite part's coming up.

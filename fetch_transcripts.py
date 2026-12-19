@@ -202,7 +202,8 @@ def esc(text):
 # from the final transcript.
 FINAL_DIR = os.environ.get('FINAL_DIR', 'transcripts')
 FINAL_LINE = re.compile(r'^(?:(\d+):)?(\d{1,2}):(\d{2})\s+([^:]{1,40}):\s*(.*)$')
-MIN_MATCH = 0.6  # below this the final transcript is probably for a different cut
+MIN_MATCH = 0.6  # share of the video's caption words found in the transcript; below this it is another cut or episode
+RAW_DIR = os.path.join(FINAL_DIR, 'raw')  # rough Riverside recording transcripts, used only until matched
 
 
 def norm(word):
@@ -283,7 +284,8 @@ def merge_final(final_path, captions, max_insert=4):
         cur['w'].append(w)
     entries = [e if 'section' in e else {'start': e['start'], 'speaker': e['speaker'], 'text': ' '.join(e['w'])}
                for e in entries]
-    return entries, sm.ratio(), words
+    covered = sum(size for _, _, size in sm.get_matching_blocks()) / len(A)
+    return entries, covered, words
 
 
 CAPTION_NAME = 'English (corrected)'
@@ -362,7 +364,8 @@ def has_transcript(path):
     if not os.path.exists(path):
         return False
     with open(path, encoding='utf-8') as f:
-        return 'class="transcript-line"' in f.read()
+        page = f.read()
+    return 'class="transcript-line"' in page and '<meta name="placeholder"' not in page
 
 def format_timestamp(seconds):
     """Convert seconds to MM:SS format"""
@@ -370,7 +373,7 @@ def format_timestamp(seconds):
     h, m, sec = total // 3600, (total % 3600) // 60, total % 60
     return f"{h}:{m:02d}:{sec:02d}" if h else f"{m:02d}:{sec:02d}"
 
-def generate_episode_page(video, transcript, final_hash=None):
+def generate_episode_page(video, transcript, final_hash=None, placeholder=False):
     """Generate HTML page for individual episode"""
     
     # Format published date
@@ -392,8 +395,14 @@ def generate_episode_page(video, transcript, final_hash=None):
             link = f"https://www.youtube.com/watch?v={video['video_id']}&t={int(entry['start'])}s"
             text = esc(correct(entry['text']))
             speaker = f'<span class="speaker">{esc(entry["speaker"])}:</span> ' if entry.get('speaker') else ''
-            transcript_html += (f'<p class="transcript-line"><a class="timestamp" href="{link}">[{timestamp}]</a> '
-                                f'{speaker}{text}</p>\n')
+            stamp = (f'<span class="timestamp">[{timestamp}]</span>' if placeholder
+                     else f'<a class="timestamp" href="{link}">[{timestamp}]</a>')
+            transcript_html += f'<p class="transcript-line">{stamp} {speaker}{text}</p>\n'
+        if placeholder:
+            transcript_html = ('<p class="no-transcript">Rough placeholder: this is the transcript of the raw '
+                               'recording this episode came from, so it may include parts that were cut, and the '
+                               'times are the recording\'s, not the video\'s. It will be replaced by a transcript '
+                               'matched to the published video.</p>\n' + transcript_html)
     else:
         transcript_html = '''<p class="no-transcript">Transcript not yet available for this episode. 
         <br><br>This could be because:
@@ -409,6 +418,7 @@ def generate_episode_page(video, transcript, final_hash=None):
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{title_escaped} - Transcript | Artificial Insanity Podcast</title>
     {f'<meta name="final-transcript" content="{final_hash}">' if final_hash else ''}
+    {'<meta name="placeholder" content="raw-recording">' if placeholder else ''}
     <meta name="description" content="Full transcript of {title_escaped} from Artificial Insanity podcast">
     
     <style>
@@ -806,6 +816,14 @@ def main():
             quota_hit = True
             continue
         downloaded += 1
+        raw_path = os.path.join(RAW_DIR, f"{vid}.txt")
+        if transcript and os.path.exists(raw_path):
+            merged, covered, _ = merge_final(raw_path, transcript)
+            if merged and covered >= MIN_MATCH:
+                print(f"  ✓ recording transcript matched {covered:.0%} of the video: speaker names kept")
+                transcript = merged
+            else:
+                print(f"  ⚠ recording transcript matched only {covered:.0%}: using the captions alone")
         if not transcript and os.path.exists(filepath):
             continue  # leave the existing page alone
         with open(filepath, 'w', encoding='utf-8') as f:

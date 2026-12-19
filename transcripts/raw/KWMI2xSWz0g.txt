@@ -1,0 +1,772 @@
+Rough transcript of the raw Riverside recording (session 9ad89f5f) this video came from. Placeholder: timing and content are the recording's, not the published video's.
+ 
+0:00:01 Sophie: One. Guys, we're back as always. I always say that, guys, we're back. I'm like, of course we're fucking back. Surprise bitches. Okay. I, just before we got on, just before we hit record, we were basically just saying that we have so.
+0:00:08 Jess: Surprise.
+0:00:23 Sophie: much shit to talk about today. I know we always say that, but this week it's a fucking lot and all of it is juicy as hell. And so no personal stories today. I will say that Sean, did I tell you that he was absolutely furious about the mango eating personal story?
+0:00:23 Jess: Ha!
+0:00:35 Jess: Ugh.
+0:00:48 Jess: I mean, some people just don't, they don't like mouth, mouth stuff. You mean furious on your behalf or furious that you told it? I don't know, Ishaan.
+0:00:55 Sophie: furious that I told it. He was like, I'm here to learn about AI and big tech. I don't need to know about this woman who was eating a mango. And he did, he did. Yeah, he's, but he, but he did send me a message saying that he feels like he's being incorrectly represented right now. And I was like, well, you know.
+0:01:04 Jess: Did he accept the role as producer of Artificial Insanity? Okay, I had a feeling he would say yes.
+0:01:21 Sophie: come on the show if you wanna defend yourself, but he likes the idea that he's just gonna be the third character that we never actually get to see. Okay, Jess, holy shit, let's just get into it. Let's start with the New Yorker article, let's start there.
+0:01:30 Jess: Yeah
+0:01:43 Jess: Yeah. Sophie, we just got to brace ourselves for impact because as open AI and anthropic race toward an IPO that people are guessing is going to happen this year, if you look on polymarket, I think there's like a higher chance that it's going to happen in 2026 and it's going to happen in 2027. This is just going to keep going at a hundred miles per hour. What we were experiencing before might've been like 25 miles an hour. And this is like,
+0:02:12 Sophie: Mm-hmm. Yeah.
+0:02:12 Jess: 80 miles an hour. So these articles are going to keep coming. Okay. Last week, a New Yorker article all about Sam Altman came out. It was called Sam Altman May Control Our Future. Can He Be Trusted? It was by Ronan Farrow and Andrew Marantz, who's a staff writer at New Yorker. If you don't know who Ronan Farrow is, he's won a Pulitzer Prize. He did a lot of really good stuff on the Epstein, not Epstein.
+0:02:42 Jess: he did do Epstein coverage, but he was, I would say his biggest claim to fame was Harvey Weinstein coverage. And he's the son of Mia Farrow, which no one ever talks about, but if you watch Rosemary's Baby and then you watch a TikTok by Ronan Farrow, you'll be so shocked at how they are identical twins. But anyways.
+0:03:01 Sophie: identical twins. Do you know that, do you know that you probably do know this, but there's a big conspiracy theory that Ronan and Farrow is not Woody Allen's biological child and that he's Frank Sinatra's biological child. And he does look a lot like Frank Sinatra as well, but Mia Farrow and Frank Sinatra also kind of look alike. So I'm like, I don't necessarily believe that he's Woody Allen's son, but I don't believe that he's
+0:03:28 Jess: Well, he's not Woody Allen's son.
+0:03:31 Sophie: I thought he was Woody Allen's son. No, I'm pretty sure he is.
+0:03:33 Jess: don't think he is Woody Allen's think Woody Allen is out is.
+0:03:39 Sophie: No, I'm sure he's Woody Allen's son. Fact check, pause. Please hold. Is Ronan Farrow the son of Woody Allen? Yeah. Yeah.
+0:03:39 Jess: Check.
+0:03:43 Jess: don't think he is. Okay, wait.
+0:03:50 Jess: my God. Why was I so certain that Ronan Farrow, that he was after Ronan, like that was his stepdad or whatever.
+0:04:02 Sophie: I think that is their only biological, biological child.
+0:04:07 Jess: I watched a whole documentary about this and I didn't put, my God.
+0:04:10 Sophie: All the others, yeah, all the others were adopted and, but Ronan is apparently the only, I think the only biological one. And he looks nothing like Woody Allen and Woody Allen has such distinct features that I'm like, eee.
+0:04:22 Jess: No.
+0:04:25 Jess: Yeah, and also Ronan is beautiful and Woody Allen is not.
+0:04:30 Sophie: Woody's hideous. I have to say though, I am a bit of a hypocrite because I was a Woody Allen defender for a long time because I just love his movies so much. I think he's such an incredible artistic genius and I defended him. I defended him a ton and now he's in the Epstein files and I was like, that's...
+0:04:55 Jess: Checks out.
+0:04:57 Sophie: It all just checks out and the Epstein files for me with a final nail in the coffin with Woody Allen and I know that's terrible because he's Dylan Farrow literally came out and said that she was essayed by him as a child and it's terrible and I just kept thinking Mia Farrow brainwashed the kids, Mia Farrow brainwashed the kids. I was a
+0:05:26 Sophie: I was a PDF file apologist. I know that's how much I loved. I know that's how blinded I was by how much I loved his movies. He's one of my favorite directors and it it's very disappointing. So I just have to hold myself accountable. Yeah.
+0:05:27 Jess: Damn, that's so unlike you.
+0:05:41 Jess: Yeah, I am.
+0:05:46 Jess: Okay, I wanna keep this cover. Now I wanna make this the whole episode, but I'm not going to. Okay, well, anyways, he turned out to be an incredible journalist. But this article is very long and it is all about Sam Altman. And you and I are at first glance, we're like, we know the story because Karen Howe wrote about it in the Empire of AI.
+0:05:50 Sophie: Anyways, anyways.
+0:06:07 Sophie: Mm-hmm.
+0:06:11 Jess: We talked a lot about this movie that's coming out soon, artificial, which we're very excited about with Andrew Garfield starring as Sam Altman, which is a terrible casting choice. Like, Andrew Garfield is tan and handsome and Sam Altman is scary and pale. Yeah, yeah. But anyways, really excited about that. That movie's plot is about what employees referred to as the blip.
+0:06:22 Sophie: Yeah.
+0:06:25 Sophie: Yeah. Pasty. Yeah. Yeah. Yeah.
+0:06:38 Jess: It was the five days between when Sam Altman was fired from the board of OpenAI a few years ago and then reinstated as the CEO five days later. It's really like, it is a very dramatic story. I really hope this movie is good because it is such a thrilling beat by beat story.
+0:07:00 Sophie: Okay, I have to jump in here for a second because you had been telling me for months and months and months that I needed to read the book Empire of AI by Karen Howe. I am notoriously very bad at reading. I cannot remember the last time I finished a book. Usually I get one chapter in and I'm like, I'm done here.
+0:07:24 Sophie: But so I put this off, I put this off again and again and again. And then finally, I forgot to cancel a subscription for like Libro, which is like a book, audiobook thing. And I was like, I have an extra credit that I forgot to cancel. Let me go ahead and get Empire of AI. I started listening to the audiobook, which is narrated by Karen Howe. And the first scene in the book is that
+0:07:50 Sophie: night. It's the day, it begins with the day that the board calls Sam Altman into a meeting to let him know that he's being fired and then the absolute insanity over the next five days that ensues throughout the company and there's like a mass fucking revolt with the staff and like but it's it's complicated because there's all their like shares
+0:08:16 Sophie: There's a lot of money at stake for literally every single person working in the company. And you really sort of start to see it. It's just riveting. It's absolutely riveting. her writing, one of the reasons why I didn't necessarily want to read the book is because I felt like it would be really dense and very just like facts, know, which is great. Facts are great. But I was like, I don't know if this is going to be something that I can, yeah.
+0:08:44 Jess: No color, yeah.
+0:08:46 Sophie: but her storytelling skills are so incredible. And this scene as I literally texted Jess and I was like, holy fucking shit. I know you told me to read this book ages ago, but I'm finally doing it. And I am screaming. I was walking around the house cleaning, listening to this audio book, being like, my God. Like I was having a fucking mental breakdown. And it's a little, even though I'm
+0:09:16 Sophie: so stoked that Ronan is everywhere right now. I pull up my YouTube page and he's guesting on every single person's show. He is putting the word out there. And he has a much bigger following than Karen Howe. So of course more people are gonna wanna have him come and guest on their show or whatever. And it's great.
+0:09:39 Sophie: I wanna say it's fantastic that this story about who Sam really is is finally getting out there, but I do feel a little pissed for Karen, who put in so much work and for the record, Karen wrote this book when Sam was still considered a golden boy of Silicon Valley. No one had started turning against Sam and it was probably really fucking scary for her to have to go in and
+0:10:08 Sophie: And she didn't have to do it. She just did it because she's a fucking badass bitch. She is so brave. She is so talented. And she literally did this when it was so unpopular to dig up, try and dig up any kind of dirt on Sam. And I feel like Ronan has kind of swooped in at the right time when public opinion of him was already starting to sour. So look.
+0:10:33 Sophie: I Ronan is a great journalist in his own right and I'm super happy that this story is getting out there. But um, yeah, Karen, Karen kind of already did this. So props to Karen. love you, Karen. Oh my God, the dogs.
+0:10:46 Jess: And she's been following, if Sean is the third character, these two dogs are the fourth and fifth. Listeners, I'm sorry. There are dogs, two dogs that go into a, they're recording their own podcast every Thursday night as well. And it's called, it's called the local fire. I don't know what dogs do podcasts about, but they record at the exact same time that we do. And it's super frustrating.
+0:10:52 Sophie: That talks. That talks.
+0:10:58 Sophie: my god.
+0:11:02 Sophie: They're doing their own thing. Yeah, good for them
+0:11:10 Sophie: Yeah, God.
+0:11:14 Sophie: Yeah.
+0:11:16 Jess: Anyways, so sorry listeners. But Karen Howe has been following OpenAI since like before they discovered Transformers. Like she's been with them for a long time. And I think might be like the sole source outside of being an employee or an investor surrounding Sam Altman that had an in. And if it wasn't for her, I don't think we would have a source that was
+0:11:45 Jess: present around that time. mean, she was in the open AI offices before they started, like until she started really asking tough questions and they like started pushing her out. But yeah, she's only mentioned once in that, in the New Yorker article and it's like about something totally different. They do not reference her reporting at all in the story of the blip, the five days.
+0:11:49 Sophie: Mm-hmm.
+0:11:55 Sophie: Mm-hmm.
+0:12:10 Jess: I really would love to do an whole episode on the beat by beat of that story. I highly suggest you listen to the, even just the first, what, like 30 minutes of Karen Howell's book and you will get like the best story. Corporate Gossip does a great episode on this. The Ronan Farrow article will give it to you, but it won't be as dramatic. Sorry, one other thing I have to say that I just thought of. So he was brought into a meeting to be fired when he was at a Formula One race.
+0:12:22 Sophie: Yeah.
+0:12:26 Sophie: Hmm.
+0:12:40 Jess: And I've just realized how the movie artificial is going to start, which is it's going to be cars going around a track going really, really fast. And it's going to be like sort of violent feeling closeups, like wheels grinding, maybe a crash and a burn. And it's going to be like this really dramatic formula one race. And then it's going to be Sam getting the call. If that's not how the movie starts, how else do you start it?
+0:12:45 Sophie: it's gonna start at the F1.
+0:13:00 Sophie: Yes.
+0:13:09 Sophie: Luca, Luca, we will wait for you to show us that scene, but Jess, I think you're right. I think you're totally right. Yeah. And it will be, obviously it's the fast cars are a metaphor for the fast technology.
+0:13:12 Jess: cough cough
+0:13:24 Jess: And the dangers of Formula One racing and where it's a race It's a race to what crash? Yeah
+0:13:26 Sophie: The danger?
+0:13:29 Sophie: It's a race to the bottom. It's a race to crash. Luca. We just spelled it out for you, buddy. It writes its fucking self. My God. Okay, so back to the article.
+0:13:35 Jess: It's it writes itself. Yeah, okay
+0:13:42 Jess: Okay, so again, it's super, super long, but like you said, Ronan Farrow and Andrew Marantz are like doing this weird article press tour, which I guess is normal. I you and I have been more into the journalistic cycle lately than we ever have been. And it's like kind of weird to see two journalists do a press tour of an article they wrote. And look, I know they're journalists, they have ethics, they have rules, but like,
+0:14:12 Jess: All of the interviews that Ronan Farrow and this other guy are doing are very like legally bound. Like they're going on these articles. I mean, they're going on these interviews, being asked questions and they're like not really providing any deep insight. It is an interesting article if you don't know, if you haven't been following Sam Altman. And I'm gonna read just a few quotes that I found, I just highlighted and put together that I found interesting.
+0:14:19 Sophie: Mmm.
+0:14:39 Jess: Again, a lot of the stuff we knew, it is a good thing about this article is it kind of gets everything we knew and that we've heard so far all into one place. And it really does paint a picture of who Sam Altman is. And a few things that I took away from this article and that I didn't really think about as much when I read the Karen Howe book, maybe hearing it again really locked this in.
+0:14:50 Sophie: Mm-hmm.
+0:15:08 Jess: And if you don't know, OpenAI was started as a nonprofit. Elon was one of the original founders and way before ChatGPT came out, he really wanted to create an AI company that could compete against Google. Because in his mind, if Google does this, then it'll be the like most evil thing ever. So we have to do a nonprofit version of this. So they put together a board.
+0:15:36 Jess: of people who are very non-profity. I mean, it was like they're not, they weren't sort of your like mega CEO white male investors. There were like a diverse board that had had non-profit experience and were like really, really committed to the mission of the company at the time, which was safety at all costs. And the board, the original board had agreed the person in charge of this company, the CEO,
+0:16:05 Jess: has to basically have like a perfect conduct. mean, this person has to be, have the most integrity of anyone you've ever met because they knew the power of, they knew how powerful AI could become. So they had all agreed if there's any point, like this was part of the board mission before Sam Altman came onto the scene, which is if the CEO can't be trusted, you've got to,
+0:16:35 Jess: kick him out no matter what. It doesn't matter what's at stake, you've got to get rid of the CEO if he misbehaves. so as soon as Sam Altman became CEO, was, things I guess were going fine. It was when the company sort of took a pivot and started getting really successful. There's this period in artificial intelligence
+0:17:05 Jess: And when OpenAI existed, before transformers were invented and after. Transformers are sort of like the big innovation, the big discovery that Google made that created transformers. That was basically what made ChatGPT possible. When that...
+0:17:24 Sophie: What is a transformer? Cause I feel like most people hearing this who aren't in tech would think of those little toys that come cars and they're cars and then they turn into like.
+0:17:34 Jess: Yeah, it's I could not tell you technically, but I is like a network. It is like a neural network architecture. So it just is is sort of the brain.
+0:17:40 Sophie: Uh-huh.
+0:17:43 Sophie: Okay, okay. So like a microchip or like something that is needed in order to... Okay, okay, okay.
+0:17:49 Jess: It's software code essentially that that takes all that training data and turns it into a language. So it transforms it into language. And so when that came on, when that came on the scene, that's when it was like the conversations about making this a for-profit company pretty much started. And the big character in all this is a researcher named
+0:17:58 Sophie: Okay.
+0:18:02 Sophie: Mm-hmm. Mm-hmm.
+0:18:18 Jess: Ilja setsgeber. Who is playing him? the bald guy from Barry is playing him in the movie. I always forget his name. Yeah. huh. Yeah. Ilja is Russian. Yeah. Yeah. So.
+0:18:25 Sophie: What?
+0:18:28 Sophie: Wait, the funny, the funny little guy? Whoa, whoa, whoa. Ilya looks so serious. And I, that guy is so fucking funny. Hank from Barry? Is it Hank? Hank from Barry is so funny. Like I can't imagine him in that role. Wow. Okay. Okay. God, I can't wait for this movie. God.
+0:18:39 Jess: He is.
+0:18:44 Jess: Yeah, yeah, uh-huh.
+0:18:51 Jess: Yeah, I know, I know. I know we do, we do. So Ilya was one of the main people who was recruited by Sam to join OpenAI. And Ilya was, because Ilya is like an independent researcher and independent researchers tend to be really optimistic. They're in this line of work because they believe in a bright future and they're not.
+0:19:19 Jess: They want a bunch of money, of course, but they're like, a lot of them are really positive. Yeah, exactly. And optimists.
+0:19:25 Sophie: altruistic. Yeah. One thing I, one thing I do want to say, so, fuck, what's his name? So Ilja is his mentor or one of his mentors is Geoffrey Hinton, who is the godfather of AI. And I remember watching a couple interviews with, with Geoffrey Hinton, where people had, I think people were speculating about like,
+0:19:54 Sophie: Ilya's issues with Sam. We haven't even touched, scratched the surface of that yet in this episode and it's common. But I think people who were aware of, you know, what had sort of gone down there were trying to get out of Jeffrey like, well, hey, like Ilya is one of your mentees. You're very close with him. You know him very well. And he has all these issues with Sam. So like, what do you think about that? And Jeffrey would always say like,
+0:20:24 Sophie: I trust Ilya 100 % and I believe that if he has seen something that he thinks is like, mm-mm, then it's really, it's bad. Anyways, just throwing that in there.
+0:20:38 Jess: Yep. Yep. That's, I think that's the one through line through all of this is that he has values and he's stuck to them. And Sam Altman is the opposite of that. Like Sam Altman's values have, change on whatever time of day it is and Ilya's
+0:20:50 Sophie: Mm-hmm.
+0:20:56 Sophie: Mm-hmm.
+0:20:57 Jess: Ilya's values have been the same from the beginning, which is he believes that safety and AI is the most important thing. He believes that AI is really dangerous and it has to be aligned with humanity and safety should be just as important as any other facet of the company. And he was recruited to OpenAI and I think he was getting paid $6 million a year at Google at the time.
+0:21:25 Jess: Just think about that for a second, if that being your yearly salary. And OpenAI could not pay that at all. So Sam, in his Sam scammy Altman ways, was able to persuade Illya, come with me. I'm gonna take you to OpenAI where it's, that's why they named it OpenAI. It's called OpenAI because it's open for, it's like to promote openness, transparency, safety for the people.
+0:21:55 Jess: and he, brought him over on that concept. So Ilya gets there being like really dedicated to this mission of open AI, this nonprofit centered mission. And of course, starts hearing about these conversations of changing to a for-profit and, and start seeing Sam's behavior. And a few years later, Ilya would eventually, create a bunch of like gather a bunch of data.
+0:22:24 Jess: and send it to the board and was proving to the board that this guy cannot be trusted. And there's actually like those memos and apparently Ronan Farrow has seen some of these, there's no evidence because Ilya did a really good job of making sure they like disappeared. They were like disappearing files or whatever. But apparently it was a bunch of evidence of all the ways that Sam lied.
+0:22:52 Jess: and acted like a sociopath and it was enough for the board to say, yeah, we got to call it. The problem was that was in the middle of a huge money-making deal that open AI was in with another company. And, so the second he got fired, Sam started making calls, went back to his San Francisco home, which would be like, would turn in sort of kind of into a war room over the next few days where
+0:23:20 Jess: his friends, investors, employees who are loyal to him would flock and it turned into sort of like a five day sleepover with Negronis and sweatpants and Chinese takeout. I think that's where the bulk of the movie is gonna take place and shit's just going down. So in my mind, I think what this article really brought forward to me from that five days was that I just...
+0:23:35 Sophie: Yep.
+0:23:48 Jess: hadn't really thought about in full, which I, or just really emphasized it for me, was when you have a board of people who are nonprofit leaders, who are thinkers, or maybe just like decent humans, and then your company starts getting attention and starts becoming profitable and the real power lays itself out in front of you, the board,
+0:24:16 Jess: That original board made him, and I say this with like absolute mourning is that this original board did not realize what they were up against. Sam Maltman was already a billionaire. mean, I'm million. mean, I don't think he's a billionaire, but he had, he was very, very rich. He had, he comes out of Y Combinator, which is a, which is a like startup generating billionaire like
+0:24:30 Sophie: Mm-hmm.
+0:24:33 Sophie: Mm-hmm.
+0:24:46 Jess: San Francisco Silicon Valley, rich white man connector machine. He was well, probably well more well connected and more powerful than this board was at the time. And they did not, they, by doing what they were hired to do was exactly how this all melted down. And I do think that they did not realize
+0:24:56 Sophie: Mm-hmm.
+0:25:16 Jess: I hate to say it, like they had no power in this situation. I still think they did, in the end of the day, they did the right thing. They did what they were hired to do.
+0:25:20 Sophie: None, none.
+0:25:25 Sophie: They did, yeah, that's it. And I think probably they also didn't realize that when you are, and look, all the people who were working at OpenAI, I'm sure were paid very well and were probably, you know, had worked in tech for quite a while and were at the top of their fields and were making really good money and were financially comfortable. But they were all the employees who owned stocks
+0:25:55 Sophie: What do call it? Shares, stock, they owned some of the company. Equity, equity, that's the word I was looking for. All the people who worked there who owned equity and everyone who worked there did own equity. They were all, they all stood to make several millions at least when, what was it that was about to happen? They were about to receive a big,
+0:25:57 Jess: Equity.
+0:26:22 Sophie: some other company was going to like invest in them or something right like it was on it was there was this deal that was about to go through and it was going to mean a huge thing for the the value yeah and so i think the board probably also underestimated that most of the people there if you thought to yourself like okay well me and my family could get a few million dollars from this and if
+0:26:31 Jess: their value is gonna, yeah.
+0:26:49 Sophie: you know, if Sam leaves, we might miss out on this money. Like I think they underestimated, I don't want to necessarily say humans greed and people's greed, but because I don't know what I would do in that situation. If I was working here and somebody was like, Hey, you you could stand to lose $3 million.
+0:27:07 Jess: Yeah.
+0:27:15 Sophie: because we want to be ethical and we want to get rid of this guy because he's not ethical, I might be like, well, shit, like $3 million. Like I could, I could set my kid up to have an amazing life with, with that, you know, like, so I think they didn't take that into account. anyways.
+0:27:34 Jess: No, and it was right at the time where they were like really taking off. And so it was just, it was a bad mix. But on top of that, it wasn't just the employees. Sam got in all of his most evil friends to help him in this situation. One of which is Chris Lehane, which we talked about last week or the week before one of these weeks who is just, he's like, he's the PR disaster fixer and he's behind the most evil, evil.
+0:27:40 Sophie: Mm-hmm.
+0:27:49 Sophie: Mm-hmm.
+0:28:04 Jess: evil lobbyist companies or lobbyist groups ever. And he was there. He's so evil looking and I hate him so much. Let me just read. I really hope he's in the movie just so that we can get. it would probably be. Why am I forgetting his name? Steve Buscemi. Buscemi.
+0:28:13 Sophie: he's disgusting. He I wonder who will play him in the who will play him in the movie, I wonder.
+0:28:28 Sophie: Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, totally totally
+0:28:33 Jess: Okay, so let me just read this quote from the New Yorker article about Lahane. Lahane has insisted that the firing... Okay, so this is after Lahane has come in and been like, I'm going to fix your image here, Sam. And I'm going to... I'm going to shame the board so hard and ruin their reputations for doing what they were hired to do. Lahane has insisted that the firing was a coup orchestrated by rogue, effective altruists, adherents of a belief of a system that focuses on maximizing the well-being of humanity.
+0:29:03 Jess: as if that's a bad thing, who had come to see AI as an existential threat. and then Reid Hoffman, the CEO of LinkedIn told Satya Nadella that the firing might be due to effective altruism craziness. I guess effective altruism is considered crazy. so it was, it really was just Sam being like, this fucking board thinks that they're more
+0:29:24 Sophie: Yeah.
+0:29:33 Jess: powerful than me. These are just a bunch of nonprofit goons. Like let's do this. So they, the board was removed and the only reason, the one thing I don't know if Karen how talked about, she might have, I just for forgotten it is that when the board was fired, they were like, we'll leave, but on one condition you investigate these claims, you investigate Sam Wallman. And so one of the new board, new board members was like, I'll handle the investigation.
+0:29:38 Sophie: Mm-hmm.
+0:30:03 Jess: And so it was like a really shitty investigation. There was no written report at all involved with it. It was just like, they interviewed a few people. That was it. It was like such a joke. There was no real investigation. And then they got a whole new board of all of his best friends and they moved on. And then eventually it would become a for-profit company. Elon is like, since then has been trying to sue the shit out of Sam Waltman, not successfully. And is just like,
+0:30:31 Jess: spending all of his money to target Sam and make him look as bad as possible, which I actually don't entirely think Elon needs to spend his money on. I think Sam does that on his own.
+0:30:42 Sophie: No dude, Elon. Like I know Elon has money to burn and I'm happy for him to waste his money, but like, just love that they, I just fucking love that. Because the thing about Sam is yeah, he thinks he's more powerful than obviously, you know, these altruistic nonprofit goons. But like, Elon.
+0:31:09 Sophie: pretty fucking powerful. I mean, he's a complete fucking psycho idiot, but like the dude's got some fucking money. like, you know, like I just, I hope he's a little bit scared. I just hope he's a little bit scared, you know?
+0:31:25 Jess: I don't even know anymore. think that... Okay, so like the article kind of tells the story about the blip or whatever, but then it goes, what the article tries to do is like get up-to-date sources and quotes and information about Sam and it's really a collection of like sort of mini vignettes of how Sam has acted one way and behaved.
+0:31:51 Jess: another or said something here and then did something else. it's not really like this, besides for the blip at the beginning, there's not this one big moment after that. It's sort of a collection of anecdotes about his behavior. And what I find really striking about Sam Altman that we've talked about this before that's different from other CEOs is that like, when he's in an interview, he is talking so softly.
+0:31:55 Sophie: Mm-hmm.
+0:32:21 Jess: And so in such a rudimentary fashion, that's very like, think, I think it's manipulative, but like you would never, if an alien saw an interview with him, he'd be like, that's just a little scared gay boy. Like that's not the owner of like a, of open AI. Like this is just like, like he's like, the shit that he says is so funny and off, off tone for the, the heaviness of
+0:32:29 Sophie: huh.
+0:32:41 Sophie: Yeah.
+0:32:44 Sophie: Uh-huh. Uh-huh. Yeah.
+0:32:51 Jess: what he's responsible for. I'm just like, how can this guy be the guy who's moving the mountains that are needing to be moved to run this company? I'm gonna read a few quotes, like, it is, that's the biggest thing to me is not the fact that he lies because look, if you're a lot, like I have worked at a company long enough. I was a VP at a small startup for two seconds and I got inside enough to be like, oh, okay.
+0:33:21 Jess: I see. I see. We, I get it now. We go into meetings. Yeah, we go into meetings and we lie. We lie, we lie, we lie. That's what we do. And then we hope that some of our lies become truth. And then when they don't, we've moved on. Like, it's fine. there's not a world in which the person who runs OpenAI is not a liar. Like, that's just like...
+0:33:23 Sophie: Yeah, yeah, this is how the C-suite Yeah, and we fucking lie. We lie about everything. Yeah, yeah Mm-hmm. Yeah
+0:33:39 Sophie: Yeah, oopsie. Uh-huh.
+0:33:47 Sophie: Right. Yeah.
+0:33:47 Jess: That's the only way open AI succeeds is with exactly the personality type that is Sam Wallman. Like honestly, all this article made me realize was like, oh, he's the only one who could do it because he's such a sociopath and he has to be soft spoken.
+0:33:52 Sophie: Mm-hmm.
+0:33:55 Sophie: Mm-hmm.
+0:34:03 Sophie: But, but, but.
+0:34:08 Sophie: he's the only one that could I mean, I still, I don't really agree with that. Because I think like, even though he has been so fucking shady, and so, and such a liar. I think that yes, okay, I know they're about to IPO, and they just got a record breaking amount of investment. But they're still not
+0:34:37 Sophie: profitable right now and he is so widely hated now and we're going to move into these attacks in a little bit but I wonder what would have happened if they had actually let him go. Like I wonder what would have happened for OpenAI if they had been able to like replace him. I think they put Mira Morati in there for a brief
+0:35:04 Sophie: period of time, like that five days, right? And then they were trying to get somebody else and it was like, but like, I wonder what would have happened for OpenAI if they were able to really position themselves as like an ethical AI company. Anthropics kind of trying to sort of do it now, but it's also like, yeah, we don't really believe you. Like you're better than these other ones, but you're still, you're still shady as fuck. But like, I really wonder, like, what would have
+0:35:05 Jess: Mm.
+0:35:32 Jess: think it would have failed. mean, Silicon Valley operates on this exact energy and the only way you can get investment without a product is by behaving this way. mean, I think as a nonprofit, were, when you are focused on safety and alignment, you can't be a hundred percent focused on profit.
+0:35:46 Sophie: Mm. Mm-hmm.
+0:36:02 Jess: And I feel like the pressure, I mean, I don't know. We'll see. We'll see what happens. But again, yeah. And the Anthropic, they're do, Anthropic is, you're right that Anthropic is doing a lot better in terms of public image. I think it would be worse if they didn't have open AI to deflect their own bad behavior. Like Anthropic is still doing a bunch of shady shit, which we're going to talk about later. But like, you're right. Sam Waltman, I don't know. It's like,
+0:36:02 Sophie: Mm.
+0:36:15 Sophie: Mm.
+0:36:20 Sophie: Mm-hmm. Mm-hmm.
+0:36:25 Sophie: Mm-hmm.
+0:36:31 Jess: I feel like Sam Altman's soft-spokenness and confusion. He's like the soft-spoken version of Trump. Like he says crazy Trump shit, but Trump is all like, it's not, not soft-spoken. And Sam Altman is like, and he's talking like this. And you're just like.
+0:36:40 Sophie: Yeah, yeah, yeah, yeah.
+0:36:47 Sophie: Yeah, do you know who he actually doesn't remind me of the soft spoken version of Trump? He reminds me of the soft spoken version of JD Vance. Because JD Vance is also highly educated, has an impressive vocabulary, come across as, I mean JD Vance comes across as completely arrogant and smug.
+0:36:57 Jess: totally.
+0:37:12 Sophie: But he is also the type of person who is a total prostitute in terms of what he is willing to say. And just a complete and utter liar. Whereas Trump, think Trump like, he lies all the time, but I think he's so dementia ridden that he like believes, he believes a lot of the shit. Whereas JD Vance, you can see that guy and you're like, you're straight up lying and you have no conscience about it. And you will just pivot.
+0:37:19 Jess: you
+0:37:22 Jess: Yeah.
+0:37:28 Jess: dumb. Yeah. But
+0:37:38 Jess: But like, JD Vans will try to, like you said, he'll flex his intelligence and Sam doesn't. Like that's the weird thing about Sam is like, he doesn't flex his intelligence. He's like constantly.
+0:37:45 Sophie: Mm.
+0:37:48 Sophie: Mmm.
+0:37:54 Jess: stepping forward with like a feeling that he's being really humble and he never uses big words. If you look at all his quotes, he's just like, hmm, maybe I'll think better next time about my decisions. Like he talks like that. Like he doesn't use big words. He doesn't, and they say that he doesn't even know much about coding or AI, which I don't expect him to. He's a businessman, but like he, he doesn't flex his intelligence. He actually seems like he
+0:37:58 Sophie: Mmm.
+0:38:05 Sophie: Mmm. Mmm. Yeah.
+0:38:16 Sophie: Mm.
+0:38:21 Jess: just got onto the scene and learned about AI yesterday and everything that he says. Let me just read a few examples of some things that I like pulled out. I used my little vibe coded app that highlights quotes from articles and exported a PDF. Artina, my official research assistant. Okay.
+0:38:25 Sophie: Mm-hmm. Yeah.
+0:38:33 Sophie: Love it! Athena!
+0:38:45 Jess: okay. Skipping forward a little bit. Okay. okay. So Alman was a Democrat, obviously most tech leaders were until Trump became president and then they weren't. but he has like a history of being a Democrat and his parents were Democrats. but after Trump got elected, like most tech CEOs donated to his inauguration and then needed to perform partnership with Trump and,
+0:39:14 Jess: On X, this is a quote from the article on X and his standard lowercase style. Okay. I'm stopping for a second to tell you. Do you remember what Sam Altman's Twitter bio says? I hate it so much. So I hate it so much. It just says AI is cool. guess.
+0:39:24 Sophie: No.
+0:39:27 Sophie: my God, what is it? What is it?
+0:39:33 Sophie: EWWW! SHUT UP! SHUT UP! YUCK!
+0:39:37 Jess: That's like if my fiance's at, he works in post-production. That's like his bio saying like, post-production is cool. guess I'd be like, we're not going on. I'm, we're not having a wedding. Like get out. is cool. guess like boner killer. Okay. But that like, but all lowercase that bio describes him perfectly. Like he's kind of a little like.
+0:39:46 Sophie: Get out. So, yeah. You fucking look- Shut up. My god. I just went f- Shut up! Yeah.
+0:40:03 Sophie: huh.
+0:40:05 Jess: He reminds me of like an emo boy that you would have messaged on aim in eighth grade that would come out as gay like three years later. on access in his standard lowercase style, Alman wrote, watching POTUS more carefully recently has really changed my perspective on him. I wish I had done more of my own thinking. This was Trump first. Yeah, like that's like how he talks. I'm just like.
+0:40:08 Sophie: Yeah.
+0:40:13 Sophie: Yes, yes.
+0:40:33 Jess: Trump on his first day back at office repealed Biden's executive order on AI. Sam Altman's quote.
+0:40:38 Sophie: Mm-hmm. That's the thing people need to remember. Listen, Biden did a lot of dumb shit, but the Biden administration was heavily trying to regulate AI. before people were even talking about it. So like, yeah, just to put that on the record.
+0:40:50 Jess: Yeah, before it was even like huge. Yep.
+0:40:58 Jess: Another quote from Sam. Trump has found an effective way for the Trump administration. wait, nevermind. Sorry. Cut that. Okay. So wait, I'm jumping around. Sorry. Stand by.
+0:41:19 Jess: Okay, nope. My Artina app not doing what it's supposed to do.
+0:41:26 Jess: Okay, here's another quote of Sam just like talking about AI. My definition of winning is that people crazy up level and the insane sci-fi future comes true for all of us. I'm very ambitious as far as like my hope for humanity and what I expect us all to achieve. I weirdly have very little personal ambition.
+0:41:33 Sophie: Mm-hmm.
+0:41:54 Jess: No one believes you're doing this just because it's interesting. You're doing it for power or for some other thing. He talks again, he's like always saying like, I'm, famously at a hearing when he wanted to become a nonprofit. they were like, Sam, do you make any money? or how much do you make from open AI? And he was like, I don't, I don't make any, income from opening. I do this because I love it. Like he's like,
+0:42:18 Sophie: Mm.
+0:42:22 Sophie: Yeah, yeah.
+0:42:25 Jess: What does that remind me of? It's like, it clueless? Is it like, I am picturing like Regina George sorta. I think you might've made that comparison a few episodes ago. Like it's just a very like ridiculous performance of humility. He has two cars. One of them is worth $4 million and one of them was worth $2 million. And he's like, I do this for, because I love it.
+0:42:30 Sophie: It's... Yeah. Yeah.
+0:42:41 Sophie: It's so ridiculous. Yeah, it's so ridiculous.
+0:42:51 Sophie: Yuck.
+0:42:54 Jess: I'm like, shut the fuck up. Anyways, there's many, many quotes in this article where he's just saying stupid shit like that. You could literally look, I mean, if you're listening to this podcast, you've probably seen a TikTok reel of Sam Altman saying something in the matter, something similar where he's like, humans use a bunch of energy just like AI does. Just body, body, body. He says so many, he uses very small words.
+0:42:55 Sophie: Yuck. Yuck. Yeah. Yeah.
+0:43:22 Jess: It tries to be very humble. don't, I want to see what he's like when it's like when he's pissed. I want to see what he's like when he's like ready to compete. I want to see what he's like when he's like, I have to win. But all of his interviews, he's just like, I don't know. My eye is big. I'm scared. Like I just don't, I don't get it.
+0:43:29 Sophie: Mm-hmm
+0:43:41 Sophie: Yeah. Yeah. Yeah.
+0:43:48 Sophie: Yeah, it's a performance. He's like, it's like I always said, like he's the wolf in sheep's clothing. And I think he, in his mind, he thinks, well, if I'm not coming out here being openly psychotic like Elon, I can make people trust me. Like if I'm just coming across as this humble, thoughtful guy who's very soft spoken and
+0:44:13 Sophie: doing it because I love it, no one's gonna know that I'm actually a fucking savage sociopath who will stab anyone in the back who tries to cross him.
+0:44:24 Jess: Yep. And, I think two of the biggest like betrayals, I mean, one of the big betrayals is that he, okay. I'm going to think of the three biggest betrayals I feel like, and his behavior as one turning a nonprofit company into a for-profit, but that, that was kind of expected. Like if a nonprofit starts becoming profitable looking, they're going to do what they can. But, it his dis like,
+0:44:54 Jess: disempowerment and just completely the complete breakdown of his alignment team. The alignment team is the team that's meant to make sure that the AI is safe. And that was a reason that so many people came over and he disassembled that department entirely, which is why Ilya would leave the company and why Dario Amadei would leave the company to start Anthropic among many other employees. So that's one big betrayal.
+0:45:24 Jess: the other is that he constantly goes out and talks about how important AI regulation is. He is practically in some cases begging to be regulated as a sort of, again, his like very humble, like, help me I'm po- like, like, just he's a, gotta, he's the first to admit he's a people pleaser and he avoids confrontation, but he almost goes over the top to like, you know, the kind of people pleaser
+0:45:51 Jess: I'm a people-pleaser, but I'm not the kind of that's going to worship somebody else in a scenario. And he's very much like that. He'll humble himself so much. He'll try to make himself super small as a way to show that he's a good guy. And he did that a lot in terms of the conversation of regulation while being best friends with Chris LaHaine.
+0:45:55 Sophie: Mm.
+0:46:19 Jess: actively pushing and being a huge huge part and absolutely taking down any chance of AI regulation. He is very very adamant that there is no AI regulation and is a lot behind a lot of the very evil lobbyists who got Newsom to veto protecting children and got Trump to completely get rid of the Biden executive order who tried to
+0:46:47 Jess: I mean, it goes on, the list goes on and on on. He's been behind a lot of that at the same, within the same day of coming online and being like, we got to regulate this dangerous AI. The other, the third betrayal, this one, I knew that he was doing business with the Gulf, but I didn't realize how bad I was. So, but you know, basically like the UAE and
+0:47:16 Jess: Uh, and other countries in the Gulf are really hungry for AI infrastructure. And the U S government doesn't want that because you're giving AI, uh, you're giving AI power to these very, uh, risky countries, but, uh, it's, they've got a lot, a lot of money to spend.
+0:47:38 Sophie: But, the US government doesn't want that, let's not forget that Trump did a deal with the fucking Saudis so that he could personally make billions of dollars from giving them microchips. So like Trump threw America under the bus there. So when we say the US government, we don't mean President Trump.
+0:47:52 Jess: Yep.
+0:48:05 Sophie: He has his own fucking agenda. Carry on.
+0:48:08 Jess: Yep. So, Ben Salman, who is like a, and the UAE leader, sorry, I'm getting my countries mixed up. Ben Salman is, what's the evil one?
+0:48:33 Jess: Is it the UAE, the evil one?
+0:48:36 Sophie: so I think they're all kind of fucked up. Saudi? Saudi I think? I think that was... yeah I think that was Saudi.
+0:48:37 Jess: What's the one that chopped up the journalist?
+0:48:46 Jess: Yeah, you're right. So Ben Salman of Saudi Arabia wanted Sam to be on the board of this company. And a hit squad reportedly acting on Ben Salman's order. This was when, if you don't remember, they strangled that Washington Post journalist who had become critical of the regime and used a bone saw to dismember him. A week after that,
+0:49:07 Sophie: Mm-hmm.
+0:49:12 Sophie: Mm-hmm.
+0:49:15 Jess: that story broke, the dismemberment story. It was announced that Sam Allman had joined the Saudi Arabian advisory board for a company called Nihalm that would have built a city of the future that Ben Salman hoped to build in the desert. And the policy director of OpenAI, who's now at Anthropic, by the way, was like, dude, you cannot be on this board. It was a week after this.
+0:49:42 Sophie: And let's remember as well, let's keep in mind, to try to put this into context, you guys may remember that a bunch of comedians got so much shit and was essentially kind of cancelled, even though cancel culture doesn't really exist anymore, their fans turned against them so hard because they were going to the Riyadh Comedy Festival.
+0:49:58 Jess: Yeah.
+0:50:11 Sophie: And that was also after this journalist had been murdered. And people were like, how the fuck can you guys take money from the Riyadh Comedy Festival and go and do comedy there for these people when this country literally slaughtered and dismembered one of our journalists? And a lot of those, some of those comedians dropped out, some of those comedians justified it, but got a lot of fans being like, we don't support you anymore, fuck you, you're a sellout.
+0:50:38 Jess: And that was probably like 10k that they got.
+0:50:40 Sophie: Pro, yeah, like I think they were paid very well, but like that's a one-off gig, right? That's a one-off gig that these comedians were gonna do. And a lot of these comedians were probably not, not super, they probably could have used the money. You know what I'm saying? Sam, like, don't you fucking have enough already, you disgusting, like, and you're on the board doing an ongoing, like fucking.
+0:50:56 Jess: Yep. Yep.
+0:51:08 Sophie: collaboration. It's not just a one off gig. Like just to try to put that into context is like remember how mad everyone was at these comedians who were literally just going there for like a week. And I don't think the comedians should have done it. I think it was kind of shitty and they sold out. But also I'm like, I feel like I don't I this is the first time hearing of this story about Sam and the comedians was a huge story. This story about Sam. I'm literally hearing it for the first time.
+0:51:37 Jess: Yeah. And to add to that context, mean, this is the UAE, but like I always, like they're trying to build a bunch of data centers there, which I'm like, you know, we've heard the data center story a lot, but this really put it into context for me about how big this deal is. OpenAI plans to build a data center campus in Abu Dhabi, which is seven times larger than Central Park and consumes roughly as much electrical power as the city of Miami.
+0:52:04 Jess: So this isn't just like a, let's try this out. Let's pull the data center. And also like, this is not a great place to do that. Anyways, the article is good. If you wanna know the drama of Sam Altman, if you wanna feel you're in the drama of it, read the Karen Howe, beginning of the Karen Howe book. If you wanna just know more about why Sam Altman is a sociopath, read the article. But again, I do kind of feel like...
+0:52:30 Jess: The craziness of OpenAI's success is in part because he knows how to people please, he lies in the room, he constant repeat of everything, of many of these stories in this article or that he just like, he'll say shit in a meeting that his employees around him have never heard and know isn't possible. But that I've heard that every CEO.
+0:52:38 Sophie: Mm-hmm.
+0:52:57 Jess: that I've ever heard about or met, that's the same story. So it's like, Sam is not really special in that way. Yeah.
+0:52:57 Sophie: Yeah.
+0:53:00 Sophie: Yeah, that's how they fundraise. yeah, that's, and that there's so many shady CEOs. I mean, everybody thought Elizabeth Holmes was brilliant until she got busted, you know? Like people are like, wow, she's so, wow, let's give her all this money. Like, and it was all lies and it just so happened that she got busted. But a lot of these guys don't get busted. I will say, and this is wishful thinking, but while OpenAI maybe,
+0:53:11 Jess: Yeah.
+0:53:15 Jess: Exactly.
+0:53:29 Sophie: has been able to get all this investment because Sam is an incredible liar. I do think that in the end, when all is said and done, he is going to be the company's downfall. If he has made the company what it is, I think he's going to also destroy the company.
+0:53:49 Jess: I totally agree. that, someone in the article is quoted being like, Sam will go down in flames as the Bernie Madoff of AI, of technology. And I believe that to be true. there also the article I should mention said that there was a rumor flying around that he was going to step down.
+0:54:02 Sophie: Wow.
+0:54:12 Jess: eventually. And it was, someone was like, not true, but that he was looking at stepping down and that, what's her name? God, we'll cut this, but another girl at the company. but, I actually, I don't know. I would be, would tremble to see who would follow Sam Altman. Cause I get, I, I think Sam Altman is powerful and a liar, but I think there are actually scarier.
+0:54:15 Sophie: Mm-mm.
+0:54:42 Jess: I feel like somebody who is like better at messaging is a little bit scarier. Like in a little, in a way, Dario is a little bit scary. Sam is at least so bad at he's so, careless and what he says, like you mentioned like his public, you know, I said that no one else could do it. It's sort of like the perfect, the perfect transition at this point would be to get in another CEO because it's like,
+0:54:50 Sophie: Yeah.
+0:55:11 Sophie: Mm-hmm
+0:55:11 Jess: He did all the lying he needed to do to get this in much investment and to get to this point, the public image is so bad. Maybe this is a great time to swap in another CEO who's better at like being real and like still probably a horrible person, but someone who's just a little bit more like, I'm a business person. I'm not trying to change hearts and minds. I'm not trying to lie. I'm just gonna be honest and try to win.
+0:55:16 Sophie: Mm-hmm.
+0:55:27 Sophie: Yeah.
+0:55:33 Sophie: Yeah.
+0:55:37 Sophie: Yeah. Yeah. Yeah.
+0:55:40 Jess: Like that might be the perfect step for them.
+0:55:45 Sophie: Yeah, I think, I think what's happening right now. And do you have more on this article or should we pivot into the his attacks? Because I kind of want to, yeah.
+0:55:56 Jess: We should pivot. I just wanted to mention, I said this to you over a text that I've decided to learn. Survivor was mentioned in this New York article. If you listen to this podcast, you know I'm big Survivor fan. Last night's episode was amazing. also, Survivor is huge among the gay community. Sam Altman is in the gay community. In this article, it is mentioned that he, I don't know why this was even brought up. Why are they?
+0:56:18 Sophie: Ha
+0:56:22 Jess: What are they trying to say? Sociopaths watch Survivor? Like that's so fucked up. But apparently there was a New Year's Eve party in his Hawaiian home that was Survivor themed and men's shirts were off and Jeff Probst was there. And I was like, get your AI out of my Survivor. Anyways, let's pivot.
+0:56:35 Sophie: Mm-mm.
+0:56:40 Sophie: out, get out, get the fuck out. Although a survivor will always be saved in my opinion because Mike Wyatt was on there. also John Favreau from, gay, yep. And John Favreau from, sorry, John Lovett from Pod Save America, who is one of the most ethical gay men out there, yeah.
+0:56:52 Jess: Okay.
+0:56:56 Jess: John Lovitz.
+0:57:02 Jess: Yes, you're right. You're right. right. Yep. Yep.
+0:57:04 Sophie: Two gays that we love, Mike Wyatt and John Lovett. So survive is okay in my book for a while. Shall we, my God, we've gone for an hour. Okay, what do you think? What about if we, that was the bulk, okay. Maybe we, about, okay, let's go to the attacks and then I'm thinking, is there a lot to say about Methos or not?
+0:57:17 Jess: the book.
+0:57:19 Jess: There's not a ton to say about the attacks.
+0:57:29 Sophie: Cause maybe we could even break, okay. We could even break that off into its own separate video. Okay. let's just go for it. Okay. all right. So, now Sam, talk to me about these attacks that were, I don't know whether the attacks happened after the article came out or before the article came out. They did. you, okay. So,
+0:57:30 Jess: kinda sorta, but I can keep it short, but I think it's important.
+0:57:36 Jess: That's true. Yeah. Let's just go for it.
+0:57:55 Jess: They did.
+0:57:57 Jess: after.
+0:57:59 Sophie: talk me through this and then I have a lot to say. I have a lot to say.
+0:58:00 Jess: Yes.
+0:58:03 Jess: Okay, okay, great. on the morning of Friday, April 10th. Okay, let me back up for a second. Two attacks happened in Sam Ullman's home last weekend.
+0:58:15 Sophie: I only found out about the second attack like yesterday. Somebody was like, he was attacked again. And I was like, what? First of all, okay. Somebody was like, somebody said he was attacked again. And I was like, they were like, it wasn't the Molotov cocktail. And I was like, another one? Quick sidebar. I did not know what a Molotov cocktail was. And I was like, never, never.
+0:58:18 Jess: Yeah.
+0:58:21 Jess: Frazee.
+0:58:31 Jess: Yeah.
+0:58:37 Jess: You clearly have never played a video game.
+0:58:41 Sophie: But honestly to me it kind of sounded like a Moscow mule, which is my favorite thing to drink When I go out I was like, yummy
+0:58:45 Jess: Yeah
+0:58:51 Jess: You'd be like, a Molotov cocktail? I love those.
+0:58:56 Sophie: It's like if someone threw one of those through my window, I'd be like, thank you so much. But yeah, so anyways, I did not even know what a fucking mullet up cup.
+0:59:04 Jess: Can I get a skinny Molotov cocktail? my God, that's amazing.
+0:59:10 Sophie: Okay, sorry, I just had to say that I was like, I didn't realize it, but what it is is it's gasoline, right? And there's fire coming out of the top and then...
+0:59:20 Jess: It's like a bottle and a rag and you put fuel in the bottle and then you light the rag on fire and it's like a you throw it.
+0:59:25 Sophie: and you light the rag on fire and then you chuck it. That's risky. Cause if you get, if you could fuck that up. Yeah. Okay. Wow.
+0:59:31 Jess: You could fuck that up real easy. But it's in every video game ever. Like every survival game is like, you could find, if you collect a cloth and you collect a bottle and then you have this like bomb option if you run out of bullets. It's like in every video game. See, all the reason I know. It's probably video game inspired. Okay, so.
+0:59:47 Sophie: Got it, got it, got it. Okay, wow, wow. There you go. Okay, anyways. Okay.
+0:59:58 Jess: On, so this article came out April 6th and these attacks happened like four days later. I, I will say flat out, I do not think they're related. I think you don't get this, this article on Sam Altman, think is very tame and it's just like, he's a liar. I don't think there is enough in it. I did forget to mention, and I should mention this real quick. Sam posted a blog post after the article. wait, no, this is involved with the tax. Sorry. Cut this, cut this, cut this. Okay.
+1:00:13 Sophie: Mm-hmm
+1:00:26 Sophie: Mm-hmm, mm-hmm.
+1:00:28 Jess: I will bring the blog post up in a second because it's Okay, so a few days later on the morning of Friday, April 10th, a 20 year old Texas man, I should say man, he says that's a little boy, named Daniel Alejandro Moreno Gamma was arrested for throwing the Molotov cocktail at Sam Altman's mansion in San Francisco. Less than two days later, police arrested two people.
+1:00:29 Sophie: Mm-hmm.
+1:00:56 Jess: a 25 year old girl named Amanda and a 23 year old boy named Muhammad Tarek Hussein. Again, these are children. They fired a gun at Sam Altman's house from their car before speeding away. So this happened in the span of two days. And it should also be mentioned that with the stories also being reported earlier the same week in Indianapolis, an unknown assailant fired 13 shots into the front door of a
+1:01:25 Jess: politician Ron Gibson, who had just voted to approve a new data center against the public begging him not to and left a sign at his front door that said no data centers. So it's important to mention that because that's like all happening within the same week. It's attacks are happening. They don't know anything about that shooter, but the other two are the other three assailants on Sam Altman's house we know.
+1:01:31 Sophie: Mmm.
+1:01:44 Sophie: Yep. Yep.
+1:01:52 Jess: are just little babies. I think when I heard this story, I totally pictured a 37-year-old white balding male with a green army coat. These are babies.
+1:01:54 Sophie: They're young.
+1:02:03 Sophie: Mm-mm. I wanna talk more. I wrote notes because I think something is fucking happening. I, finish up with the facts. Okay.
+1:02:11 Jess: Okay.
+1:02:14 Jess: I think you should go for it. Those are the facts. think the only thing I want to add is, oh, the only thing I want to add is this is according to the San Francisco police. There's not a lot of information on this yet, but apparently after attacking Altman's house, the 20 year old Texan, Maria Nogama went to the open AI offices where he was arrested while banging the front doors of the chair and threatening to burn down.
+1:02:41 Jess: the building and he had like kerosene on him or whatever. Oh, and he also had a list of a bunch of other AI leaders and investors with their names and addresses on him. And we looked up this guy, the other assailants, like there's such little information on them. Like remember back when like 2016, when like you could find anybody on Facebook, like if you wanted to stock.
+1:03:05 Sophie: Yeah. Yeah. Yeah. Yes, yes.
+1:03:07 Jess: a man, a soccer boy, like you could find his entire life story. Maybe I'm old, but like that's not a thing anymore. Like people's whole lives, people don't post their whole lives anymore, especially young people. And I feel like, I really stroke. like, how come.
+1:03:15 Sophie: Mm-hmm.
+1:03:23 Sophie: You either do, I feel like it's one of two. You're either posting literally everything and you live online or you're like, fuck this, don't come near me, I'm not posting anything, I'm going private. Yeah. Yeah. Yeah.
+1:03:32 Jess: Yeah, or you're just completely anonymous. Like you have a username and that's all people know about you, you know? So I was disappointed to like that I didn't, I wanted to know about like, I can't wait for the article that comes out that tells me every single thing about these people because I genuinely want to know what Discord chat are they on that like made them want to be the people to do this and like what kind of, what pipeline are they on that sent them this direction?
+1:03:48 Sophie: Mm-hmm. Mm-hmm. Mm-hmm. Yep.
+1:03:55 Sophie: Mm-hmm.
+1:04:02 Jess: But we do know a little bit about Daniel Alejandro Marina Gamma who has a sub stack and discord which I haven't seen but the sub stack is very like You can tell he's a very young philosophical little right-wing boy who Has really deep thought like I it was very much like he's a think like he has like all these deep thoughts and doesn't like AI but he yes
+1:04:26 Sophie: Was he right wing? I read a little bit of his stuff and I couldn't tell. Okay.
+1:04:31 Jess: He had a lot of right-wing views and thinks that leftists are idiots. So pretty much right-wing. But he hated AI, which is a very much clearly nonpartisan issue. Yeah. Yeah, exactly. So I have a little bit more to add. I want to read you Sam Altman's blog post that he posted in the middle of all of this, but I want you to go first and then I will finish up with that.
+1:04:35 Sophie: Mm.
+1:04:40 Sophie: Mm-hmm. Mm-hmm.
+1:04:44 Sophie: Once again, a bipartisan, bipartisan issue. Yes. Wow. Yeah.
+1:04:59 Sophie: Okay. All right. Let me pull up my notes cause I feel like I may be about to go the fuck off. Okay. Okay. Um, so, oh, hold on. I need to actually stand by stand by. need to. Yep. Do it. Okay.
+1:05:05 Jess: Go off.
+1:05:16 Jess: I'm gonna do a little pour.
+1:05:44 Sophie: Okay.
+1:05:45 Jess: Okay, hold on. Okay.
+1:05:47 Sophie: Alright, so this to me, I also don't think that this article is what spurred this on. And I think we are now, well at least the US, is reaching full blown eat the rich mode. And I think it is, it's only gonna get worse. It is only.
+1:06:15 Sophie: going to get worse. And I was trying to think back because I feel like we've been rolling this way for a while now. so we talk about it every week, but I think it's getting worse. So just like, let's just have a little look at some of the things that have signaled to us over the last couple of years that we were headed in this direction. I was trying to think back. Obviously the one that stands out the most is
+1:06:22 Jess: We talk about it every week. It's getting worse.
+1:06:43 Sophie: Luigi Mangione. The fact that CEO, that he was the CEO of United Health, was literally assassinated in the street. listen, it's terrible. This man had a family and I feel very fucking bad for his family. This shouldn't have happened. But the fact that Luigi Mangione became like a fucking
+1:07:12 Sophie: Sign for the kids. The office that we used to, that you and I used to work at, my whole team, which was a bunch of lovely Gen Z girls, they fucking loved Luigi. They were Luigi, they were creaming their pants over Luigi. They were Luigi stans. but also all of those girls were also like, we can't afford to fucking live.
+1:07:28 Jess: dance.
+1:07:32 Jess: That's crazy.
+1:07:38 Sophie: Um, we are like, have a shit ton of student loan debt. like the Gen Z's are trying to enter the workforce with so much student loan debt. They can't get a fucking job because AI is eliminating all the entry level jobs. So like
+1:07:55 Jess: And this was before the AI, Luigi Mangione was like a little bit before the AI job scare was on level 10.
+1:07:58 Sophie: before, yeah. Exactly. This is what, exactly. This was our signal that like, uh-oh, things are maybe like, not gonna, we're heading in a bad direction where the people are gonna start to get pissed, right? So that was the first sign. And honestly, I really believe that even if Luigi wasn't fine as fuck.
+1:08:23 Sophie: I still think he would have had a lot of fans, even if he was like a schlubby, like nerd. You know what I'm saying? Like, because, it, it, it, it, it helped. Um, I may or may not have tried to find his sex tape online to no avail. Um, but I, he has a sex tape. Oh yeah. Couldn't find it. Don't worry. Um, so, so that was a sign of like, Oh,
+1:08:31 Jess: It helped.
+1:08:42 Jess: There's a sex team? my God.
+1:08:46 Jess: Yeah.
+1:08:54 Sophie: yeah, and this is why I'm not surprised at all that the people who did these attacks are in their 20s. Cause the people who are in their 20s have, most of them have spent their entire youth having Trump in their, as their sort of like main political figure. There was a brief
+1:09:14 Sophie: period where we had Biden, even then it was like all the, was, it's just been a fucking disaster for them, right? So that doesn't surprise me at all. I also think the fact that so, the other thing, the other thing that signaled to me like, is maybe not going so great, is, was when that fucking submarine exploded with all those super wealthy people inside. Do you remember that?
+1:09:42 Jess: Yeah, I didn't. That's interesting.
+1:09:44 Sophie: In what other circumstance, right? That was another big flag to me of like, we're going there. We're going into eat the rich mode. There was very little empathy for those people because we all sort of looked at them as like, like, yeah, you want to fucking take a submarine down to the Titanic while the rest of us can't afford to eat. Like.
+1:10:10 Sophie: We don't give a shit if that shit explodes. Like that's rich people shit. you know, like, but that was another signal to me of like, hmm, yeah. Like society is, the other one was like that Coldplay kiss cam when that CEO and his fucking, that like, it's like, there's a momentum. There's a momentum towards hating these super wealthy people.
+1:10:26 Jess: Ha
+1:10:36 Sophie: And then I think a turning point is now starting to come because millions of Americans got scammed into thinking that Trump was going to bring the cost of living down. I don't fully blame these people because they watched a ton of propaganda that played directly into their fears. meanwhile, the cost of living has never been higher. People can't afford to live in America.
+1:11:04 Sophie: And on top of that, Trump and his fucking family and his besties are making billions of dollars in backdoor shady deals and cheating and bribes, like either backdoor deals that are under the table or like fucking open bribes, right? So I think I'm starting to see a lot of people who were scammed.
+1:11:15 Jess: cheating.
+1:11:30 Sophie: into believing that Trump would help them with the cost of living are starting to realize they were scammed. And they are fucking furious as they should be, as they fucking should be. And I have a lot of fucking empathy for these people. I see a lot of really left-wing people saying, we should not welcome them back because it's their fault that we're in this mess. Like, no, like they got scammed, right? They got fucking scammed. So.
+1:11:36 Jess: Mm-hmm.
+1:11:56 Sophie: That people are fucking furious. They're absolutely fucking furious. And when you take away someone's ability to provide a decent life for themselves and their family, no matter how hard they work, you that like, that creates like a primal kind of if you can't feed your children.
+1:12:19 Sophie: and you're working 40 hours a week and you can't fucking pay their healthcare and their bills, that like creates a primal kind of rage that I don't think, you know, we've necessarily seen before in our lifetime, right? We vaguely remember COVID when there was fights over like toilet paper, right? Like everybody went fucking savage when we didn't know if we were gonna be able to get our toilet paper. That is like...
+1:12:40 Jess: Mm-hmm.
+1:12:46 Sophie: a tiny little bit of what is about to happen and what has started happening. I just like, and honestly, the fucking corporate Democrats need to go too because they're not gonna help everyone. Like we need to burn this shit to the ground and like eat the rich, fucking eat the rich, like have a fucking barbecue, cheers your Molokov cocktails because like this...
+1:13:07 Jess: rebuild.
+1:13:14 Sophie: or has to burn the fuck down. But like, yeah, you, there is nothing scarier than a person who feels like they have nothing to lose. And we are creating an entire generation of people who feel like they have nothing to fucking lose. So like, burn it down.
+1:13:37 Sophie: Hahaha!
+1:13:38 Jess: I don't know if we can incite violence without getting in trouble, but I'll let you cut around that. I will, the other thing too is like, it's one thing to sort of be born with a disadvantage and then always have a disadvantage in life. It's another thing to have hope growing up as a child because your parents didn't have college debt or they had
+1:13:42 Sophie: I know, they might never let me back. They might never let me back into America, but yeah.
+1:14:02 Sophie: Mm-hmm. Mm-hmm.
+1:14:07 Jess: generational wealth. And then for me, and I feel like a lot of other people too, and I moved to LA so it was heightened. When you turn 22, you can't like, or 23, you've just graduated or you just sort of like are now splopped into the career, into the career world, the workforce. And you're like, oh, this is not,
+1:14:34 Jess: the life that you guys all painted. Like this is not the picture you guys all painted for me. This is not what I was promised. And in fact, this is terrible. And none of you quipped me for what this is gonna be. Instead you pretended like I could be anything I wanted that if I did what I loved, I would never work a day in my life. And then if I dream big enough that I can achieve anything.
+1:14:39 Sophie: Yeah? Yeah?
+1:15:01 Jess: And that if I work hard, I will earn a living and I will perform all the regular adult life events in the exact order that I should be. And then I eventually I'll own a home, body freaking blah. And when the reality hits, it hurts. And I was genuinely depressed. I mean, I had to get medicated. I mean, it was like, I would say I cried. There was like a year I cried every day straight.
+1:15:15 Sophie: Yeah.
+1:15:20 Sophie: it's bad. Yeah, totally.
+1:15:30 Jess: the becoming the birthing into adulthood because it's so painful, which is like kind of spoiled to say, but.
+1:15:34 Sophie: Mm-hmm. Mm-hmm. It's so fucking painful because there's no But there's no way to get ahead right now if you aren't already if you aren't already in the Epstein class Like there's no way to get ahead.
+1:15:48 Jess: Right, but this was, and this was back in, I'm old, so this was back in the Obama era still. And so there was still hope to be had, and I was that depressed. Can you imagine turning into an adult right now? I would be in Discord chats, deep in Discord chats.
+1:15:53 Sophie: Yeah, yeah, this has been, there was still some hope. Yeah, now there's no fucking hope.
+1:16:03 Sophie: you would be like, my God, totally, 100%. I'd be getting radicalized like from daybreak to sundown. I have a couple.
+1:16:15 Jess: I fear for Sophie being 23 and in 2026, like, get me as far away from Sophie Webb if she was 23 right now.
+1:16:21 Sophie: My God, seriously. my God. She would be raging. She'd be leading a cult, no doubt. I have a couple of facts I want to spout off. Also, we don't need to put these in the app. can clip them, but just for the record, let me fucking give you, let me give you some stats. Okay. So part of the reason why this shit is like,
+1:16:52 Sophie: Why this is just so bad is like the wealth income gap. Now, some of you guys might have heard this statistic before, but in 1978, the average pay of a CEO was 31 times what the average employer at that company would work. In 2024, and I'm sure it's gotten, I could only grab 2024, but I'm sure it's gotten worse since over the last two years.
+1:17:21 Sophie: In 2024, average salary of a CEO was 281 times more than an average employee at the company. that's an 81 % surge, right?
+1:17:45 Sophie: Um, hang on, wait, pair it with the Oxfam figure. Billionaire wealth reached a record $18.3 trillion in 2025. And that is an 81 % surge since 2020. So like, it's not that we're just imagining this. Like this is absolutely happening. The statistics are there. There are now more billionaires in the world than there ever have been before. Um, and meanwhile, average people are getting
+1:18:16 Sophie: just more and more broke. and yeah, so the climate, like, you know, this Sam Altman attack, I think there's just gonna be more and more and more attacks like this. But yeah, we've seen this stuff coming. Another thing that happened recently was, I don't know if you guys heard about this, but in California, Ontario, California, a worker,
+1:18:43 Sophie: at speaking of toilet paper, a worker at Kimberly Clark warehouse set fire to a 1.2 million square foot warehouse. He set that shit on fire. He worked there and he fucking, maybe it was a Molotov cocktail, but he fucking set that shit on fire and destroyed about $5 million worth of inventory. And as the fire burned, his recorded statement was, all you had to do was pay us enough to live.
+1:19:13 Sophie: Um, and so like we are going to just keep seeing more people like this guy, more people like Luigi. Um, and like, I, yeah, I really think that like, there's nothing for us to fucking lose and Gen Z like, if you don't have rich parents, I am so sorry, you guys, like it's, I don't know what to tell you. I mean, I'm a millennial and I'm, I'm
+1:19:25 Jess: Because, collectively, there's nothing for us to lose.
+1:19:40 Jess: We should start.
+1:19:42 Sophie: pretty broke, like, I don't know what to tell me either. I'm just like, okay, like, at least, yes.
+1:19:47 Jess: We should start an adopt a Gen Z kid. And we just like, you get like a little picture mailed to you and it's like a Gen Z. And it's just like a picture of them giving you the Gen Z stare.
+1:19:54 Sophie: Yes! Sponsor a Gen Z. Yeah. Yes, totally. Oh my god. Yeah. Yeah. Yeah. Anyways, that's my rant. Yup.
+1:20:07 Jess: Another demographic or another poll, NBC did a poll and the demographic groups with the most negative, they basically got the opinions of AI of a bunch of different aged people. The demographic groups with the most negative views of AI are voters ages 18 to 34, among whom the net favorability rating for AI is minus 44 and women ages
+1:20:33 Jess: 18 to 49, also had like the second lowest rating. The two groups with the most positive views of AI are men over 50, which of course is, that checks out. I kind of like, I'm not surprised, but in another way, like, there's always been like a history of young people adopting technology before older people. And right now it just is like,
+1:20:48 Sophie: Mm-hmm, yep.
+1:21:03 Jess: not the vibe. I wanted to mention too that after the Molotov attack but before the gunfire attack, Sam Altman posted in his personal blog and he posted a photo of his husband and his son. This is also after the New Yorker article came out. And he singled out the, he blamed the violence on the media.
+1:21:29 Jess: And on the climate of, he did mention the climate of anxiety around AI. He singled out the New Yorker piece in which he said, this is his quote, there was an incendiary article, bad choice of words, about me a few days ago. Someone said to me yesterday, they thought it was coming at a time of great anxiety about AI and that it made things more dangerous for me. I brushed it aside. Now I'm awake in the middle of the night and I'm pissed.
+1:21:57 Jess: and thinking that I have underestimated the power of words and narratives.
+1:22:03 Jess: I don't understand. I don't understand. Okay. Then he goes on at the end of the blog post, my personal takeaway from the last several years and take on why this just like think about how it's like he just speaks like he's five. My personal takeaway from the last several years and my take on why there has been so much drama between the companies and our field comes down to this. Once you see AGI, you can't unsee it.
+1:22:03 Sophie: Shut up! Shut the fuck up.
+1:22:33 Jess: It has a real ring of power dynamic to it and makes people do crazy things. I don't mean that AGI is the ring itself, but instead the total totalitize totalizing philosophy of being the one to control AGI. Um, he's comparing AGI to Lord of the Rings and he's also, um, he's like it.
+1:22:55 Sophie: my God. These fucking losers and their Lord of the Rings. Like, my God.
+1:23:02 Jess: in his posts, he's like, can't help himself. He can't help, but make sure he hypes up AGI by saying, once you see it, once you see AGI, you can't unsee it. And what's his name? What's the blood on the machine author? Whose name I'm forgetting. Brian Merchant. He wrote about this in a sub stack and he made a point that was like,
+1:23:10 Sophie: course.
+1:23:14 Sophie: Yeah. Yeah.
+1:23:31 Jess: Sam forgot that in Lord of the Rings, the only solution to the Ring of Power was to throw it in Mount Doom so that no one would ever find it again. Like, he's making a comparison to the Lord of the Rings.
+1:23:42 Sophie: shit, shit. Like honestly, that is him trying to come out after this article and after this attack and being like, guys, don't blame me. Like AGI is so powerful and amazing. Read the fucking room, bro. Read the fucking room. And like you can't, the,
+1:24:08 Sophie: We said this last week, the toothpaste is out of the fucking tube. It's too late. It's too late to get people on board with AI. The ship has sailed. All you can try to do now, in my opinion, all you can try to do to save your ass is to now go down the path of lying to everybody that you're going to provide them with a...
+1:24:34 Sophie: universal basic income and abundance that everyone's going to get abundance and not have to work anymore. And I'm sorry, but like I, I know there's a lot of dumb people out there. Look where we are right now. But like, I don't think people are that dumb because all we need to look at is see that all you billionaires, all you corporate people, you can't even pay your fucking taxes. You will not pay your taxes and
+1:25:00 Sophie: you're expecting us to believe that you are going to just hand out, just throw out dollar dollar bills like, yes, abundance to all. No, you're gonna make us your fucking slaves. Like we're not falling for this. We're not fucking falling for this. Read the fucking room bitch.
+1:25:21 Jess: The thing we didn't even address here, which is the most important part, is this is all the making of the hype marketing of all the CEOs saying white collar jobs will be replaced, all entry level jobs will be replaced. All the CEOs are saying it. All the investors are saying it. They're constantly talking about how jobs are dead. And it's been a, it's a huge
+1:25:39 Sophie: Yes, yep
+1:25:47 Sophie: Yes! So this is...
+1:25:51 Sophie: They made their own fucking bed here like hello guys But this is this is how it's gonna be if you want to hype up the investors Saying we're gonna eliminate all these entry-level jobs all these white-collar jobs if you want to hype up the investors That's great. Go ahead. Get your money get your bag But you also better fucking sleep with one eye open knowing that the millions and millions of people who relied on those jobs to feed their families
+1:26:20 Sophie: might be fucking throwing Molotov cocktails through your window and that's the price you pay. Like, that's it.
+1:26:26 Jess: Exactly that you're 100 % right. That is the price you pay. Scott Galloway was talking about this and he was saying how like, I mean, obviously we do not want violence. No one deserves violence, but he was like, you're going to get us banned from YouTube. Okay. But the, he's saying like, go to the,
+1:26:39 Sophie: I do. I want violence.
+1:26:45 Sophie: I know, I'll cut that, I'll cut that.
+1:26:55 Jess: show your power at the poll or at the voting booth. like, and the same, maybe the episode before the episode after he also talks about how all these people in power aren't conceding elections anymore. And it's sort of like you, you can't, I'm not saying he should have incited violence instead, but it's sort of like, I get it legally and.
+1:27:21 Jess: from a rural perspective, we're not on, that is a rule of terms of service on YouTube, Facebook, Twitter, like we're not allowed to incite violence legally, they can't incite violence. So to talk about the story, every single commentator, every single reporter has to say, I don't approve this. But it's kind of ridiculous to be like, just vote. mean, the other point I've made before is like,
+1:27:47 Jess: Sam Montman's a CEO, therefore he is a sociopath. So like this isn't news. Like we should expect all CEOs to be sociopaths. That doesn't mean we shouldn't criticize them and hate them and scare them because it's the only power we have. And when you've taken away the power of the American dream completely and you've completely ripped it out of our hands, there's not, and we are
+1:27:57 Sophie: Yeah, mm-hmm. Yeah, scare them. Yeah
+1:28:16 Jess: have a failing democracy, what choice do people have? people have said it before these attacks, like, you're gonna take, you're gonna promote that you're taking away all jobs and you don't think there will be a violent uprising? have you ever read a history book? Like, it's like, it's, I'm shocked that Sam Altman doesn't have good enough security already to keep this from happening. Like, he needs to move to like,
+1:28:33 Sophie: Yeah. Yeah.
+1:28:41 Sophie: Right?
+1:28:44 Sophie: He's bunkah. He needs to go to his bunkah. Yeah. He has a bunkah. That, yeah.
+1:28:44 Jess: an underground bunker. Yeah, like if he wants this life, if he wants this life and to be able to say this shit he says, he should absolutely live in a bunker. Like that should be a new law. If you're a billionaire, protect yourself and get your shit away from us and live in a bunker. Yeah. That's actually kind of a brilliant idea. Put them all underground.
+1:28:54 Sophie: Yes. Yeah. Yeah. But you can't live with us. You can't live with us. Go to your fucking bunkers, okay?
+1:29:06 Sophie: Seriously, my, my god. Yeah, like honestly guys, I'm sorry, but like fuck around and find out. Like that's what's happening right now, you know? my god. Okay, should we go to mythos?
+1:29:11 Jess: you
+1:29:17 Jess: Yep, okay, we should move on Yes, okay guys. I know this is a really beefy episode or maybe this is a video. I don't know But you might have heard that Anthropic announced that they have a new model called mythos and it this is gonna sound boring But I'm gonna make it not boring because it's so important. It is this shit is important I'm gonna try I'm always I
+1:29:39 Sophie: You better. You better. You know I don't like nerd shit. You know I don't like nerd shit.
+1:29:45 Jess: I know and then I think it's not and then you're like, still nerd shit. Okay. Look, so let me back up and just explain what a model is for a second. I know we know what we've heard a lot about AI models. So Anthropic is the company. They have an LLM called Claude and every few months they release a new model.
+1:29:50 Sophie: Let's go. Show me what you got.
+1:29:59 Sophie: Mm-hmm.
+1:30:15 Jess: which means it's a new version of Clot. If you work at a company and you work with documents or anything like that, you have versions, right? And maybe you've seen like, you have a version of something that's like version one, version two, version three, right? And some companies, you might be making such small updates on those versions that you don't wanna call it version two yet. You might wanna call it version 1.5. Maybe it's not, maybe you haven't made enough changes.
+1:30:44 Jess: to justify calling it version two. That would be a way, like you start making like, oh, I just changed one thing, so I don't wanna call it version two. So I'm gonna call it version 1.5. Sometimes if you make so many small versions, you're like, okay, I'm now gonna start calling it 1.1, 1.2, 1.3, and only when I've made so many changes, am I gonna call it version two. And then you're like, and that cycle repeats.
+1:31:13 Jess: So you start having 1.1s, 1.1s, 2s, and then version 2s, version 3s. And then maybe you're like on version 5 and you're like, I've made, I'm ready to make massive changes. I'm ready to make so many changes that this becomes an entirely different document or different file together. I'm now gonna call it Sophie. I'm gonna call my files Sophie. Okay, this is Sophie V1. Okay, then I make a few changes. This is Sophie 1.
+1:31:36 Sophie: Okay. Uh-huh.
+1:31:43 Jess: 1.2 and then the cycle continues and then you're like, okay, now I'm on Sophie 4.4 and now I'm ready to make this entirely a new product because I've made so many changes. Now this is Jessica. This is Jessica 1.1. That cycle continues. So that's how the models work with AI. So Claude has Haiku, which is a name of a model they have and they'll have Haiku 1.6, 2.4.
+1:31:45 Sophie: Mm-hmm.
+1:31:51 Sophie: Mm-hmm.
+1:31:58 Sophie: Okay.
+1:32:12 Jess: That's where you see all these 3.4s and 4.6s coming from. And what the difference between these models is, all it is, is that they're adding different types of parameters. So last week when we talked about the CLAWD leak, we basically were like, the leak just proved that there's a bunch of hidden prompts in the code. That's all it is, is you're telling the code, or the AI model, please don't be weird.
+1:32:25 Sophie: Okay.
+1:32:33 Sophie: Yeah.
+1:32:40 Jess: So maybe you have a model that is more for writing. So there's more parameters in that model that have to do with writing. There's more prompts hidden in the code that have to do with writing. Prompts take time and a human has to put in those prompts and a human has to think about those prompts and test out how the AI is gonna react to those prompts. Is it gonna behave? Is it not gonna behave? And so like the more parameter, like some of these models have trillions of parameters.
+1:33:09 Jess: that humans put in. Think about that. That takes a lot of fucking time. that's like, models are just a bunch of parameters and some have more parameters in one area, one sector, and some have more parameters in another. That's really, and more training data. That's really all it is. We act like it's this magic. It's not, it's just more parameters and more training data. There's the recap.
+1:33:33 Sophie: Mm-hmm. Mm-hmm.
+1:33:35 Jess: I said I wasn't gonna make it boring and I immediately made it boring. Okay, here we go. Anyways, okay. Last week, Anthropic announced their new AI model, Mythos. They also announced, this is too powerful, we will not be releasing it to the public.
+1:33:37 Sophie: Here we go
+1:33:55 Jess: I immediately, red flags went off for me. I was like calling bullshit immediately, but I was like, look, I'm gonna hold because everyone I listen to and respect is freaking out about this. like Hardfork, our New York Times podcast was like, they called this the biggest news of the year. And even,
+1:34:10 Sophie: Okay.
+1:34:15 Sophie: Uh-huh.
+1:34:21 Sophie: But has anybody seen it? Has anybody outside of Anthropic seen it?
+1:34:25 Jess: Yes. And I'm going to talk about that in a second. But even our, who's our guy who does AI video ethics or like teaches you how to watch AI videos. I forget his name.
+1:34:27 Sophie: Okay.
+1:34:37 Sophie: Jeremy, Jeremy somebody, Showtools. He used to be called Showtools, but then he just went by his regular name. Yeah, it's Jeremy someone.
+1:34:42 Jess: Showtours?
+1:34:47 Jess: went by his name. He was even talking about the scariness of Claude's mythos. So they were like, it is too scary. We cannot release it to the public. It's too powerful. And if we did, it would get in the wrong hands. So instead, we're gonna give it to a few select companies. So the reason they're saying it's so powerful is because it has
+1:35:16 Jess: crazy cybersecurity capabilities, unmatched. they tested it on hundreds of web browsers and networks and it found a million, not million, 500 vulnerabilities that nobody's ever found before. They're also called zero-day vulnerabilities. That means nobody's ever found them.
+1:35:41 Jess: If you're a nerd and you want to see what kind of vulnerabilities these are, it's actually fascinating to see where they find the holes in this code. But they're like, found, I'm sorry, I said 500, thousands of high severity vulnerabilities, including some in every major operating system and web browser. This is a quote from Anthropic. Given the rate of AI progress, it will not be long before such capabilities proliferate.
+1:36:08 Jess: potentially but beyond actors who are committed to deploying them safely. The fallout for economies, public safety and national security could be severe. Therefore, this is not a long quote, I'm paraphrasing. Therefore, we have created Project Glasswing. We are going to give mythos to Amazon, Thra, Anthropic obviously, Apple.
+1:36:34 Jess: Broadcom, Cisco, CrowdStrike, Google, JP Morgan Chase, the Linux Foundation, Microsoft, NVIDIA, and Palo Alto Networks in an effort to secure the world's most critical software. They're basically saying, we're gonna let them test it to run it past their own, like run it over their own code to make sure they patch any cybersecurity vulnerabilities so that they don't get hacked if we decide to release them those.
+1:37:03 Sophie: Wow.
+1:37:04 Jess: and the future. Before the public announcement, Anthropic briefed the government on Mythos and let them know about these cybersecurity capabilities.
+1:37:16 Sophie: And as we know, the government is not loving them right now. Not loving anthropologists. this feud.
+1:37:24 Jess: Yeah, that's the apparently in the midst of this, me reading about this, like the government is entirely ignoring the, the, what is it? The, ban on government using entheropic. Like they're totally ignoring it. They're like, yeah, okay, cool. Like we're still using it, because they have to. So I was definitely like, I'm, I'm at Zitron Pilled and I was like, I don't believe it for a second.
+1:37:40 Sophie: Right, right. Right. Yeah, yeah.
+1:37:53 Jess: Like I got to know, like to me, like the way AI works is that there's not some big breakthrough unless there's a new invention in AI and there hasn't been. So that just means to me, you just put more parameters into this model. So there is a, I have to give credit.
+1:37:53 Sophie: Yeah.
+1:38:05 Sophie: Mm-hmm.
+1:38:13 Sophie: Mm-hmm.
+1:38:21 Jess: to Cal Newport who is a YouTuber who's very fact-based journalist and he's amazing, amazing. And while everybody's fucking losing their minds on mythos, like I can't exaggerate how people are losing their minds. After all of these people I trust and listen to, all they ever, they agree with us that the hype is out of control. And if you follow Anthropic, you know that they are, they love
+1:38:50 Jess: capitalizing on cybersecurity fear. Like that's the thing is like they're constantly doing targeted research on cybersecurity vulnerabilities to like create a story and show how like it's a perfect way to generate hype but show that you're safe at the same time. It's like the perfect combination because you're not really focusing on alignment. You're focusing on cybersecurity and
+1:38:55 Sophie: Mm-hmm. Mm-hmm.
+1:39:01 Sophie: Mmm.
+1:39:08 Sophie: Mm-hmm.
+1:39:16 Sophie: The comms team, the comms team at Anthropic is incredible. Like, they're incredible.
+1:39:21 Jess: Incredible, incredible. And you should also know, like, look, I know I'm not an AI expert, but if you, like, all the people who are, again, I say this all the time, all the people who are hyping this are people who don't work in tech or they're startup founders. So like, just make, like, the amount of people who are coming forward and being like, the world is changing.
+1:39:39 Sophie: Mm.
+1:39:42 Sophie: Mmm. Yeah. Mm-hmm.
+1:39:51 Jess: And I'm like, you're like a commentator on like politics. Like, you don't know how this is built. Like, shut the fuck up. Anyways, I'm sorry. I'm like, so visitron-pilled. Okay, so, but here's what Cal Newport reported, which is so fucking important. First of all, consumer LLMs.
+1:39:57 Sophie: Yeah
+1:40:00 Sophie: Yeah. Yeah.
+1:40:05 Sophie: Hahaha
+1:40:12 Sophie: Mm-hmm.
+1:40:17 Jess: have been used for finding cybersecurity vulnerabilities since 2024. This is not new. are like, Anthropic is being like, my God, we're finding vulnerabilities in code. Yes, AI is very good at cybersecurity and it's very good at code. That was the only really the use case they could probably find for mythos. So they like pumped in the parameters to help push that along. But this is not new. There's many studies and many articles and many papers
+1:40:41 Sophie: Mm-hmm. Mm-hmm.
+1:40:47 Jess: about LLMs being used to find security vulnerabilities has been going on for years. The other thing is AnthroPix is like, no, no, no, it's finding new vulnerabilities, vulnerabilities that nobody's ever found before. Again, this is not new. In fact, Opus 4.6, which is a previous model that they have, they wrote about it and they're on their website. They said, this model, our previous model found,
+1:41:01 Sophie: Mm.
+1:41:15 Jess: 500 zero day vulnerabilities, which are decades old, almost word for word, in a previous model hidden in the notes of one of their releases, they are now saying about mythos. Like this, they, this has been going on, they've already had this capability, they just pushed it to level a hundred. They just put more parameters and more compute behind it and are just doing it on level 20 and making that the star of their story.
+1:41:36 Sophie: Hmm.
+1:41:44 Jess: with this new release. And then a bunch of independent cybersecurity researchers got these vulnerabilities and they got their cheaper open source models and put it against this code and said, find security vulnerabilities. And they were able to detect those vulnerabilities. So they did not need, they basically got a cheap model and achieved the same goal. So they did not need,
+1:42:14 Jess: Mythos to do the work that their open source cheap open source models did they were able to recreate the situation now You could argue this smaller open source models were put on a specific set of code base And we're like look for the vulnerability Versus I guess caught Claude mythos given, you know 500 different networks and web browsers or whatever
+1:42:39 Jess: And I highly, again, I highly recommend you go watch Cal Newport's video on this because he gives you all the sources. Here's the other thing is, so Anthropic gave one research group the ability to test mythos. And they were like, put it to the test and see how well it finds vulnerabilities. And we can put this graph up in the edit or Cal Newport shows this report.
+1:42:43 Sophie: Mm-hmm.
+1:42:46 Sophie: Yeah.
+1:43:07 Jess: It's done by an AI security institute. They tested its ability to, it's called capture the flag testing. It's when you're like, you knowingly have vulnerabilities in a set of code base and it's like, go find the issue. People training in cybersecurity are often put in a test like this. And they put all the AI models over the past five years in these tests. And although Claude Mythos is up,
+1:43:24 Sophie: Okay.
+1:43:28 Sophie: Mm-hmm.
+1:43:36 Jess: like near the top, it's not always at number one, but it's teetering above the other models in the most recent time. So if you look at the graph, it's like, mythos is not performed, like we're all acting like this is a profound, even the New York Times opinion article that came out recently, was like Thomas Friedman was like freaking the fuck out. And he was like, everything's changed.
+1:44:03 Jess: This is the new era, like we've reached AGI. And if you look at the graph, it's like, like beep. Like it is not this profound achievement, but Anthropic is smart. And they said, okay, we have this new model. This is my theory. Mythos is a good model. It's better than what we've made before. It's really good at cybersecurity.
+1:44:11 Sophie: God!
+1:44:15 Sophie: Yeah.
+1:44:33 Jess: because we've realized that Mythos is really good at code. So let's amp that up. Let's coding and enterprise partnerships are becoming more profitable than consumer use cases. So let's amp that up. Let's make it even better. Okay, but how are we gonna scare the shit out of people with this new model? Well, let's just really amp up the cybersecurity story. Again, they've done this before.
+1:45:04 Jess: the problem is it's a really heavy model and it's really expensive to run. So we're not, we don't have the compute or the investment like open AI does to justify releasing an extremely heavy model that costs thousands and thousands and thousands of dollars and a shit ton of infrastructure that we don't have to run. So what we can do is we could create.
+1:45:32 Jess: a group of companies, give it to them, build up and strengthen our enterprise relationship with these companies and be in the cool kids club of the people who get to have the better model while we generate hype around our model that the public doesn't get to experience. I think that this is a giant ploy to continue the hype, continue to get investment, give a better model to certain enterprise deals.
+1:46:01 Jess: and that they can't actually afford to run this with the public because it's basic scaling laws. If you want a powerful AI, you don't just generate magic. You have to build an infrastructure to back it up and you have to put a shit ton of energy into it and resources and they don't have that. And this is how they get around it. And this is how they profit from it.
+1:46:21 Sophie: Wow.
+1:46:24 Sophie: Do you think that it will ever reach the public?
+1:46:32 Jess: That's a good question.
+1:46:37 Jess: I think that they're gonna use this time to generate, to try and build the infrastructure to be able to handle it. And if they get there, they will. But if they don't get there, they won't.
+1:46:54 Sophie: Yeah, well.
+1:46:58 Sophie: That was a lot.
+1:47:01 Jess: But I'm shocked, I'm Sophie, I'm shocked how I thought this was gonna be really easy for me to find people calling this out as hype. And it wasn't, people are like, even Hank Green, who I really love was like, you should care about this, this is a big deal. And Hard Fork, they're boden owned, but.
+1:47:11 Sophie: Yeah. There's not that many. Yeah.
+1:47:30 Jess: Ed Zitron hasn't come out yet with his monologue about this. He will though.
+1:47:33 Sophie: We gotta wait for your boy Ed, we gotta wait for your boy Ed to do his with his filthy mouth just Absolutely shit talking this. Yeah, I love it
+1:47:39 Jess: He will, he will, he will. And he's gonna, what we always learn is we're aligned. But he, I'm shocked how many, I can't believe Hard Fork was like, this is the biggest news of the year. And it is an LLM that we don't even get to see. Like, and that we don't get to use.
+1:47:48 Sophie: Yeah.
+1:47:59 Sophie: Yeah, this is a little bit like Okay guys like We're like is this just like santa claus like we all just believing in santa claus here like or Like they're telling on themselves that they're like wink wink Wow Well, I guess we have to wait and see when do the when do these big companies when do these big companies get to try it because
+1:48:10 Jess: It's literally called mythos. Like, yeah, it is. It's a myth.
+1:48:22 Jess: I just.
+1:48:28 Sophie: Surely there'll be a whistleblower at one of these. Surely somebody will fucking blow the whistle.
+1:48:34 Jess: You would think, but like the thing that we keep learning over and over again is like, nobody knows what AI is. Like the only people who know are the few small group of engineers and researchers who are part of its making. And the problem is that AI kind of, runs itself, right? Like it's a black box. So the people who are discussing it and talking about it and selling it.
+1:48:42 Sophie: Yeah.
+1:48:55 Sophie: Mm-hmm. Mm-hmm.
+1:49:03 Jess: they don't know much about how it works. like, even if you give mythos to, and Sophie, we talk about this too, what we learn is every job we have, the higher up we get, you just realize how.
+1:49:06 Sophie: Mmm.
+1:49:17 Sophie: People have less idea. No one knows what they're doing. No one fucking knows. Yeah. Especially in big corporate, in big corporate companies. no one has a fucking clue what they're doing at the top. but, but I w yeah, I will say I know I'm friends with some devs at Google and they are very smart, very, very intelligent.
+1:49:20 Jess: shocking, like shocking how people in power.
+1:49:31 Jess: No, and they don't know what their own sauce is made of. Like they just don't know.
+1:49:46 Sophie: And I feel like if one of them, I've had some pretty deep convo's with them about AI and, and I feel like if one of them was given this, was given mythos and if they were one of the people responsible for like running it to test how safe Google's software was or whatever, I feel like if they saw
+1:50:16 Sophie: that it was not that great, they would call it out and be like, yeah, it's not that great. But would they go on the record saying it's not that great? No fucking way. Like I've asked them to talk about anything to do with AI on this. Like I've been like, hey, would you come on the podcast? We're a tiny show right now. We're brand new. We're a newborn baby. Like.
+1:50:43 Sophie: It's not like they're sh- and I also said you don't even have to use your real name You don't even have to like even show your face necessarily we can we can what do call it deep throat you? that came out wrong
+1:50:48 Jess: Yeah
+1:51:01 Sophie: But they have said, no, will never. And one of them has come out and been like, we're trying to use AI here and it's not really working that great. Like we have to double check all the code and the code is fucking up and blah, blah, blah. And I was like, that's super interesting. Like, I, can we talk about it on the show? Or like, can I, you know, and there he's like, no, no, no, no, no. They won't go on the record on a tiny little.
+1:51:29 Sophie: baby podcasts, they won't do it. Yeah, yeah. So I can absolutely see people at these companies running this software and maybe being like, okay, like, it's not that great. But I can't necessarily see anybody coming out and being like, guys, it's not that great. Don't worry about it. We're good, you know?
+1:51:30 Jess: That's crazy. That's crazy.
+1:51:50 Jess: Yeah. And the other thing too is like, it's not that it is amazing in itself that an LLM can find a, a vulnerability in code. Like that is cool. The point is that this is not a profoundly new development. Yeah. This is like something that's art. Like they've absolutely taken advantage of this and exploited it to their own. This is dot.
+1:52:04 Sophie: Mmm.
+1:52:10 Sophie: It could already do that. Yeah.
+1:52:19 Sophie: The coms team, man. It's the coms. It's the coms.
+1:52:20 Jess: This is Dario. 100%. This is their workaround on generating hype and it's working really fucking well.
+1:52:28 Sophie: It's working so well because while we're all over here absolutely hating open AI, throwing bombs in, homemade bombs into Sam Altman's house, the majority of people who don't know too much about AI will just hear the headline and be like, wow, wow, like Anthropic is like, they're like, we can trust them. They aren't.
+1:52:56 Jess: Yeah.
+1:52:57 Sophie: They didn't work with the Department of War. They said no, they're not rolling out this super, they're so responsible. Like, they're kind of genius. They're like, they're genius. They are playing the long game and it's working so fucking well. Like, and this is, this is why I think, like, this is where I think Sam falls short. And I don't think he's that much of a fucking genius because he has destroyed his public image. Like, destroyed.
+1:53:12 Jess: I don't...
+1:53:24 Jess: But they are lucky that, sorry, my lip gloss is my pointer now. They are lucky. Yeah, yeah.
+1:53:30 Sophie: So is mine, I've got my lip liner here and I'm like.
+1:53:35 Jess: The, the, I don't think they would be able to do as well if Sam Altman wasn't shitting the bed right next to them. Like when somebody's next to you fucking up, it is the best, like that is like the dream. It's like, not only are they making you look good, but like you're constantly getting a lesson in what not to do. Like my, I can't say that on the pod. I was just gonna say, I'm gonna say it anyway. My parents raised children after me.
+1:53:46 Sophie: Mmm. Mm-hmm.
+1:53:55 Sophie: Mm-hmm. Mm-hmm.
+1:54:05 Sophie: Mm.
+1:54:05 Jess: and I am much older than my younger half siblings. And I'm blessed to have that experience because as like an older teen and adult, I was like, okay, that's what I'm not gonna do. I was like, okay, great.
+1:54:07 Sophie: Mm-hmm.
+1:54:19 Sophie: See, I was the, yeah, see, I'm the, I'm the, in my family, I'm the open AI and my sister is the anthropic, like.
+1:54:30 Jess: Wait, is she older or younger?
+1:54:31 Sophie: And we're two years apart and she's two years younger. She is happily married, happily married to a wonderfully responsible man. They have two beautiful children. They own their home. Things are going great for them. Meanwhile, I'm over here just like fucking up at every turn, just going down in flames. And just like Sam, I will go down in fucking flames. Like I will, you know? So.
+1:54:34 Jess: out of that, okay?
+1:54:42 Jess: Yep, I'm the open AI of...
+1:55:00 Sophie: damn, but you're right. There's nothing for every hero, every hero story. There has to be a villain. Like it's, there's no hero without a, yeah. Man.
+1:55:00 Jess: Yeah.
+1:55:07 Jess: There has to be and you do a lot better. Like Star Wars is not as good without Darth Vader. Sorry, no nerd shit.
+1:55:15 Sophie: Absolutely not. No, you need that. Even I, I haven't seen any Star Wars movies and even I can agree with that. Like Darth Vader is an amazing villain. All I know about him is his theme song and the big weird costume that he wears. But I'm like amazing villain right there. Like anybody who's going up against this guy is gonna, yes. Classic.
+1:55:22 Jess: Yeah.
+1:55:36 Jess: Good versus evil, the most classic story in history and we humans crave it. We crave it.
+1:55:43 Sophie: They, we love it. We need it. We need it. my God. Okay. Can we wrap up this segment and move on to our very last segment?
+1:55:47 Jess: Yeah.
+1:55:52 Jess: Let's move on.
+1:55:54 Sophie: Holy shit, okay, I need to pee. We're at two hours. Should we just keep recording? We have to because otherwise it'll, all right. Give me one minute. I gotta pee.
+1:55:59 Jess: Yeah, let's keep recording. Yep, yep.
+1:57:25 Sophie: just filling my water as well.
+1:57:28 Jess: Okay, no problem to you too.
+1:58:14 Sophie: Okay, time stretch. Yeah.
+1:58:15 Jess: I commented on a video and we got like 25 profile views in like two hours, no 36 profile views in two hours and some followers out of it.
+1:58:28 Sophie: from just from com- just from commenting. We have the comment. Wow.
+1:58:31 Jess: We need to comment more on TikTok. Like we need to have controversy. Like I comment, some guy was like, did you see...
+1:58:44 Jess: He was like, people are quitting open AI and going and saying that they've seen too much and going to write poetry and saying spending time with your family. And I was like, I commented and I was just like, no, they're trying to go viral on X before their next big move. And it's getting like a ton of likes. And now people are like in our profile. And I'm like, we just gotta, if we could just comment on more shit.
+1:59:01 Sophie: Yeah
+1:59:05 Sophie: We gotta just be out there. my God, we gotta be out there. We need an editing farm. I have so many fucking strategy thoughts. I haven't watched it yet. I'll watch it after.
+1:59:10 Jess: I have so many strategy thoughts. We'll talk about it later
+1:59:15 Jess: Did you watch that video I sent you yet? You don't- You need to watch it or it'll blow your fucking minds.
+1:59:22 Sophie: Like I, if I could do this full time, I would just be, I have so much shit to say.
+1:59:29 Jess: I have so much to say. Okay, let's keep going and then we'll have a strategy meeting soon.
+1:59:32 Sophie: Okay, all right, let me pull up the Instagram reel. Instagram.
+1:59:41 Jess: I hate Instagram. They're so bad to us.
+1:59:41 Sophie: Reese Witherspoon. I fucking hate it. They're so horrible to us. They give us absolutely fucking nothing. They give us nothing. All right, let's find Reese Witherspoon. Reese Witherspoon. Okay, here she is. All right.
+1:59:57 Jess: In Silicon Valley, everyone looks like they...
+2:00:06 Sophie: Okay.
+2:00:09 Sophie: I do kind of like, she hasn't been, She has not... Whoa! Hold on. Hold on, hold on, girl. Hold on. Hold on. How do I go back?
+2:00:26 Sophie: I don't know how to start that reel over, but anyways, okay. All right, I'm also just gonna record a teensy little thing for the intro in case we wanna break these into three different videos. Okay, I'm just gonna pretend we're just starting the episode. Okay. Hello everyone, welcome back to Artificial Insanity where we just expose all the shit that's going on in the world of big tech corruption, chaos.
+2:00:39 Jess: Perfect.
+2:00:43 Jess: Great.
+2:00:57 Sophie: we also throw in a little bit of politics here and there because it's all connected as we know. Guys, holy shit. It's been a week. There's, there's stuff going, going on everywhere. There's Molotov cocktails being thrown. There's mythos happening. Like it's, it's a lot. It's a fucking lot. So because we, we felt like
+2:01:20 Sophie: This episode might be so long that even our diehard fans that we have right now might not survive listening to the whole thing. We're actually going to break this into three different chunks. We're going to release the first episode as normal. It's going to be the main story that we're talking about. And then we're going to pop, if you're listening to this in Apple podcasts or Spotify, we're going to drop two more additional episodes into the feed that are going to be a little bit shorter and on two separate stories that we just, we, we,
+2:01:48 Jess: Yep, don't worry, the first one will be six hours, the second one will be four, and then the third one should be like three and a half.
+2:01:53 Sophie: Hahaha
+2:01:55 Sophie: Yeah, exactly. okay. Here we go. All right, so that's that. can chop and fucking Frankenstein that. All right, let's talk about Reese. Okay, here we go. Okay, Jess, so I sent you a reel yesterday from an Instagram reel of our girl Reese Witherspoon. I've always been a bit of a Reese fan. I like her movies. I think she's a great actress. Now,
+2:02:26 Sophie: I almost feel like I should have seen this coming, but I think a lot of people didn't. I think a lot of her fans, and she has 30 million, that's three zero, 30 million Instagram followers, or 30.6 million Instagram followers. I think a lot of them did not see this coming. I'm just gonna go ahead and play the reel for you, okay? Stand by, let me share my screen.
+2:03:00 Sophie: Screen, Instagram. How do I share? also share sound. Okay. Now, let's, do you see my screen? Okay, let me go ahead and do this.
+2:03:12 Jess: Mm-hmm.
+2:04:07 Jess: Make it stop.
+2:04:10 Jess: Make it stop!
+2:04:14 Sophie: Okay, okay. Yeah, I know. Well, Jess, you are not alone. Wait, am I, hang on. What's happening with the layout here? Layout. How do I stop sharing screen? Am I still sharing screen or not? Okay, okay. There we go. That's better. That's what I want. Jess, I can see you absolutely hate it and you were not alone in hating it because...
+2:04:16 Jess: Sophie, I hate it, I hate her.
+2:04:31 Jess: No, not to me.
+2:04:43 Sophie: I'm gonna read you some of the top comments on this post, okay? Girl, nah, this ain't
+2:04:45 Jess: Yeah
+2:04:58 Jess: Girl no
+2:05:01 Sophie: Girl, no, this ain't it. We aren't being left behind. We are refusing a future that isn't designed for us. How about you use your privilege to resist instead of acting like this is all inevitable. That comment got 1,270 likes and this was yesterday right after she posted it. So it probably has more now. I'm gonna read you out some more of the top comments.
+2:05:24 Sophie: I would prefer to learn about community activism to limit data centers and their harmful environmental impacts. That comment got 2076 likes. Someone also, yeah, some of these are really good. Resistance is not ignorance. Love that one. this is not where I thought you were going with this. Sweaty emoji, sweaty emoji.
+2:05:51 Sophie: From someone that will never have to deal with living near a data center. Yeah, I think that is okay. Here's another one that got 519 likes. Did they pay you to say this? This is not about women empowerment. This has nothing to do with women. Maybe only the fact that most women are the ones who care about the environment. And this is why we don't want to use it. Besides, it will be used against us. Look at GROCK for example.
+2:05:57 Jess: So long.
+2:06:21 Sophie: So like people were not feeling this. I'll just read you two more. We aren't using it because of the environmental impact that it has that got 2180 likes data centers are draining water sources, blah, blah, blah, blah. People fucking hate this. Oh, this was the, this was one of the top comments that got 2882 likes as of yesterday. Personally, I'm extremely proud of seven out of 10 women.
+2:06:51 Sophie: So like, like, so, yeah, yeah. Reese's fans were not, there were a few people who were in there being like, yeah girl, we need to get on board. But the majority of the comments were so unimpressed by this. So I wanna just talk through some of this a little bit. Let me pull up my notes here. Okay, now I think,
+2:06:55 Jess: my God.
+2:07:20 Sophie: Something that we should keep in mind is that Reese Witherspoon is an entrepreneur, okay? Most people know her as an actress, right? Most people know her as an actress first, but the majority of her money, I think, has come from other ventures. And any celebrity who is super, super, super fucking wealthy as an actor,
+2:07:32 Jess: Listen.
+2:07:50 Sophie: Especially now that residuals aren't a thing anymore. The majority of their money is not going to come from their acting jobs. It's either going to come from like their own ventures, building out their own companies, selling their own products. Or I think a lot of people also get like a lot of money for doing like ad campaigns in Japan and shit like that, right?
+2:08:14 Jess: This is so important. People do not realize this. Like, acting does not pay as much as you think it does. You have to like start a beverage and do many more things, which, and I would argue Reese's on the top list of wealthiest actors who went into other things.
+2:08:17 Sophie: They don't realize it.
+2:08:20 Sophie: Exactly. Yes, yes.
+2:08:26 Sophie: Yeah, she dot... Yes.
+2:08:32 Sophie: Yeah, so that is something to keep in mind, okay? So she has a net worth of around $400 million. She's not a billionaire, okay? So we don't wanna, that's still a fucking lot of money. And I kind of, you know, I think I kind of always was cool with her becoming super duper successful. And partly because she had kids with...
+2:08:42 Jess: That's still a lot.
+2:08:57 Sophie: Ryan Follipe who was just a fucking dick and like I'm pretty sure cheated on her, treated her like shit and she was a single mom for a while and I'm like go girl fucking shit all over you, lose a baby daddy. But okay, a few more facts about Reese and her life as an entrepreneur. So in 2011 she founded the production company Pacific Standard.
+2:09:27 Sophie: and she totally self-funded that production company. That company produced Gone Girl, which was a big hit, and Wild, which I think she was nominated for an Oscar for. They're both really great movies, in my opinion, and they're both from books. she was one of those, yeah, book adaptations. So she was one of those producers very early on who was like, very much realized the value of IP.
+2:09:43 Jess: book adaptations.
+2:09:54 Sophie: And honestly, around this time, IP became so fucking huge in Hollywood. It was like, if you want to get a movie made or a show made, no one's really reading spec scripts anymore. You've got to have some kind of IP, right? So eventually Pacific Standard evolved into Hello Sunshine by 2016. And that is the company that she, that she...
+2:10:18 Sophie: That's what the company's called now and it's much bigger. It's essentially about amplifying women's stories. She produced Big Little Lies, The Morning Show, Little Fires Everywhere, Daisy Jones and the Six. They were all huge fucking shows. Time Magazine named Hello Sunshine one of 100 most influential companies. I think that was, I can't remember what year that was, sorry, but it's obviously since 2016. Now,
+2:10:47 Sophie: In 2021, they sold a majority stake of the company to Candle Media, which is backed by Blackstone, for $900 million. And Reese has stayed on as a shareholder and a board member. Okay. She also had a fashion brand called Draper James, which was Southern inspired fashion. And they had brick and mortar retail locations. It says here, eventually the brand
+2:11:15 Sophie: They sold the brand to allow for larger wholesale growth outside of an outside investment She also has Reese's book club and that sort of gives her a first look at optioning a lot of book IP for her films So she is no stranger to being an entrepreneur. Okay, and I think Some people might forget that now I Originally just like you
+2:11:43 Sophie: got major ick when I saw that reel. And then I had to sit back for a second and wonder why I was having such a visceral reaction to it. And it took me down a bit of a weird path of looking in the mirror and not necessarily being totally cool with what I was seeing back. And I realized
+2:12:12 Sophie: I was judging her big time and I was fucking disappointed in her, right? I was fucking disappointed and I was like, Reese, like no girl, as the first commenter said, nah girl, dis ain't it. Like I was just like, why, why are you doing this? And I think it's because she is somebody that, and I think it's because, you know, she's.
+2:12:37 Sophie: Hello Sunshine has done a lot of great things in terms of mentoring younger women and stuff like that. But I think we sort of see her brand as positive. I mean, her company is literally called Hello Sunshine, know, like pretty fucking positive vibes, right? And then I thought to myself, so why am I having this reaction to Reese and I don't...
+2:13:07 Sophie: have this reaction to some of the business women that I follow because I see like Cody Sanchez, there's a AI leader called Allie K Miller, Amy Webb is somebody that I follow. These are all women who are in the business world and I watch a lot of their content and I don't get the ick when I see them.
+2:13:35 Sophie: talking about using AI. And I think there was a part of me that was like, Reese, I expected better from you. And now here is, and so I kind of called myself out there for a second because I was like, honestly, part of the reason why Jess and I started this podcast is because we thought more women should know about AI because we were worried that they would also be left behind. Now,
+2:14:05 Sophie: we've changed our tune a little bit as we've uncovered how fucked up AI kind of is. We've started leaning more towards like we desperately need regulation. However, you and I both still use AI literally every single day. In our jobs, I use it for my grad school. I would be kind of screwed if AI just.
+2:14:33 Sophie: disappeared out of nowhere. I would learn to live with it, but it would kind of fuck me over. And I also do believe that we are going to go through a period where a ton of companies for the next few years are going to be pushing AI so fucking hard, even if it's not really working out for them. And even if they're not necessarily seeing their investments in AI pay off, I think they're going to be as Kara.
+2:15:01 Sophie: Swisher says when she always quotes Mean Girls, stop trying to make fetch happen. I think they're going to try to make fetch happen so fucking hard because they've invested so much money into it because capitalism wants it to happen so bad. because of that, think the next few years, I've said this a million times before, I think the next few years, they are going to be pushing this shit on every white collar worker. And I do actually think that...
+2:15:29 Sophie: there is a strong chance of you being laid off if you don't sort of try to get on board in some way. And I think that fucking sucks, but unfortunately, I think that's where we're going. And I think it's gonna be at least a few years before AI probably starts blowing up in companies faces or that they realize that the money that they're investing in it is not that much better than what they could actually just fucking pay a human being. Or that the economy crashes and, and...
+2:15:58 Sophie: people don't have enough money to buy shit, you know? Like, it's like, I don't think we're going to a place, the place where they want it to go, but I know that they're gonna try and force us there, right? So, I think Reese has a point in trying to get people involved in this. And I had to call myself out for judging her more harshly than I judge these other people. But then I was like, hold on a second, hold on a second.
+2:16:28 Sophie: I think I'm getting the ick partly because I am now anticipating that Reese is going to, this is prepping us for her to be in some huge fucking deal. She's about to, she's about to launch an AI company, right? She's about to, and then I was like, okay, I'm going to let myself off the hook a little bit because her business team, I have no doubt is saying, girl, Reese.
+2:16:43 Jess: Yeah.
+2:16:58 Sophie: Next step is AI. You gotta get in there girl. Like it's a no-brainer. We gotta get you in there. And if we look at, and I think like she has such a big reach. It was a whole, yeah, I went through, last week we were talking about grief and like the five stages of grieving or whatever. I went through a whole fucking cycle of my opinion on this, on watching this. I went back and forth between being like, Reece, fuck you.
+2:17:22 Jess: Yeah, yeah.
+2:17:28 Sophie: What's the, what's the fucking tire banks? the, you, we're all rooting for you. How dare you? But I think it was like, Reese, like we fucking expected better from you girl. Like you're trying to fucking cash in on this Ponzi scheme. Like girl, sit down. but you know, yeah, it's very fucking layered. And I do just want to say,
+2:17:36 Jess: We were rooting for you.
+2:17:58 Sophie: The backlash that she is getting now in her comment section, I don't think is anywhere near the backlash that Ben Affleck and Matthew McConaughey are receiving for their entrepreneurial ventures into AI. And just so everybody is aware, I'm sure everyone has heard, but Ben Affleck
+2:18:21 Jess: 100%.
+2:18:26 Sophie: recently, his new AI production company was acquired by Netflix for $600 million, right? yeah, it's totally insane. And one thing that I did find out is that he has been working on this company for years in what is called stealth mode. wait, did you hear something?
+2:18:35 Jess: So insane.
+2:18:53 Jess: the dogs.
+2:18:55 Sophie: No, it's like a weird like engine or like a I don't know. So, so he had been working on the on this company for several years in stealth mode, which is essentially just like where you're doing it in secret. You're hiding it from everybody, right? And probably because he knew that like he would get a ton of backlash. Matthew McConaughey, he has invested in 11 labs and
+2:19:01 Jess: Not a mind.
+2:19:23 Sophie: They are valued at $6.6 billion. Michael Caine has also sold his voice to 11 Labs. David Fincher, the director, he is sort of, I think, teaming up with Affleck and Brad Pitt. Like, the basic gist of this is that, like, Hollywood is quietly, quietly fucking getting in on this. And just...
+2:19:53 Sophie: They're doing it quietly because they know it looks fucking bad. They are fucking, yes. And I think that is what people, it stopped now, whatever it was stopped. And I think that is essentially why people are getting the ick so bad. And I think it all comes back to the thing of people are so fucking done being lied to. are, the public is so, so done being lied to.
+2:19:55 Jess: They're soft launching it, like very slowly.
+2:20:22 Sophie: And this feels like we're about to get dragged into a fucking pyramid scheme. Those are my thoughts.
+2:20:29 Jess: I should also mention to tack on to this, that this morning, the rap, which is kind of like Deadline, announced that Doug Lehman has made a $70 million AI movie starring Casey Affleck, Gal Gadot, Pete Davidson, Isla Fisher, and-
+2:20:39 Sophie: Mmm.
+2:20:58 Jess: what's
+2:21:02 Jess: It's paywalled, so I'll have to pass that later. But it was quietly made. It was announced today and it's going to release a can and look for a buyer. No one knew about this until after it was done being made.
+2:21:06 Sophie: Yeah.
+2:21:11 Sophie: They're all fucking doing it. Yep. They're all doing it behind closed doors.
+2:21:18 Sophie: And it's really, this is going to be like, we're just gonna keep seeing this happening. Like the same way that OpenAI started out being all like, we wanna do this in a safe way. like, it's sad, it's fucking sad. But like, what are your thoughts? Are you mad at Reese? I know you got the ick, but like, are you mad?
+2:21:41 Jess: I know before this podcast, Mike saw my fiance saw the Reese post and was like, you should get Reese on the pod. He always says acts like we're like huge. And I was like, no, I'm mad about it. And he was like, I have a piece of advice for you. Just one piece of advice I'm going to give you. Don't hate on Reese witherspoon the most loved like.
+2:21:51 Sophie: Ha ha ha!
+2:22:07 Jess: actress in Hollywood. And I was like, okay, that's a good point. Everyone loves her. I have to say though, like we actually were, I mean, it was before we worked together, but the company we worked at worked with Hello Sunshine and the company I worked at before that also had like a development deal with Hello Sunshine. And so I've always been like really interested in the Reese Witherspoon entrepreneurship pipeline. And
+2:22:09 Sophie: Yeah, yeah, yeah, yeah.
+2:22:39 Jess: This is so judgy. But I've always, first of all, I've always felt like Reese, when she stopped acting and started doing more entrepreneurship, like I just wasn't into it. I was just like, I don't like what she's selling. I'm not the target audience. And instead of just accepting that, I was just like, given the ick by it. And like,
+2:22:42 Sophie: Go ahead.
+2:22:53 Sophie: Mmm.
+2:22:58 Sophie: Mm-hmm
+2:23:04 Sophie: Mm-hmm
+2:23:05 Jess: the book adaptation pipeline, I just didn't like for some reason. just, it like felt like, I don't know, I was just being a jerk about it. And then when the crot ad, where the crot ad's saying or whatever the fuck that movie is, I watched it I was like, I hate this movie. I hated it. I hated it. And I, and I, I've, and then I like saw her reselling like cookbooks and I saw her social media and I was like.
+2:23:21 Sophie: Yeah. Yeah. Yeah. Yeah. Yeah.
+2:23:32 Jess: she's just turned into one giant ad for me. like, I get, you're totally right that it's like, it's completely biased. It's like seeing something you liked turned into an ad and because it's a woman, it's like worse. And, and I like, I don't like it. And the second I saw this Instagram, was like, girl. And if you look at her other Instagram posts, she doesn't do like, oops, you caught me making a smoothie post. Like that's not a thing she does. Like,
+2:23:35 Sophie: Mm-hmm
+2:23:46 Sophie: Yeah.
+2:24:00 Sophie: Right? No. Mm-hmm.
+2:24:01 Jess: Her posts are very branded. know, when you're an A-lister, like your posts are, you don't do slice of life posts. You, you, you plan everything you do. So the fact that she was like, oops, I'm making a smoothie while having this thought. I'm like, stop, stop. And I felt like she was trying to fool me. Like I was like, I feel like you're trying to trick me into thinking you're having this, this like,
+2:24:12 Sophie: Mm-hmm, mm-hmm.
+2:24:16 Sophie: You
+2:24:20 Sophie: Yeah. Yeah.
+2:24:24 Sophie: I know. That's it. It's... Yeah. Yeah.
+2:24:29 Jess: God, guys, let's band together. But I do agree that it's like, there is a big issue with women in AI. And I'm like, it frustrates me to no end that you and I struggle to find other women like us to talk about this. then they're not that they're not out there, but it's just like, it's frustrating that more women aren't in this conversation and I desperately want them to be. And women who are critical of AI,
+2:24:32 Sophie: Yeah.
+2:24:59 Jess: not just like wanting to learn the basics. And here are the basics of AI. Sign up for Claude and ChavTBT and prompt it. There you go. Your first five lessons are done. You will learn a lot by just doing that. Making a video that's like, should we learn the basics of AI together? Unless you're like, I'm now isolating myself, but I'm just like, it doesn't, you don't have to be smart to prompt.
+2:25:01 Sophie: Mm-hmm.
+2:25:27 Jess: AI, like people always act like you have to prompt it in exact same way and you have to say it like this. No, you don't. Just ask for the shit you want, figure out the shit you want. That's the basics. Like, I don't know how to help you pass that. Like, unless you're trying to code an app, like I don't know how to help you pass that. Like once you know what you want, you can work the AI to get you there. You don't have to get a lesson. My point is she is gear. I 100 % think that she is.
+2:25:31 Sophie: Yeah.
+2:25:35 Sophie: Yeah.
+2:25:38 Sophie: Yeah, yeah, yeah.
+2:25:43 Sophie: Yeah. Yeah.
+2:25:55 Jess: Probably in the midst of a deal of a book adaptation that wants to use a hello sunshine is a very like for-profit company They're like not making they don't have huge budget films. They have big budget films, but they're not like this massive movie studio They're the perfect perfect company to experiment with AI generated Assisted movies perfect It would be insane
+2:26:21 Sophie: Mm-hmm. Mm-hmm.
+2:26:25 Jess: if Hello Sunshine wasn't in the conversation about AI assisted movies. I mean, because all of them are, if you think that, or if any of them are pretending they're not talking about it, that's a lie. They're all talking about it. Hello Sunshine is the perfect example. She is soft launching the conversation. She needs to be participate in the normalization of this so that when...
+2:26:35 Sophie: Mm.
+2:26:41 Sophie: Mm-hmm.
+2:26:52 Jess: the announcement comes that she's making an AI generated assisted movie that it is about women being in the conversation of AI. I 100 % believe that to be true. She's grooming us. That being said, you're right. It's annoying that women.
+2:27:02 Sophie: Yeah, yeah, yeah. She's grooming us. She's grooming us. Yeah, yeah.
+2:27:15 Jess: I wanna know what book were they reading or what conversation were they having where she was like, first of all, does this conversation really happen? But second of all, what book were they reading? I wonder if it was Shy Girl, that book that we talked about last time that was completely, I think they were halfway through and they were like, so sorry, you guys, I think this book was written by Chatubti. But I'm like, what came up that she was like, who's using AI here? Like, I really wanna know that conversation.
+2:27:41 Sophie: Yes, I know, right? Right, right. One thing I wanna say, in her defense, right? And in defense of all us fucking women, okay? So I was looking through the comments and I was like, there's a ton of women saying we need to care about the environment, right? And to me, having...
+2:28:08 Sophie: like okay yeah we do we do need to care about the environment but like a lot of the fucking men aren't caring about the environment so is it gonna be the it like is it like okay we're gonna expect women to take a back seat to and
+2:28:25 Jess: Give a shit.
+2:28:28 Sophie: and be the ones who are out there trying to protect the environment while the men all use these tools. Like it feels a little bit to me of like, we're all gonna, you know, people use this analogy all the time to describe different things, it feels a little bit like.
+2:28:43 Sophie: Okay, we're all gonna have to drink out of paper straws now that goes soggy like a quarter of the way through our drink because fucking fossil fuel companies are like destroying the planet. You know what I'm saying? it's kind of like, okay, so if we're all gonna hold women at this standard of like we need to care about the environment, like we need to hold men at that standard too. And it doesn't feel like we are, you know?
+2:28:54 Jess: Yeah.
+2:29:10 Jess: I'll keep it short. I wanna add, I've been thinking about this a lot and I know I'm not the first person to have this thought, but like the whole way that like the Epstein shenanigans operated was because men do favors for each other. They have like an agreement, I will help you. If you call me at any time of day or any time of night and you say, I need you to bury this body with me, I will show up.
+2:29:24 Sophie: Mm-hmm. Mm-hmm.
+2:29:33 Sophie: Mm-hmm.
+2:29:38 Sophie: Yep. Yep.
+2:29:39 Jess: Women don't tend to do that for each other.
+2:29:42 Sophie: Nope, because we don't want to ask each other for a favor.
+2:29:46 Jess: Hahaha!
+2:29:47 Sophie: We don't, we don't, we fucking don't. We judge each other, we will reach out and it sucks, it fucking sucks. There's this, I gotta give a shout out to this girl on Instagram. She's probably on TikTok too, but she's on Instagram. I fucking love her. Let me pull up her exact profile name, because I wanna get this right. Okay, her name is...
+2:29:50 Jess: And we judge each other for it
+2:30:16 Sophie: Okay, HR honey, Mary Southworth, HR.honey is her, HR.honey underscore is her Instagram handle. She does all these exposés on like,
+2:30:19 Jess: Ha!
+2:30:32 Sophie: corporate fucking corruption and how different unqualified men get their jobs through other men. And she'll put up their pictures and she'll be like, this guy got his job straight out of this college because his friends with this guy and his dad works at blah blah Like it's fucking fascinating, but it really proves these dudes are fucking helping each other out and they're giving each other a knee up.
+2:30:59 Sophie: And we don't do that really as women. Like, if a woman comes to me asking for my help, like, I will try and help her, but I'm also kind of like, girl, like, Jesus, like, why are you putting me in that position? Because we also don't like to put ourselves out there in the workforce. think like, I'm kind of like, we have the underhands.
+2:31:10 Jess: Yeah, yeah, yeah.
+2:31:21 Jess: it's because we have the underhand. Like if you hired somebody and they turned out to not be a good fit, you're terrified that the blame comes back on you. It just, there's not that fear going around.
+2:31:32 Sophie: Yes. Yeah. Yeah. Yeah.
+2:31:38 Sophie: We have exactly, exactly. I also a lot of the time have the thing about that I only have so many favors I can ask from people. So I've got a lot of friends in high places in Hollywood. And when I have my creative friends coming to me saying like, could you give my script to your friend who's an executive at this company or whatever? I'm like, dude, not really. Like that's gonna make.
+2:32:04 Jess: I don't wanna use that, yeah.
+2:32:05 Sophie: Then I'm gonna be annoying. Like, and what if I need to, what if I'm working on a project one day and I want to use that favor to like, I only can ask them probably like once or twice, otherwise I'm annoying. I don't want to be annoying, you know? Like, so it's, yeah, sorry. I can't even remember where that conversation started, but like, yes, women, we're scared and we're kind of pussies in the workforce because we've had, we've had to be for quite some time.
+2:32:18 Jess: Yeah.
+2:32:31 Jess: I do think if there's some way we can figure out how to change, if, cause you were talking about how like, we, by caring about the environment, we're taking a backseat to winning a competition in like a capitalist race. And I do think that in a way that's true, but that's just because the race is money and power. I think women care more about,
+2:33:00 Jess: we care about things that benefit humanity. I think if we had a network that just ruthlessly helped each other to accomplish, can you imagine a world where a bunch of women were like, no, I'm hiring her because she gives a shit about the environment and that's who rules the world? Instead of having sex with underage girls, we were prompting up
+2:33:03 Sophie: Yeah.
+2:33:15 Sophie: my God.
+2:33:21 Sophie: Yeah.
+2:33:25 Sophie: Yeah.
+2:33:30 Jess: propping up women who cared about the environment. Like, holy shit.
+2:33:33 Sophie: saving the planet to him yeah well yeah
+2:33:36 Jess: I like, we've got to make this our mission. Like we've got to like actually catch ourselves when a woman asks for a favor and we got to help her bury the body and we got to be ruthless about it. I do think that like, I just joined like a corporate sort of like society group. that, like it's like corporate girlies who want to learn about AI. Like I joined it and, and it's very like,
+2:33:43 Sophie: Yeah.
+2:33:45 Sophie: Yeah. Yeah.
+2:33:49 Sophie: Yeah, totally.
+2:34:01 Sophie: Mm-hmm. Mm-hmm.
+2:34:05 Jess: Everyone just being nice and talking about marketing AI techniques. And I'm like, I don't know what I'm doing here, but I'm like, I want to go to like a mixer and like get on stage after a few drinks and be like, ladies, are we sick and tired of the men's club? Like, and just like get these girls like fired up and be like, what body do you need, Barry? Call me, call me tomorrow.
+2:34:07 Sophie: Mmm.
+2:34:23 Sophie: Yeah. Yes. Yes. Get in totally. Just totally. Yes, like start a fucking underground network of like psycho bitches who are also saving the environment and who will fucking get it. Like, like, I mean, yeah.
+2:34:45 Jess: This could be, that would work. I genuinely think it would work. Think about the power that women have already, not in that situation. Like the power women have outside of work. And if you could apply that to the workforce, like, ay, yai, yai, ay, yai, yai. Well.
+2:34:49 Sophie: Yeah.
+2:34:54 Sophie: Mm-hmm.
+2:34:58 Sophie: Yeah. yeah. Yeah. Yeah. man. Okay, so...
+2:35:10 Jess: I'm glad Mike is out tonight because it's 10.30 PM in LA.
+2:35:12 Sophie: I know, damn, two and a half hours, look at us. Holy fucking shit, it's yeah, it's 3.30 here. Okay, that's it for the Reese thing. So your prediction is that she's gonna be launching a movie, part of her movie studio is gonna be using AI tools to create the films. That's what your prediction is. I almost think that...
+2:35:33 Jess: Yep. Yep.
+2:35:36 Sophie: I think yes, there's a strong chance that she's gonna do that, but I almost think that she's also gonna launch some kind of,
+2:35:47 Sophie: class, like a workshop, like a, it would be so weird. It would be so weird. Or maybe a podcast. You know who I think is definitely gonna pop up in this conversation though? Like who we're gonna see on Hello Sunshine? Have a guess. When I say it, you're just gonna be like, you're 100 % right.
+2:35:50 Jess: That would be so weird.
+2:36:02 Jess: Who? Ben Affleck.
+2:36:09 Jess: Is this an actor?
+2:36:11 Sophie: Nope, it's an AI influencer.
+2:36:15 Jess: LGBT.
+2:36:16 Sophie: 100 % cat chippy tape.
+2:36:18 Jess: Uhhhh
+2:36:23 Sophie: KatGBT, KatGBT's people are gonna be all over this. I guarantee you we are gonna see her in there. I wanna see Shaiyo. I know, I wanna see Shaiyo in there. I would like to Shaiyo.
+2:36:31 Jess: We're supposed to support women.
+2:36:34 Jess: I could see Shaeo showing up. She seems more Reese branded a little bit than...
+2:36:38 Sophie: Yeah, I, and, and she is, she's doing her PhD in that shit and she's like, I think she also is kind of like, yeah, this shit could fuck us up real bad. So like, be a little bit careful. Yeah. So we shall see you guys. We shall see. Okay. That's it. I'm pressing stop.
+2:36:50 Jess: Yeah.
+2:36:52 Jess: Guess we'll find out.

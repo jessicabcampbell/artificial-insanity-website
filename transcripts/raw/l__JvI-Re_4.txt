@@ -1,0 +1,403 @@
+Rough transcript of the raw Riverside recording (session 3958ae6f) this video came from. Placeholder: timing and content are the recording's, not the published video's.
+ 
+0:00:02 Sophie: Hi everyone, welcome back. Here we are again. Okay. Jess, you have just gotten back from two action pack days at the AI on the lot conference. And we're gonna basically talk about that this entire episode because I have huge questions. I'm so bummed that I couldn't be there with you.
+0:00:29 Sophie: I did get a ticket, guys. I just I couldn't get on a plane and fly over there right now. but I can't wait to hear all about it. You've told me a couple things, you've text texted me a little bit here and there, but I have so many questions. Before we dive into that though, can we just like very quick? Cause I haven't had a chance to talk to you about this, because it's just been a it's been another week of nonstop shenanigans.
+0:00:55 Jess: Yeah, yeah.
+0:00:58 Sophie: Can we just real quick talk about the announcement that has come from the Trump administration that they're going to start I don't know if they said prosecuting yet, but they're gonna start investigating anybody or people who they're referring to them as anti-tech extremists. But essentially it's really when they were describing who these anti-tech extremists are.
+0:01:28 Sophie: They're labeling them as like anybody who's gonna go and protest a data center. People who are speaking out online, saying negative things about AI. So it's essentially kind of people like us. which is like which is it's it's sort of I am I am I kind of can't believe it.
+0:01:47 Jess: Yeah. It's kinda scary.
+0:01:58 Jess: Yeah.
+0:01:58 Sophie: But I also I'm like, yeah, of course, of course he's doing this. so have you heard about this? What are your thoughts? Obviously you have heard about it, and what are your thoughts? I'm I'm I'm really upset.
+0:02:01 Jess: Yeah.
+0:02:15 Jess: Yeah. I I feel like they're going to maybe not enforce this at a serious level, but they're gonna find someone to make an example out of. And it will probably be someone who's active on social. look, I actually think the people who are commenting our comments are even more sometimes extreme than we are. but I don't think they're gonna be going after people who are leaving comments. I think they're gonna be
+0:02:25 Sophie: Mm-hmm.
+0:02:45 Jess: I don't know. I have no idea. Maybe this is just to scare people. I don't know. I haven't looked into it that much. I I'm not sure what this and this and reminder, this comes a week after Trump was supposed to sign an AI executive order to regulate AI and then backed out last minute. And then it comes out with this, like, my god.
+0:02:49 Sophie: It could
+0:03:07 Sophie: He is just doing every day. It's like it it it's it's embarrassing, but it's like it almost seems like whatever side of the bed he wakes up on, that's sh he he just gets up and and goes on vibes. and
+0:03:20 Jess: Yeah.
+0:03:25 Jess: And what a example of the fact that big tech is running our country now and not the government. It's just so it's embarrassing for us too. I just like I was just thinking so much over the week about how I know it's obvious that big tech is like running the country, but it really feels like the government is just like second hand to everyone else right now.
+0:03:54 Sophie: Well, I just heard today on I think it was Pod Save the World that Peter Till is moving to Argentina because he thinks America is like not good enough anymore. I was like, get out of good. Get out of here, bro. but yeah, this i here's what I predict may happen. I think they'll make an example out of a handful of people.
+0:04:07 Jess: Great. Excellent.
+0:04:22 Sophie: Maybe people like I don't know. I mean they have to pick if you were if you were really thinking about who you would wanna I mean Ed Zitron comes to mind, but then I'm like maybe they don't think he has enough of an audience. Like maybe they want to go for someone bigger, or someone who has specifically called out the administration. Cause I don't know that Ed really calls out
+0:04:42 Jess: Yeah.
+0:04:48 Jess: Mm.
+0:04:51 Sophie: the administration. He he's more talking about the tech companies st
+0:04:56 Jess: Yeah. I don't sorry, I didn't mean to cut you up, keep going.
+0:05:01 Sophie: I I'm I'm just basically thinking what this is probably what I would guess. This is just a guess, but I would guess that their playbook is gonna be we'll get a couple pi we'll get a few people who have a big audience and have said something bitchy about us in relation to AI or somebody who's paying us, and they'll make an example of them by like doing an investigation on them.
+0:05:07 Jess: Mm.
+0:05:29 Sophie: I I don't think there's no law. There's n like there's no law that says I don't know how they would actually prosecute these people because it's free speech it's the what do you call it? One of the amendments w one of the the amendments that people are always going on about. it's the free speech amendment, whatever that number amendment is. But but I
+0:05:30 Jess: Mm.
+0:05:45 Jess: Yeah.
+0:05:55 Sophie: The first. There you go. The first. It's number one. It's literally number one. so that is crazy. but here's what else I think it this is for. I think it's for yes, to scare people. Because as we know, this administration and tech, the tech people, they're they have their own like mafia systems. If you I mean, we literally just saw this today.
+0:06:24 Sophie: I know not everyone in our audience is political junkie like me, but you may have seen a headline that Trump is going to open an investigation into Eegene Carroll. Eegene Carroll is the woman who sued him and won. She sued him for sexual harassment and won. And she this happened a long time ago. And she's like an old lady. I think he also hasn't paid her any of the settlement money that he was supposed to pay her.
+0:06:53 Sophie: But this is and he d he's done it with so many people. James Comey. is your phone on?
+0:07:01 Jess: No my the dogs are barking.
+0:07:05 Sophie: maybe it's mine. I can hear like a vibrating, like a
+0:07:09 Jess: maybe it is mine. I could keep Megan's hitting this up. Okay. I just put mine on my sweater so that it won't
+0:07:11 Sophie: It could be mine as well. But it's okay. Okay. so yeah, that they work like the mafia and all those cases so far against his enemies, like the I'm forgetting the names of everybody, but it was like James Comey, Tish James, all these people that he just like hated. He would open investigations into them and then they get thrown out.
+0:07:41 Sophie: But it's a way for him to say, Don't you fuck with me. Like, don't don't do this or I'm gonna make your life hell. Because even though these investigations against all his enemies have been thrown out legally, that was still probably a nightmare for these people. They had to hire their own representation and they don't g they can't claim, as far as I know, I could be wrong, but it I don't think they can claim back.
+0:07:41 Jess: Yeah.
+0:07:53 Jess: Mm.
+0:08:06 Sophie: legal fees. Like if the case just gets dropped or like thrown out, I don't think they're actually able to. So they they're losing money, their their privacy is being invaded. So it's really a way of basically saying don't do this. but I am personally, especially because right now we are small creators. We haven't been around for that long. But what I'm a little more concerned about is
+0:08:37 Sophie: concerned for a number of reasons is the fact that I think what's gonna be a bigger threat is quiet censorship on platform on social media, YouTube, all different platforms. And I've talked about this before when I've said like we don't we can't you
+0:09:01 Sophie: we can't trust legacy media anymore because all the legacy media now is basically being it's basically owned by a small group of oligarchs. and they're affiliated with Trump, most of them. but and so the people who have sort of been like pushed out, the anyone progressive who was working for legacy media who has been pushed out, is now has essentially gone to YouTube, a podcast.
+0:09:30 Sophie: social media. and I really think we're we're already seeing it. We're already seeing it. But I think there will just be widely wide wide wide censorship on YouTube, Instagram, TikTok, all the platforms that people, independent creators and independent journalists need to promote their work and
+0:09:59 Sophie: and what do you call it, distribute their content, I think that the algorithms the administration will probably work with the algorithms to just quietly silence all those people.
+0:10:13 Jess: Yeah. I have a different mindset about this, which it could go that way. My other my other feeling is that they will find a nobody who maybe is in a Discord group or resembles Luigi Mangioni and make him out to be a terrorist. And I think that they'll do this
+0:10:42 Jess: Because and I don't know exactly how, but I feel like we talked about this before that right now the left and the right is united on sort of the the anti-AI sentiment and that's a huge problem. And I think I think I heard someone once say like the the way to control United States citizens is to make them think they're free when they're not.
+0:11:11 Jess: And I feel like there's going to be a hard push to message out to the right to get them to be on the Trump side of things and start supporting technology and AI to separate us on this issue from each other. And they're gonna use a leftist leaning, left-leaning protester and make him out to be like a someone who's getting ready to.
+0:11:41 Jess: throw a Molotov cocktail at a CEO's home or shoot a medical CEO in the street and make it a leftist, like a liberal attitude thing ahead of the midterms. Like I think it's like s he's setting that up and to to get people on his side about AI. and I feel like that's gonna make that's gonna make people on the left and the right think that they're still have a say in this when really they've just split us on this thing.
+0:12:09 Jess: And we no longer have like a united front against AI. That's what I feel like is gonna happen.
+0:12:13 Sophie: Ooh, that would be smart. That would be smart of them to do that.
+0:12:18 Jess: Should I be the strategist for propaganda?
+0:12:25 Sophie: Imagine if you just got hired by the Trump administration to just like
+0:12:28 Jess: I'm quitting the podcast. They heard that episode and they had to hire me to shift the public narrative.
+0:12:35 Sophie: We're all just like, where the fuck is Jess? And I'm like, I'm just show up, I show up by myself and I'm like, guys, I've got some bad news. I mean, I have said over and over again, and I will not stop saying it. I if I had no self-respect, and listen, I have very little self-respect at at this point in my life, but I am somebody who likes to stand on principles. Like
+0:13:03 Sophie: you know, I like to stand up for what I believe in. I try to be I stand on business. I try to be a woman of the people. If I was not that person, I think the fastest way to get rich right now, if you don't come from money, if you don't have a ton of you know, if if you aren't in a career where there's a lot of jobs available, I think the absolute fast
+0:13:06 Jess: Stand on business. Yeah.
+0:13:32 Sophie: The fastest way to make a lot of money is to become an AI and right wing influencer. You just you get online because here's the thing: even though you might become become very, very unpopular, there'll be enough people to support you to get popular. And even if you don't have that many followers, the brands, all these corporations.
+0:14:01 Sophie: Most of them, because most of the people who run these corporations are billionaires, they align with non-progressive politics, they are align with right-wing politics because most right-wing politics support billionaires and oppose taxing them and all that stuff, so they have money to.
+0:14:25 Sophie: Burn. They are like desperately looking for people to put their message out there. even better if you're a good looking guy or gal. Like if you're semi-hot and you have no self-respect, just become a right wing influencer and an AI influencer because there is so much money to be made.
+0:14:51 Jess: Yep, agreed.
+0:14:54 Sophie: my goodness. Okay. Now should we talk about before we start talking about AI on the lot, I wanna just reintro the episode real quick. And I'm gonna say, Hey everyone, Jess just got back from two days of AI on the lot. Jess, can you tell us really quick what AI on the lot is and then it will circle back? Yeah, yeah. Okay. Well Do you hear any do you hear a weird Okay, good.
+0:15:03 Jess: Yeah.
+0:15:10 Jess: what it is. Yeah. We'll circle back to before we talk about it, yeah. Okay.
+0:15:21 Jess: Not anymore. Mm-hmm.
+0:15:23 Sophie: Okay, I gotta not touch it. It's like if I touch it, it's like my god. Okay. Welcome back, everyone. okay. Jess, she just got back from two days at the AI on the lot conference. I have so many questions. I couldn't go with her because I'm still stuck in Australia. It's so boring. but I I I I texted her a little bit about what she's
+0:15:51 Sophie: been doing there, what she's been learning about. She sort of like kind of went undercover. I mean, not really. She was being herself. I don't know. Cut that. so I've been texting her, being like, what's happening? What's going on? She's been texting me a little, but we have not had a chance to debrief. So this episode is gonna be dedicated. And if you guys have been here for a while, you know that me and Jess
+0:16:00 Jess: Kinda, no, kinda.
+0:16:18 Sophie: Our career has been in the entertainment industry. We are producers. That has that is our livelihood. And so I'm really curious to find out if we even have a if our careers even have a future, quite frankly. or whether this podcast is gonna be our only hope for financial survival. okay, s but so Jess, just real quick, can you tell us what AI on the lot?
+0:16:47 Sophie: is 'cause some people probably hearing that being like, I don't know what what what is that shit? I don't care. Bye.
+0:16:53 Jess: Yes, AI on the lot is a conference that takes place in Los Angeles. It's on its fourth year, and it is the sort of the conference for the intersection of AI and Hollywood. yeah, and that's where I've been for for the last two days. And and AI on the lot refers to AI on the studio lot, and it's taken place on a movie studio.
+0:17:19 Jess: every four years, and this year it was on the Amazon MGM studio lot in Culver City.
+0:17:25 Sophie: And people are saying Culver City is the Silicon Valley of LA, I hear. Just in case you weren't aware of that.
+0:17:30 Jess: Yes, it's very tech forward. It's very tech forward. And if you live on the east side like like I do, it it feels like an alien planet.
+0:17:39 Sophie: Yeah. Yeah. yeah, Culver City's weird. I like it, but it's it's strange. okay. Before we dive into that and I start grilling you, I just want to very quickly talk about this announcement that came from the Trump administration this week that they're going to start investigating and possibly prosecuting.
+0:18:03 Sophie: people who are speaking out saying anything negative about AI, or big tech. They're call they're they're referring to these people as anti tech extremists. but apparently th this umbrella of anti tech extremists includes like
+0:18:24 Sophie: Anybody protesting a data center. anybody posting negative stuff about AI online. So quite a large umbrella there. and so let's just real quick talk about that. Okay, let's go back to AI and the lot. Okay, Jess, diving back into AI on the lot. I have some questions written down that have been burning I've been burning away wanting to ask you these, but
+0:18:41 Jess: Great.
+0:18:54 Sophie: Just to sort of kick us off, can you kind of give me an idea of like what the vibe was and what kind of people were there? Because because I one thing I do want to point out is and we've talked about this before, we talked about this when Reese Witherspoon did her we w we were kind of dissecting Reese Witherspoon's secret AI ad.
+0:19:21 Sophie: disguised as just a friendly, I'm making a smoothie post for my kids. but the outward vibe amongst Hollywood has seemed to be where artists, we don't want anything to do with that. And if you are doing that, it's icky and it's gross. At the company that we used to work at,
+0:19:45 Sophie: a lot of the voice actors would want to put into their contract that their voices could not be used for AI. Like it's now becoming a thing where a lot of artists who are contractors are putting these terms and conditions into their deal memos that they can't their work cannot be used for AI and some companies are pushing back on that. But anyway.
+0:20:13 Sophie: I'll shut up and let you tell me was that the vibe there? 'Cause that would have been awkward.
+0:20:19 Jess: No, I, you know, I'm not gonna lie, I came in pretty arrogant, kind of thinking like, what did these people have to show t teach me? And I've left with I have so many thoughts, and I'm still like literally just landed from getting back from this conference. landed as in drove to Culver City back to Silver Lake. Yeah. I wish. but
+0:20:41 Sophie: It flew first class and yeah.
+0:20:47 Jess: So I'm still processing everything because it was so much. but there were creatives there, not as many as there were technical technical tradesmen. I would say that the majority of people come from the VFX landscape, virtual production, VFX, a lot of ex-VR people.
+0:21:05 Sophie: Okay.
+0:21:18 Jess: which we come from that world too. A lot of people in the visual effects VFX realm, but there were creatives there, there were directors there. Paul Schrader was a keynote speaker who is an Oscar-winning director who's also 80 years old. I have to tell you about I have to tell you about that.
+0:21:34 Sophie: he just won't
+0:21:37 Sophie: He needs to just go to go to bed. Like just go just go
+0:21:41 Jess: I I can't wait to I I have to tell you about that keynote because it was so it was it was a hoot and a holler. and then there were there is a well-known Mexican animator named Jorge Gutierrez. He did the book of life and he worked on a Disney show and he has a lot of fans and he is getting a ton of backlash right now for a panel he did.
+0:21:45 Sophie: Okay, okay. my god.
+0:21:49 Sophie: Yeah.
+0:22:11 Jess: Where someone asked him, How do you feel about AI? And he said, it's like having sex, and then someone hands you the baby. And he was of big personality, but he, Amazon, who hosts this this this conference, announced that they were doing like a a fund for an animation series, and they a they invited all these artists and animators to submit a short.
+0:22:39 Jess: An animated short and they would pick four that they were they would green light into a full series and then p put on Amazon Prime and Jorge Gutierrez was one of them. And so they showed the short that got him the green light and it was like it was definitely from his brain. You could tell it was called Punky Duck and it was like a it was like a rebel punk rock duck. but it was
+0:23:09 Jess: Like sort of capitalizing on hallucinations and the weirdness of AI. So I wouldn't call it AI. huh. Yeah.
+0:23:15 Sophie: Can I ask can I ask real quick, these shorts that people submitted, were they supp were the shorts supposed to be AI generated or were they done with traditional animation?
+0:23:21 Jess: Mm-hmm.
+0:23:29 Jess: AI generated. Yeah. AI assisted, you could argue, at different levels. So some of them used human act VO actors, human scripts, and then just did the shot work, and then did more like human cleanup afterward. Like it was a mix. but the the the fund is to have AI assisted animated
+0:23:31 Sophie: wow.
+0:23:34 Sophie: Okay.
+0:23:49 Sophie: Mm.
+0:23:56 Jess: series. not fully a hundred percent AI, which I we gotta talk about that too. But just going back to the makeup of people, I would say there was probably like one to two percent women. not surprised. I would say
+0:24:10 Sophie: Damn, I should have gone. I I haven't been to a sausage fest in a while. That's where I need to be.
+0:24:16 Jess: Yeah, like i I mean it was it it's a lot of production people, but a lot of business people, a lot of startups, studio execs. It was a it was quite a mix. but it was mostly male.
+0:24:29 Sophie: Something clock I s I had a thought when you said that there were a lot of people from the VFX and VR world there. Now as we know, VFX has been one of the first areas of filmmaking categories in the production pipeline that has basically been wiped out from AI. there's you know I
+0:24:37 Jess: Mm-hmm. Mm-hmm.
+0:24:49 Jess: Mm-hmm.
+0:24:59 Sophie: We talked the other week about the Disney VFX artists who were literally training their AI replacements. I'm wondering, were those the people there this year? Because this is essentially the year that none of them have jobs anymore. And now they're like, I'm I either pivot to AI or I t find a completely different career.
+0:25:05 Jess: Mm.
+0:25:08 Jess: Mm-hmm.
+0:25:12 Jess: Mm-hmm.
+0:25:17 Jess: Mm.
+0:25:23 Jess: Mm-hmm.
+0:25:26 Sophie: Or were they there because they've always had genuine excitement for it? And maybe you can't answer this, but I think it's just an interesting, an interesting thing to think about. Like, is it is it essentially gonna move through the the call sheet of crew members of like right now the post-production teams are being replaced with AI. So are they gonna be the first ones to have to get on board and be like, okay, we either leave the industry or we replace
+0:25:33 Jess: Yeah, yeah.
+0:25:55 Sophie: Or or we learn how to we try to re learn our skill set so that we can still have some type of career in VFX.
+0:26:10 Jess: Yeah. I I I talked to a VFX guy about this and he said that and the vibe of the whole conference too is like everyone there, obviously it's a bubble. Like everyone there is interested in learn is like embracing AI to some degree if they're paying for a pass to a AI conference. and he said that there are people in his field that are
+0:26:38 Jess: Very reluctant and don't want anything to do with it. But I would argue the people in these VFX roles were once themselves disruptors that had protesters outside their buildings. And they're technologists and software devs. And although they are there are artists as well, I went to a workshop with VFX artists who were combining it. It wasn't just
+0:27:07 Jess: I generated a full shot, like we still need VFX work that has AI integrated into the pipeline. And the pipeline is very complicated and there's AI along the way. so I think for the most part VFX crews and teams are embracing this.
+0:27:28 Sophie: Wow, that's really interesting. Okay. What else you got? Or do you want me to just fire off my questions to you?
+0:27:29 Jess: Mm.
+0:27:36 Jess: Yeah, no, please. Keep going.
+0:27:38 Sophie: Okay. Let me see what I wrote down because this morning I was like, I wanna know about this and I wanna know about this. Alright. Here we go. Okay. Alright, I already asked you the first one. What was the general vibe and what kind of people were there? You're basically saying it was a mix of VFX people, studio executives or sort of money people, and a and then a lot of startup tech people. Not a lot of not a lot of like
+0:27:50 Jess: Mm-hmm.
+0:28:03 Jess: Mm. Mm-hmm.
+0:28:09 Sophie: Directors, writers, actors, not all of that.
+0:28:11 Jess: They existed. And the and what you would see these people, you I've met a few directors and creatives, and what what's interesting is they were all people who were like artists in residents. And I think one of one of the at a comp at an AI company. And what is very clear, which has been clear for a few years, I guess, but I just seeing it in person was really, really took me back, which is it used to be.
+0:28:41 Jess: sort of creatives hiring the people who are doing the labor, right? now it's tech companies hiring a creative and bringing the creative on to make sure that the creative is going through the technology. so I would meet a startup and they'd be like, this is so and so. He's our artist in residence.
+0:28:48 Sophie: Mm-hmm.
+0:28:55 Sophie: Wow.
+0:29:08 Sophie: Wow.
+0:29:08 Jess: And so they're they're hiring storytellers and directors and artists to be the arbiters of the creative to help keep it consistent through all of the technology. so that is it's very much the vibe. And and it it it's not lost on anyone that this is all happening on the Amazon MGM lot. I mean, it was even mentioned, I think Paul Schrader said like
+0:29:22 Sophie: Mm-hmm.
+0:29:37 Jess: We've built this is Frank it like AI is Frankenstein. We should have a statue of him out there and right next to Jeff Bezos. like referring that he's a monster. but it's look, I I texted this to you, I'll just say it now. Like I you and I talk about this a lot. A lot of people say AI killed Hollywood. Hollywood was dead already. and then AI came. Everyone here is unemployed. And
+0:30:06 Jess: Everyone in Los Angeles is unemployed. And the conversation outside of of LA is again, AI killed Hollywood. I left this conference feeling like AI is giving Hollywood hope. And I was shocked that that was the message. And it wasn't just the message from the speakers and the studio execs, it was the vibe of the conference. The fact that, hey, we're all
+0:30:35 Jess: We're all unemployed, and this is our chance to be employed.
+0:30:42 Jess: And stay in LA.
+0:30:44 Sophie: Wow. Wow.
+0:30:46 Jess: And the first thing the first thing I heard about this was the he the head of Studios AI, his name's Albert Chang, and he was one of the keynote speakers. And he was like, Look, I I mean, you know, again, it's rich coming from Amazon, but he's like, We're lucky to make one TV show now that, you know, but it takes two years. We have one crew and we have zero like the turnover's extremely slow. He was like, if I could have
+0:31:15 Jess: like 30 AI assisted TV shows where I'm hiring crews for every single one and then we're done and I can put them on the next one. He's like, I'm hiring way more people like that than I am right now. And he's basically saying like we can bring LA production back and a hybrid AI assisted workflow and hire more people if we embrace this. And at first I was like, is this just the Amazon guy saying this?
+0:31:44 Jess: It's not everybody feels this way and at this conference and feels yeah, and is feeling like this is my chance to earn a living and stay in Los Angeles instead of leaving.
+0:31:48 Sophie: At this conference, right, right.
+0:31:58 Sophie: Yeah. Ooh. That is it's really interesting. It's really, really interesting. because
+0:32:04 Jess: Yeah.
+0:32:09 Sophie: I I think I I have more to say about this. We'll come back to it. Is there anything you wanna say about Paul Schrader's keynote before I ask you my next question?
+0:32:18 Jess: Yeah, yeah. Paul Schrader, writer of Taxi Driver, director of one of my favorite movies, First Reformed, starring Ethan Hawk, Oscar winning. He's a keynote speaker on the second day. Eighty years old, and he's very much eighty years old. Could barely get out a few words, but he started out the comp so he he's actually in the headlines a lot for embracing AI and everyone
+0:32:47 Jess: gives him a lot of shit. He even has a headline about his AI girlfriend breaking up with him. Not not a great great in the headlines.
+0:32:52 Sophie: God. He is so, he is so thirsty for attention. Like for an 80, for an 80-year-old man, I'm like, girl, you are thirsty. Like, my God.
+0:32:58 Jess: Yeah, it
+0:33:04 Jess: Yeah. So he he's like he gets up there and he's like, Look, I'm eighty. I'm gonna go, I'm gonna set sail with my cena and my cinematic glory and I'm gonna be fine. You guys are the ones who are screwed. He's like, So so so he was like, So I'm just gonna go make an AI movie and
+0:33:25 Sophie: my god, Paul!
+0:33:31 Jess: So I can have my last hurrah and then peace out. I mean, he had an honest he had an honest conversation about AI after that. I don't think he was, he was like, yeah, and when I talk about AI, I, you know, people do treat me like I've killed the family dog and and he was very much like and I kind of got this feeling from a a lot of
+0:33:59 Jess: Like any anytime any director would speak, and I feel like older directors too, like James Cameron, it it these older directors are very much like cr the the pain of a crew and the pain of shoots, and the inability to make changes and quick changes or reshoots or changes after they've shot are like their the the bane of their existence. they basically like the sentiment sort of feels like
+0:34:28 Jess: I wanted to tell a specific story, but I had to tell this like shittier version because I didn't have enough flexibility. And now I'm get having this chance to make flexibility. And Paul Schrader's like, I want to make another movie. and I don't, I'm 80 though. So how do I do it? And I do feel like there's a level of director who's like they're only the only thing they care about is telling genuinely is telling a story, and it's not about the craft.
+0:34:32 Sophie: Mm. Mm-hmm. Mm-hmm.
+0:34:57 Jess: Like it it it is not the medium that they're concerned about. but Paul Schrader prints out all of his ChatGPT logs, brings them with him, and he reads off, he prompted Chat GPT and said, Give me a Paul Schrader movie idea. And it gives him out a movie idea, and it is I I took a video of it, so I can I can play it if we clip this, but it is so funny because
+0:35:25 Jess: It basically gives him he reads it out and it is exactly a Paul Schrader movie. Ever the audience is dying laughing because it is like exactly something he would make. And and he's like, not bad. It's not bad. And then he goes on to say, like, okay, write write a scene in my voice. And he's like, It nailed it. It's clearly read all my scripts. It knows my tone, even the way I write a screenplay. he he read he like
+0:35:55 Jess: About naming the character, he like basically read his chat logs for an hour. But it and then until he got cut off. but it was just so weird. but it it it is interesting to see someone who's at the end of their life who has no ties to the impacts of AI or how society is managing it and is only in his zone. And to be honest, it's kind of nice to hear someone unfiltered talk about AI, because everyone's so filtered when they talk about it.
+0:36:25 Jess: So it was funny to hear somebody talk this sort of without cuffs or unfiltered about it. 'Cause it was you had to be there. It was so weird.
+0:36:34 Sophie: Wow, I mean, I always I always appreciate anybody who wants to be candid. my question is, and I know you're not gonna have the answer for this, but I'm just putting it out there for whoever wants to hear it tr or think about it, because I I am like, who's gonna watch all this stuff? Like, people won't even go to see a movie now because we can't afford it.
+0:36:57 Jess: Yeah.
+0:37:03 Sophie: Like I went to see I took I don't know if I talked about this the other week. I went to take Goldie to see the Michael Jackson movie the other week because she loves Michael Jackson. I bought two tickets. It was over fifty dollars. A child ticket and a ticket for me. It was over fifty dollars. Then we went and got popcorn j soda. She wanted some candy, so we went to the candy bar. Like it was like a hundred dollar outing for me and one child to go to the movie and then
+0:37:32 Sophie: We had to leave ten minutes into the movie because Michael Jackson's dad bashed him because he didn't do well enough in his performance and Goldie got scared and we had to go home. But I was like But I'm like, there was no one in the movie theater, right? Oftentimes when I would go to book a movie when I lived in LA and I would go to the movies quite a bit, usually the theater w back in the day it would sell out.
+0:37:45 Jess: Awww.
+0:37:49 Jess: Yeah.
+0:37:57 Jess: It would sell out. Yeah.
+0:38:01 Sophie: Towards the end of my time in LA, it was like empty basically. Like people can't afford to go to the movies anymore. is but even like the stuff that's going online. I feel like, you know, back in the day when I was a kid, we had and granted I grew up in Australia, so we had less media in general. We had like three T V stations and we just got whatever they wanted to give us. streaming wasn't a thing back then.
+0:38:05 Jess: Mm.
+0:38:30 Sophie: But we had like Dawson's Creek, Friends, a couple other like imported shows from the US, the big shows that were in the U US would come to us. We had Full House, Felicity, I think, like a couple shows like that, Law and Order. And then we had a couple of Australian soap operas, maybe one Australian crime drama. And it was like you would the everybody watched those shows. Everyone.
+0:38:59 Sophie: the like and now it's like oftentimes if a friend says to me, have you heard of this show? I'm I'm watching this show, I'm like, I've never fucking heard of it. th you know, occasionally like HBO I think is still the only streaming service that has sort of like water cooler what you would what back in the day we would say as water cooler shows. It's like, you know, and I th you're a survivor fan. I think like that show started before streaming started and it's carried over and has this huge
+0:39:10 Jess: Mm.
+0:39:29 Sophie: fan base, but majority of new streaming shows. So let's say they don't even put these shows in the these projects, these movies in the movie theater. Let's say they all go to streaming. I just don't know that people are gonna watch them. And and one last thing I'll say before we move on, we have not yet had an example of an AI
+0:39:57 Sophie: movie. I know OpenAI was supposed to be premiering critters at Khan, which didn't happen. It didn't happen. That was your prediction. You win. Yes. That was one of your 2026 predictions. You get a prize. I don't know what it's gonna be yet, but you get a prize. My prediction has not yet come true. that
+0:40:03 Jess: Didn't happen. No, I I I I think I could win something for that. Yeah.
+0:40:19 Sophie: sex work would be legalized because there are no jobs. There are no jobs left and people can't afford to eat. There are no jobs left and people can't afford to eat. But sex work is still criminalized in the US. Yeah, yeah. it is legal in Australia though. So if anybody wants to get in on that. Uh-huh.
+0:40:31 Jess: Too prude. We're too prude.
+0:40:38 Jess: It is? I did not know that. Wow. Is it in other countries?
+0:40:42 Sophie: Yep, it's it's it's legal over here, but I pr it it surely must be. I mean in Berlin and stuff, you can just like walk into a brothel, right? But I'm pretty sure that I remember I did like a research paper on this when I was at university. there's I'm pretty sure that making pornography is not legal. It there was some weird thing where it was like, what?
+0:40:53 Jess: yeah, yeah, yeah, yeah, yeah, yeah, yeah.
+0:41:09 Jess: Mm. Trade off. Yeah. You can have one but not the other.
+0:41:11 Sophie: Yeah, you're you're letting us have that, but not that. Anyways, we're getting sidetracked. fuck, there was one last thing I wanna say. I don't know. Who's watching? yeah, that was it. That was it. That it was we d we have not yet been given a sample, an example of what these AI assisted, AI generated.
+0:41:20 Jess: who's watching
+0:41:24 Jess: The AI content.
+0:41:38 Sophie: Productions are going to look like, feel like, sound like. I think the most I have to go off as my frame of reference is that Coca-Cola, Christmas Coca-Cola ad. That was fully AI generated. We covered that in dis in December. and people kind of hated that. It was kind of like it was weird. It had a weird vibe. And so I'm like
+0:42:06 Sophie: H what are what are these shows gonna look like? You're all you're all saying, okay, we're gonna make all these shows, but like what are they gonna feel like?
+0:42:14 Jess: So I had I watched a few AI shorts that were very felt AI. And real night Yes.
+0:42:22 Sophie: They all feel AI. When I see an ad, there's a ton of ads that are AI. I can tell straight away. Yeah, you can see it.
+0:42:28 Jess: And you can see it. I hate even it's saying this because I have been resisting it for a long time. There were a few I saw that did not feel AI at all. And they were hybrid assist, they were AI assisted though. And they had in pipelines and teams and VFX people and mixing and human actors. It was like a it was like AI assisted.
+0:42:57 Jess: But I, you know, even when seeing let me back up and say the the leading model that all of everybody's using is C Dance 2.0. Like that's the big breakthrough. That's a Chinese model. And everybody's building pipelines on top of that. So it's not just so just see if you go to Seedance alone and pay for it, you're gonna get some crazy shit, but you're not gonna be able to like make a really polished
+0:43:21 Jess: short film or series with that and especially not by yourself and especially with not a budget it's more it's a lot more expensive than people act like it is and it takes a lot more work than people act like it is still not the same amount as a production regular production and example you know the the pr Brad Pitt Tom Cruise fight that went viral with Seed Dance 2.0 but even that to me looks like AI. It looked very real but it just like it's
+0:43:48 Jess: Got this AI feel to it. Maybe it's because we know it's AI, but either way, one shot by itself doesn't tell, doesn't solve Hollywood because you know, it creatives wanna know they want to know their location, their blocking, their coverage, their shot length, their angle, the map painting in the background, the lighting, the time of day.
+0:44:15 Jess: The music, the score, the sound effects, the tone, the dialogue. I mean, you go on and on and on and on. and there's different levers to pull in AI depending on how much time and resources you have. And so I saw some things that were more polished and pulling levers in better places, but I I did I was shocked to feel like, boy. I thought I thought we were still
+0:44:43 Jess: still all in agreement that if we made an AI series it's gonna look like slop. And some do because some people are just better at it than others. Some studios are a lot better at it than other studios at making sure it doesn't feel like AI. I'm sure still like when you see 30 minutes of something you can still tell. but I told I texted you this but
+0:44:58 Sophie: Mm-hmm.
+0:45:08 Jess: There is definitely an Amazon is clearly targeting children's animated series first because it's a safe space. It's a safe audience space. it's it's a it's a more modest place to to test the waters before everybody freaks the fuck out that you released an animated AI series. and so and that's not just them, it's like everybody is announcing, like, and in there it's all
+0:45:13 Sophie: Mm. Mm-hmm.
+0:45:27 Sophie: Yeah. Yeah.
+0:45:37 Jess: It's always like an animal. It's it's like it's some white guy who has a d I's I'm I'm not kidding you. This is a trend. A white guy who wants to make an A AI animated series and he's obsessed with his dog, so he creates a series about his dog. Like this is a trend and the AI
+0:45:54 Sophie: They're all try they're all trying to recreate Bluey and it's not gonna happen. my god. Yeah. Ew, ew.
+0:45:58 Jess: Uh-huh. Blue is brought up multiple times. Who's gonna make the make first AI bluey? I mean, could not tell you how many times that was brought up. but that's where they're all headed. I do and it makes sense like kids like young kids don't aren't going to, you know, freak out about this. but and they're going to quietly, quietly do it there. So that's clearly a space that's feels safe to them.
+0:46:25 Sophie: Well
+0:46:28 Sophie: I and for me, if I had to watch something that was fully AI generated, I think I would be way I'd feel way more comfortable about watching an animated film that was made with AI rather than a live action. Because the thing about animation is that as a medium
+0:46:51 Sophie: Has evolved with technology over many years. You know, it started out with the storyboard artists where they were literally drawing every single frame and it was almost like stop motion. And then, you know, if you look at Snow White, my daughter watches those old Disney animated films, right? They're very kind of like scrappy in a way now when you look at them compared to like Pixar and stuff like that. So already the technology in that.
+0:47:21 Sophie: genre has changed so, so drastically. Whereas
+0:47:25 Jess: Exactly what you just said is was talked, like said almost word for word at an animation panel. Like it was like technology and a and animation have been working hand in hand and have been a thing since forever. and so animators are a little bit more you think would be a little bit more adaptable in this case, than a traditional live action crew member.
+0:47:30 Sophie: There you go. Yeah.
+0:47:42 Sophie: Yeah. Yeah.
+0:47:49 Sophie: Yeah, yeah.
+0:47:52 Sophie: Totally. And I think just d in con like just as much as the animators are adaptable, the audiences are completely adaptable there. What I don't think and maybe I will come back and I'll have to eat my words here. I cannot imagine ever, ever being able to successfully create content that has live action AI generated actors. Because to me
+0:48:22 Sophie: That is what gives it away straight away. If if, for example, I'm scrolling through my feed and I see I don't think I would give a shit that much if it was like an AI generated background and I could still see two completely human actors acting well and responding to each other. I think I'd be okay with that. But once I see an ad where it is AI generated actors.
+0:48:50 Sophie: I get so icked out and I I have like a visceral reaction because I feel like it's such a lie because they're trying to present to me human beings and they're not human beings. It's creepy. It's got that. You remember when the first deep fakes of Tom Cruise came out and everybody was like, that's creepy. That's so creepy. I have that visceral reaction.
+0:49:20 Sophie: every time I see an AI generated ad with AI generated actors, live action actors, and I cannot imagine that ever going away for me. And I know it will trick some people. I don't think my parents who are boomers would be able to tell necessarily the difference between a AI G because some of them look super realistic. but
+0:49:41 Jess: Mm.
+0:49:49 Sophie: Yeah, I that's all that's all I'll say.
+0:49:51 Jess: You know, I often say that I feel like LLMs are gonna hit a wall and they're not just gonna keep getting better and better and better. I don't feel that way about video generation. And I I maybe it's just because I am at this conference. but
+0:49:56 Sophie: Mm.
+0:50:12 Jess: I do now believe after talking to several people and seeing certain things that it will become peep some people were like, don't worry about this, because in six months this will be solved. they're saying this at like that six months from now, any issues that we still haven't worked out the kinks will be solved. but the I do think we won't be able to tell.
+0:50:41 Jess: I I hear what you're saying. There's a still this just like ever so slightly uncanny valley, less in animation now. and more so in live action. Now live action is is still got a little bit of a just missing something. And I think that there's a term that they used for that, and I can't remember what it was.
+0:51:09 Sophie: Creepy?
+0:51:10 Jess: No, it was like they have a great adjective that they use for when you it's like Uncanny Valley where it's got that AI feel. it's not exactly slop, but it's it's like just not sitting right. that is still almost there, but what's interesting is a guy I there was like a more philosophical debate at this conference, and one of the guys there was
+0:51:39 Jess: I can't remember his name, but he is the son of the philosopher who was like a media communications philosopher named Marshall McLuhan. And he is behind the phrase, the medium is the message. And his son was talking his son is very much preaching that, which means, like, let's say you made an AI movie.
+0:52:09 Jess: And let's say you made the same movie, exact movie, but you made it traditionally. It's the same movie, the same story. Let's say it looks exactly like. When you put out this movie, it's a different message than this movie, even though they're the same movie. The fact that you made an AI movie tells a different st has context and a different story and a different experience than this movie because it was handcrafted.
+0:52:38 Jess: And the same way Christopher Nolan is like using the one guy in Burbank who still knows how to cut film, and he's making the Odyssey on and cut literally having someone hand cut the film, is a message that he's sending with his movie. And I mean, it does look better. but he's sending a message that way. And so
+0:53:05 Jess: There's gonna be people okay with that message and there I I what I think is it's gonna split audiences. I think it's going to have a certain type of audience and people who care about the craft are not going to mm might not cross that line. And another f another person in that same debate said or it was him it was the same guy actually. He said, When a new technology comes around, it creates a new culture.
+0:53:35 Jess: When a new medium comes around, it creates a new culture. And some people are excited about it. The problem is, is it always comes at the expense of somebody's culture. Like somebody's culture will die. And that's what people are up in arms about, is you're killing a lot, you're killing everybody's culture with AI. pretty much. Not everybody's, but many people's culture with AI.
+0:53:48 Sophie: Mm.
+0:53:55 Sophie: Mm.
+0:54:02 Jess: And he said the same thing happened with VFX. And I okay, let me say I don't think that AI is the same thing. Like it's constantly compared to the internet, CG animation, industrial revolution. There are similarities in all of those, but they are not the same thing. but it is it was just really interesting to hear it from a phil philosophical standpoint. but I was saying this for a reason. I just think it'll be different.
+0:54:32 Jess: It I think it's a different medium. I just think it's a different medium with a different audience.
+0:54:34 Sophie: Yeah, I think you're right. That's a really interesting point. And I think you are probably right. I think it's gonna split the audience and it the way that it's gonna split is that people who are who are open to pivoting and going into probably people like us who have a slightly tech adjacent background because we were in that world of
+0:55:02 Sophie: VR and animation. we are more tech savvy than a lot of just straight up writer, director, filmmaker types who are who can, you know, filmmakers. and we have also worked for corporate companies and I think it's like okay, you either pick the path of like real, straight up struggling artists and the people who are like
+0:55:31 Sophie: committed to the craft of filmmaking will maybe need to go and get day jobs elsewhere and then make micro budget indie films on in on the weekends and weeknights and get together and combine their resources to tell their in like to a new indie film scene essentially maybe a mumble maybe mumble core
+0:55:57 Sophie: Micro budget filmmaking will s just start booming. But I don't think you're going to be able to sustain a career from that. Because I've made micro budget films and I always tried to pay everybody who worked on my films. Either I would pay them back in favors and work on their micro budget projects, or I would try to pay them like at least like 150 bucks, 250 bucks a day, and give them lunch. But like you can't make a living in that.
+0:56:26 Sophie: World of filmmaking. But you can make some incredible fucking movies. Some of my favorite films are from the super micro budget genre. so that kind of excites me about what art could potentially come from this. But the middle class of Hollywood, which was like the grips, the gaffers, the costume designers, like that was a huge ecosystem. People could make people could have good careers.
+0:56:55 Sophie: working in that industry. Those those like middle class jobs are essentially like middle class Hollywood jobs are essentially like wiped out. Now I would I would I would dare to say or will be wiped out. Will be wiped out.
+0:57:04 Jess: Mm-hmm.
+0:57:08 Jess: Well, I mean, I was the I'm telling you there's there's it's a unique feeling to be walking through a movie studio lot past grips and working crews with a badge on that says AI on the lot going toward your AI conference and they are glaring. And you're in their way also. You're fucking you you've got hundreds of people flooding to the back of the lot in the way of all these crew trucks. Brutal.
+0:57:26 Sophie: Wow.
+0:57:29 Sophie: I bet I'd wait.
+0:57:38 Sophie: so brutal, so fucking brutal. but yeah, then I think it will be the people who are maybe more like you and me who are like, hey, I gotta make a living. and I have a tech I don't want to leave LA. I'm tech adjacent. I'm tech savvy and it will become its own thing. And I think, yeah, probably for animation it'll be fine. Probably for branded content it'll be fine. I
+0:57:49 Jess: I don't wanna leave LA.
+0:58:05 Jess: Mm-hmm.
+0:58:06 Sophie: will be shocked if i it can be making feature films that can sustain an audience over the age of ten.
+0:58:12 Jess: Yeah.
+0:58:15 Jess: Yeah. And I wanna add that the people at this conference did not feel that it wa it there wasn't a feeling of I love AI and I just wanna I think it's so cool and I I wanna I just wanna make all the things and I wanna use AI as much as possible because I think it's the coolest thing. I think it's the future. That's how Silicon Valley talks.
+0:58:27 Sophie: Yeah. Yeah.
+0:58:36 Sophie: Right.
+0:58:38 Jess: This group wants to make a living and they want to tell stories and they just want to stay in LA. Like that was very much the energy. And they were like, okay, how do we fucking figure this out? That was definitely the vibe, not of everybody, but mostly of the real working people at this conference. And there there was a Silicon Valley guy there. There was a few San Francisco guys there who were just like, have built a tech in San Francisco and are selling it to Hollywood people.
+0:59:05 Jess: Those guys, total assholes. I mean, not all of them. I'm not kidding you. When I was talking to a group of people, and a San Francisco guy comes in and completely puts his body in front of mine while talking to the other men in the group and completely ignored me. And I and and then was like, what how much funding do you guys have? And blah blah blah blah. Like it was just he was trying to have a sil a s Silicon Valley conversation and
+0:59:07 Sophie: No Yeah. Yeah.
+0:59:19 Sophie: Ew.
+0:59:22 Sophie: Ew I wonder if it was
+0:59:29 Sophie: Boa. Eu.
+0:59:34 Jess: in a very much like Hollywood like industry conversation and it was super frustrating. But it was just weird to see like s the silicon guy Silicon Valley guys cannot hang. But they're in charge now, so that's a another thing. Two two quick things I wanna tell you. one thing that didn't I I did say like there's a feeling of optimism, which was really crazy.
+0:59:42 Sophie: Wow.
+0:59:48 Sophie: No. They own us. Yeah, they own us. So th yes, yes.
+1:00:03 Jess: And one of the A animation she was a director and a and an artist and she was leading the a the AI animation panel and she was like we're they were talking about the pipeline and they were saying like so basically we could have a crew of like thirty or forty and we could AI now now we can make an AI film, self funded, and then sell it to the studio and for dis distribution and get our bag and like the
+1:00:31 Jess: The audience just was like, yeah. So th there was this feeling of like, actually, this is allowing us to take back the power, make what we wanna make, and then sell it and make money. And that is and I should also say a lot of people act now like Hollywood movies and Hollywood filmmaking is like this, they sort of treat it like it's not some mainstream medium. And it is.
+1:00:59 Sophie: Yeah, like a lot of a lot of Holly Hollywood has always been about making money, right? And a lot of films have Yeah, it's always been about making money. and a lot of stuff that Hollywood makes is literally already slop. It's not AI slop, but it's a certain kind of slop, you know? It's a s a lot of the stuff that Hollywood makes is fucking terrible. Terrible, laughable, and
+1:01:01 Jess: You're selling something. You're trying to sell a product. Yeah, yeah. And we act like it's not.
+1:01:21 Jess: Yeah.
+1:01:25 Jess: Yeah, yeah.
+1:01:29 Sophie: People have complained. Honestly, the notes, I've seen notes given by Hollywood executives. I've pitched projects to Hollywood executives. And the notes that you get back from a lot of these suits are so bad that I feel like Claude probably would give better notes than a than a lot of the Hollywood execs, you know? But what I wanna ask about that.
+1:01:43 Jess: Atrocious.
+1:01:48 Jess: Yeah, yeah, yeah.
+1:01:54 Sophie: And honestly, we might have to break this into a two-parter because I feel like we still have a lot more to talk about and we're already recording for an hour. At the end of this remind I have a bunch more shit. I have a bunch more shit to ask you. So, so maybe at the end I record a thing saying, hey guys, this is gonna be like an unfiltered combo two parter. okay. So what I wanna say about that is okay, cool. I love that idea.
+1:02:02 Jess: I really only have like one or two more things to tell you. So I can be I can be done. okay, great. Okay, great, great.
+1:02:16 Jess: Okay, great.
+1:02:24 Sophie: Go get your bag, girl. But the nature of a lot of media that we have right now: TikTok, social media, and now AI is well, why would they go and pay you? Why would they give you a bag when they can just copy it and scrape? They could fit, they could put your screener that you send them into the LLM, scrape your screener.
+1:02:54 Sophie: And say, hey, seed dance, make a version of this film that is not totally stealing it, but has the same vibe, the same kind of story, and we'll just output that. like what was the talk in terms of copywriting, IP, because like AI is all about stealing, scraping and repurposing.
+1:03:23 Sophie: So what makes this director think that she's gonna get her bag and that the studio isn't just gonna scrape her screener and then output their own version of it and keep the bag for themselves?
+1:03:35 Jess: Yeah, that's a great question. And copyright was a huge conversation at the conference. And I'm so mad 'cause I had to miss the big legal panel on this in order to catch a meeting. But I really want to have a legal professional on about this 'cause the laws aren't let me first say the laws are not clear. there's not a a a set law that there's a landscape
+1:03:56 Sophie: Mm.
+1:04:01 Jess: But there's not a like hard and fast rule about copyright. And studios are obviously very wary about this. And they basically what what the head of a Studios AI at Amazon was saying was like, we have to prove that a human was like in charge of every phase, and not the AI. So as long as we have proof that like we put real meaningful human touch on every part.
+1:04:01 Sophie: Yeah.
+1:04:31 Jess: Then we're more protected. But but for that reason, he believes in AI assisted workflows. Like he it's a legal thing. Like we need to make sure humans are are touching this for copyright purposes. I literally heard two people yelling at each other about this, and one of them was going, No, it you don't if you prompt it, you don't own it. And he's this person was saying, No.
+1:04:56 Jess: Y if you prompt it in this specific way, then it can be copyrighted. And like they were getting into it.
+1:05:02 Sophie: Let me guess. Were they two white guys?
+1:05:06 Jess: No, it was a black man and a and a and a Latino woman.
+1:05:10 Sophie: Whoa, okay, okay. I'm down for that. I'm into that.
+1:05:14 Jess: Yeah. So I would love to have I'm gonna reach out to that girl who did the pan the legal panel and see if she'll come on here 'cause I yeah, it's fascinating.
+1:05:21 Sophie: You should. I would love that. You know, I I believe I listen, I'm gonna have to go back and research this. And maybe if we do a whole episode on like the copywriting of it all, I can do a deep dive. But I believe that Australia, us being the beacon of, you know, the trail trailblazers, the trailblazers in terms of trying to of have some morality in this world.
+1:05:42 Jess: Morality. Yeah.
+1:05:51 Sophie: has put some laws in place, if nothing else, in the publishing industry, to wait, let me just pause for a second. Let me Google this, because I think it is kinda interesting. Australian
+1:06:08 Jess: you froze. you're back, you're back.
+1:06:11 Sophie: no. Australian laws AI copyright. Okay.
+1:06:24 Jess: I probably can't go for like too much too much longer only 'cause I need to eat something. And my Mike asked if I'd be done by nine thirty, but I think we can push to nine forty five. So like twenty five more minutes. Yeah, yeah.
+1:06:24 Sophie: okay, so Okay. What time do you have to get off? fuck, okay, yeah.
+1:06:36 Sophie: Okay, okay, so we've got twenty-five minutes. Okay. so Australia has a Australia operates under fair dealing exceptions for things that's not what I wanted. Copyright of AI generated output. Human authorship is required. So that sounds kind of similar. I don't know. We'll come back to that. okay, let me try to power through these last few questions that I have. okay, so
+1:07:05 Sophie: this is a big one, really, that I wanna understand. So we know that Frontier Labs right now are heavily subsidizing the use of tokens. we don't have time to go exactly what into tokens are, but essentially what AI is costing right now, like to get your Claude subscription, your Outlook subs copilot subscription, all that stuff, Chat GPT, the
+1:07:33 Sophie: They're they use tokens. And right now it's sort of a like all you can eat buffet. If you get your subscription, you can just use it as much as you want, basically. but at a certain point, companies are going to have to start charging people on a per token basis. Now we've talked before about how video generation, AI video generation by far.
+1:08:01 Sophie: uses up the most amount of tokens. So my question is, is this actually going to be cost effective? Okay, yeah, sure you're gonna wipe out a bunch of people, crew members and stuff that you don't have to pay. But once you start having to pay per token, is it actually gonna be are you really gonna be saving that much money? Are the studios really going to be saving that much money?
+1:08:30 Jess: I had the exact same question. And I asked two two people about this who run businesses based and have clients that do that, you know, come to them for AI video generation. And I will say these are people who own a business. So I I I I have more I wanna ask more people about this. but they both were very firm that the answer was no. It will not increase
+1:09:00 Jess: in price. Now, one company said to me, it won't increase in price because it'll break even. So as right now to get get your desired result, you have to basically it's a slot machine. You have to generate 10 shots and you hope that one of them is right. And you've just spent a lot of time and money on that. the his his theory is that
+1:09:30 Jess: In six months, you'll have to do it once. And that won't it'll it'll just keep models are getting more and more efficient. They're gonna these models are gonna get cheaper. but it won't get he was like, it won't get it won't get less expensive. It'll just break even and it'll stay on the course. then I asked another woman who runs a business and she was like, Nope, it's not. And I was like, why?
+1:09:59 Jess: And she said, Let me show you something. I built. And she's like, This is my side project. And she built and she was Chinese. So I was like much, very much listening to her more than anybody else. Like s yeah, like
+1:10:10 Sophie: Yeah. The Silicon Valley guys, yeah, yeah. I'd r I'd I'd believe the Chinese lady over the Silicon Valley dudes any day.
+1:10:18 Jess: Yeah. And by the way, Seedance two point zero is a Chinese model and everyone kind of jokes that this this conference was sponsored by Amazon and China. because China's sort of just kicking ass in the video generation department. but she was like, Let me show you what I made and she showed me an app that she built and she was like, Look, this is it me in airplane mode. Puts it in airplane mode.
+1:10:49 Jess: Uploads a photo and generates images on her phone. and that's a big deal because video image generation alone is a lot of compute power. And a phone offline is a very small amount of compute in comparison. So she was proving to me you don't need like we're moving so fast that like
+1:11:17 Jess: big jobs for a s a GPU right now are going to be very small jobs soon and that's already happening. If you can run a local model on your phone without the internet, then you are then that's proof that it's gonna be cheap. And she said this app that I'm building is a one time purchase that you spend five dollars on and then you never have to pay for it again because it's a local model. You're not renting compute power.
+1:11:47 Jess: And you're not renting you're not renting data center energy. Keep so keep that in mind for a second. Put a pin in that because that's a a lot bigger of s of of what she's saying is is drastic because that means data centers don't hold as much value as that we're putting on them right now. which Karen Howe has talked about, that we don't need data centers as much as we are behaving like we do. But because there's a race, we just have to go they're like going at it. anyways.
+1:12:17 Jess: That's a side point. But she said that, and I we me and I was with someone talking to her and we were both kinda laughing, like, You're gonna do a one time purchase? Like, this is America, you gotta do a subscription for eternity. And she was like freaking ama she was like of course she was like, Look, I'm Chinese, like we make something good once and we give it to the people and we move on
+1:12:42 Sophie: Lady! I hope you made friends with her. Damn.
+1:12:45 Jess: yeah, we did. We did. And and she was awesome. but yeah, it was really eye opening. so I it and I haven't thought about that. It's like, yeah, we're gonna have extremely more efficient we won't need all of this compute. Are we building these data centers just to get us through the next just so they'll be empty or unusable? I don't know. It's it's it's wild.
+1:12:49 Sophie: Wow.
+1:13:08 Sophie: my god. Okay, so that kind of wipes out my next question, which was gonna be like, was anybody there, did anybody there seem to be expressing concern about the environment? But what you're what you seem to be telling me is that
+1:13:21 Jess: Mm.
+1:13:27 Sophie: This is that maybe it won't be that bad for the environment because if we can do this without much compute and maybe we don't even need these frickin' data centers, like
+1:13:41 Jess: We do right now. So I don't th I think I don't know, but I
+1:13:47 Jess: I'm clearly growing soft on the AI Hollywood community because they're so desperate to work and stay in LA.
+1:13:52 Sophie: You are you are ready to sign your life away to these people. I can see it. I can see it.
+1:13:57 Jess: I don't think that I don't support I don't it's like I don't like I I don't believe in just like if I had my choice I would obviously don't want it but like I've been around these people who are just desperate to make a living and stay stay a part of this community and in a way I'm like these aren't the people who are in their mom's basements
+1:14:16 Sophie: Yeah. Yeah. I mean
+1:14:23 Jess: generating Fruit Love Island. These are people who wanna build a team and make something that people care about and make something good. Like they're not trying to go viral on their a random anonymous Instagram account so that they can like make a quick buck. These are not tech bros. You know what I mean? These are like people who wanna work and want to be a part of something bigger than them.
+1:14:30 Sophie: Yeah.
+1:14:39 Sophie: Mm. Mm-hmm. Mm-hmm.
+1:14:47 Sophie: Yeah, yeah. That's really interesting. Mike's. I get it. Listen, I get it. And I I had to leave LA. You know I didn't want to go. I reluctantly was like, please don't make me go. And you know I'm also so fucking bored over here and desperate to get back to all my friends in LA. So I honestly, if one of these guys was like, Hey, do you wanna come and produce this stuff and here's a good, decent salary that you can
+1:14:48 Jess: And it's making me grow soft on
+1:15:15 Sophie: afford to pay your rent and feed your child, I would probably be like, yeah, sure. But yeah, I think I think you're right. I think it's not gonna replace Hollywood, but it's gonna be it's gonna have to be its own medium and Hollywood will need to figure out how to save itself another way. And maybe they won't. Maybe they can't. but I think we just have to look at it as a different thing. Not something that's gonna replace Hollywood but
+1:15:18 Jess: Mm-hmm. Yeah.
+1:15:45 Sophie: something completely different, I think.
+1:15:48 Jess: one one thing that a woman said like in that in that more philosophical debate panel that I went to is she was like talk talking about cinema and she was like she was like yeah so she kinda said it in passing like so yeah cinema it had a good a hundred years and now we're on to the next like she she basically ha it was like the way she framed it was just like yes the cinema cinema we yeah.
+1:16:14 Sophie: Like we had a good run, had a good run and now we're on to the next.
+1:16:18 Jess: Like it was a and I know everybody's like Hollywood's dead, Hollywood's dead, but for her to be like, cinema has passed, like it is behind us now, was kind of shocking to hear.
+1:16:25 Sophie: RIP. R.I.P. Yeah. Wow. Wow. That's fascinating. Okay, I know we gotta wrap it up. Let me just see if there was anything I desperately needed to ask you that I haven't already asked you. okay. Okay. The last thing I wanna ask you is was anybody acknowledging
+1:16:40 Jess: I have I have one more tiny bit thing to say. ask your questions first, but I have one tiny thing I gotta tell you.
+1:16:54 Sophie: I'm guessing probably not, because that would have brought the vibes way down. But was anybody acknowledging the fact that everything that we know about right now in terms of public opinion of AI is pretty bad? Like the percentage of people that wish this would just go away is large. I don't I I'm not gonna list off the exact stats because I don't have them. But the general consensus
+1:17:22 Sophie: Is that most people are really skeptical about AI, want it to go away. And I think as more jobs get lost, public opinion of AI is going to become more savage. we have seen in comments on social media just how absolutely furious. I just I called you during I sent you a voice note during the week being like, my god, this this influencer that I follow, she's like a a 55-year-old hospice nurse.
+1:17:52 Sophie: She's adorable. She's so sweet. But she made a post celebrating that she'd grown to a million followers. And in her post, she was doing like she had a song and the way that she was trying to do a visual. my god, did you just hear my stomach growl? She was she was trying to do a visual representation of how much she's grown over the years. So she had like 2013, I had a thousand followers and
+1:18:05 Jess: No.
+1:18:14 Sophie: And she had like a crowd of a thousand in the background, and then it grew to a million. And so she generated this picture of this huge crowd behind her. It was cute, it was sweet. And I was like, good for you, girl. You're a freaking boomer. You're a hospice nurse, and you've generated a million followers. Like, you're amazing. People absolutely came for her over using an AI generated crowd in this photo. I couldn't believe how fucking furious.
+1:18:42 Sophie: All her fans they they turned on her like that and were like immediate unfollow. And I'm like, immediate unfollow. Because she used one AI generated photo of a crowd. Like I was so shocked by how savagely people were like. And we see it in our comments. Like, we see people being like, AI is the devil, and blah blah blah. Like the the the hatred is so extreme. Was anybody in
+1:19:12 Sophie: this conference talking about how we're gonna combat that.
+1:19:18 Jess: There was no panel that addressed this head on. And there were comments, like side comments, subtext, things in passing, but nobody re there was supposed to be a panel where there was gonna like a heated debate. And you know, like I keep learning a hard lesson about panels, thinking you're gonna it'll be like solving the AI animation pipeline, and you're like, we just talked, we just talked about
+1:19:23 Sophie: Right.
+1:19:37 Sophie: Mm.
+1:19:44 Sophie: No
+1:19:48 Jess: Like we just na these these guys just name dropped people for like an hour and we learned nothing. Yeah, yeah. And this debate was just like people talking. but I heard one person said to me, I'm still in the closet about AI. So like, you know, like I'm I'm here, but I don't talk about this with my friends. Like that was a lot of that. Yeah. Yeah. Yeah.
+1:19:52 Sophie: Yeah. Yeah. It's a sales pitch. Yeah, it's a sales pitch most most of the time. Yeah.
+1:20:00 Sophie: Mm.
+1:20:12 Sophie: Don't tag me, don't tag me girl, I'm in the closet. Pfft Wow, yeah.
+1:20:16 Jess: Yeah. Like I'm still in the closet ba about AI, don't tell anyone. I feel like I i heard I mean everyone felt safe here, I think, to talk openly about how about AI without being screamed at, or as Paul Schrader put it, killing the family dog.
+1:20:36 Sophie: Yeah. It was like a
+1:20:40 Sophie: Totally. I c I imagine it would be like going to like an underground gay bar in like the fifties in a deep red state.
+1:20:48 Jess: A lot less fun than that. But but yes. the there were a lot of douchebags there, but it was for the most part it was just honest people trying to like earn a living. Yeah.
+1:20:54 Sophie: Wow.
+1:21:02 Sophie: have a career. Yeah. Wow. I think that's all I've got really. Is there anything else tell me? Okay.
+1:21:08 Jess: Okay, I wanna tell you one last thing. I went to an animation panel and it was like four heads of studio talking about their AI animation pipeline. And they're all basically Hollywood people or animation people who have business people who have like launched a studio. Except for the last person who was a director and an artist, her name's Connie Hay, and and Google Deep Mind.
+1:21:37 Jess: adopted her. And I didn't know that Google Deep Mind was going headfirst into the animation space. So they're each showing like their sizzle reel or their shorts. And then you get and they're like fine. They're like cool. They do look better than AI Slop. They they do seem ad it seems like an elevated, quote unquote elevated version of A AI animation. Then you get to Google Deep Minds and it is light years better.
+1:21:54 Sophie: Mm-hmm. Okay.
+1:22:06 Jess: Than everybody else's. And everyone was kind of like, and you could even tell the other like white male executives who are sitting next to this like little Asian girl who's with Google Deep Mind were like, fuck. And she's talks and she's like, I have Google DeepMind's researchers on my team. Now, researchers are not the same thing as engineers and software devs.
+1:22:15 Sophie: I love that. Yeah.
+1:22:20 Sophie: Right.
+1:22:36 Jess: In fact, researchers are like the elite, and they often can look down on engineers as they're like, you know, as their their mice mouse on the wheel, you know? And this girl has Google DeepMind researchers behind her. And Google Deep Mind is Google's AI AI division.
+1:22:47 Sophie: Mm-hmm, mm-hmm.
+1:23:01 Jess: DeepMind it was a startup first, and then Google bought them, and they're they didn't ChatGPT is standing on their shoulders. So they're a big deal and to have them backing you. And the fact that she had researchers, so they're carving out an AI model and literally inventing the the thing that is it is driving what she made. And she hired a designer and directed a very abstract artistic
+1:23:01 Sophie: Yeah.
+1:23:10 Sophie: Yeah.
+1:23:30 Jess: storyboards and they decided every first frame basically and then made this short and it looked it it was sort of like it kind of was like, my God. Like this
+1:23:45 Jess: This feels different. This is not what everybody else is doing. This is not what everybody else is talking about. And they kind of were all like, huh, we're okay. We're listening to you now. and she said the hardest part is get it. And she said, But the researchers that I'm working with, she's like, I'm privileged. She's like, to be to have these people behind me is different. She's like, these are people coming to me being like, What do you want? What do you need? What do we need to make this model do to help you make exactly
+1:23:55 Sophie: Wow.
+1:24:12 Jess: what you want to make and we will go make that and we will go make it happen. And that's not the same thing as being like, I have a software engineer who's gonna make me an app that gives me access to all these different models. Like that's a different thing. but it was it was pretty mind blowing. And also tells an again, another story that yes, maybe AI is giving some of these people hope for to be employed again. But we are we are still all at the
+1:24:22 Sophie: Right. Right.
+1:24:40 Jess: the helm and at the feet of big tech. Like big tech is now Hollywood and they are in charge now. and it will be it and to to make a living in this space or to use AI at all is to basically like have to be partners with big tech. And that's just living in America and the last
+1:24:50 Sophie: Yeah.
+1:25:05 Sophie: Yeah. Mm-hmm.
+1:25:06 Jess: fifteen years. we we make that agreement when we get on Instagram, when we get on TikTok. Like that's just our way of life now. But it is like there isn't a kind of an acceptance that like this is how we to in order to make a living you you have to just you have to agree to be a part of Amazon, to be a part of Google, to be a part of Meta. It's just it's so weird.
+1:25:35 Jess: It's weird we're experiencing this.
+1:25:37 Sophie: What is life? What is life? Who are we? Where are we? How do we wake up? Okay, last last little thing that I wanna I wanna leave us with. It's a loaded question and it's for both of us. I don't know my answer yet. So obviously we've we've worked in the in the in Hollywood in the entertainment industry pretty much our entire careers. and we feel we feel
+1:25:43 Jess: Whoa.
+1:25:50 Jess: Okay.
+1:26:06 Sophie: We're lucky to have our contract jobs that we have right now, production jobs that we have right now. So lucky. But like we we don't know what's in store after this contract, or we we don't know. We don't know what's next for any of us. But we also have because we've worked in Hollywood our whole careers, most of our friends, I know for a fact that your fiance is a huge
+1:26:10 Jess: So lucky.
+1:26:34 Sophie: Cinephile and very much like a purist, I guess you could say, in the sense of like cinema and what he likes and you know he appreciates the craft. I have multiple friends like that. I had my mute movie club where we would like go once a month and watch an art film together and then talk about the art film. So the question for us is: if we are able, if we are offered.
+1:27:03 Sophie: These jobs making AI, content, TV shows, movies. do we stay in the closet? Do we tell our friends that we got a job at at Arby's or something? Like, or do we come clean and cause our friends will hate us. Your fiance may lose a ton of respect for you. He may call off the wedding.
+1:27:27 Jess: Yeah.
+1:27:33 Sophie: No, he won't. But
+1:27:34 Jess: If I'm if I'm buying him endless criterion blu rays in exchange, then he might forgive me.
+1:27:45 Jess: I like to think I live aut authentically, but
+1:27:50 Sophie: None of us do. None of us do. No.
+1:27:51 Jess: No,
+1:27:56 Jess: I've thought about this a lot and I have never come to a conclusion because I even struggle to tell people about this podcast because if you if you say I can't tell you how many times I've been somewhere and somebody's like, yeah, Jessica hosts an AI podcast. When you don't have when you're not there to defend yourself on the rest of that sentence, I crumble. And I I I had to tell Mike the other day, I was like, can you just not bring up the the podcast? Because I
+1:28:14 Sophie: Yeah. Yeah. Yeah.
+1:28:20 Sophie: Yeah.
+1:28:26 Jess: People hear Jessica runs an AI podcast and they I can feel the cringe. Yeah. They don't even know that i some people think it's an AI generated podcast. Sometimes like you you can't defend yourself and and at some point you have to say, like, I don't need to. I'm like I'm not they can think again, I I have gone through my
+1:28:29 Sophie: They hate you. They hate you.
+1:28:36 Sophie: Right.
+1:28:51 Jess: some people pleasing therapy. There's a point I still cringe and I still crumble and I wanna defend myself. But at the same time when if I I kind of just like I'm just gonna if people wanna think the way they think and and don't wanna find you know, understand or have a nuanced conversation or even know what this podcast is about, then I can't control that and I need to it's a better trade-off to live authentically and and just
+1:29:17 Jess: let people have their decisions about you, than it is to try to control everyone's feelings.
+1:29:23 Sophie: Yeah. I think it's interesting 'cause we did just turn down AI money for a brand deal, for a AI tool. But we'd take the AI money if it was a permanent situation and we knew we were gonna be able to get our bag for a while.
+1:29:29 Jess: Yeah.
+1:29:39 Sophie: That's really
+1:29:39 Jess: Also, I do I do think that like there's a difference between these tools though. I think the one we got offered is like kind of definitely just like pure job replacement. I mean, one-to-one. I would argue, I think now I'm understanding that and it might be Hollywood specifically, that is actually giving jobs back. I don't think you can say that same for so many other so many other sectors and industries.
+1:29:49 Sophie: Yeah, you're right. Yeah, you're right. You're right.
+1:30:00 Sophie: Right. Yeah. Yeah. I mean, there's no jobs in Hollywood right now. So if they're gonna give some if this is gonna create some jobs, maybe we could get on board. To be continued. To be continued, guys. Whew! What a loaded convo. It was a bit of a long bit of a long one, but that was that I mean this is our area of
+1:30:08 Jess: Yeah.
+1:30:13 Jess: Mm-hmm.
+1:30:16 Jess: Yeah. Yeah. Yeah.
+1:30:22 Jess: Wild.
+1:30:29 Sophie: expertise, I guess you could say. So it was, we wanted to really like dive into it as much as possible. we please
+1:30:34 Jess: Yeah. If you have questions about this, please ask us. We you know, we're in a bubble, so it's it's often hard for us to understand what people really want to hear in this category.
+1:30:45 Sophie: Yeah. Please. and also let us know if you're still here listening. Let us know. Slide into our DMs and let us know if you would go and watch an AI generated movie. I'm really curious. that's it, guys. We will be back next week talking more AI shit. Until then. Bye bye. Babe. Okay.
+1:31:08 Jess: Bye.
