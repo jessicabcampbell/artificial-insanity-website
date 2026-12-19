@@ -9,6 +9,7 @@ on:
     paths:
       - 'fetch_transcripts.py'
       - 'transcripts/**'
+      - 'corrections.json'
       - 'requirements.txt'
       - '.github/workflows/update-transcripts.yml'
 

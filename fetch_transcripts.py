@@ -150,6 +150,47 @@ def get_transcript(youtube, video_id, prefer_asr=False):
     return transcript or None
 
 
+# Name and term fixes (corrections.json), applied to every page and caption file.
+def _load_corrections():
+    try:
+        with open(os.environ.get('CORRECTIONS', 'corrections.json'), encoding='utf-8') as f:
+            return [(re.compile(r['find']), r['write']) for r in json.load(f)['rules']]
+    except FileNotFoundError:
+        return []
+
+
+CORRECTIONS = _load_corrections()
+
+
+def correct(text):
+    for rx, write in CORRECTIONS:
+        text = rx.sub(write, text)
+    return text
+
+
+def correct_existing_pages():
+    """Apply corrections.json to pages already on the site (no API calls), so a new
+    rule fixes every page on the next run."""
+    changed = 0
+    for name in os.listdir(TRANSCRIPTIONS_DIR):
+        if not (name.startswith('episode-') and name.endswith('.html')):
+            continue
+        path = os.path.join(TRANSCRIPTIONS_DIR, name)
+        with open(path, encoding='utf-8') as f:
+            page = f.read()
+
+        def fix(m):
+            parts = re.split(r'(<[^>]+>)', m.group(0))
+            return ''.join(p if p.startswith('<') else correct(p) for p in parts)
+
+        new = re.sub(r'<p class="transcript-line">.*?</p>', fix, page)
+        if new != page:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(new)
+            changed += 1
+    return changed
+
+
 def esc(text):
     return text.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
@@ -270,7 +311,7 @@ def build_srt(words, max_chars=74, max_secs=6.0):
     for i, c in enumerate(cues):
         end = cues[i + 1]['start'] if i + 1 < len(cues) else c['start'] + 3
         end = max(min(end, c['start'] + max_secs), c['start'] + 0.5)
-        text = c['text']
+        text = correct(c['text'])
         if len(text) > 42:  # two lines, split at the space nearest the middle
             mid = len(text) // 2
             cut = min((i for i, ch in enumerate(text) if ch == ' '), key=lambda i: abs(i - mid), default=-1)
@@ -349,7 +390,7 @@ def generate_episode_page(video, transcript, final_hash=None):
                 continue
             timestamp = format_timestamp(entry['start'])
             link = f"https://www.youtube.com/watch?v={video['video_id']}&t={int(entry['start'])}s"
-            text = esc(entry['text'])
+            text = esc(correct(entry['text']))
             speaker = f'<span class="speaker">{esc(entry["speaker"])}:</span> ' if entry.get('speaker') else ''
             transcript_html += (f'<p class="transcript-line"><a class="timestamp" href="{link}">[{timestamp}]</a> '
                                 f'{speaker}{text}</p>\n')
@@ -769,6 +810,10 @@ def main():
             continue  # leave the existing page alone
         with open(filepath, 'w', encoding='utf-8') as f:
             f.write(generate_episode_page(video, transcript))
+
+    fixed = correct_existing_pages()
+    if fixed:
+        print(f"✏️  Name fixes applied to {fixed} existing pages")
 
     with open(CAPTION_STATE, 'w', encoding='utf-8') as f:
         json.dump(caption_state, f, indent=1, sort_keys=True)

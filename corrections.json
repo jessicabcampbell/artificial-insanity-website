@@ -1,0 +1,1665 @@
+{
+ "what": "Spelling fixes for names and terms, applied to every transcript page and caption file the transcript job builds. Starts from the weekly flow glossary (its \"always\" entries) plus a pass over the auto-caption pages on 2026-12-19. Add a rule here to fix a name everywhere on the next run.",
+ "rules": [
+  {
+   "find": "(?<![\\w-])artificial\\ insanity(?![\\w-])",
+   "write": "Artificial Insanity",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Artificial\\ insanity(?![\\w-])",
+   "write": "Artificial Insanity",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])sophie(?![\\w-])",
+   "write": "Sophie",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Clawed(?![\\w-])",
+   "write": "Claude",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])clawed(?![\\w-])",
+   "write": "Claude",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Clawed(?![\\w-])",
+   "write": "Claude",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Clod(?![\\w-])",
+   "write": "Claude",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Kord(?![\\w-])",
+   "write": "Claude",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Cloud\\ Code(?![\\w-])",
+   "write": "Claude Code",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Clawed\\ code(?![\\w-])",
+   "write": "Claude Code",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])clawed\\ code(?![\\w-])",
+   "write": "Claude Code",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Clawed\\ Code(?![\\w-])",
+   "write": "Claude Code",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chat\\ GPT(?![\\w-])",
+   "write": "ChatGPT",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])ChatGBT(?![\\w-])",
+   "write": "ChatGPT",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chat\\ GBT(?![\\w-])",
+   "write": "ChatGPT",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chad\\ GPT(?![\\w-])",
+   "write": "ChatGPT",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chat\\ gee\\ be\\ tee(?![\\w-])",
+   "write": "ChatGPT",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])chat\\ gee\\ be\\ tee(?![\\w-])",
+   "write": "ChatGPT",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])open\\ AI(?![\\w-])",
+   "write": "OpenAI",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Open\\ AI(?![\\w-])",
+   "write": "OpenAI",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Open\\ A\\.I\\.(?![\\w-])",
+   "write": "OpenAI",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])opening\\ AI(?![\\w-])",
+   "write": "OpenAI",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])anthropic(?![\\w-])",
+   "write": "Anthropic",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Enthropic(?![\\w-])",
+   "write": "Anthropic",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Entropic(?![\\w-])",
+   "write": "Anthropic",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Antropic(?![\\w-])",
+   "write": "Anthropic",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Andropic(?![\\w-])",
+   "write": "Anthropic",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Deep\\ Mind(?![\\w-])",
+   "write": "DeepMind",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Dipseek(?![\\w-])",
+   "write": "DeepSeek",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Deep\\ Seek(?![\\w-])",
+   "write": "DeepSeek",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Deepseek(?![\\w-])",
+   "write": "DeepSeek",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Mid\\-Journey(?![\\w-])",
+   "write": "Midjourney",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Mid\\ Journey(?![\\w-])",
+   "write": "Midjourney",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])MidJourney(?![\\w-])",
+   "write": "Midjourney",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Lama\\ CPP(?![\\w-])",
+   "write": "llama.cpp",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])llama\\ CPP(?![\\w-])",
+   "write": "llama.cpp",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Llama\\ CPP(?![\\w-])",
+   "write": "llama.cpp",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Olama(?![\\w-])",
+   "write": "Ollama",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])O\\ Lama(?![\\w-])",
+   "write": "Ollama",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Gazi\\ and\\ splats(?![\\w-])",
+   "write": "Gaussian splats",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Gosh\\ splats(?![\\w-])",
+   "write": "Gaussian splats",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Gaussian\\ splat's(?![\\w-])",
+   "write": "Gaussian splats",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Moon\\ Valley(?![\\w-])",
+   "write": "Moonvalley",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])ML\\ Energy(?![\\w-])",
+   "write": "ML.ENERGY",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])ML\\ energy(?![\\w-])",
+   "write": "ML.ENERGY",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])M\\.L\\.\\ Energy(?![\\w-])",
+   "write": "ML.ENERGY",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])A\\ twenty\\-four(?![\\w-])",
+   "write": "A24",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])A\\ twenty\\ four(?![\\w-])",
+   "write": "A24",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])A\\ 24(?![\\w-])",
+   "write": "A24",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])TSPN(?![\\w-])",
+   "write": "TBPN",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])subsec(?![\\w-])",
+   "write": "Substack",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Subsec(?![\\w-])",
+   "write": "Substack",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Sub\\ Stack(?![\\w-])",
+   "write": "Substack",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Sub\\ stack(?![\\w-])",
+   "write": "Substack",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])paratopront(?![\\w-])",
+   "write": "Pareto",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Paratopront(?![\\w-])",
+   "write": "Pareto",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])pareto\\ front(?![\\w-])",
+   "write": "Pareto front",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jeff\\ on's\\ paradox(?![\\w-])",
+   "write": "Jevons paradox",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jevon's\\ paradox(?![\\w-])",
+   "write": "Jevons paradox",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jevons'\\ paradox(?![\\w-])",
+   "write": "Jevons paradox",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Christopher\\ Ola(?![\\w-])",
+   "write": "Christopher Olah",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Christopher\\ Olaw(?![\\w-])",
+   "write": "Christopher Olah",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Christopher\\ Oler(?![\\w-])",
+   "write": "Christopher Olah",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Christopher\\ Ohla(?![\\w-])",
+   "write": "Christopher Olah",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chris\\ Ola(?![\\w-])",
+   "write": "Christopher Olah",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chowdry(?![\\w-])",
+   "write": "Chowdhury",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Choudri(?![\\w-])",
+   "write": "Chowdhury",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chadri(?![\\w-])",
+   "write": "Chowdhury",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chattery(?![\\w-])",
+   "write": "Chowdhury",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Chowdhry(?![\\w-])",
+   "write": "Chowdhury",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])McClough\\ and(?![\\w-])",
+   "write": "McLuhan",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])McLuen(?![\\w-])",
+   "write": "McLuhan",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])MacLuhan(?![\\w-])",
+   "write": "McLuhan",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Mowgli(?![\\w-])",
+   "write": "Mowgly",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Moley(?![\\w-])",
+   "write": "Mowgly",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Mowgley(?![\\w-])",
+   "write": "Mowgly",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Marissa(?![\\w-])",
+   "write": "Marisa",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Umberto\\ echo(?![\\w-])",
+   "write": "Umberto Eco",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Umberto\\ Echo(?![\\w-])",
+   "write": "Umberto Eco",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Sarah\\ Hooker(?![\\w-])",
+   "write": "Sara Hooker",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Sam\\ Altmann(?![\\w-])",
+   "write": "Sam Altman",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Sam\\ Aldman(?![\\w-])",
+   "write": "Sam Altman",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Dario\\ Amadei(?![\\w-])",
+   "write": "Dario Amodei",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Dario\\ Amode(?![\\w-])",
+   "write": "Dario Amodei",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Darya\\ Amade(?![\\w-])",
+   "write": "Dario Amodei",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Yvonne\\ Musk(?![\\w-])",
+   "write": "Elon Musk",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Grock(?![\\w-])",
+   "write": "Grok",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Schist\\ Creek(?![\\w-])",
+   "write": "Schitt's Creek",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Sam\\ Bateman\\ Fried(?![\\w-])",
+   "write": "Sam Bankman-Fried",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Babylon\\ B(?![\\w-])",
+   "write": "Babylon Bee",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])look\\ smaxing(?![\\w-])",
+   "write": "looksmaxxing",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Look\\ smaxing(?![\\w-])",
+   "write": "looksmaxxing",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Olar(?![\\w-])",
+   "write": "Olah",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Elizabeth\\ Diaz(?![\\w-])",
+   "write": "Elizabeth Dias",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Hugging\\ face(?![\\w-])",
+   "write": "Hugging Face",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])hugging\\ face(?![\\w-])",
+   "write": "Hugging Face",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])jacob\\ coxon(?![\\w-])",
+   "write": "Jacob Coxon",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jacob\\ coxon(?![\\w-])",
+   "write": "Jacob Coxon",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jacob\\ Coxson(?![\\w-])",
+   "write": "Jacob Coxon",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Lena\\ Kahn(?![\\w-])",
+   "write": "Lina Khan",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])John\\ Stewart(?![\\w-])",
+   "write": "Jon Stewart",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Alex\\ Borres(?![\\w-])",
+   "write": "Alex Bores",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Caroline\\ Levitt(?![\\w-])",
+   "write": "Karoline Leavitt",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Erica\\ Kirk(?![\\w-])",
+   "write": "Erika Kirk",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Nick\\ Comorada(?![\\w-])",
+   "write": "Nick Cammarata",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Nick\\ Kamarata(?![\\w-])",
+   "write": "Nick Cammarata",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jensen\\ Wong(?![\\w-])",
+   "write": "Jensen Huang",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jinsun\\ Wong(?![\\w-])",
+   "write": "Jensen Huang",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jinsin\\ Wang(?![\\w-])",
+   "write": "Jensen Huang",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Ed\\ Zittron(?![\\w-])",
+   "write": "Ed Zitron",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Pilatespace(?![\\w-])",
+   "write": "Pilates",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Pilates\\ space(?![\\w-])",
+   "write": "Pilates Face",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Mum\\ Darny's(?![\\w-])",
+   "write": "Mamdani's",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Cloud\\ flare(?![\\w-])",
+   "write": "Cloudflare",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])archive\\ \\.org(?![\\w-])",
+   "write": "archive.org",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Archive\\ \\.org(?![\\w-])",
+   "write": "archive.org",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Neo\\ cloud(?![\\w-])",
+   "write": "neocloud",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Tallarico(?![\\w-])",
+   "write": "Talarico",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Ramaswami(?![\\w-])",
+   "write": "Ramaswamy",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Byron\\ Donald's(?![\\w-])",
+   "write": "Byron Donalds",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Amy\\ Akron(?![\\w-])",
+   "write": "Amy Acton",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Abdul\\ Al\\ Sayed(?![\\w-])",
+   "write": "Abdul El-Sayed",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Abdul\\ Al\\-Sayed(?![\\w-])",
+   "write": "Abdul El-Sayed",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Sarah\\ Wynn\\ Williams(?![\\w-])",
+   "write": "Sarah Wynn-Williams",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])No\\ King's(?![\\w-])",
+   "write": "No Kings",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Pods\\ Save\\ America(?![\\w-])",
+   "write": "Pod Save America",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])John\\ Husted(?![\\w-])",
+   "write": "Jon Husted",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Dan\\ Osborne(?![\\w-])",
+   "write": "Dan Osborn",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Meda's(?![\\w-])",
+   "write": "Meta's",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Hard\\ fork(?![\\w-])",
+   "write": "Hard Fork",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])hard\\ fork(?![\\w-])",
+   "write": "Hard Fork",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Leeron(?![\\w-])",
+   "write": "Liron",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])leeron(?![\\w-])",
+   "write": "Liron",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])PDoom(?![\\w-])",
+   "write": "P(doom)",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])P\\-doom(?![\\w-])",
+   "write": "P(doom)",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Kevin\\ Roos(?![\\w-])",
+   "write": "Kevin Roose",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Mega\\ speed(?![\\w-])",
+   "write": "Megaspeed",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])mega\\ speed(?![\\w-])",
+   "write": "Megaspeed",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])MegaSpeed(?![\\w-])",
+   "write": "Megaspeed",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Lou\\ Pi(?![\\w-])",
+   "write": "Lou Pai",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Megan\\ Gans(?![\\w-])",
+   "write": "Megan Ganz",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jensen\\ Wong's(?![\\w-])",
+   "write": "Jensen Huang's",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])her\\ King\\ Jeffrey's(?![\\w-])",
+   "write": "Hakeem Jeffries",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Charles\\ Swab(?![\\w-])",
+   "write": "Charles Schwab",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Magga(?![\\w-])",
+   "write": "MAGA",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Mr\\.\\ bean(?![\\w-])",
+   "write": "Mr. Bean",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Breaking\\ points(?![\\w-])",
+   "write": "Breaking Points",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Raymond\\ hypothesis(?![\\w-])",
+   "write": "Riemann hypothesis",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Jeffrey\\ Hinton(?![\\w-])",
+   "write": "Geoffrey Hinton",
+   "from": "glossary"
+  },
+  {
+   "find": "(?<![\\w-])Collette\\ Kress(?![\\w-])",
+   "write": "Colette Kress",
+   "from": "glossary"
+  },
+  {
+   "find": "\\bTik Tockers\\b",
+   "write": "TikTokers",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bTik Toks\\b",
+   "write": "TikToks",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bTik Tok\\b",
+   "write": "TikTok",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSam (Alman|Olman|Almond|Ultman)\\b",
+   "write": "Sam Altman",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAlman\\b",
+   "write": "Altman",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bUltman\\b",
+   "write": "Altman",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bOpen AAI\\b",
+   "write": "OpenAI",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bencode AAI\\b",
+   "write": "Encode AI",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAAI\\b",
+   "write": "AI",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Chat GBT|Chad GPT|Chad GBT|Chachi BT|Chachi PT|ChachiBT|Chachuvt|CHBT|Chatbt|CatchPT|Catchy GPT|Cat GPT|ChatGpt|Chacht|Chachi)\\b",
+   "write": "ChatGPT",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGBT\\b",
+   "write": "GPT",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDaario\\b",
+   "write": "Dario",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDario (Amade|Amadei|Armaday|Ammeday|Armade|Amod|Aloay)\\b",
+   "write": "Dario Amodei",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Amade|Armaday|Ammeday|Armade|Emodi)\\b",
+   "write": "Amodei",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDianiela\\b",
+   "write": "Daniela",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Palunteer|Palanteer)\\b",
+   "write": "Palantir",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Ilia|Ilyia) (Sutsk|Sask|Sgver|Suscover|Sutzkever|Sutzgver|Sethver|Satskmer)\\b",
+   "write": "Ilya Sutskever",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Sutsk|Sgver|Suscover|Sutzkever|Sutzgver|Sethver|Satskmer|Satskever)\\b",
+   "write": "Sutskever",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bIlaskever\\b",
+   "write": "Ilya Sutskever",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bIlascover\\b",
+   "write": "Ilya Sutskever",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Ilia|Ilyia)\\b",
+   "write": "Ilya",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Coxin|Coxen)\\b",
+   "write": "Coxon",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJacob Cox\\b(?!on)",
+   "write": "Jacob Coxon",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bEnthropic\\b",
+   "write": "Anthropic",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bClawude\\b",
+   "write": "Claude",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bCodeex\\b",
+   "write": "Codex",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGrock\\b",
+   "write": "Grok",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bPeter (Teal|Till)\\b",
+   "write": "Peter Thiel",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAlex (Boris|Boras|Borass|Boros|Borres)\\b",
+   "write": "Alex Bores",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJeffrey (Hinton|Hen)\\b",
+   "write": "Geoffrey Hinton",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJensen (Hong|Wong|Hang)\\b",
+   "write": "Jensen Huang",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSatia\\b",
+   "write": "Satya",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bNandela\\b",
+   "write": "Nadella",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJoseph Gordon (Levit|Lever)\\b",
+   "write": "Joseph Gordon-Levitt",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGordon Levit\\b",
+   "write": "Gordon-Levitt",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bPete (Hegsath|Hegsth|Hegseath|Hexath|Hex)\\b",
+   "write": "Pete Hegseth",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Hegsath|Hegsth|Hegseath|Hexath)\\b",
+   "write": "Hegseth",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAlamo Draft House\\b",
+   "write": "Alamo Drafthouse",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDavid (Saxs|Sachs)\\b",
+   "write": "David Sacks",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSaxs\\b",
+   "write": "Sacks",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Corey|Cory) (Doctoro|Doctro|Doctra|Doctr|Dotoro|Doctor)\\b",
+   "write": "Cory Doctorow",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDoctoro\\b",
+   "write": "Doctorow",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bChris Leane\\b",
+   "write": "Chris Lehane",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDrew (Pusetaryi|Pusetary|Puseterary)\\b",
+   "write": "Drew Pusateri",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Pusetaryi|Pusetary|Puseterary)\\b",
+   "write": "Pusateri",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLena Khan\\b",
+   "write": "Lina Khan",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bNick Camarada\\b",
+   "write": "Nick Cammarata",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAaron Brockovich\\b",
+   "write": "Erin Brockovich",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAdam Massuri\\b",
+   "write": "Adam Mosseri",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAshley (Sinclair|Stlair)\\b",
+   "write": "Ashley St. Clair",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLutnik\\b",
+   "write": "Lutnick",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bScott (Bent|Vent|Percent)\\b",
+   "write": "Scott Bessent",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGoogle Deep Mind\\b",
+   "write": "Google DeepMind",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMoon Valley\\b",
+   "write": "Moonvalley",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMoonfall was founded\\b",
+   "write": "Moonvalley was founded",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bEd (Zitetron|Zetron|Zitetron|Zipron|Zetatron)\\b",
+   "write": "Ed Zitron",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Zitetron|Zetron|Zetatron|Edzetron|Zipron)\\b",
+   "write": "Zitron",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bEd Elsa\\b",
+   "write": "Ed Elson",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSavannah (Gunthrey|Gunther)\\b",
+   "write": "Savannah Guthrie",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGunthrey\\b",
+   "write": "Guthrie",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLuca (Guadinho|Guadino|Guadaninoho|Guanho)\\b",
+   "write": "Luca Guadagnino",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Guadinho|Guadaninoho)\\b",
+   "write": "Guadagnino",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bKulkin\\b",
+   "write": "Culkin",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bBethany Frankle\\b",
+   "write": "Bethenny Frankel",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSundar (Pachai|Chai)\\b",
+   "write": "Sundar Pichai",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSundapachai\\b",
+   "write": "Sundar Pichai",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSunda Pai\\b",
+   "write": "Sundar Pichai",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bPachai\\b",
+   "write": "Pichai",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAlex (Cart|Carp|Garp|Cop)\\b",
+   "write": "Alex Karp",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSteven Miller\\b",
+   "write": "Stephen Miller",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bChristy Gnome\\b",
+   "write": "Kristi Noem",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGreg Bevino\\b",
+   "write": "Greg Bovino",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bKatie Perry\\b",
+   "write": "Katy Perry",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bYosua (Benjio|Bencho)\\b",
+   "write": "Yoshua Bengio",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bOmbberto Ekko\\b",
+   "write": "Umberto Eco",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAmanda Ascal\\b",
+   "write": "Amanda Askell",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLouis Thuru\\b",
+   "write": "Louis Theroux",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJohn Ronson\\b",
+   "write": "Jon Ronson",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bNithia Ramen\\b",
+   "write": "Nithya Raman",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bNthia\\b",
+   "write": "Nithya",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMom Donnie\\b",
+   "write": "Mamdani",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMamani\\b",
+   "write": "Mamdani",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSam (Bman Freed|Bankman Freed)\\b",
+   "write": "Sam Bankman-Fried",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bBankman Freed\\b",
+   "write": "Bankman-Fried",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGioon Zeus\\b",
+   "write": "Shivon Zilis",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bZillis\\b",
+   "write": "Zilis",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Celisa|Lisa) Sue\\b",
+   "write": "Lisa Su",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJosh Holly\\b",
+   "write": "Josh Hawley",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDick Durban\\b",
+   "write": "Dick Durbin",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Katie Hochel|Kathy Hoel)\\b",
+   "write": "Kathy Hochul",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Andre|Anderson) Horowitz\\b",
+   "write": "Andreessen Horowitz",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bReed Hoffman\\b",
+   "write": "Reid Hoffman",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGreta Thurberger\\b",
+   "write": "Greta Thunberg",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGood Readads\\b",
+   "write": "Goodreads",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bCara (Swisser|Swisher)\\b",
+   "write": "Kara Swisher",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSwisser\\b",
+   "write": "Swisher",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSteven Colbear\\b",
+   "write": "Stephen Colbert",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMatthew McConn[aA]\\b",
+   "write": "Matthew McConaughey",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMaya Angelo\\b",
+   "write": "Maya Angelou",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAdam Rain\\b",
+   "write": "Adam Raine",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJen Alpha\\b",
+   "write": "Gen Alpha",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGen Jinzy\\b",
+   "write": "Gen Z",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJinzy\\b",
+   "write": "Gen Z",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAnapolina\\b",
+   "write": "Anna Paulina",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMatt Orman\\b",
+   "write": "Matt Workman",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLisa (Oritz|Oruritz|Oats)\\b",
+   "write": "Lisa Oratz",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMowgi\\b",
+   "write": "Mowgly",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bRoger Deakons\\b",
+   "write": "Roger Deakins",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGazian Splats\\b",
+   "write": "Gaussian splats",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGazian\\b",
+   "write": "Gaussian",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bHigsfield\\b",
+   "write": "Higgsfield",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSea Dance\\b",
+   "write": "Seedance",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bBite Dance\\b",
+   "write": "ByteDance",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJohn Favro\\b",
+   "write": "Jon Favreau",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJoan Ddian\\b",
+   "write": "Joan Didion",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGisham\\b",
+   "write": "Grisham",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bScarsgard\\b",
+   "write": "Skarsgård",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAlbanzy\\b",
+   "write": "Albanese",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bBrent (Hec|Heck)\\b",
+   "write": "Brent Hecht",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bWatchd? ?Dog Legions\\b",
+   "write": "Watch Dogs: Legion",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAlleian Park\\b",
+   "write": "Elysian Park",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bRbert Murdoch\\b",
+   "write": "Rupert Murdoch",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDemisabis\\b",
+   "write": "Demis Hassabis",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJames Terico\\b",
+   "write": "James Talarico",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bHIPPA\\b",
+   "write": "HIPAA",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bPeter Wford\\b",
+   "write": "Peter Wildeford",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bEvan uh Hubbinger\\b",
+   "write": "Evan Hubinger",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bHubbinger\\b",
+   "write": "Hubinger",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bTaylor Loren\\b",
+   "write": "Taylor Lorenz",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bTrent (Resner|Resnner)\\b",
+   "write": "Trent Reznor",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDamon Albornne\\b",
+   "write": "Damon Albarn",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bfront man for Gorillas\\b",
+   "write": "front man for Gorillaz",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bYura Borazov\\b",
+   "write": "Yura Borisov",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bYora\\b",
+   "write": "Yura",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bIke Baron Haltz\\b",
+   "write": "Ike Barinholtz",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bZosa Mamemoth\\b",
+   "write": "Zosia Mamet",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDavid Erlick\\b",
+   "write": "David Ehrlich",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMcavelian\\b",
+   "write": "Machiavellian",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMark Ryland\\b",
+   "write": "Mark Rylance",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bTristan (Bucksmaster|Bookmaster)\\b",
+   "write": "Tristan Buckmaster",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bBin (Muser|Muer)\\b",
+   "write": "Bryn Mooser",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bNatasha Leone\\b",
+   "write": "Natasha Lyonne",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMarica Excro\\b",
+   "write": "Marisa X Castro",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMaresa\\b",
+   "write": "Marisa",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bAnhell\\b",
+   "write": "Ángel",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSenagal\\b",
+   "write": "Senegal",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bFiser Library\\b",
+   "write": "Fisher Library",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMichael Katzios\\b",
+   "write": "Michael Kratsios",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJohn Turnis\\b",
+   "write": "John Ternus",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGalain\\b",
+   "write": "Ghislaine",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMottown\\b",
+   "write": "Motown",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLitechi\\b",
+   "write": "Lychee",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bCartiier\\b",
+   "write": "Cartier",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Sunno|Sununo)\\b",
+   "write": "Suno",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJim Jamoo\\b",
+   "write": "Jim Jarmusch",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bFred Armison\\b",
+   "write": "Fred Armisen",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLevites\\b",
+   "write": "Luddites",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bnonletites\\b",
+   "write": "non-Luddites",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSchlommo\\b",
+   "write": "Shlomo",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJeban's paradox\\b",
+   "write": "Jevons paradox",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJevans\\b",
+   "write": "Jevons",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(IAS Thornne|IAS Thorne|Ellias Thorne)\\b",
+   "write": "Elias Thorne",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bGwyneth Poutro\\b",
+   "write": "Gwyneth Paltrow",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bPoutro\\b",
+   "write": "Paltrow",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Oenheimer|Oenheimr)\\b",
+   "write": "Oppenheimer",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\b(Moratti|Morati|Marotti)\\b",
+   "write": "Murati",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSarah Win Williams\\b",
+   "write": "Sarah Wynn-Williams",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bLucas Films\\b",
+   "write": "Lucasfilm",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDowntown Abbey\\b",
+   "write": "Downton Abbey",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bTime Square\\b",
+   "write": "Times Square",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bCapital Hill\\b",
+   "write": "Capitol Hill",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bDoor Dash\\b",
+   "write": "DoorDash",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bVR Chat\\b",
+   "write": "VRChat",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bHerbal Life\\b",
+   "write": "Herbalife",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bKorea Town\\b",
+   "write": "Koreatown",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMatt Schumer\\b",
+   "write": "Matt Shumer",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bJivon Zilis\\b",
+   "write": "Shivon Zilis",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bCaris Swisher\\b",
+   "write": "Kara Swisher",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bIlas Sutskever\\b",
+   "write": "Ilya Sutskever",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMera Murati\\b",
+   "write": "Mira Murati",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bSharon Brown\\b",
+   "write": "Sherrod Brown",
+   "from": "pass 2026-12-19"
+  },
+  {
+   "find": "\\bMasharov\\b",
+   "write": "Mosharaf",
+   "from": "pass 2026-12-19"
+  }
+ ]
+}
