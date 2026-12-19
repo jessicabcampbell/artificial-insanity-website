@@ -26,10 +26,11 @@ TRANSCRIPTIONS_DIR = os.environ.get(
     'TRANSCRIPTIONS_DIR', 'artificial-insanity-website-with-automation/transcriptions')
 # Skip Shorts: only videos longer than this many seconds get a transcript page
 MIN_SECONDS = int(os.environ.get('MIN_SECONDS', '180'))
-# Each caption download costs ~250 of YouTube's 10,000 daily API units.
+# Each caption download costs ~250 of YouTube's 10,000 daily API units, shared with
+# the ARTINS local YouTube tools (a caption upload there costs 400).
 # Cap downloads per run so one run never uses up the day's quota;
 # older episodes get backfilled over the next few daily runs.
-MAX_DOWNLOADS_PER_RUN = int(os.environ.get('MAX_DOWNLOADS_PER_RUN', '30'))
+MAX_DOWNLOADS_PER_RUN = int(os.environ.get('MAX_DOWNLOADS_PER_RUN', '20'))
 
 
 def youtube_client():
@@ -109,12 +110,22 @@ def parse_srt(text):
     return lines
 
 
+class QuotaExceeded(Exception):
+    pass
+
+
+def check_quota(e):
+    if 'quotaExceeded' in str(e):
+        raise QuotaExceeded() from e
+
+
 def get_transcript(youtube, video_id, prefer_asr=False):
     """Download the video's English captions as the channel owner.
     Prefers an uploaded caption track over YouTube's automatic one."""
     try:
         tracks = youtube.captions().list(part='snippet', videoId=video_id).execute()['items']
     except HttpError as e:
+        check_quota(e)
         print(f"  ✗ Could not list captions: {e}")
         return None
     english = [t for t in tracks if t['snippet'].get('language', '').startswith('en')] or tracks
@@ -126,6 +137,7 @@ def get_transcript(youtube, video_id, prefer_asr=False):
     try:
         raw = youtube.captions().download(id=track['id'], tfmt='srt').execute()
     except HttpError as e:
+        check_quota(e)
         print(f"  ✗ Could not download captions: {e}")
         return None
     text = raw.decode('utf-8', 'replace') if isinstance(raw, bytes) else raw
@@ -612,6 +624,7 @@ def main():
     print(f"✓ Found {len(videos)} public episodes longer than {MIN_SECONDS}s")
 
     downloaded = kept = waiting = finals = 0
+    quota_hit = False
     for i, video in enumerate(videos, 1):
         filename = f"episode-{video['video_id']}.html"
         filepath = os.path.join(TRANSCRIPTIONS_DIR, filename)
@@ -622,9 +635,14 @@ def main():
             if page_final_hash(filepath) == h:
                 finals += 1
                 continue  # already built from this exact file
-            if downloaded < MAX_DOWNLOADS_PER_RUN:
+            if not quota_hit and downloaded < MAX_DOWNLOADS_PER_RUN:
                 print(f"\n🗣️  {video['title'][:60]}: merging the final transcript")
-                captions = get_transcript(youtube, video['video_id'], prefer_asr=True)
+                try:
+                    captions = get_transcript(youtube, video['video_id'], prefer_asr=True)
+                except QuotaExceeded:
+                    print("  ⚠ YouTube's daily API allowance is used up; the rest waits for the next run")
+                    quota_hit = True
+                    continue
                 downloaded += 1
                 merged, ratio = merge_final(final_path, captions) if captions else (None, 0)
                 if merged and ratio >= MIN_MATCH:
@@ -633,6 +651,9 @@ def main():
                     print(f"  ✓ matched {ratio:.0%} of the published video")
                     finals += 1
                     continue
+                if not captions:
+                    print("  ⚠ no captions to match against yet; trying again next run")
+                    continue
                 print(f"  ⚠ only {ratio:.0%} matched: this final transcript may be for another cut; "
                       "keeping the caption version")
 
@@ -640,7 +661,7 @@ def main():
             kept += 1
             continue  # already done, no API quota spent
 
-        if downloaded >= MAX_DOWNLOADS_PER_RUN:
+        if quota_hit or downloaded >= MAX_DOWNLOADS_PER_RUN:
             waiting += 1
             if not os.path.exists(filepath):
                 with open(filepath, 'w', encoding='utf-8') as f:
@@ -648,7 +669,12 @@ def main():
             continue
 
         print(f"\n📝 {i}/{len(videos)}: {video['title'][:60]}")
-        transcript = get_transcript(youtube, video['video_id'])
+        try:
+            transcript = get_transcript(youtube, video['video_id'])
+        except QuotaExceeded:
+            print("  ⚠ YouTube's daily API allowance is used up; the rest waits for the next run")
+            quota_hit = True
+            continue
         downloaded += 1
         if not transcript and os.path.exists(filepath):
             continue  # leave the existing page alone
