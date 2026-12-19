@@ -682,7 +682,13 @@ def main():
     os.makedirs(TRANSCRIPTIONS_DIR, exist_ok=True)
     youtube = youtube_client()
 
-    uploads = [v for v in get_channel_videos(youtube) if v['seconds'] > MIN_SECONDS]
+    try:
+        uploads = [v for v in get_channel_videos(youtube) if v['seconds'] > MIN_SECONDS]
+    except HttpError as e:
+        if 'quotaExceeded' in str(e):
+            print("⚠ YouTube's daily API allowance is used up; nothing to do until the next run")
+            return
+        raise
     videos = [v for v in uploads if v['public']]
     print(f"✓ Found {len(videos)} public episodes longer than {MIN_SECONDS}s")
 
