@@ -1,0 +1,283 @@
+Final transcript. Times are from the start of the finished video (57:39 long).
+
+
+== COLD OPEN ==
+
+0:00 Sophie: do you have any hacks that you would love to see happen
+0:05 Jess: Zuckerberg's email. Epstein files obviously I take it But yeah,
+0:08 Sophie: I would love to be able to somehow do a hack where I got the money from the men, the deadbeat dads, and put it into the mother's accounts. I would be very rich if that happened just saying
+
+== BODY ==
+
+0:29 Sophie: Guys, we gotta do a speed episode today. We just did, go, go, go, go, go! We just did a two hour record. It's not gonna be two hours when they post it. They're gonna edit down all the insane embarrassing stuff that I said. Hopefully they keep all the absolutely genius things that Jessica said. We did our first collab with the YouTube series, Doom Debates. And listen, this guy, the host, Liron, he knows his stuff. He's like a computer, computer guy. So it's all about P(doom), what we think the chances are that AI is gonna wipe out humanity.
+0:34 Jess: Go, go, go, go, go, go, go.
+0:52 Jess: No.
+1:15 Sophie: We will let you know when they post that episode. But it was super fun. and
+1:20 Jess: Sophie, I'm regretting my PDU answer. I feel like I need a correction. I feel like I changed it by the end.
+1:22 Sophie: I think he swayed me as well. So Jess and I, I mean, I went in with a pretty low P(doom). Jess, your P(doom) was pretty low too.
+1:37 Jess: Well, here's the thing is I said 25, but in Silicon Valley, even like the people who are like, believe that humans will go extinct, they're still like one to two percent. Like they're still really low. So 25 is considered like, Jesus Christ.
+1:49 Sophie: Okay, so you feel like yours high. Wait, so you wanna make your thing lower. You wanna lower your P(doom).
+2:00 Jess: Yeah, actually I do.
+2:02 Sophie: Oh, I wanna raise my P(doom). I was over here being like we're fine la la la la la and then this guy Liron was like well What about this and what about this and what about this and by the end of it Jess was like Liron I think you won the debate
+2:05 Jess: I don't know.
+2:16 Jess: I was joking because I didn't have anything to say back to him. But I do, his arguments are all really good, but like, I'm someone who's, it's hard to, like, to me in my mind, anything can be argued. Anything, any, like you can come to the table with evidence for the most dramatic scenario possible or the most positive scenario possible. So at the end of the day, it's like, I get the baiting, I get it, and it's such a healthy and good thing to do, but I'm never going to be like, well, I'm on this side now because it's like being like, even when people are like, I 100% believe in God. And I'm like, cool, but you will never know if that's true. So like why why like, you know, enact your evil religious like shit on people because, you know,
+2:30 Sophie: Yes, it's true.
+2:34 Sophie: Yeah.
+2:42 Sophie: Yeah. Mm-hmm.
+2:51 Sophie: Yeah
+2:57 Sophie: Yes, you'll never know yeah, yes
+3:06 Sophie: Totally, totally. And there's so much about this technology that we don't know and may never know. So it is a little bit, it's a little bit of navel gazing but it was a lot of fun. And I, yeah, you guys should all go check it out. We'll let you know when it airs.
+3:26 Sophie: And yeah, and then Jess had to jump on a work call. I just very quickly, I'm in a lot of physical pain right now because while you were on the work call, Tipsy Rose, this cheeky girl, I ran outside to let her pee and I was wearing like slippery flip-flop kind of slides and she pulled me across the driveway and I literally fell, I fell in the splits. Like I fell like that, like, but fully in the splits And I am, good thing I do Pilates.
+4:01 Jess: good thing you do Pilates.
+4:06 Sophie: And I like bashed my pelvis, my vajay, my vagines. Yeah, I, yeah, yeah. I know it's, yeah, but I'm gonna just keep going. I'm gonna power through.
+4:14 Jess: What the fuck? That's awful. How are you in pain right now?
+4:24 Sophie: And there was like a whole bunch of, I know there was like all these people playing tennis, like right by the tennis court. And I saw them all just like go, and I'm like, I'm great, thanks. Yeah, Tipsy, you little so-and-so, I love her though. I fricking love her. She's ruining my life and I love her. I wouldn't have it any other way. Um, okay, let's listen. Sometimes it'd be like that. You invite a chaos agent like Tipsy Rose Blanchard into your life. You got to take whatever comes your way. Um, okay. So since we only have one hour to record, you go, go girl. What do you wanna say?
+4:26 Jess: Tipsy.
+4:32 Jess: While you're in a full split.
+4:44 Jess: Oh, I'm sorry. So
+5:00 Jess: okay. Well, look, Anthropic filed to go public this week and it's all anybody's talking about so we have to talk about it. Speaking of debates, what's fascinating about this IPO is that there are numbers in here yet cannot decide whether they're good or bad numbers. I mean the world can't decide and there there's split opinion on this.
+5:26 Sophie: There, it is,
+5:27 Jess: Back to my point of like you might as well what's the point of arguing whenever a point can be argued. We have a SEC S1 filing with financial reports, yet we are still, there's still a giant question mark if AI is profitable in the long game, if Anthropic is going to be able to fulfill its promises and the discourse is split.
+5:50 Sophie: it is so split and you're right. And so today I think, well, we can, maybe we'll share the arguments that we've seen on both sides of the fence because you and me were having a back and forth on voice notes yesterday. You hit me up and we're basically like, cause here's the thing, I feel like half the people are coming out after seeing the filing and the books and being like, here you go everyone to all the deniers, this proves that the company is profitable. And then on the other side of the fence, everyone who was a doubter is like, okay, you delusional people who thought that this was profitable. This proves that it is not profitable.
+6:36 Sophie: So it's like, everyone has their confirmation bias. Um, but we got into a back and forth because you texted me and you, as you guys on the show know, we have our Lord and Saviour, Ed Zitron, who is very much a like, AI is a sort of like, it's way overhyped and it's not profitable. And it is kind of junky, you know? Like, yes, it can do a lot of cool shit, but it's also like nowhere. We shouldn't be spending this amount of money on it, blah, blah, blah. You guys know who Ed Zitron is by this point. Um, so you texted me Jess and you were like, uh, oh my God, everybody is set on X people are coming for Ed Zitron because he did an interview with Jon Stewart talking about like how unprofitable these frontier labs are and everyone's coming for him, especially in the wake of the Anthropic filing.
+7:32 Sophie: Um, and basically saying like Ed doesn't know what he's talking about it, he's not credible. Everything that he said in the interview with Jon Stewart doesn't really apply and blah, blah, blah. And I was, Jess is on X a lot. I am not. I am on Instagram.
+7:48 Sophie: Always in the Instagram comments, Jess is a ex lurker. Do you have a comment on X or do you just lurk?
+7:54 Jess: Oh my God, no, are you kidding? I don't even, sometimes I'll accidentally like like something and I'll be like, take it back, take it back. I'm so afraid to participate in X, like deathly afraid. Like you keep being like time to get on X and I'm like, okay, we'll talk about it later. And I'm like, I'm so scared
+8:10 Sophie: You know that we, yeah,
+8:11 Jess: It's it's vile. It is simultaneously the best place to get your tech news and the absolute It's horrifying and it's absolutely horrifying.
+8:21 Sophie: yeah, yeah. I think it could be a slippery slope for me because you know I love to fight in the comments of Instagram. Oh, I, it would take over my life. It would take over my life.
+8:27 Jess: Oh you would it would Sophie
+8:32 Jess: You you would be in a sanatorium. You wouldn't be in a straight jacket and within a week Absolutely.
+8:39 Jess: And they are not like, even the women there are awful to other women. It is like, I think X is worse about just reducing people to nothing, no matter what. X is where everybody's mad about Paris Hilton dressing up her daughter as Chip. It's just so insane. And so it's hard to take advice, like I, I start seeing this, but I'm seeing the same tech messaging over and over again that you don't is most often pro AI and on the right. And then you start seeing this over and over again and you know, your brain starts getting used to it. And then you go to Instagram and it's like to complete opposite side of things.
+8:45 Sophie: Wow,
+8:52 Sophie: yeah,
+8:58 Sophie: mm-hmm. Yeah, yeah, yeah,
+9:05 Sophie: yeah, yeah,
+9:21 Sophie: mm-hmm.
+9:25 Sophie: Total opposite, because that's, I think that's why I want to get on X because I don't see the other side of it. I don't see the side of people being like, no, we love this technology, it's great. Every now and then, there'll be a guy on Instagram who will fully come for us and is like, you don't know what the fuck you're talking about, you stupid woman. AI is great and the oligarchs are great and blah, blah, blah. But I definitely feel like it would be eye-opening for me to go over to X where that is sort of the main vibe. It's like, these are tech people there, yeah. Yeah, so I think I got to do it at some point. I'll do it, I'll wait until I am,
+9:27 Jess: It's wild.
+10:11 Sophie: I don't know when I'll do it. I don't know, TBD.
+10:16 Sophie: But yeah, so you said to me this thing about Ed Zitron and I was like, well, that's the exact opposite of everything that I am seeing on YouTube. And throughout the day, as I'm working, I work remotely, so a lot of the time I'm doing, you know, spreadsheets, budgets, production admin, production admin. And I'll listen to shows on YouTube, podcasts, mostly long form video shows. So I listen to a lot of stuff about tech and AI and finance. I, you'd be shocked considering my finances are in shambles and I have barely any money to my name, you'd be shocked to learn that I really love shows about finance.
+11:08 Sophie: And one of the finance shows that I listen to is Prof G Markets. I've turned, fully turned against Scott Galloway, but I love Ed Elson. He's the younger guy in the show, so sweet, so thoughtful, very intelligent. And he was doing an interview yesterday, or maybe the day before with Steve Eisman. Now, for those of you who don't know the name Steve Eisman, he is basically the character in the big short that was played by, what's that guy's name? Steve Carell. Yes, he was Steve Carell. So he basically shorted the stock of the home. He was the one who predicted like the housing market's going to collapse. I'm going to short the stock.
+11:18 Jess: Me too.
+11:41 Jess: Mm hmm. Mm hmm.
+11:55 Sophie: And he had, Ed Elson from Prof G Markets had Steve Eisman on the show to talk about the Anthropic filing and was basically like, do not, this stock is no good. Ed said, would you buy this stock? And he was like, hard pass, absolute hard pass. I would not go anywhere near it. Now Jess, I kind of feel like you should maybe talk about, you listen to it. Do you want to talk about Hard Fork as well? Or they're not called Hard Fork anymore, are they? But machine gods, before we go there, let me just very quickly say what Steve Eisman said, because that's the exact same thing that a lot of other people said on these finance podcasts and videos and stuff that I listened to.
+12:23 Jess: I listen to it.
+12:26 Jess: Mm hmm. yeah yeah machine gods yeah
+12:47 Sophie: So all the finance people seem to be saying that this filing was very strategically done at a point in time where they did not have to show their expenditure right before they are about to have to do a big spend on CapEx basically. Jess, you correct me if I'm saying wrong stuff here, because I'm a little bit out of my depth. But it's essentially like the perfect point in time where they could file this paperwork and still be telling the truth without having to show, oh, hey, just FYI, we're about to make a huge, huge spend on CapEx.
+13:34 Sophie: And because that specific part of it was left out, it looks like a completely different set of books if you don't take that into consideration. So that was the main reason behind it. And I don't know if the people in tech who are like, see, this is profitable. I don't know if they just aren't aware of that aspect of it that like, this is a very convenient time for them to be showing their books because of this huge missing piece of the puzzle. Like if we do these books again in a few months, It's like, the books will be totally different, you know? So I don't know if the, yeah, if the tech people are just like high on their own supply and they haven't bothered to listen to any of the critiques here or I don't, I tend to wanna believe the finance people more but I didn't listen to machine gods.
+14:32 Sophie: Jess, do you wanna talk a little bit about that? the
+14:33 Jess: yeah let me first share the the top line numbers here
+14:40 Jess: says 16 .3 billion dollars first half revenue what does that mean first half revenue
+14:45 Sophie: first half of the financial year, I think. Like, you know how when it's broken into quarters, I think it means the first two quarters?
+14:47 Jess: year yeah I don't know
+14:52 Jess: uh
+14:56 Jess: -huh
+15:00 Jess: I'm just quickly validating that but I think you're right I
+15:06 Sophie: No, you're good.
+15:08 Jess: asked Claude real quick but I used the most complicated model possible so now it's like let me triangulate yeah okay yeah you're right okay okay so let's talk about just like the headline numbers real quick just to get a sense. So Anthropic filed to go public and reported $16 .3 billion in revenue for the first half of the year. Because it was just like you just said, it was only first two quarters. But a $80 .7 billion loss. So that alone is not enough to make up for their loss. But the point is it's not just that. That is not the only thing that the finance folks that you're talking about are concerned with because yes of course they're they are spending more than they're earning back but they're saying we're gonna we're gonna earn a lot more but what's on this in this filing is like you said they have hundreds of billion dollars billions in compute commitments that they do talk about in the SEC filing but they're not that aren't pen to paper yet in terms It's not on the balance sheet yet, and that is predicted to be between like 700 billion to 800 billion dollars, almost a trillion dollars in compute commitment.
+15:14 Sophie: Blah, blah, blah, blah, blah, blah.
+16:33 Jess: So we're listeners of Hard Fork, which has now become a new podcast called Machine Gods with Kevin Roose and Casey Newton. Now if, I know that maybe not a lot of our listeners listen to that, but it's sort of like they're journalists first and tech people second. But one of them is engaged to someone who works at Anthropic. And the other one is very pretty AI-pilled. And everyone in Silicon Valley who works at Anthropic is about to be a multimillionaire and then some. So that's about to be insane. But they really talked about this as like, yeah, of course, it's it's Claude it's gonna be profitable clearly like the public thinks it's gonna be profitable it's growing really fast and the point they're making is that in the last two quarters they have like quadrupled their revenue so in the and what what was the guy's name from the big short I always forget his his full name.
+17:41 Sophie: Steve Eisman.
+17:43 Jess: Steve Eisman is saying, well, that was when we were all like, life changes fast in the AI world. And last year when we were token maxing and no one cared about the costs, like Claude's market share went up by a lot. And then in this later quarters, like we start to peel back. It gets very complicated. But my point is, is like, if you're looking at how much their revenue is growing. If you're looking at the pattern of how much their revenue is growing just in the last quarters, you would be like, oh, there's no problem. It's just going to exponentially grow. So to the folks that like machine gods, they're just like, well, yeah, why wouldn't it just be a straight path up? It's just going to keep getting better.
+18:29 Jess: And I think the finance people are like, that means a lot has to go right. That means like, Anthropic has to be number one. Yeah, yeah, there is not going to be a catastrophic, catastrophic event. They're always going to be in first place. And like, my opinion, I don't know if you agree with this, Sophie, but I'm like, is like the way that you get to first place in a situation like this is by just having an incredible product, which Claude has done. When all the competitors catch up with you, the way that you have a good product is you compete to an extremely vicious level. Like if you hear about some of the things that Jeff Bezos did at the beginning of Amazon to be number one, and he still does it, but he like he will put he's basically like, if you don't let me buy your business, I will destroy you and he did that to I think like diapers .com or something like it's like you have the only and that's all businesses that are big right now is like they they had a good product and then they had to like sniper their um competitors and I don't know if Dario I mean usually when that happens like the board will be like okay Dario like thank you so much for making a good product now we're gonna go get someone like uh some big asshole like Jeff Bezos who's not afraid to like murder, um, for the company.
+18:36 Sophie: Everything, everything has to go right.
+18:40 Sophie: Uh-huh.
+19:13 Sophie: No.
+19:27 Sophie: Wow.
+19:31 Sophie: Yeah.
+19:48 Sophie: Yeah, someone absolutely ruthless who is just going to be happy to let heads roll.
+19:52 Jess: Yeah. Yeah.
+19:56 Jess: Yeah. But we're going to get to a point where competitors will catch up probably things will dilute, um, and is that like, do we really see this thing quadruply multiplying every month for the rest of time until it pays off its compute costs? That's where I think even as you know, I think AI is going to destroy us all. I actually don't think it can catch up with itself.
+20:23 Sophie: There were a couple of things that made me think, okay, if anybody's going to survive, maybe it's Anthropic. And the only thing that made me feel like I don't think the public is ever going to want to spend a shit ton of money, not the general public, right? Like, I think at a certain point, the general public will opt into paying less or getting a free open source model rather than paying for these models. You know, it's like we're always, unless you are one of the very few lucky people who don't need to worry about finances at all, you're always looking to try to bring costs down.
+21:13 Sophie: It's like if you are on a phone plan and you're paying like 80 bucks a month for a certain amount of data and you see another phone plan pop up and it's like unlimited data for 15 bucks a month, you're going to be like, well, fuck this, what am I doing? Like, let me get over to this one. So, and even if it's not as good, if it's good enough, you'll be like, this is worth the savings, you know? But, so I don't think the public can ever like compensate them the money that they're gonna need to be making.
+21:35 Jess: Yeah,
+21:47 Jess: yeah.
+21:48 Sophie: But from, it seems like they have a handful full of big, big, big customers, right? I'm assuming there's probably the government. The thing about the filing is like, they didn't say who their big customers are. They just call them, I think, I could be wrong, but from, yeah, it was like customer A, customer B, customer C, and most of the money that they're making is coming from these huge deals with these big, big customers, right? So order for it to keep working out for them, like if they lose one or two of their big customers, that's a huge, huge problem.
+22:10 Jess: Oh yeah,
+22:12 Jess: customer A, yeah,
+22:36 Sophie: And if they manage to keep those customers and get more customers, maybe somehow it could work for them. Like that's really the only way I think is if they hold onto these And, and really that scenario kind of means I would imagine that the other AI companies lose and Anthropic gobbles up everybody else's big customers, right? It's, it is seeming to look like maybe a winner takes all kind of situation. But, but even still, even if everything goes right for them there's still so many variables that it's just like it's a huge risk like it it definitely isn't looking at it just being like oh yeah this is clearly profitable clearly profitable it's like no it's not it is not it could be if every single thing goes right for them it could be but if a couple things go wrong it's it's like a house of cards like it's yeah there's too many fucking variables
+23:04 Jess: mm-hmm,
+23:32 Jess: yeah,
+23:40 Jess: yeah,
+23:48 Jess: yeah. And it's, you know, it makes, on the point of you saying winner takes all, it's sort of like, sorry, I'm not even gonna make that point, it's dumb.
+23:58 Sophie: okay
+24:01 Jess: I lost my train of thought. Oh, it's also worth mentioning that the public doesn't have voting rights in this scenario.
+24:12 Jess: I've heard that this is rare,
+24:16 Jess: but I guess you vote, but your vote doesn't matter, because the founders have more voting power, so you can chime in, but your vote doesn't weigh enough to make any difference. And their reasoning for this is we don't want like a it's funny is a public benefit company that can't rely on the public to have a say in what decisions it makes. But on the other side of the argument, it's like we're living in a hellscape right now because companies are beholden to their shareholders who only care about,
+24:53 Jess: you know, revenue go up. So it's ironic, but at the same time, like, I get it. Like you can't, I wouldn't want, I don't know if I wouldn't want the voting power in the hands of people who have a stake in this at an insane level. I mean, that's happening anyway, with the public, they're not, but it is interesting.
+25:08 Sophie: yeah
+25:17 Sophie: yes it is yes it is i will certainly not be buying shares i say that like i have a stock portfolio i have no portfolio but i yeah
+25:25 Jess: And it's gonna,
+25:29 Jess: Well, the SpaceX stock just had a huge drop off after the IPO. I think the same thing is going to happen. While we're having this conversation, we keep seeing tech sell-offs happening every day, and we talked about the one last week, and it continues to happen this week. it's it's being reported that um me see if I can find it one second I guess I didn't um sorry I'm on the fly here
+25:36 Sophie: no
+26:02 Sophie: no you're all right you're right
+26:04 Jess: else my article I'm just gonna keep it general because I can't find it um and even today as of this record we had another big big tech sell-off and we're just seeing people are continuing to get spooked by AI debt and the Anthropic IPO I don't think is necessarily a tie to that but I do think a bunch of people are gonna buy in and then there's gonna be a big sell-off. In addition Reuters is claiming that China's bubble AI bubble just first.
+26:07 Sophie: yeah i
+26:40 Sophie: didn't about this?
+26:41 Jess: Yeah, so let me get there. China's STAR 50 index of AI and chip companies fell 40%, wiping out $480 billion. And there's no like single trigger necessarily, but apparently it's due to stretched valuation, tax bills and the threat of US and allied bans on Chinese data center equipment, softer AI demand, and export controls, so interesting that they're seeing softer AI demand.
+27:14 Sophie: Yeah, do you think that's because of open models or like what is,
+27:20 Jess: Oh mean like why is there a softer AI demand? I think it's because we were all token maxing
+27:29 Jess: compute is so hard to come by and and equipment is so hard to come by.
+27:35 Jess: And I also think like we've we're like we're kind of, I feel like maxing out the capabilities.
+27:43 Jess: Like I don't, I mean, I'm not the right person cause I don't have like a hundred million agents running or anything like that, but I'm like, I'm not like wish I had more agents running. Like I wish I had more tokens or wish I had an endless amount of money to spend on tokens. Like I'm not, I don't need to spend a thousand dollars a month on AI agents. Like I can use an agent for a hundred bucks a month and get a ton done so I don't know but what I don't know is like are people freaking out about this or people losing their pensions I don't know I
+28:12 Sophie: mm-hmm.
+28:20 Sophie: We need, we need somebody from China. Is anyone from China? Hello?
+28:26 Jess: don't know but I feel like we're all gonna need to learn how to speak Chinese oh but unless the translators are getting better I that
+28:29 Sophie: A hundred percent.
+28:32 Sophie: Unless the translators, yeah. We all wear like a little auto translator around our neck on a necklace or something and it can just auto translate as we go.
+28:40 Jess: someone we used to work with would walk around like be practicing Chinese and I was like it was our CTO and I'd like what are you doing he's like I'm learning Chinese because we all need to be learning Chinese get ready anyways
+28:54 Sophie: Wow. Oh my goodness. Yeah. Wow. Okay. Better get the Duolingo out. Anybody? Yeah. Damn. Okay. So do we go from here?
+29:06 Jess: in other news everyone just continues to be hacked everyone and I'm just gonna read off quickly like just what's happened this this or just like some top-level hacks that are just not even all of them all we've got just in the last week the biggest ones okay there's been more than this and I can't even keep up Binance there are Binance is a crypto company six crypto trading market, $6 .3 billion theft, billion, Binance is what they're called.
+29:45 Sophie: Oh, wow.
+29:47 Sophie: Wow.
+29:48 Jess: Apparently they're like, they got half of it back and they're like, well, and we'll reimburse it. Like they're like, no one's going to lose their money. Don't worry. They say they found half of it, but you know, they also said that it was because like a laptop was left with somebody, but I don't believe it. I think, I think it was, um, oh, and they're blaming North Korea. I'm like, so a North Korean got a hold of laptop outside of the country. Like, ah, this isn't adding up. I know it's not adding up. It's not adding up. And I'm also like, North Korea has this kind of anyways, but multiple sources are saying they think it's a North Korea hacking group. So yeah, we'll see. Um, also Anthropic. A .I. agents from a startup got into internal systems via a bug bounty.
+30:15 Sophie: Who's laptop?
+30:18 Sophie: It doesn't make sense.
+30:27 Sophie: Okay.
+30:37 Jess: A startup called Cathedral says its A .I. agents found routes into Anthropic's internal business system. So they didn't technically steal anything, they're just saying we hacked into Anthropic with A .I. So even Anthropic is vulnerable.
+30:55 Jess: DHS,
+30:58 Jess: the DHS, what is Department of Homeland Security? The DHS, the Department of Homeland Security, had a leak of 41,000 employee records just two days ago, and yeah,
+31:11 Sophie: Do you think that has anything to do? Okay, quick question. I want to pause for one very quick second. Do you think these hacks and I'm sorry, I know this is going to be a dumb dumb tech question. Are these hacks rogue AI agents or are these hacks being done? Is there a person behind the keyboard going, okay, go ahead and hack into DHS and get all, like is somebody asking the AI to do this basically? Or is the AI going rogue and doing this?
+31:19 Jess: yeah,
+31:26 Jess: no.
+31:49 Jess: In all these scenarios, it is very likely a person is behind it, but like Hugging Face was rogue, and the Australian government hack was rogue, and the only reason we know that is because OpenAI and Anthropic did them themselves and then they like reported it. So if it's coming from the Frontier Labs or if we're talking about that it was the Frontier Labs then that's how you know. But I don't think there's going to be a lot of cases where anybody's besides them are coming forward to be like, just letting you know my rogue agent went wild. And also the rogue agents aren't exposing things and they're not stealing money. They're just in and pulling data like that's the bad part is that like now OpenAI has access to you know Australia's medical records of people's stuff not that they're doing anything with it
+32:20 Sophie: Got it.
+32:33 Sophie: Okay.
+32:37 Sophie: Yeah.
+32:40 Sophie: So, so some, right. So, so someone who did the crypto hack wanted to steal the money. That makes sense. I wonder if this DHS hack has anything to do with ICE. And maybe I'm just, maybe, right. So I just watched a horrific video of, while I was waiting for you to get on the call, I watched a horrific video on Instagram of ICE who are currently in North Hollywood today. By the time we air this, who knows if they'll still be there because this comes out a couple of days after we record. And it was horrific. And especially because North Hollywood is like our, like we, it's right there, you know, where we lived, where you still live, where I lived for, I lived in North Hollywood for a little while.
+32:48 Jess: a hundred percent yeah it
+32:57 Jess: does
+33:30 Sophie: And the thing that I just keep being so furious about is the fact that these thugs are allowed to wear masks. They're allowed to literally murder people and have their names held and like, yeah, they're allowed to sort of be anonymous. And I'm like, I wonder if it's somebody who's like, you can't fucking be anonymous because I'm going to
+33:58 Sophie: name you guys. Maybe, I don't know, I mean, I don't know. Oh, wow.
+33:59 Jess: you're right you are correct an activist group calling itself the Department of Peace handed the data of the 41,000 DHS employees that included the names and identities of ICE agents, handed the data to DDoSecrets and Swiss hacker journalists and to a journalist, I'm reading this live, okay, I'm just going to say yeah, it was a hacktivist group calling itself Department of Peace.
+34:33 Sophie: I love this. I fucking love this. I want to ask you a question in a minute, but are there more hacks you need to report? What?
+34:37 Jess: Yes,
+34:43 Jess: there's a few more. This is a big one. The FEC, the Federal Election Commission, their filing system got knocked offline a week before the midterms. This one is the scariest, so scary to me. I'm so, but the an FEC email sent to a campaign compliance firm reportedly read we have a bad actor trying to breach FEC systems as a result we've had to temporarily temporarily suspend our web facing services the FEC restored its electronic filing system on Wednesday and after taking it offline for nearly 41 hours. Sorry, this is all repetitive.
+35:23 Jess: Hold on. Oh, so all it did was temporarily conceal the spending of big donors in the final. You couldn't see the cost that that people were putting in, which is really strange.
+35:38 Jess: And so you couldn't file anything for 24 to 48 hours on spending reports. And an caveat, a person familiar described the attempted hack as a quite narrow and compartmentalized hack. Like, why would you hack into the FEC simply just to make something invisible for 24 to 48 hours? I will say the FEC is not, I just want to mention real quick, is not involved in counting ballots. So it's not like they're not doing that. So at first in my mind, I was immediately like, God, the election, but at the same time, it is
+36:01 Sophie: That?
+36:08 Sophie: Uh-huh.
+36:11 Sophie: Okay.
+36:13 Sophie: Yeah.
+36:16 Sophie: This,
+36:17 Jess: like the money reporting.
+36:19 Sophie: so this makes me think that someone made a huge donation, dark money donation, and they're trying to avoid reporting it. Right? So weird.
+36:30 Jess: So weird, I guess,
+36:34 Jess: I don't know. But it's like, why would you hack that?
+36:35 Sophie: Okay.
+36:40 Jess: Anyways, but they did say that we have a bad actor.
+36:45 Jess: Okay, sorry, I need to clarify this. The hack wasn't going in and making the spending invisible. They claimed they had a bad actor trying to get in, therefore we're going to make our, we're taking our website offline and the spending won't be updated for 24 to 48 hours. Still sketchy, but I don't know, it's all very weird.
+37:14 Sophie: There are multiple scenarios that I can think of in my head that sound sketchy from all angles. like did this even happen? Did this even happen? I guess the FEC is supposed to be a nonpartisan organization, but who knows these days? Yeah, it doesn't seem to mean any. DOJ is also supposed to be a nonpartisan organization and look where we are now. Yeah, it could be any number of sketchy, sketchy things. Oh boy.
+37:24 Jess: Yeah,
+37:33 Jess: who knows?
+37:41 Jess: Yep,
+37:48 Jess: yep. Uh, last big one, even though, again, there's a bunch more that happened this week, a bunch of accounts, a bunch of, uh, companies around the world being hacked. Last one was Polymarket, $2 .7 million drained via a hijacked analytics script. Um, this happened yesterday. As of this record, hackers drained approximately $2 .73 million from, uh, 737 Polymarket accounts through 985 withdrawals in about an hour.
+38:16 Sophie: And are they like the crypto one? Are they gonna get the money back or is it like, sorry?
+38:23 Jess: Let's see,
+38:26 Jess: yeah, surely I'm sure they're, oh yeah, full and reimbursement is promised.
+38:31 Jess: So yeah, what's interesting though, go ahead.
+38:31 Sophie: Oh, I wonder if, are they gonna have to eat that cost then? Is the company gonna have to eat the cost? Oh, my goodness.
+38:37 Jess: Yeah, well, they probably have insurance some kind, cybersecurity insurance, but only to a certain degree and like you can't like with the, you know, I don't know, But, um, what is weird is like, I don't know if I said this on the pod last week, but I, you know, if you've been listening past few episodes, I'm like and, uh, and then I really panicked last weekend after our record and I bought a bunch of stuff. I'm just, I'm afraid that everybody's going to decide to buy stuff at the same time. And then like in COVID and I'm not going to be able to buy all the stuff. So, um, I bought a bunch of Doomer stuff and it's just sitting in my living room for us to trip over.
+38:44 Sophie: Wow.
+39:24 Sophie: I love it.
+39:24 Jess: Um, but, and I plan to get more, um, but I am kind of like, okay, well, if hacking is this insane and the lights are still on, like, we're like, the lights are still on. Yeah.
+39:36 Sophie: Maybe we're okay? Yeah, for now.
+39:40 Jess: So, yeah, like,
+39:43 Jess: and somewhat like, if this is just every week, but the lights are still on, like, are we okay? I don't know.
+39:49 Sophie: I, yeah, I know, I get what you mean. Okay, quick question. I asked you this one day and I didn't get an answer from you, so I'm going to now put you on the spot.
+40:02 Sophie: If you, so I think we now just have to accept that hacks are just going to be something that's happening regularly, right? There's going to be hacking all over the place. Some of those hacks, I'm sure, will be very, very bad. But some of those hacks may be good, like this hacktivist who was pulling the names of the ICE agents. My question for you is, do you have any hacks that you would love to see happen that would feel so good watch the fallout from?
+40:35 Jess: Definitely. Zuckerberg's email.
+40:42 Jess: Mm-hmm. But you know what? So what's interesting is all the tech community uses Signal. And they all talk to each other through this app called Signal. We were just talking about, I don't want to mess up our name, Meredith Whitaker. who's the CEO of Signal, and what she was talking about is like, now they have this issue where if like AI agents are just on our machines reading everything and they can just go open up Signal on your phone and look at that, then like what point does encryption have? Signal is encrypted messages. So like you can't trace them, they disappear and they're gone forever. and tech people use them because trade secrets and they just want to be private and they value their privacy, which is completely understood.
+40:56 Sophie: Meredith Whitaker, yep.
+41:31 Jess: Everyone should take note though that tech people are really concerned about privacy. So maybe just think about that for a second.
+41:39 Jess: But I totally forgot where I was going. Oh, hacking.
+41:45 Jess: Sorry, anyways, yeah. so like it's not just gonna be stealing data and taking it it's gonna be like just agents just like watching shit anyway my point is I think Zuckerberg's email or his maybe even his signal messages I'm sure there's some insane incriminating shit in there oh the
+41:45 Sophie: Signal.
+42:02 Sophie: Oh,
+42:09 Sophie: I bet there's some dirty, nasty, terrible stuff.
+42:14 Jess: Epstein files obviously I take it But yeah, it's Epstein files. Is that all digitized now? It has to be, right? Because that's how they released the redacted files, right? They had to digitize them and then black out every time it says Donald Trump.
+42:18 Sophie: You don't just have to... I think so. I think it must be.
+42:26 Sophie: Yep. Right.
+42:30 Sophie: A predator's name but leave their names. Yeah, exactly. Um, I... Yes, I agree Epstein files. I would also love to see like a mass wipeout of student loan debt, a mass wipeout of medical debt, like just all the medical debt in the US, just boom, wiped out. But yeah, absolutely the Epstein files and I think that's, yeah, I think that's, I would, this is petty of me and it wouldn't affect that many people, but it's a personal pain point for me. I would love to get all the child support records, all of the unpaid child support by the deadbeat dads. I would love to be able to somehow do a hack where I got the money from the men, the deadbeat dads, and put it into the mother's accounts.
+42:43 Jess: Oh yeah.
+43:28 Sophie: That would be my personal preference. I would be very rich if that happened just saying very very rich. Yeah But I I really do hope we see some fun hacktivism. I think it could be I think it could be a beautiful thing
+43:39 Jess: I love it.
+43:48 Jess: I think so too, I hope it's happening.
+43:51 Jess: Okay, let me just see if there's anything worth us talking about real quick at the end. Probably not that I can speak to. Do you wanna just talk about Doom Debates or something?
+44:02 Sophie: Yeah, yeah sure All right guys, so Well, we'll tell you a little bit more about or we'll touch on a couple to wrap this up We'll touch on a couple of the topics that we sort of dabbled, stuck our, dipped our toe into when we were on Doom Debates earlier today, that we didn't fully get a chance to unpack that I kind of want to unpack with you Jess.
+44:05 Jess: Okay,
+44:28 Sophie: We are, so as you guys heard the other week, Jess is trying to decide should she plan, if the world's gonna end and we're all gonna go, Um, should she blow all her money on having her dream wedding, inviting everyone, inviting all the listeners with it, or you can eat buffet,
+44:49 Sophie: um, or should she elope and, uh, should she save her money to put towards having kids and building a future and blah, blah, blah. Um, and I'm wondering if you have, after that debate, do you feel more likely that you do, do you feel more likely either way? I know also after the wedding you're thinking about having kids in the future like have you I'm Personally curious have you did that debate that we had sway you either either way at all
+45:26 Jess: no, because it's the same thing. I'm like, every side can be argued. And I even like, I flushed out each argument to both ends of the spectrum to a very thorough degree. Like I've gone through the numbers, I've gone through, I've talked about it at length with my fiance. say and in my mind I was like okay with like the the the idea was like okay we're gonna have to make a decision and there's gonna be probably some regret on either end of the spectrum like and you just have to accept that like I know people who have had weddings that have said I just wish I eloped and I know people who have eloped that said I wish I would have celebrated with my family like you're just gonna you're gonna end up on both sides of the spectrum and I had a call this morning with some planners and I just like, I was in tears at the end.
+46:00 Sophie: Yeah Mm -hmm
+46:20 Jess: Like it is so ungodly ridiculous in a bad way because the money, I just feel like we can't have what we want anymore.
+46:24 Sophie: like you were in tears in a bad way or a good way like a bad way. Oh Wow I
+46:35 Sophie: Yeah, that's the thing I I know you I don't know you've mentioned to me, but I don't know if you mentioned on the show that like You feel like it People have said well Why don't you just do like a small wedding and your vibe is very much like no I either want to do the big wedding or a lot like I don't want to do some wishy-washy in-between thing Which I actually totally get I respect that decision. I do No, I
+46:53 Jess: Yeah,
+46:57 Jess: really, most people don't understand this decision And because it's just like I've been to mediocre weddings and they suck. I'm sorry
+47:04 Sophie: Yeah Yeah, yeah, it's they do, they do. It's beautiful to see.
+47:09 Jess: It's almost like do a small four-person wedding or five or ten-person wedding instead of trying to do this like Middle average thing where everybody's just kind of miserable Well,
+47:12 Sophie: Yeah, yeah.
+47:16 Sophie: Middle,
+47:19 Sophie: yes, yes. And I think, honestly, I think you could elope. And if you wanted to still have the celebration and make the memories, throw a party somewhere cheap. Like just be like, hey everyone, we're meeting at, I don't know, where do people go these days for free?
+47:35 Jess: but here's that I've gone through that thought exercise and the thing is when that happens it turns into a wedding and it's like Yeah, and if you need food and music and space in LA in 2026, you already have a big budget wedding. So it's just like, oh my God, unless I served In-N-Out in a stranger's backyard, because I don't know anyone personally with a backyard. And if I did that, I'd be dragging out elderly family members who haven't been on a flight in 30 years simply to arrive to an In-N-Out backyard wedding, which I'm not comfortable with. And even if they say they are, I'm not comfortable with it anyways, sorry.
+47:42 Sophie: You're right. It always turns into something bigger. Yep, yep,
+47:55 Sophie: it's true. Yeah, it's, yeah,
+48:04 Sophie: yeah,
+48:08 Sophie: yeah,
+48:11 Sophie: yeah,
+48:20 Sophie: yeah, no.
+48:21 Jess: But my point is I'm, I'm still continuing to waffle on the wedding front, but I am like the most recent thought is like, I want something and I only have one life and life is hard and short and um don't want to be too sad but like kind of sucks right now for a lot of people and I'm like I would rather spend money on experiences and life events and also I haven't asked for a lot in my life I have not thrown a bunch of big parties I haven't I've lived in a tiny studio for forever with my partner like we've lived humbly I'm sort of like, I want this. I want this. And I thought I was okay with not having it.
+49:04 Sophie: Yep,
+49:07 Jess: And then I started to go the other direction and I got really sad. So I think I'm gonna do it.
+49:11 Sophie: right, right.
+49:14 Sophie: Well, I think there's your answer. I think there's your answer. I think if you think about not having it and you feel really sad,
+49:23 Sophie: then also, you guys have been together for 10 years. Like, it's not gonna be the type of thing where you have the wedding, you spend all the money, and then you're like, oops, we actually realize that we hate each other.
+49:36 Jess: Well, the other thing too is like I'm like trying sorry, this is becoming a wedding planning pod. But honestly, I've learned that you can do a whole career on just putting your wedding planning on social media anyways and make a lot of money um but uh the other thing is like I'm trying to like it go cheap and I'm like I don't care about flowers I'll go get make my own bouquets for 500 bucks and the planners are like honey are you an idiot or like how you haven't done this before we haven't done this before but you know how much catering quote is guess guess how much the catering code is?
+49:48 Sophie: Totally, yeah.
+50:13 Sophie: How much? For how many people?
+50:18 Jess: 100.
+50:18 Sophie: A hundred people. Oh, God, I'm really bad at math. I'm gonna say thousand.
+50:25 Jess: Sorry, now I'm laughing. $15,000.
+50:31 Sophie: stop. I should have said higher. Sorry, my math was off. I should, 15. Wait, that's, wait, that's $150 per person? Is that the, is that the right math? $150.
+50:34 Jess: And that's the cheap version.
+50:46 Jess: You're paying for staff too, apparently, that's numbers in there. And that's family style. That's like, oh, you can't afford plated? Okay, well, I guess we could do buffet our family style and
+50:50 Sophie: Get in and out, get in and out.
+50:59 Sophie: Oh my God. No, I'm against this now. I'm against it. Could you do a Vegas wedding? Could you do a cute Vegas wedding? and then everyone just goes to the buffet in Vegas.
+51:01 Jess: like not
+51:11 Jess: without horrifying some family members and
+51:13 Sophie: Yeah, fair enough. You've got the Bible Belt folks who are gonna be like, what are we doing here?
+51:16 Jess: I'm asking people to pay money to come to this because they have to get on a plane and get a hotel anyways sorry here's the thing this is but in the eight like in this but the feeling I have right now is like just would I want to spend money on something that is fun like it's like it's a kind I know it's sunken cost fallacy, but it's like spend a lot of money to have a mediocre wedding or spend a lot, a lot of money to have a decent event. And I'm having a hard time feeling like it's worth to have any wedding at all if it's middle of the road, but in this age we're in right now with the world feeling like it's falling apart, I really want to do it. And I don't even know if I can, it will make it to the next year in order to have this event. Luckily, there's some return options on some of these, but we'll see.
+51:20 Sophie: Yeah, yeah,
+51:43 Sophie: yeah,
+51:54 Sophie: yeah, yeah.
+51:59 Sophie: We will, we will.
+52:05 Sophie: Okay,
+52:06 Jess: But having kids is like completely different. But I said this on Doom Debates and I'll say it here, we can't, even in the worst of times, we can't stop. Like it's not, the AI wins if we're like, well, I might as well stop living my human life right now because the world is bad. and I get there's there's practical decisions to be made and you don't want your child to have a bad life but it's like people have done survived really awful things and you should I think by principle we shouldn't stop living just because the state of the world
+52:10 Sophie: oh,
+52:25 Sophie: yeah,
+52:45 Sophie: I agree. I think we'll be okay. And I think you should have your wedding. I think you should have your baby. And I think it'll be great. I think it'll be amazing.
+52:56 Jess: mean I'm 35 I might I might decide to have a baby and everybody's like honey you gotta go to hospice like you're dying
+53:04 Sophie: Geriatric pregnancy. Yeah, that's literally what they call it. Listen, in LA people are having babies at like 80 years old. So anything's possible in LA. I don't know how they're doing it, but these like actresses are coming out having babies into their well past menopause, I feel like. So you never know. No more kids for me now that I've had my ovaries removed, but I'm sure I'll be adopting many more fur babies. Little tipsy, little tipsy, Rose needs a bunch of siblings. She's sitting right here just sleeping. I gave her her anti-anxiety meds and now she's just living her best life, I know. If you are having doomer thoughts or you are tossing up big life decisions and you're taking, I know a lot of people aren't even taking the AI Doom thing into account.
+53:05 Jess: Yeah.
+53:23 Jess: Yeah. Yeah.
+53:33 Jess: Dogs.
+53:44 Jess: Oh tipsy.
+54:01 Sophie: And I feel like for the most part, they're not. Like, I think if I went and asked my sister and brother-in-law who I'm about to see later today, I think if I went and said to them, are you guys worried about like P(doom)? First of all, they'd be like, I have no idea what you're talking about. And then if I said, yeah, yeah, they'd probably be like, what STD did you get now? like please go see your physician.
+54:18 Jess: Like is that a disease? Yeah.
+54:28 Sophie: But basically, they would probably, if I explained it to them, I was like, the chances of humans, humanity, becoming extinct from AI, they would, I would say 99% of the people I know in my orbit who are not associated with tech at all would be like, like, what are you talking about? That's crazy. Like there's like, it's not going to happen. There's no way. Like they just, they wouldn't, it just, it's, it would seem so crazy to them. I think, I think until you get in the weeds with the tech and you, um, I mean, I, my P(doom) is still very low. Guys, go listen to our P our Doom Debates episode if you want to hear all about it.
+54:53 Jess: Yeah.
+55:13 Sophie: But like, yeah, I personally think, listen, I've always, I've always lived my life like we only have tomorrow and that has been the cause of me making some really, really bad decisions. But I will say my life has not been boring. Um, so, you know, at the very least, even if things go horribly wrong with the wedding or like, it'll be a fun story to look back and be like, hey, remember when this happened?
+55:42 Jess: Yeah.
+55:43 Sophie: Yeah, I think, yeah, I think you should do it. I think you should do all of it. And you're right, the AI wins if we start panicking and freaking out. And we need to panic and freak out, but only if it's, if we're putting action behind it. Only if we're contacting our representatives and we are, which we should be doing, you know, and we're voting for people who are going to regulate AI. speaking of which, please go vote. I think actually this episode will come out the day before voting, right? Yeah, Monday, yes. Oh my God, I'm so anxious as well. I'm so anxious as well. but okay guys, we'll leave it at that because we've got to go. It's a bit of a short one today, but you know, nice to keep things short and sweet every now and then, and rather than a bunch of rambling and ranting.
+56:01 Jess: Yeah.
+56:16 Jess: Oh my God, you're right. Oh my God. I'm so anxious.
+56:35 Sophie: We will, maybe we'll do a deep dive next week. As always, please let us know if there's anything you want us to cover and also let us know if you are having doomer thoughts and if it's affecting any of the big life decisions that you have to make. And we love you so much. Anything else? Bye. Bye-bye. Bye-bye.
+56:55 Jess: That's it. Bye
+
+== OUTRO ==
+
+57:02 Sophie: That is our show. If you're a returning listener, oh my God, we love you and we don't take a single one of you for granted. If you're new here, hello, welcome to the insanity. Now, if you're enjoying the pod, please, please, please drop us a review wherever you listen to the podcast and also follow us on social media and also tell a friend. Cause you know, we're working towards growing our shows so we can make more content and better content and just keep doing what we're doing.
+
+

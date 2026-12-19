@@ -1,0 +1,377 @@
+Final transcript. Times are from the start of the finished video (1:28:08 long).
+
+
+== COLD OPEN ==
+
+0:00 Sophie: An AI sex scandal. this is our brand.
+0:03 Jess: The news that has just broken, another woman has been added to the list of mistresses that Jensen Huang is fooling around with.
+0:12 Sophie: I hope he texted, are you a spy? And I hope she just texted back, lol.
+0:17 Jess: Can he just stop like having affairs for just two seconds so we can get the episode up?
+
+== BODY ==
+
+0:25 Sophie: Hello, friends. We are back. You guys.
+0:32 Sophie: We're here to talk about Jensen Huang. You know him on this show as Jensen Huang, side of history. And now he's really on the Huang side of history. He is so busted. He is in so deep. I texted Jessica this morning and I was like, Jessica, another mistress. I was like, Jessica, a second mistress has hit the towers. as we have a second mistress. So in some ways, this is great for us because when the original story about the Chinese spy, Alice Huang, dropped, it was the day after we had recorded our episode. We recorded our episode, I think it was Friday, we usually, or my Friday, your Thursday, which is the usual day that we record.
+1:23 Sophie: And then the very next day, this story dropped And we were like, God damn it. And we were both had super busy schedules. And we were like, we need to cover this. If there was ever a story that was on brand for us to cover, this is the story. An AI sex scandal. Like this is, this is, this is our brand. Um, so, and I have to give a shout out. We had a couple of our listeners who straight away DMed and were like, ladies, what are you going to say about this? We wanna, we need you to speak on this. We need to hear your thoughts. Shout out to Kaylin, shout out to Marisa X Castro. Yeah, several people were like, are you guys gonna say anything about this? And I'm like, oh my God, we just found out about it.
+2:10 Sophie: So love you guys. Very grateful that you feel very flattered that you wanna know what we think about this. We are, it's so juicy. So we were a little worried that by the time we got to our record day for this week that the story will have would have you know blown over but quite the opposite the stock is crashing and now there is a second mistress a subordinate of Jensen's from Nvidia so much to unpack we're gonna do it all here today Jessica has prepared written notes she has a a timeline of of events, she has a history of Nvidia. I know that sounds boring, but it's actually gonna be really fun.
+2:59 Sophie: So buckle up, get the popcorn out, pour yourself a glass of, pour yourself a white claw. That's what it feels like, right? That's the vibe, that's the vibe for this.
+3:13 Sophie: And let's get into it.
+3:16 Jess: I have to say, Sophie, you're always saying in every pod, like, people hit me up and ask me, like, what should I think about this? What should I think about this? I feel like you're hearing from all your friends asking you for advice about AI. I'm only hearing from people who are sending me AI stories as if I'm not going to read them unless people text them to me, you know what I mean? And I'm sorry, I get a little, like, I constantly, I've never been hit up as much as I have about this story. I'm hearing from everybody, but it's always like, like, let me deliver this news to you. And I'm like, I know, okay, I know. I'm living this, all right? I get it, I get it.
+3:55 Sophie: We eat, we eat sleep and breathe AI gossip, but I do I do trust and believe but I do love that people want to hear our takes and Sometimes people will actually there's a few people in our DMS who will occasionally send me stuff I mean you're more online than I am. Well, you're more online in the tech world. I go into some weird Sub reddits and sub algorithms that we won't talk about. It's another story for another time But sometimes our listeners will send me like some random story where I'm just like, what in the actual F is this? But anyways, we can talk about those things another day today. We must talk.
+4:00 Jess: Yeah, trust.
+4:41 Sophie: Can I just say before, I need to get this out of my system before we get started. Every time. So as most of you would probably heard by now, the Chinese spies name is Alice So she has the same last name as Jensen Huang, which could have been like a cute red herring. I don't know if that's her real name, but way to throw somebody off the trail. You know, like, don't you think? Like, I don't know. Anyways,
+5:09 Jess: Wait, are you saying like if you were being like seduced by a foreign spy and they were like, my last name is Webb. Oh my god, let's kiss. Is that what you're saying?
+5:21 Sophie: no, I'm thinking more in the opposite. I'm thinking more in the opposite direction. Like when I meet a guy who has the same last name as me and his heart, I'm like, damn, we should never hook up because we might be related. Um, like my daughter's school principal has the last name as me. And I, uh, I am just like, yeah, I can never go there. Uh, it's, well, partly because he's my daughter's school principal.
+5:22 Jess: I was
+5:48 Jess: gonna say
+5:52 Jess: Wait, wait, there's one other issue there. I think oh That's funny
+5:58 Sophie: But, um, I, I don't know. I've just like met guys with the same last name as me. And I'm like, it'd be weird if we hooked up. But I guess in China, last, those kind of last names are a lot more common. So yeah, anyways, it's just listen. I'm getting I'm getting side. I'm getting distracted Okay, but I do just have to get out of my system every single time I see I
+6:10 Jess: Yeah,
+6:27 Sophie: See somebody say on X or Instagram or a news headline To huang's don't make it right. It
+6:38 Jess: easy too easy.
+6:44 Sophie: gets me every time. It's so stupid It's so stupid.
+6:47 Jess: I told you I told you via text Don't bother making the not those Chinese models Jensen joke because everyone has made it already
+7:01 Jess: There's so many guys, the memes are out of control.
+7:01 Sophie: The jokes have been really good.
+7:05 Sophie: They've been so good. The one that shows them as like the Coldplay kiss cam couple, like someone super imposed their heads and they're like, so good, so, so, so good. My joke, my question that I wanted to announce, I should have announced it on X was, are you ready for this open mic night? How can you have two girlfriends and a wife and none of them took you shopping to get a new jacket? Ba-dum ching. Yeah, it's just like, come on. How do you have three women in your life? And no one's telling you to replace that fucking ASOS jacket. Like, come on. Okay,
+7:12 Jess: Oh yeah,
+7:46 Jess: I saw a New York Times piece, it was like an opinion piece that actually made me laugh. I don't even remember who wrote it, but it was like, it was like, do not let this man poison the leather jacket community. We all have a right to wear a leather jacket and say, I don't care what I look like, but do you like my leather jacket? And I was like, yeah, that's fair. He really has, did you know, fun fact, one of his leather jackets went on auction and like sold for like some crazy amount of money. And if you don't know that, we'll talk about this a little bit more later, but Jensen Huang is a celebrity in Taiwan.
+8:33 Jess: Like he is, people follow him around. he's like might as well be like a pop star he is super famous there he's responsible for their booming economy and they idolize him so
+8:47 Sophie: I believe that, I believe that. He's probably like how what like the Crocodile Hunter was for Australia, where he's just like an icon on of our country and R .I .P crocodile hunter. Anyways, I'm getting distracted again. Jess, you take, take, Jesus, Jessica, take the wheel. Let's go on this ride and unpack this because it's so juicy.
+8:49 Jess: seriously
+9:01 Jess: okay okay
+9:12 Jess: okay so we're gonna cover a few things well we're gonna get into the crux of the story that has just broken and the story that has been breaking over for the past two weeks. But then we'll talk about why this is a big deal because it's juicy, but why? I'm sure a lot of people are having the same thought, which is like billionaire cheats on his wife. Why is this news? There's a reason that this specific one is a bigger deal than the others. So we'll talk about that. But also the timeline of events. Like there are so many headlines that are breaking right now, so many news stories that are breaking and they're just like days, minutes, hours apart. And it's so frustrating reading articles about this because none of them put all the pieces together for you. So we're going to do that here. And we're going to go through a timeline of events.
+9:58 Jess: And the interesting part is that this started a year ago, uh, Trump knew about it a year ago. Government knew about it a year ago. New York times mentioned her name and her report a year ago, but we didn't freak out then. We're freaking out now. And we'll explain why. Um, on top of that, we're going to talk about the history of Nvidia because I think I think a lot of our listeners, including us are like new to the tech world. So why, who is Nvidia? Why do they matter so much? Who is Jensen Huang? What's his background at all comes into this. And it's really fascinating because Nvidia sort of owns the world right now and everything goes through Jensen Huang and at least right now. So we're going to talk about all of that, but let's first talk about, uh, or any comments before I just dive into the crux of this.
+10:51 Sophie: I'm looking forward to you telling me about this because I didn't text you this before the show, but honestly, and I've done, I've looked into this story a little bit now, But I am still not fully understanding. So I need you to explain it to me why it is such a big deal because yeah, in my mind, I assume, and maybe this is my toxic, the toxic beliefs that I have about men, I assume that every very wealthy businessman who travels a lot cheats on their wife all the time. I just assumed like, of course, of course, and that's sad, but I mean, I think it's probably close to being true.
+11:36 Sophie: So, I was like, why are we crashing out about this so hard? And at first, I thought, this is really overhyped and I don't think it's that much of a big deal. I was being a bit of a Trump. I was being a bit of like, eh, we all deal with people, You know, we are people It I was kind of like, all right, you fucked up like yeah, whatever. Um, but now that i've done done a little more digging I am starting to see why it's A bigger deal, but I don't fully grasp it. Anyway, all this is to say I am sat
+11:37 Jess: Great.
+12:15 Jess: I am not because I'm going to get a glass of wine.
+12:31 Sophie: Oh
+12:35 Jess: Okay.
+12:35 Sophie: oh
+12:38 Sophie: Total x Total x y vibes.
+12:44 Sophie: I've got a big bottle of um of sparkling water. So together we make a white wine spritzer. Cheers.
+12:56 Jess: Claude, don't cut this.
+13:00 Jess: Okay.
+13:02 Jess: All right. Now that we have our They're cheating scandal beverages in hand. So the news that has just broke, and I'm going to work my way back, so don't worry. The news that has just broken, another woman has been added to the list of mistresses that Jensen Huang is fooling around with. Just broke. And that woman, I know, take a breath, take a drink. That woman is named Kimberly Powell, she works at Nvidia. So Jensen Huang is interesting because unlike other AI companies or other tech companies, he has 60 direct reports. So most companies are structured where you have like your right hand, your COO, and then they have a bunch of direct reports who have a bunch of direct reports.
+13:56 Jess: Jensen Huang is famously, famously bad at delegating and he has 60 direct reports. One of those is Kimberly Powell, who is the head of AI for Healthcare. Meaning she's like, her job is to see AI's impact in the healthcare industry. And, oh, I should share a picture of her. I have photos. Look, I hate to say it. Like, I know it's trashy, but it's like, when you hear the story, what are you doing? You're immediately Googling what they look like.
+14:16 Sophie: Yeah, let's get visual aids.
+14:24 Sophie: You're Googling them a hundred percent, of course.
+14:28 Jess: That's just the society we live in, you guys.
+14:30 Sophie: It's human nature. Also, I do just wanna say, what's the wife's name?
+14:39 Jess: Lori,
+14:40 Sophie: I do wanna say Justice for Lori online because I logged on to x to try to gather some information and there are too many dickheads who are like posting pictures of Lori and then pictures of Alice Huang and this latest lady and just being like well I mean it kind of makes sense like f you f all you mother effers
+15:06 Jess: yeah, also no shit. She's his age and the other ones are not. Like, I don't know what to tell ya.
+15:10 Sophie: yeah and also uh like I've said before nothing against cosmetic surgery I am a looksmaxxer but I kind of like that Lori hasn't used Jensen's billions and billions of dollars to completely get a new face and new body like other billionaires wives have done so hats off to you Lori I hope I hear this hasn't been confirmed but I've seen several sources reporting that there's no prenup and I hope Lori fucking I hope if she him for as much as she possibly can. You go, Lori, you get your bag, girl.
+15:33 Jess: Seriously.
+15:55 Sophie: He looks like an American girl doll.
+16:02 Jess: That's what might be the most profound thing you've ever said.
+16:06 Jess: Clipping. Okay.
+16:08 Sophie: Watch me get fired from Mattel after saying that. Oh, God.
+16:15 Jess: Yeah, I'm sure they're listening to this. What were we talking about first? Okay. So, all right. This is the second woman. This is Kimberly Powell. I'm gonna have her name right, right? I
+16:32 Sophie: I think so.
+16:33 Jess: just, I feel like, oh, let me just make sure I'm not making it up,
+16:36 Sophie: Should we just call a second side chick? Side chick one and side chick two.
+16:41 Jess: Kimberly Powell.
+16:44 Jess: All right, this is side, side chick number two, which she's an adult woman, okay? She's made her own choices, but I like do sort of, I'm just like, I'm not saying it's right to sleep with your boss, but I'm just sort of like, look, Scott Galloway has said this and it's one of the things I agree with him on, And
+17:08 Jess: in a company should be able to have a relationship, but if you're the CEO or you're an executive, then just don't. Just don't. You can't do it. There's no situation you can do it, no matter how much you're in love. I don't think they are, but anyways,
+17:22 Sophie: Also,
+17:23 Jess: it's just insane.
+17:25 Sophie: also, listen. I imagine this woman makes a good salary, right? at Nvidia as the head of AI for healthcare. I imagine she makes a great salary. Alice Huang, I'm like, damn girl, you really fucking took one for the team. You really took one for China by banging Jensen Huang. Like, I hope you were compensated very generously for your efforts and your time uh and your punani basically because this girl I shouldn't say girl let's let's give her the respect that she deserves this lady this woman Kimberly she bet who's also married she banged him for free free okay
+18:17 Jess: Who's also married?
+18:25 Jess: Wait, I don't know though, because feel like this reminds me of, this is such a niche, niche thing, but I was a big fan of Dan Harmon, who is the showrunner for a community and a writer. And he,
+18:37 Sophie: oh yeah he got like he got like cancelled right I never watched that show but I vaguely remember this anyways carry on yeah
+18:46 Jess: yeah, he said, sorry, or people forgave him, I guess. I don't know, but he, I was a big fan of his and he was in love with one of his writers, Megan Ganz. And he, and she was in his writer's room when, uh, when he was the showrunner and he hit on her and flirted with her all the time. And she rejected him and he made her life a living hell. And he came out and apologized and gave this like, heartfelt thing or whatever. But and he really did take full responsibility. Like I punished her because I was her and I'm just like, I'm not I'm sure she I'm again, I'm not relieving her of her responsibility. But I'm just like, one of the richest, top 10 richest men in the world who employs you, sort of puts you in a position where it's like, do you want to ever work again or do you want to like fuck?
+19:44 Jess: I'm like, I don't know. Like I, like that's, I feel like you could really, like he, I don't know what, if his pride could handle like one of his subordinates rejecting him. Like he could ruin her life in a, in a phone call.
+19:45 Sophie: this
+19:59 Sophie: is very uh yeah yeah I am desperate desperate to see interview I need the interview I I need the interview with Kimberly. I need the interview with Alice Huang. I need the interview with Lori.
+20:19 Jess: Mm-hmm.
+20:20 Sophie: I don't know who I want to see interviewing them. Maybe Maury Povich.
+20:28 Sophie: I don't know, who would you, wait, is Maury still alive or did he pass?
+20:32 Jess: He is my friend edits pot his podcast
+20:35 Sophie: That's right, I love Maury. Jerry Springer passed, that's right. R .I .P. Jerry Springer. Okay, who would you wanna see? Sorry, I'm getting a sidetracked again, But I just got to ask if you and and I imagine that there's gonna be an interview But like at least one of them maybe not Alice Huang cuz she's probably gonna have to go underground but I imagine that Lori will probably give an interview and
+20:40 Jess: Yeah,
+21:03 Sophie: Maybe this lady who do you want to say interview them?
+21:07 Jess: I want to see a Undercover video of her after a few glasses of wine spilling the tea At dinner when she doesn't know she's being recorded because I think this woman's gonna go to her grave with the truth
+21:24 Jess: Or she's gonna I don't know what she's gonna do, but I don't think this woman's gonna give it up I don't want this to be the person, but I can totally see her doing an interview with Alex Cooper.
+21:24 Sophie: Okay, okay
+21:39 Sophie: Yeah, yeah Yeah
+21:40 Jess: Yeah, cringe.
+21:42 Jess: Okay, so this is the second woman. All we know is that the New York Times has reported that multiple people have, as sources, have claimed that they have a relationship. Apparently, there's a video of them being super affectionate at a hotel after a conference, which, I mean, that's the other thing. It's like, can we do this in private? Like, are you, is there, are you that? So something I've gathered clearly from reading several articles is that Jensen loves to pop in, take shots and drink. So there's definitely drinking involved in all of this. Like every single story, like Jensen came in and threw down a tequila shot before he joined the party. Like he brought wine on stage to a panel.
+22:18 Sophie: But
+22:24 Sophie: I mean,
+22:27 Jess: Like he, I mean, I can't talk, But
+22:28 Sophie: he, look at his fucking, um, everyday uniform and that leather jacket, he is throwing down, he is partying. Um, I, but I know what you mean about the blatant sort of like flirtation in public. Um, that there was all those videos of him with Alice Huang as well, where they're fully like touchy, very flirty. she's like stroking him on the back like I was like you guys like maybe get a room like maybe wait until you're behind closed doors before you put your hands all over each other um yeah that was wild playing in our faces just playing in our faces right
+22:37 Jess: he's begging and
+23:11 Jess: I think the feeling is coming from which is the same reason I think men powerful men cheat on their wives is like you get so high on the fact that you're the I mean back in in earlier this year Nvidia Hit five point eight trillion valuation. That is the highest any company has ever been valued valued So you're at the top of the most valuable company and you hold the keys to the entire AI boom. You're just walking around with a boner all the time just because of your success. And you're like, I'm untouchable. And I have to say, I'm kind of shocked. I do wonder if the fallout would be this bad two weeks ago prior to the midterms. I'm just like, I don't know. I'm sort of like, I feel like it's crazy that we're not like, the internet's not celebrating this man for what he's doing and that we're talking about ousting him, which there's reasons to, but I'm just sort of like, would this have been, this kind of sounds like the retribution of 10 years ago, not like now.
+24:16 Sophie: yeah I I get what you're saying I get what you're saying. The timing is all very bizarre on many levels and I have a conspiracy theory reel to play you later and this ties into that a little bit.
+24:35 Jess: Okay. Okay. So let's talk about the timeline of what's going on. So this just came out that They, they have, they're having an affair. There's no intelligence spy story wrapped around this woman in particular. Um, this is just this second mistress, uh, I'll just cut to the chase is, has probably broken, um, the camel's back. Is that the right term? Um, and this is probably going to, what, what be officially gets Jensen ousted as the CEO. So, uh, Wall Street Journal is reporting that they're expecting to ask him. The board met tonight, earlier tonight, uh, we haven't heard a decision, but apparently the plan was to figure out who his, who his successor is.
+25:24 Jess: And there's no one, he doesn't have a second in command. Again, he has 60 reports. So there's like no one who's suited for this. Um, so it's probably going to be an outsider, but that's, that's pretty scary considering,
+25:39 Jess: There's not a good fit for this role, unless you maybe bring in the other CEOs of the other two chip companies.
+25:42 Sophie: Now,
+25:47 Sophie: so here's my thing. Um,
+25:51 Sophie: I could be wrong, but from my experience working in corporate companies and also smaller companies, the boss at a small company generally knows everything that's going on. And if you lose the boss of a small company, you're kind of a bit fucked from my personal experience when and listen this is not to say that I'm watching CEOs every minute of every day but it seems like a lot of these CEOs at huge corporations huge companies are really just kind of like spokespeople and people who go to meetings and parties and um that so that kind of makes me feel like, okay, yes, you were the spokesperson.
+26:46 Sophie: Like, is it really gonna be a huge deal to lose him? If he's just out here partying all the time, doing shots of tequila and banging all these people? Like, is it really gonna be that much of a big loss?
+27:05 Jess: You make a great point.
+27:05 Sophie: In the day-to-day running of the company, is the company actually gonna suffer? I know their brand will suffer because he's the face of the company, but that is his job the face of the company That the face of the company doesn't make and distribute the chips, you know So it's like is can I I just yeah, anyways, I hate CEOs
+27:32 Jess: I had the exact same thought because reputation on the street is that Jensen is the exception for this rule because he is so involved in the day-to-day operations. He founded the company back in 1993. He knows this thing in and out, institutional knowledge will die with him. He has 60 direct reports, no second in command yet. And I'm like, oh yeah, totally. And then I'm like, wait, every article I read, he's dropping into a party. He's at a conference. He just had to cancel like three speaking engagements because of the scandal. I'm like, if you're on podcasts and interviews and conferences and parties all the time, you don't have time to run your day-to-day operations. And so there's only enough time in the day, even for the most successful CEO.
+28:21 Jess: So I think you're right. I don't think just because he doesn't have a second in command doesn't mean he's handling everything himself. That's physically impossible. So I think you're onto something and that we're maybe giving him a little too much credit.
+28:36 Sophie: Yeah, I mean he did I hear he did build this company up like from scratch you're gonna tell me more about this so kudos to him but now he got a little too big for his boots and he in trouble he in trouble
+28:37 Jess: Anyways.
+28:53 Jess: All right, so we're going to go through the timeline events.
+28:59 Jess: All right. Let me just get up some photos. So here's just a young Jensen. I just want everyone to have a frame of mind. We'll come back to this later.
+29:09 Jess: Young Jensen and Lori, we'll come back to this later. His kids, we'll come back to that later. Current Jensen and Lori, now we'll come back to that later. here, Kimberly Powell. Okay, here we go. Here's the picture. Everybody's, the picture of heard around the world, seen around the world. Okay. So in 2024 is the first known spotting of Jensen Huang and Alice Huang socializing together. Doesn't mean anything because Alice Huang is just a tech person. She, she came from finance. Now she owns or not owns, she runs the company Megaspeed out of Singapore, which is not in China, but she is Chinese.
+29:57 Jess: So look, Jensen does deals with people all around the world, including people in China. And we'll talk about what kind of access China has to certain chips in a bit.
+30:08 Jess: but two years ago, they're seen together. So we at least know that they have known each other for that long. okay. So we talked about Kimberly Powell. I'm going to back up and talk about what the hell has been happening over the past two weeks with Alice Huang. So news broke two weeks ago that Jensen Huang is in a romantic relationship with this woman named Alice Huang, and she might be, she pretty much let me back up.
+30:34 Sophie: cuz it was one week it was one week ago right it was a one week ago oh
+30:37 Jess: It was technically two weeks ago that New York Times published that they have a close relationship.
+30:45 Sophie: okay okay
+30:46 Jess: Okay,
+30:49 Jess: so on October 29th, the New York Times breaks the story that Alice Huang and Jensen Huang were in a close relationship. They made this public October 29th and that it was a romantic relationship and that she might be a Chinese spy. Obviously, the news went wild all this other news has broken sense, including what we knew before about Alice Huang and how this all pieces together. So this, most people are running wild with the fact that he cheated on his wife and And it's a big deal that he's been unloyal to his wife of 41 years, by the way, which that's crazy.
+31:38 Jess: But the craziest part of the story is that she's likely passing on all of this information to Beijing and that she was recruited by Chinese intelligence. Now, that's the crazy part of this and the craziest part of this. So I'm going to back up and explain how we got here and then we'll talk about why this is such a big deal. So this goes back way to 2024. They were first spotted hanging out back in 2024. But then, year ago, the US started an investigation into Alice Huang and her company, Megaspeed, with no knowledge that she was connected to Jensen Huang personally.
+32:26 Jess: So Megaspeed is basically like a cloud computing company. They're just supplying data and cloud services to companies across Asia. That's not illegal, and there's nothing crazy about that. Um, but I guess there were hints that the U S got ahold of that they were smuggling AI chips to Chinese, other Chinese companies. Now there are us export controls on the best AI chips coming out of the U S specifically to make sure that China does not get ahead on the AI race. And there's a whole history of that, but right now China is not allowed to have access to the best AI chips. And in fact, they're, they're allowed to have access to like crappy ones.
+33:12 Jess: And if they do have access to the U S if they do buy them, U S government gets a 25% return on that purchase. So if Chinese companies do have access to the best ships, they're there illegally. Now this is happening a lot. This is really hard to control. It's no, it's not crazy news that, that companies are doing this, but it's crazy news that the Nvidia CEO would be helping them do this. Anyways, so this investigation has been going on for a year. Also in late 2025, Trump gets informed about this relationship. So Trump has known about this for a year and did not act and didn't do anything about it. And it's been very clear that this whole process that Trump does not really care that much about national security.
+34:01 Jess: Um, then this all like also in 2025, like New York times reports on this investigation mentions Alice Huang by name. They didn't know there was a personal relationship between her and Jensen. Um, but like this wasn't a big deal a year ago. Um, so then cut to spring of this year, where a secret memo drafted by Marco Rubio makes the rounds in Washington flagging that Alice Huang is not just the manager of Megaspeed and smuggling AI chips, but also that she's probably a Chinese intelligence asset. So it's one thing to be smuggling AI chips. It's a whole other thing to be working for the Chinese government.
+34:50 Jess: Uh, so it's just like a double whammy of someone you like the U S needs to lock down on. So then that's when a few months later, two weeks ago, October 29th, the New York times discloses finds out that Alice Huang and Jensen Huang are in a personal relationship. The next week, three Republican committee chairs ask Huang for a closed door briefing and are like, just come, come to us and tell us what's up. He hasn't responded yet, by the way. Three days later, November 8th, Jensen Huang sends, this is on a Sunday, so this is just a few days ago. On Sunday night, he sends an email to all of his employees, which include his daughter and son and his daughter's husband, who all work at Nvidia, and confesses to the affair.
+35:40 Jess: So he admits to the affair, but he does not mention Alice Huang by name. He just says, I'm confessing. I'm so super sorry to my wife and kids. I take full responsibility for having this affair, but he doesn't mention who it is. And then immediately the board of Nvidia opens an independent investigation. Pause for comments.
+36:07 Sophie: you think that when do you think that when the company-wide memo got sent out, do you think that Kimberly opened up her email and read the email and called up Jensen and was like, dude, why are you announcing our affair to everyone here? that you, couldn't you have told me that you were gonna do this? Why are you doing this? Am I gonna get fired? Little did she know, or maybe she did know about Alice Huang, but I'm assuming side chick A and side chick B did not know about each other.
+36:54 Sophie: So I would just have loved to have seen, like, do you think he came clean to Kimberly? I also feel like there's gonna be more mistresses coming out of the woodworks. Like, you know, it's
+37:07 Jess: I'm sorry, that is so, like, she opens the email and she thinks it's about her. There's probably like five other women who are like, Jensen. Oh my God, yeah, he's just doing a blanket statement so that it works for all women who come forward. Oh my God. Unreal.
+37:28 Sophie: carry on, carry on.
+37:28 Jess: Hilarious. Or she saw it. She knew it was Alice and was like, oh, fuck.
+37:37 Jess: Okay, so sends this email. Now, in PR land, he's trying to do it on the weekend And when the news cycle is off limits,
+37:49 Jess: but it didn't really work because the next day the market went down 5% it was still very big news. But he does admit to it. He's trying to get ahead of it. And I'm thinking because, you know, he's going to be, it's going to get out. He wants to get ahead of it. It would be worse if he didn't, I guess. So then Trump is interviewed asked about it and Trump is like it's fine, he's a good CEO, leave him alone, he's chill.
+38:25 Jess: And the next, sorry I'm saying so much,
+38:30 Jess: November 8th someone asked Trump for comment and he backs Jensen Huang as staying as the CEO, it was very quick, but he's like, he's fine, he's a good guy, leave him alone. Then the 9th, Huang pulls out of two speaking engagements. Again, we were talking about he's always doing conferences, so of course he had multiple wind up. So he canceled those. Okay, so as of today, he has not responded and agreed to do the house, he has not agreed to do the closed door briefing with the US government. And the house chair came out and saying, we're just gonna subpoena him if he doesn't agree to do the briefing. So I'm not sure why he hasn't responded. And then the report comes out that he's having an affair with Kimberly Powell, one of his subordinates who's the VP of healthcare at AI.
+39:19 Jess: And then the Wall Street Journal says the board is preparing to oust Huang and then the stock dropped another eight percent this evening as of this record. So that's where we are now and we'll get into the why this is such a big deal. Any thoughts before I deal?
+39:40 Sophie: Just that when you say the stock has dropped like 5% and then 8%, just to put that into context for everybody, that's like over a trillion dollars, a trillion.
+39:54 Sophie: So even though you might be thinking, no, 5%, 8%, not, yeah, it's over a trillion dollars.
+39:58 Jess: Are you sure about that?
+40:03 Jess: Okay at this point yeah okay yeah yeah Yeah.
+40:04 Sophie: Yeah. Yeah. Um, yeah. Well, Ed Elson on Prof G Market said that today. I trust Ed. Um, that, yeah, it's over a billion dollars and I believe it was over a billion trillion. Yeah. Sorry. Over a trillion. And I believe it was over a trillion before, um, the news about Kimberly broke. Uh, so it's bad. It's real bad.
+40:10 Jess: I trust Ed.
+40:16 Jess: Trillion.
+40:28 Jess: It's bad.
+40:32 Jess: So here's why this is a big deal. So I had the same question you did, which is like, again, you're a billionaire who wears a leather jacket. Of course you're cheating on your wife. The problem is, is that the grand scheme of things, the Chinese marketplace, at least as of now, is just a small piece of pie. Nvidia is still the most valuable company, one of the most valuable companies in the world, even still with the stock drop, without China having full-blown access to all of its chips. So if he is loosey-goosey and he is so susceptible to a honeypot that he's able to, or that he's a legal liability, export controls are likely to get tighter.
+41:21 Jess: And whether Trump enforces those or the Senate, the now left-leaning Senate enforces those, when he gets caught like this, export controls are just going to get intense and he can't be trusted. So we've spent the last year tech bros say to us, can't let China get ahead in this race. Like you have to invest in us because if China wins, we're screwed. Meanwhile, the most powerful man in the AI world is
+41:56 Jess: so much that he
+42:00 Jess: get past the honeypot test.
+42:03 Jess: So it's more of a liability issue. And I have to say, even that, I'm still like, it's hard for me to, I think I'm maybe under a little of the Jensen spell too, because I'm like, how are you going to do this without? the second mistress comes out, and I actually do think Jensen would have survived this if it wasn't for the second mistress. Because if there's a second mistress, there's more.
+42:29 Sophie: There's the third, yeah, exactly. Quick question before we go any further.
+42:37 Sophie: Do you think that he knew that she was a spy? Because Trump and Marco Rubio and all these other people, don't you think anybody would have pulled him aside have been like bro bro you know that Alice chick like but maybe not maybe not but I just feel like you would think that somebody would have pulled him aside and been like hey bro just a heads up like what are you I know you're hooking up with that Alice chick like how much do you know about it maybe uh maybe maybe watch your back maybe be careful
+42:43 Jess: No.
+42:53 Jess: Actually, you're right.
+43:15 Jess: You know, you're right because if Trump and Marco Rubio knew, then Jensen surely knew, or heard the rumors. And I don't think he, my God, this is total speculation. Now that you say it, I'm like, he probably heard that it probably made him hornier.
+43:32 Sophie: yeah Yeah.
+43:34 Jess: And he thinks he's clearly acting in a way where he thinks he's untouchable. He's wearing a leather jacket, he's drinking, he's partying, he's being openly affectionate with women in public. He's clearly a liability, Um, but he probably knew this and probably thought he, it's, I don't know. Like, I feel like wants China to have his chips. He wants to help China, uh, buy his chips. He probably doesn't care about that. And maybe he wasn't giving her any, like, any, there's not, I wonder what kind of information she was getting and passing on that was really going to make a huge difference here. So I don't know. Maybe he was just like, well, I'm in charge and I'm the most powerful person in the world, so who cares if you're a spy?
+44:24 Sophie: That's the one thing about this story that I'm kind of like, that does make me think like, well, what changed due to this woman? Because as we know for a while now, Jensen has been okay. He hasn't been worried about China. He's like, I am happy. He wants a fair playing field, it sounds like for everyone involved across the world in the AI race. So I guess the question becomes, did he reach that stance because of Alice Huang? Like, was he like, and no, I don't really wanna give China anything in case they get ahead of us. And then Alice Huang was like, I really think you should because it's gonna be great for everybody involved.
+45:15 Jess: No, I don't think it went down like that. I think he's like, I'm the richest person and most powerful person in the world. So I'm
+45:25 Jess: impenetrable.
+45:26 Sophie: Yeah, yeah, no pun intended. Yeah, yeah, I think so too. And so that's why I'm kind of like, it for him, for his business, he wants as many customers as possible for his chips. It's in his company's best interests for chips to be as in demand as possible, right? So to me, I'm like, I don't know. Do you see what I'm saying? Like, I'm just sort of like, did this Alice chick really get any special information? Did she sway him to do anything important for China that he wouldn't have done anyways? I don't know that I believe that he did.
+45:28 Jess: No one intended.
+45:54 Jess: Yeah.
+46:11 Sophie: It doesn't, it doesn't seem like, I don't know, maybe I'm completely naive, but
+46:16 Jess: I mean,
+46:18 Jess: Alice Huang and her family run a network of shell companies that outside of China to get past these exports. So one thing that people are saying is that Megaspeed, which is not that, I mean, they're a big deal, but they're not the biggest deal, are now suddenly, the day after they got dinner and hung out, suddenly Megaspeed was a top customer at Nvidia. and there is such a shortage on chips. Like if you are a new company and you need chips, like good luck because you're going to have to sign up and you might get lucky by like 2032, maybe. So Nvidia's customer list is like lining up at New York's hottest club and Jensen Huang is the bouncer and decides how hot you are.
+47:13 Jess: Um, and that, that's going to determine whether you get to be on the list or not. And now the board is like, would obviously want Jensen Huang to pick companies that are going to benefit Nvidia the most and that are going to have the biggest return, have good deals and benefit the company as a whole. But if Jensen is picking his mistress company because she's laying him, then that's not of interest to anybody.
+47:42 Sophie: right, okay. Yeah,
+47:44 Jess: So that's one big problem with this and there's it was pretty clear that her company's benefited around the time that they were probably doing it.
+47:55 Sophie: got it. Okay, that, yeah, that makes sense and that is problematic. She essentially cut the line and maybe she shouldn't have even been getting into the club. But okay, and what else was I gonna ask you? Oh, could you just very quickly explain? I kind of know what it is, but just for anybody who doesn't know, Can you very quickly explain like a shell company?
+48:03 Jess: Mm
+48:18 Jess: it's basically like if you and I were like if we wanted to like let's say we were getting paid a ton of money by AI ads like AI companies wanted us to do secret promos or like they wanted us to drop their company name but not disclose it was an ad so we didn't want a paper trail like directly to us so you and I might start another company and call it like like James Bond has a fake company that he uses and the movies called Universal exports LLC to kind of like you know fly under the radar you see that name and you're like that's nothing. So that's why you see shell companies will always be called like digital assets LLC like or it'll be called like like company company work work LLC like it's always really generic so that like the paper trail is not so obvious so it's like you just start an LLC just to route money simply to route money um so she like the way that they're getting around the export controls is she's Chinese but she's running a company called Megaspeed in Singapore that house shell companies around Asia that are outside of China that aren't under the export controls and the more you can disassociate yourself through multiple shell companies with your own the less you're going to be detected when you're like you know serving the newest AI chips to companies.
+49:06 Sophie: Right.
+49:11 Sophie: Yeah,
+49:16 Sophie: yeah, yeah,
+49:20 Sophie: yeah, yeah.
+49:42 Sophie: Right.
+49:55 Sophie: Got it. It's basically just kind of a semi-legal money laundering type of operation.
+50:02 Jess: Yeah, exactly.
+50:04 Sophie: Got it.
+50:05 Jess: There are rules around it, but I guess they're just harder to enforce.
+50:10 Sophie: Yeah.
+50:12 Jess: So it might be worth diving into the history of Nvidia, because I've kind of gone through some of it. But so just to be clear, Nvidia, this part of the episode is just the history of Nvidia. So if you know who Nvidia is, and you know who Jensen Huang is, you could skip through this, but it's pretty interesting.
+50:17 Sophie: Let's do it.
+50:33 Jess: Oh, I wanted to say, sorry, backing up, inserting this in before we talk about the timeline. One other thing that's worth mentioning is that is really sad about this. And some of them are still in denial. They worshiped this man so much that some of them are like, I can't believe it. And the reason is like they have been, And has been claiming a rule over Taiwan that is self-governed and does not want China in their pockets. And so for Jensen Huang, who they worship and adore, to be by a Chinese spy is like soul-crushing to them. That they have been trying to stay out of China's hands for long.
+51:21 Jess: and now they have this successful economic boom, thanks to Jensen, thanks to Nvidia, and this is crushing news to them. And apparently some of them are still like, this is gossip. It's not real. It's just gossip. So worth noting that this is even a bigger deal there because this is like their hero just absolutely falling from grace.
+51:49 Jess: Gracie.
+51:50 Sophie: Oh God. Oh, that's sad. That's really sad. Sorry guys
+51:51 Jess: Okay.
+51:56 Jess: Okay. yeah it's kind of it's really sad okay all Nvidia was founded by three men in 1993 one of which was Jensen Huang. Jensen Huang was born in Taiwan and that's another reason they adore him. He was born there but he moved to the U .S. when he was like nine. He met his wife Lori at Oregon State University and she was his electrical engineering partner, his lab partner, and they were married at 23. So they were married super young and they've been married for 41 years which which is insane.
+52:33 Jess: So when Jensen founded Nvidia, it was just focused on bringing 3D graphics to video games and multimedia. And then a few years later, in 1999, it would invent the GPU. We've talked about GPUs. We have a viral video about us talking about GPUs. That is just highly debated video on our socials. The graphics processing unit, this is important. If you want to understand anything about AI, you need to know what the GPU is the graphics processing unit
+53:07 Sophie: Lock in everyone lock in
+53:09 Jess: Lock in, fucking focus. I know you're driving right now, but fucking focus Okay video games they require a ton of instant Computation a million gajillion math problems going on a once on your computer to just to make a video game work and a GPU was how to solve it. A GPU was the solve for this. So when people say AI chips, what they're actually talking about are the latest powerful GPUs coming out of Nvidia. GPUs and AI chips for all intents and purposes are the same thing here. Nvidia went public in 1999. So just to give you an idea, if you would have invested a thousand dollars in Nvidia when they IPO'd all the scandals earlier this year, you would have 4 .9 million dollars from a thousand dollar investment.
+54:05 Jess: So that's how much they've grown and they've almost died and come back to life several times within that time. So Nvidia would go on to continue improving the GPU, they invented a whole architecture that can run multiple GPUs in parallel and then cut to the AI boom. So obviously you can gather GPUs are the beating heart of modern artificial intelligence and the only way that OpenAI and Anthropic, X Meta Google Microsoft operate is if Nvidia decides to give them and their providers dibs on compute on these AI chips and there's such a shortage right now I said it before and I'll say it again there's such a shortage that even having access to compute right now is like getting into New York's hottest club that Jensen Huang owns and decides who the customers are.
+55:01 Jess: So naturally in 2024, Nvidia becomes the most valuable company in the world. And then in 2025 becomes the most valuable company ever, heading its peak earlier this year in 2026 at a $5 .8 trillion dollar valuation, which is just insane. But the problem is that in 2016, back, this is 10 years ago when Obama was president, a report noted that China had overtaken the US and the number of deep learning research papers. So if you didn't know, artificial intelligence used to just be called deep learning or machine learning before we slapped on the marketing term. So, China was technically ahead in research back then, and then in 2017, China came out with this big plan that they were going to be a world leader in artificial intelligence by 2030, and that that was their goal.
+55:58 Jess: So the US freaked out and was like, okay, we can't let that happen. So that's when they started thinking about export controls. Uh, and then a few years later we would see, uh, bans start to happen on specific AI chips. Obviously Jensen does not want export controls. He wants to sell his AI chips to China, but handing chips to China would be supercharging them to advance military, military weaponry, nuclear weapons, research surveillance, not just on their own citizens, but on the U S and of course economic power. So in 2022, there was a ban on the best AI chips and then they let, but then they decided, okay, Nvidia, you can sell to China, but you have to make a special chip that's like weaker.
+56:46 Jess: It can't be as powerful as ours. So they made a special chip and then those were banned. But then Trump and Jensen, who are like BFFs, by the way, Trump was like, fine, you know, I'll let you sell the less powerful chips to China again, but we get a 15% cut. And then a few years later he came back and was like, no, it's got to be a 25% cut. So Trump and Jensen are buddies, but like we probably wouldn't be selling any, uh, but Biden tried to do a ban on all, uh, all chips to all other countries, but Trump and Jensen are buddies. So that's why there's an exception. It just comes at a big fat, um, cut for the U S government. So after we spent the last year, oh, go ahead.
+57:29 Sophie: But it But it clearly must still be worth it for Nvidia Right, like it clearly that it sounds like the Chinese Must be paying so much more for these chips in order to make it worthwhile for Nvidia Like they would have to be at least paying 25% more, right? Because they would need to cover the cost of what Nvidia is gonna have to pay the US government.
+57:48 Jess: Yeah,
+57:51 Jess: yeah,
+57:56 Jess: yep, yep. And every time like a series of chips were just banned, there's so many iterations of this ban has happened. And every time that happens, like they have to throw out a bunch of AI chips that don't get sold. So Nvidia has lost a bunch of money in this process. But you're right, they're still making revenue from it and everybody wants them. So, you know, it's, it's paying for itself. So after I mentioned this earlier, but after we've spent the last year of AI tech companies yelling at us that we don't, if we don't support AI, then we are supporting China leading the world. Uh, Jensen Huang is caught having an affair a Chinese woman who was running a network of shell companies outside of China that purchased AI chips and has been under active US investigation for them.
+58:43 Jess: that's where we are today after the last year of being yelled at that if we support or that if we don't support AI that we are supporting China's lead cut to Jensen Huang is feeding information to a Chinese spy. So I feel like that context is important to understanding why all of this is such a big deal.
+59:09 Jess: But like still part of me is still a bit surprised. Like I really thought Jensen Huang was going to get a pass and just a little slap on the wrist and be like, don't do this again. But I think with the second affair, that just was the nail on the coffin.
+59:24 Sophie: It shows that he's too sloppy. Like he's just too sloppy. You can be, you can do shady shit but you've got to keep your shit tight. You know what I'm saying? I mean, don't do shady shit everybody. Don't do that. It's never, it's never, it never ends well. but I, okay, so I keep thinking about the moment that he,
+59:35 Jess: Yeah.
+59:51 Sophie: can I just say, I am absolutely gagging to see the Chinese AI generated vertical micro drama about this. Like absolutely, this is exactly what that genre.
+1:00:12 Jess: This is my favorite part where we cast who plays who in this movie. Wait, I got to get another gossip wine. Oh wait, I have my wine right here. Nevermind. I'm good. Keep going.
+1:00:17 Sophie: Oh my God, did I jump the gun? Okay, get another glass of wine. Okay, okay. So, because I'm just imagining right now all the different dramatic scenes that have unfolded, right? You obviously, you have the scene where he has to come clean to Lori. You have the scene where he has to come clean to his kids. You have the scene where Kimberly, mistress number two, finds out if she didn't already know about mistress number one, she finds out about that. I want to hear the conversation between them, but the conversation I want to hear more than anything is when Jensen finally realizes that he's been duped and he realizes like she like fucking Alice Alice stitched me up Alice was a fucking spy do you think he called her and was like yo you're a fucking spy like do you think it went down like that like do you think he was like a
+1:01:22 Jess: Yeah. And she was like, and she was like this. She was like, like, I am a spy and I'm spying on you right now. Like, and he was like, I'm coming over.
+1:01:34 Sophie: molecule it's so diabolical on so many levels you know what I hope she did, I hope he texted, are you a spy? And I hope she just texted back, lol.
+1:01:47 Jess: Okay, let's talk about, let's talk about who would play who, but we haven't, we've got to give some, an honorable mention to Lori. You said you're wondering about the scene. I'll show Lori. You're wondering about the scene where he confesses. Here's my question for you. Do you think that didn't know?
+1:01:58 Sophie: Lori,
+1:02:06 Jess: This man is at a conference 24 seven he's at that's like cheating set being in a cheating cesspool every day
+1:02:06 Sophie: she looks like she's,
+1:02:14 Sophie: yeah. Yeah, I mean, I hope she knew. I hope she knew, or I hope that she was at least just living her best life so much that she, you know, a lot of women, how old is she, 60? something like that. I feel like a lot of women in their late 50s early 60s sometimes earlier start to realize that they don't really like their husband that much and they kind of just like oh I love it when he goes out and love it when he's not here and they you know so I hope best case scenario for Lori is that maybe she knew about it.
+1:02:32 Jess: mm-hmm 63 63 I think yeah well
+1:03:00 Sophie: Maybe she had a local toy boy that she was hooking up with. And maybe I hope that she's like, whatever. Okay, embarrassing for you, embarrassing for me to be associated with you, but I'm not brokenhearted about it, you know? Worst case scenario is that she knew nothing about it. She thought they were deeply in love and had an incredible bond. and like literally was to ride or die till death do us part and that this is like a fucking unbelievable betrayal that blindsided her. In which case I hope that she, I hope that she takes him for everything is worth.
+1:03:45 Sophie: But what do you think?
+1:03:48 Jess: you know kings and queens back in the the days of the monarchy they had each other as work partners and companions but they had their lovers and those were just two completely different functions in your life so when I heard about the Chinese spy thing I was like this is a king and queen situation like we you know it's 2026 we've all learned that our hearts are big enough for like we expect our partners to be everything right they have to be spontaneous and stable and predictable yet surprise us that we they have to be sexual beings that are the best sex we've ever had but also like we don't have to have sex all the time or they have like we just expect all sides of the spectrum from our partners so I'm like maybe in 2026 it's like the king and queen situation where they're like we're a power couple and we're so powerful and amazing and we built this thing all of our kids working in video like we're living our lives you're on a trip and you're feeling good like I support it like invite her over next time You know what I mean?
+1:04:02 Sophie: Wow.
+1:04:55 Jess: Like maybe they're like, you know, and then the second mistress came out that really killed the vibe for me. I was like, I, I'm not saying cheating on your wife is okay, but I'm just saying we don't know that they don't have some like weird agreement or that. Yeah, like, uh, probably not. But I like, like, I'm trying to think that maybe they do.
+1:04:55 Sophie: Oh,
+1:05:00 Sophie: yeah. Oh,
+1:05:11 Sophie: agreement, agreement.
+1:05:16 Sophie: I actually feel,
+1:05:18 Sophie: I actually feel like for me, if I was being cheated on, which I have been cheated on, and actually in my case, it was multiple people. And I think the fact that it was multiple people made me feel better about it. I was like, oh, okay, it's nothing personal. It's not like you fell in love with somebody and you're gonna leave me for them. You're just going to yeah, you're just you're just going at going around with everyone like it's literally you Do you don't give a fuck? You're just like out there Dick out just like doing whatever the fuck you want, you know Yeah, so I feel like maybe the second mistress might have but listen, no matter what even if they had an agreement It's embarrassing for her that people are expecting her to feel embarrassed you know what I mean it's like she it's it's the fact that he was so sloppy I'd be like so pissed even if I had an agreement with him I would be so sloppy that he let it let let his like you know I would be like dude we had a fucking agreement I said you could go like I told you I'd be cool with it just don't let it get out keep your shit tight and he didn't keep his Shit tight.
+1:05:36 Jess: Interesting. Yeah. Yeah.
+1:05:43 Jess: This is a problem.
+1:05:58 Jess: Yeah.
+1:06:14 Jess: Mm hmm.
+1:06:19 Jess: Yeah, that's
+1:06:42 Sophie: Yeah, so justice for Lori, I hope she's okay. Look at her, she looks like she's, she looks like a fun time. She looks like a good hang, right?
+1:06:51 Jess: what do you think about? What do you think the kid these are the kids? This is the daughter. This is the son. They're both leadership roles at. All right. This obviously said this is his daughter and son who are both leaders. They are cute. Um, they're both leaders at Nvidia. Um, I bet this is a, I don't care to know situation and I'm annoyed that I have to know.
+1:07:05 Sophie: Oh, they're cute.
+1:07:19 Sophie: Yeah, yeah. I, oh God, it just sucks for all of them that he got sloppy, you know? Like, it's one thing to have to deal with something like this when you're not in the public eye, but to then have it be the elephant in the room for every conversation that you're going to have with literally anybody for the next at least probably six months. People are going to be talking about this for a while. And then if he gets ousted, which it seems like he's going to be ousted, it just fucking sucks for all of these other people.
+1:07:56 Jess: Yeah.
+1:07:58 Sophie: It really sucks for all these people who didn't get anything out of this other than just to be humiliated by association basically
+1:08:09 Jess: That's a good point. Like, I wonder if, if they will be quietly to, to leave or like differently. Uh, if he gets ousted and it's like, well, you're just here because you were the boss's kid. and now not anymore.
+1:08:25 Sophie: that this is kind of the other reason why and look i'm not about blaming women where it takes two to tango so i don't want to throw just women under the bus like clearly he's a scoundrel but um but i kind of think it's bit shitty for Kimberly. Kimberly clearly must have met Lori and his work colleagues with Lori's children. So it's like Kimberly, come on. Like, I mean, I don't know. I'm,
+1:08:59 Jess: What would you do? Like, let's say you're, let's sit, like really put yourself in, in Kimberly shoes. Like, let's say you're constantly on and conferences, car rides, hotels, rooms next to each other, private jets. You're like constantly with this guy. How do you a good subordinate and be a yes woman and be like, you got it boss. but make sure that they're unattracted to you so they rely on you and they promote you and give you more money but how do you keep yourself in the friend zone without um because the thing you have to avoid here is you have to avoid your boss hitting on you at all so how do you make yourself so unattractive yet a reliable employee that they want around all the time
+1:09:22 Sophie: mm-hmm,
+1:09:24 Sophie: mm-hmm.
+1:09:53 Sophie: Okay, I've got it. I know what I would do. I would get a doctor's note saying that I had constant yeast infections, like yeasty, just like, and I would carry a bag of like clean, I would be like, oh my God, I'm so sorry boss, like the yeast is like really bad today, like I need to go to the bathroom and just change my pants, like I'm so sorry, can you like, let me know if you need me to like spray some softest to, Like,
+1:10:27 Jess: Okay, but in fairness don't you think you'd be like you're weird I can't keep you around at all like how where's the line you know like where's the line between okay
+1:10:28 Sophie: you can't,
+1:10:37 Sophie: you have a doctor's note. You have a doctor's note. That's a disability. That's like, that's, it's not a disability, but that's like a medical condition.
+1:10:46 Jess: I'm gonna I'm gonna I'm gonna workshop this a little bit you you spread the rumor about yourself so that you don't so you're not seen as like insane for saying that to your male boss but you spread the rumor just
+1:10:49 Sophie: Okay.
+1:11:03 Sophie: You write it on the wall in the bathroom at the Nvidia offices.
+1:11:09 Jess: in lipstick on the mirror then
+1:11:10 Sophie: Just like, so in the men's bathroom, Sophie has a yeasty punani. Stay away. Stay away
+1:11:22 Jess: they find evidence of you writing it yourself and you're like oh god no I'm insane actually I do think this is unfortunately genuinely great advice it's like start a nasty ass rumor about your vagina you're in touch and and you're safe um
+1:11:39 Sophie: Seriously, seriously, like yeah, I it has to be something that's so nasty that no matter how hot you are No one's gonna want to go there. You're just gonna be like, you know what? You're super hot I'm really attracted to you, but it ain't worth the risk. It ain't worth it
+1:11:57 Sophie: You just like bump into people in the hallway and drop your bag and it's just filled with like What is that cream, Canesten cream? Like there's just constant bottles of Canesten.
+1:11:58 Jess: if
+1:12:09 Jess: only Many men knew anything about women's products.
+1:12:13 Sophie: Dad, you just have constant Monistat deliveries coming to the office. And you're just like, yeah, I just need it. Oh my God. Oh, look at them.
+1:12:23 Jess: This is young Lori and Jensen. And by the way, you had mentioned the leather jacket. Apparently her and her daughter picked that out for him because his his outfits were so nerdy and he had a really hard time. Apparently he is really sensitive to fabric and can't have anything itchy on him. So they like really worked hard to find him fabrics that could touch his skin.
+1:12:49 Sophie: Maybe he has a yeast infection. Jeez.
+1:12:56 Jess: He's yeah, yeah, okay, so you had on his please tell me about your you said you had a conspiracy theory explain.
+1:12:56 Sophie: Wow.
+1:13:05 Sophie: Oh, okay. I say, can you pull the clip up and we'll watch the clip together.
+1:14:12 Sophie: Okay. Did you understand that?
+1:14:18 Jess: No, I, I get that. And okay. What I'm gathering is that something simpler happened with Enron.
+1:14:19 Sophie: Okay.
+1:14:27 Sophie: Yep.
+1:14:27 Jess: And because it was a divorce, he was forced to sell shares in order to split the bill with his wife. And because of that, it stops regulators from
+1:14:40 Jess: a a stock sell-off,
+1:14:43 Sophie: Sell off. Exactly. Yes. So it
+1:14:45 Jess: but my brain hasn't really connected all those dots yet.
+1:14:48 Sophie: was hard and the guy has an a cute little accent, so it was a little hard to follow, but yeah.
+1:14:53 Jess: And a background music being like, we
+1:14:57 Jess: just got my heart racing.
+1:15:02 Sophie: But basically, so I was obsessed with the Enron story. We talked a couple of weeks ago about the Alex When we were talking about the Musk documentary, which was directed by Alex Gibney, one of his earlier documentaries is called The Smartest Guys in the Room. And it's all about the fall of Enron and how they were bailed out and blah, blah, blah. But one of the main executives from Enron was this little Asian guy called Lou Pai. And he was the one who sort of got out first. And yeah, it was like, there was a scandal. There was like an affair scandal. He was getting a divorce. And so he had to like basically dump sell off his stock and he was able to sail off into the sunset
+1:15:51 Sophie: without like any regulators being able to be like, well, hey, hold on a second. This is really, this is sus. It was just like, oh yeah, he had, he was forced to sell his stock because he was about to get a divorce. And he was, I mean, they all got off very, like they all got, they all should have been punished and they weren't punished, but he got ahead of even that. So he's not even, when you look at the guys who are sort of held up as the guys who really, really fucked everyone over, he sort of gets forgotten about because he managed to get out the door like a slightly earlier with all of his stock and they weren't able to come for it because it didn't look like a stock dump. So I don't know, I liked that conspiracy theory, I think it's kind of interesting.
+1:16:41 Jess: Okay, and the wheels have been turning in my head and now I think I get it, which is over the past few weeks, which we've talked about this, the stocks keep, like the feeling in the stock market is that we've hit our peak, that we can't possibly go up from here. Now, we've reached the max in the market and now companies like CoreWeave, we're seeing
+1:17:02 Jess: stocks fall. We're seeing a lot of like investors back out because they're scared of the spending that they're seeing and there's not much more to go.
+1:17:12 Sophie: And then, and then the midterms happen. There's a blue tsunami. We now understand that there's going to be like data center moratoriums and a lot of like bans on AI, which or regulating of AI, which doesn't necessarily hurt. Like if any company was going to be okay in that scenario, it's probably Nvidia uh well maybe not i don't i mean they if they if they have the export controls like he's gonna be sort of fucked so like i i i'm just gonna say the timing of all of this is a little curious dump
+1:17:13 Jess: So
+1:17:16 Jess: yeah,
+1:17:40 Jess: I mean, stocks,
+1:17:54 Jess: and you're right, like the stocks dropped a little bit after to the midterms too and Anthropic is reported to be like rushing through their IPO to drop it next week. All of a sudden it's like next week we're going to do the IPO. So there seems to be a rush for that to happen. I mean I'm kind of backing this conspiracy theory here which is like we need to rush this because like maybe it was well known information already that Jensen Huang was in on this and all these affairs were obvious but they were holding back and now it's time to pull the trigger so that you can sail off into the sunset.
+1:18:38 Sophie: and pump and dump pump and dump yep
+1:18:41 Jess: Oh my God, I kind of am like,
+1:18:46 Sophie: let's get this guy on the show also So, go ahead,
+1:18:48 Jess: and look, I know, look, I know this is a, it's a conspiracy theory, but at the same time, like we have to remember, is the most money at stake ever. And the things that people will do when this much money is at stake. And remember these, these people, these billionaires, they live in shares, they live in fake money. they don't have cash and when they need cash they make other people put it up they live in shares and so if shit starts to get real they've got to find a way out fast and if they don't they'll like kill themselves ah
+1:18:58 Sophie: yeah,
+1:19:29 Sophie: yeah, totally. Well, one of the Enron guys killed himself. So it's like, listen guys, all right, to wrap it up, casting for the vertical micro drama of,
+1:19:39 Jess: let me get the photos oh
+1:19:43 Sophie: okay, oh, you've got a casting call, you've got a casting sheet.
+1:19:46 Jess: no I just mean like we need visuals on the real people in order to decide they look like okay let's go to let's start with modern Jensen and Lori Meryl Streep
+1:19:48 Sophie: Oh, okay, yeah,
+1:20:03 Sophie: okay. I think, oh yes, Meryl Streep.
+1:20:06 Jess: I mean she's proud would she agree to play the wife that's cheated on maybe I don't know
+1:20:12 Sophie: She could do a great job. She may be a little short though. I feel like Meryl's kind of tall. What about Amy Poehler?
+1:20:22 Jess: honestly I'm imagining a young and a young and creative exec at the A24 table being like, Amy Poehler and all the execs being like, yes, Amy Poehler's serious dramatic debut.
+1:20:40 Sophie: Yes, totally. Like when fricking, yeah, it's like when like Mo'Nique starred in Precious and everyone was like, whoa,
+1:20:51 Jess: Or Regina King, like stars and all the other things that she started. Um,
+1:20:54 Sophie: yeah.
+1:20:57 Sophie: Okay, I mean, it's kind of a no brainer.
+1:20:59 Jess: Jensen.
+1:21:02 Jess: What? Who?
+1:21:05 Sophie: I feel like it's like, don't you think he kind of like has the same like smiley faces like Jackie Chan and let's make it an action movie with spies where he's where he's like doing karate kind
+1:21:16 Jess: Wait,
+1:21:19 Jess: wait. Hey,
+1:21:22 Jess: oh my God, Sophie, you should be in casting.
+1:21:23 Sophie: of like they both got the smiley right they both got the super smiley like real smiley round face he might be too old oh okay Okay,
+1:21:32 Jess: Let's see how old, how old is Jackie Chan?
+1:21:37 Jess: He's a little old, he's like a decade older. Let's see, Asian male
+1:21:44 Jess: sixties.
+1:21:45 Sophie: who've we got?
+1:21:46 Jess: Oh, not the 1960s,
+1:21:48 Sophie: Not the 1960s.
+1:21:51 Jess: he's not in his sixties. This is the only one I recognize.
+1:21:56 Sophie: Yeah, I don't... This goes to show we need more Asian representation. Who?
+1:21:59 Jess: Oh, I know, wait, do you think, okay, Wait, he's Taiwanese. It needs to be someone who's Taiwanese if we're going to be
+1:22:08 Jess: authentically accurate, but there's a Japanese actor. Mike would be so mad. I don't know.
+1:22:16 Jess: He's so cute and handsome. This guy, he looks nothing like Jensen Huang.
+1:22:20 Sophie: Oh, who is this guy? No, he's too handsome.
+1:22:22 Jess: He's an incredible actor. We could we could throw a leather jacket on him and call it a day like. Oh, he's so cute. I love him.
+1:22:31 Sophie: He... No, the bone structure is way too sharp. You need like a little doughy face, like a cute little doughy face to be Jensen.
+1:22:39 Jess: Yeah, do we have any Taiwanese male actors? They're all babies.
+1:22:46 Sophie: Yeah, they're all babies. This is why I think it needs to be AI generated.
+1:22:51 Jess: Fully Gen AI. Oh yeah, vertical drama. Okay, Jackie Chan, I think is the best option, Sophie.
+1:22:54 Sophie: Yeah, vertical micro drama.
+1:22:59 Sophie: Does Jackie Chan have a son that looks like him?
+1:23:04 Jess: Jaycee Chan, he's too young. Yeah,
+1:23:06 Sophie: He's too young.
+1:23:09 Sophie: Okay, all right. What about Kimberly and Alice Huang?
+1:23:15 Jess: I'm gonna start with Kimberly. I have someone in my mind, who is it?
+1:23:20 Sophie: How old is Kimberly?
+1:23:21 Jess: 48. What about the girl from Better Call Saul and fat vests or F1? It was like Kelly Macdonald. Is that her name? No. Um, Kerry Condon. That was her name.
+1:23:35 Sophie: I don't know.
+1:23:39 Sophie: Maybe, maybe. Yeah, she could maybe do it. about um about like I mean maybe if you really wanted to glam it up maybe like Keri Russell a
+1:23:41 Jess: This woman?
+1:23:55 Jess: Oh, yes. That's a great one. And it has to be her because she did the Americans where she was playing a Russian spy,
+1:23:57 Sophie: little
+1:24:01 Sophie: yeah I
+1:24:05 Jess: and God, Sophie, you should be casting. This is absolutely the best choice.
+1:24:12 Sophie: mean okay now what about our girl Alice Huang
+1:24:21 Sophie: old Alice Huang
+1:24:24 Jess: Alice Huang is, let's find out, I think 30s, 49,
+1:24:30 Sophie: 49 she's kind of older as well I don't know
+1:24:32 Jess: approximately.
+1:24:35 Jess: Some of these are AI generated. I think, okay, so she's Chinese. let's see um see Chinese actresses over 40 okay um Michelle Yeoh is a bit older
+1:24:43 Sophie: Chinese.
+1:24:50 Sophie: Oh, she's a bit too old, yeah.
+1:24:53 Jess: Lucy Liu
+1:24:55 Sophie: Lucy Liu is, yes, I thought she'd be too old.
+1:24:59 Jess: it has to be an authentic but this has to be an authentic Chinese actress who's like not Chinese-American I feel like I'm not saying Lucy Liu is not authentic Chinese actress I just mean like it needs to be someone who is like famous in China and not famous in the us. You know what I mean?
+1:25:07 Sophie: Yeah, yeah,
+1:25:14 Sophie: yeah, yeah, yeah, you're right, you're right. Like how Mike White does on White Lotus, how he finds those like great, like he found those great Thai, Thai actors.
+1:25:24 Jess: Yeah.
+1:25:27 Jess: Yeah. I think that's what this is here. This is our break. Our breakout star is going to be a Chinese actress for Alice Huang
+1:25:28 Sophie: All right,
+1:25:31 Sophie: breakout, yeah. Okay, submit your resume and headshot, guys, and we will use your likeness to create the AI generated micro drama
+1:25:45 Jess: without your permission.
+1:25:48 Sophie: without your permission. Wow, okay, I think by the time we get a chance to post this, it will be interesting to see whether or not Jensen has been let go. So actually, I know,
+1:26:02 Jess: Can he just pause? Can he just stop like having affairs for just two seconds so we can get the episode up?
+1:26:09 Sophie: seriously, keep your dick in, keep your fucking dick in your pants, dude. All right, let's wrap up. Okay, Jess. Well, let's see what goes down in the next few weeks. Guys, please let us know, comment or slide into our DMs. Let us know if you think that there's more to the story than this face value situation. Let us know if you who are team Alice, team Kimberly, or team Lori.
+1:26:51 Sophie: And we'll keep tabs on this story like nobody's business. I honestly, I love a sex scandal. I'm sorry for the family, but I love a sex scandal, especially when it involves like a billionaire who has like, you feel, these guys feel so invincible. And it's like, you know, it's just a little bit of, it's a little satisfying to just see them be taken down a notch. So thank you for tuning in and we love you, bye.
+1:27:26 Jess: Bye!
+
+== OUTRO ==
+
+1:27:31 Sophie: That is our show. If you're a returning listener, oh my God, we love you and we don't take a single one of you for granted. If you're new here, hello, welcome to the insanity. Now, if you're enjoying the pod, please, please, please drop us a review wherever you listen to the podcast and also follow us on social media and also tell a friend. Cause you know, we're working towards growing our shows so we can make more content and better content and just keep doing what we're doing.
+
+
