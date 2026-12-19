@@ -2,7 +2,7 @@ name: Update Podcast Transcripts
 
 on:
   schedule:
-    - cron: '17 14 * * *'   # daily, ~6am Pacific (backfills older episodes over a few days)
+    - cron: '17 17 * * 1'   # weekly, Monday ~9:17am Pacific (after the 6am episode release)
   workflow_dispatch:
   push:
     branches: [main]
@@ -52,7 +52,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add artificial-insanity-website-with-automation/transcriptions/
+          git add artificial-insanity-website-with-automation/transcriptions/ transcripts/captions_uploaded.json
           git commit -m "Auto-update podcast transcripts"
           git push
       

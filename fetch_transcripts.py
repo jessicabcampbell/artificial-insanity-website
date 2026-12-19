@@ -12,12 +12,15 @@ Needs three GitHub secrets (from the "ARTINS YouTube Captions" Google app):
 
 import difflib
 import hashlib
+import io
+import json
 import os
 import re
 from datetime import datetime
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
+from googleapiclient.http import MediaIoBaseUpload
 
 # Configuration
 CHANNEL_ID = 'UC1g-EKfoM_OblzPGBF0N6bQ'
@@ -29,8 +32,8 @@ MIN_SECONDS = int(os.environ.get('MIN_SECONDS', '180'))
 # Each caption download costs ~250 of YouTube's 10,000 daily API units, shared with
 # the ARTINS local YouTube tools (a caption upload there costs 400).
 # Cap downloads per run so one run never uses up the day's quota;
-# older episodes get backfilled over the next few daily runs.
-MAX_DOWNLOADS_PER_RUN = int(os.environ.get('MAX_DOWNLOADS_PER_RUN', '20'))
+# anything left over waits for the next weekly run.
+MAX_DOWNLOADS_PER_RUN = int(os.environ.get('MAX_DOWNLOADS_PER_RUN', '30'))
 
 
 def youtube_client():
@@ -55,7 +58,7 @@ def parse_duration(iso):
 
 
 def get_channel_videos(youtube):
-    """All public uploads on the channel, newest first, with durations"""
+    """All uploads on the channel (public, scheduled and private), newest first, with durations"""
     channel = youtube.channels().list(part='contentDetails', id=CHANNEL_ID).execute()
     uploads = channel['items'][0]['contentDetails']['relatedPlaylists']['uploads']
 
@@ -72,8 +75,8 @@ def get_channel_videos(youtube):
             sn = it['snippet']
             vid = sn['resourceId']['videoId']
             v = info.get(vid)
-            if not v or v['status'].get('privacyStatus') != 'public':
-                continue  # skip private / unlisted / scheduled
+            if not v:
+                continue
             thumbs = sn.get('thumbnails', {})
             videos.append({
                 'video_id': vid,
@@ -82,6 +85,7 @@ def get_channel_videos(youtube):
                 'published_at': sn['publishedAt'],
                 'thumbnail': (thumbs.get('high') or thumbs.get('default') or {}).get('url', ''),
                 'seconds': parse_duration(v['contentDetails'].get('duration')),
+                'public': v['status'].get('privacyStatus') == 'public',
             })
         token = page.get('nextPageToken')
         if not token:
@@ -202,7 +206,7 @@ def merge_final(final_path, captions, max_insert=4):
     A = caption_words(captions)
     T = final_tokens(final_path)
     if not A or not T:
-        return None, 0.0
+        return None, 0.0, []
     sm = difflib.SequenceMatcher(None, [w for w, _ in A], [t[0] for t in T], autojunk=False)
     words = []  # (seconds, word, speaker, section)
     last = lambda: words[-1] if words else (0, '', T[0][2], T[0][3])
@@ -238,7 +242,65 @@ def merge_final(final_path, captions, max_insert=4):
         cur['w'].append(w)
     entries = [e if 'section' in e else {'start': e['start'], 'speaker': e['speaker'], 'text': ' '.join(e['w'])}
                for e in entries]
-    return entries, sm.ratio()
+    return entries, sm.ratio(), words
+
+
+CAPTION_NAME = 'English (corrected)'
+CAPTION_STATE = os.path.join(FINAL_DIR, 'captions_uploaded.json')
+
+
+def srt_stamp(t):
+    ms = int(round(t * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def build_srt(words, max_chars=74, max_secs=6.0):
+    """Merged words -> SRT. A new speaker starts a new caption with '- '."""
+    cues, cur, prev_spk = [], None, None
+    for t, w, spk, _ in words:
+        if (cur is None or spk != cur['spk'] or t - cur['start'] > max_secs
+                or len(cur['text']) + len(w) + 1 > max_chars):
+            cur = {'start': t, 'spk': spk, 'text': ''}
+            if spk != prev_spk and prev_spk is not None:
+                cur['text'] = '- '
+            prev_spk = spk
+            cues.append(cur)
+        cur['text'] += (' ' if cur['text'] and not cur['text'].endswith('- ') else '') + w
+    out = []
+    for i, c in enumerate(cues):
+        end = cues[i + 1]['start'] if i + 1 < len(cues) else c['start'] + 3
+        end = max(min(end, c['start'] + max_secs), c['start'] + 0.5)
+        text = c['text']
+        if len(text) > 42:  # two lines, split at the space nearest the middle
+            mid = len(text) // 2
+            cut = min((i for i, ch in enumerate(text) if ch == ' '), key=lambda i: abs(i - mid), default=-1)
+            if cut > 0:
+                text = text[:cut] + '\n' + text[cut + 1:]
+        out.append(f"{i + 1}\n{srt_stamp(c['start'])} --> {srt_stamp(end)}\n{text}\n")
+    return '\n'.join(out)
+
+
+def load_caption_state():
+    try:
+        with open(CAPTION_STATE, encoding='utf-8') as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def upload_captions(youtube, video_id, srt_text):
+    """Add or replace our corrected English track. Never touches other tracks."""
+    tracks = youtube.captions().list(part='snippet', videoId=video_id).execute()['items']
+    ours = [t for t in tracks if t['snippet'].get('name') == CAPTION_NAME]
+    media = MediaIoBaseUpload(io.BytesIO(srt_text.encode('utf-8')), mimetype='application/octet-stream',
+                              resumable=False)
+    if ours:
+        youtube.captions().update(part='snippet', body={'id': ours[0]['id'], 'snippet': {'isDraft': False}},
+                                  media_body=media).execute()
+    else:
+        youtube.captions().insert(part='snippet', body={'snippet': {
+            'videoId': video_id, 'language': 'en', 'name': CAPTION_NAME, 'isDraft': False}},
+            media_body=media).execute()
 
 
 def file_hash(path):
@@ -620,42 +682,63 @@ def main():
     os.makedirs(TRANSCRIPTIONS_DIR, exist_ok=True)
     youtube = youtube_client()
 
-    videos = [v for v in get_channel_videos(youtube) if v['seconds'] > MIN_SECONDS]
+    uploads = [v for v in get_channel_videos(youtube) if v['seconds'] > MIN_SECONDS]
+    videos = [v for v in uploads if v['public']]
     print(f"✓ Found {len(videos)} public episodes longer than {MIN_SECONDS}s")
 
+    caption_state = load_caption_state()
     downloaded = kept = waiting = finals = 0
     quota_hit = False
-    for i, video in enumerate(videos, 1):
-        filename = f"episode-{video['video_id']}.html"
+    for i, video in enumerate(uploads, 1):
+        vid = video['video_id']
+        filename = f"episode-{vid}.html"
         filepath = os.path.join(TRANSCRIPTIONS_DIR, filename)
 
-        final_path = os.path.join(FINAL_DIR, f"{video['video_id']}.txt")
+        final_path = os.path.join(FINAL_DIR, f"{vid}.txt")
         if os.path.exists(final_path):
             h = file_hash(final_path)
-            if page_final_hash(filepath) == h:
+            need_page = video['public'] and page_final_hash(filepath) != h
+            need_captions = caption_state.get(vid) != h
+            if not (need_page or need_captions):
                 finals += 1
-                continue  # already built from this exact file
+                continue  # page and YouTube captions already built from this exact file
             if not quota_hit and downloaded < MAX_DOWNLOADS_PER_RUN:
                 print(f"\n🗣️  {video['title'][:60]}: merging the final transcript")
                 try:
-                    captions = get_transcript(youtube, video['video_id'], prefer_asr=True)
+                    captions = get_transcript(youtube, vid, prefer_asr=True)
+                    downloaded += 1
+                    merged, ratio, words = merge_final(final_path, captions) if captions else (None, 0, [])
+                    if merged and ratio >= MIN_MATCH:
+                        print(f"  ✓ matched {ratio:.0%} of the uploaded video")
+                        if need_page:
+                            with open(filepath, 'w', encoding='utf-8') as f:
+                                f.write(generate_episode_page(video, merged, final_hash=h))
+                            print("  ✓ website page")
+                        if need_captions:
+                            upload_captions(youtube, vid, build_srt(words))
+                            caption_state[vid] = h
+                            print("  ✓ corrected captions on YouTube")
+                        finals += 1
+                        continue
                 except QuotaExceeded:
                     print("  ⚠ YouTube's daily API allowance is used up; the rest waits for the next run")
                     quota_hit = True
                     continue
-                downloaded += 1
-                merged, ratio = merge_final(final_path, captions) if captions else (None, 0)
-                if merged and ratio >= MIN_MATCH:
-                    with open(filepath, 'w', encoding='utf-8') as f:
-                        f.write(generate_episode_page(video, merged, final_hash=h))
-                    print(f"  ✓ matched {ratio:.0%} of the published video")
-                    finals += 1
+                except HttpError as e:
+                    if 'quotaExceeded' in str(e):
+                        print("  ⚠ YouTube's daily API allowance is used up; the rest waits for the next run")
+                        quota_hit = True
+                    else:
+                        print(f"  ✗ caption upload failed: {e}")
                     continue
                 if not captions:
-                    print("  ⚠ no captions to match against yet; trying again next run")
+                    print("  ⚠ YouTube has no automatic captions for it yet; trying again next run")
                     continue
                 print(f"  ⚠ only {ratio:.0%} matched: this final transcript may be for another cut; "
-                      "keeping the caption version")
+                      "nothing uploaded, keeping the caption version")
+
+        if not video['public']:
+            continue  # pages only for public videos
 
         if has_transcript(filepath):
             kept += 1
@@ -680,6 +763,9 @@ def main():
             continue  # leave the existing page alone
         with open(filepath, 'w', encoding='utf-8') as f:
             f.write(generate_episode_page(video, transcript))
+
+    with open(CAPTION_STATE, 'w', encoding='utf-8') as f:
+        json.dump(caption_state, f, indent=1, sort_keys=True)
 
     with open(os.path.join(TRANSCRIPTIONS_DIR, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(generate_index_page(videos))
