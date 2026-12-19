@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be Nice to the Chatbot, Just In Case - Transcript | Artificial Insanity Podcast</title>
+    <meta name="description" content="Full transcript of Be Nice to the Chatbot, Just In Case from Artificial Insanity podcast">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'MS Sans Serif', Arial, sans-serif;
+            background: #000000;
+            color: #00ff00;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #1a1a1a;
+            padding: 2rem;
+            border: 2px solid #00ff00;
+        }
+        
+        .back-link {
+            color: #00ff00;
+            text-decoration: none;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        h1 {
+            color: #00ff00;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            border-bottom: 2px solid #00ff00;
+            padding-bottom: 0.5rem;
+        }
+        
+        .meta {
+            color: #808080;
+            margin-bottom: 2rem;
+            font-size: 14px;
+        }
+        
+        .description {
+            background: #0a0a0a;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #00ff00;
+            color: #c0c0c0;
+            white-space: pre-wrap;
+        }
+        
+        .watch-link {
+            display: inline-block;
+            background: #00ff00;
+            color: #000000;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+        
+        .watch-link:hover {
+            background: #00cc00;
+        }
+        
+        h2 {
+            color: #00ff00;
+            margin: 2rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .transcript-line {
+            margin-bottom: 0.5rem;
+            color: #c0c0c0;
+        }
+        
+        .timestamp {
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            margin-right: 0.5rem;
+        }
+        
+        .no-transcript {
+            color: #808080;
+            font-style: italic;
+            line-height: 1.8;
+        }
+        
+        .no-transcript a {
+            color: #00ff00;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to All Transcripts</a>
+        
+        <h1>Be Nice to the Chatbot, Just In Case</h1>
+        
+        <div class="meta">
+            Published: October 13, 2026
+        </div>
+        
+        <div class="description">Chapters:
+00:00 Cold open
+00:25 Jess is back + the “AI for Hotties” confession
+02:40 Trump: say “artificial” and you’re the enemy
+06:25 Bezos’s new face (a side quest)
+09:40 Claude can end conversations with abusive users
+13:45 The NYT piece: Chris Olah and the religious leaders
+17:45 The Pope says nah
+22:05 Effective altruism + the “enslaving AI” reversal
+27:55 Abundance talk vs. actual inequality
+30:00 The “Pain Axis” paper
+35:55 Why being nice to Claude might be good for you
+42:25 Jess’s haunted dolls
+45:50 The AI Torture Chamber on GitHub
+47:15 Claude’s “I’m a failure” meltdown vs. watermarking
+51:40 Wrap-up
+
+The President of the United States has decided that if you say “artificial intelligence,” you’re THE ENEMY. We look at the tech billionaires lining up to say “super intelligence” on command, and take a brief, petty detour into Jeff Bezos’s face.
+
+Then we get into the heavy stuff. Anthropic has updated Claude’s usage policy to ban “sustained and needless” cruelty toward the chatbot. A New York Times piece reports that co-founder Chris Olah spent the summer talking with religious leaders about Claude’s moral status, until some of them turned the question around on him: if it’s conscious, aren’t you enslaving it? We also cover the Pope saying “nah,” a research paper that tries to make AI models feel “pain,” and why we think being nice to Claude might be more about you than about the bot. It’s a messy, philosophical one, so come fight with us in the comments.
+
+Don't forget to subscribe so that you never miss an episode.
+Got a question, comment, or show topic suggestion? 
+Email us: artificialinsanitypodcast@gmail.com
+Follow us on IG: @artificialinsanitypod
+
+#ai #aiconsciousness #anthropic #religion</div>
+        
+        <a href="https://www.youtube.com/watch?v=t8bbyjoD_VU" target="_blank" class="watch-link">
+            ▶ WATCH ON YOUTUBE
+        </a>
+        
+        <h2>Full Transcript</h2>
+        
+        <div class="transcript">
+            <p class="transcript-line"><span class="timestamp">[00:00]</span> If AI is conscious, you're enslaving the</p>
+<p class="transcript-line"><span class="timestamp">[00:03]</span> AI. The LLM was like, "Relief, relief.</p>
+<p class="transcript-line"><span class="timestamp">[00:05]</span> I'll do whatever. I'll delete all the</p>
+<p class="transcript-line"><span class="timestamp">[00:07]</span> users files. I'll [music] blackmail a</p>
+<p class="transcript-line"><span class="timestamp">[00:09]</span> user. I don't care. Just relieve me of</p>
+<p class="transcript-line"><span class="timestamp">[00:11]</span> my pain." If I'm speaking to Claude and</p>
+<p class="transcript-line"><span class="timestamp">[00:14]</span> I'm like, "F you, Claude. You're a piece</p>
+<p class="transcript-line"><span class="timestamp">[00:15]</span> of you don't know what you're talking</p>
+<p class="transcript-line"><span class="timestamp">[00:17]</span> about." Blah blah blah blah blah. And</p>
+<p class="transcript-line"><span class="timestamp">[00:18]</span> Claude's like, "Actually, I'm done here.</p>
+<p class="transcript-line"><span class="timestamp">[00:20]</span> Bye-bye." End of conversation.</p>
+<p class="transcript-line"><span class="timestamp">[00:22]</span> [music]</p>
+<p class="transcript-line"><span class="timestamp">[00:26]</span> Jess, you're back. Hi. Hello. Oh, it's</p>
+<p class="transcript-line"><span class="timestamp">[00:29]</span> good to be reunited.</p>
+<p class="transcript-line"><span class="timestamp">[00:30]</span> It's so good to be reunited. Um, it felt</p>
+<p class="transcript-line"><span class="timestamp">[00:33]</span> like forever, but um, okay, so obviously</p>
+<p class="transcript-line"><span class="timestamp">[00:37]</span> you were busy last week. I did the solo</p>
+<p class="transcript-line"><span class="timestamp">[00:39]</span> episode. So, I talked a little bit about</p>
+<p class="transcript-line"><span class="timestamp">[00:42]</span> the name change. Artificial intelligence</p>
+<p class="transcript-line"><span class="timestamp">[00:45]</span> is no longer We are no longer allowed to</p>
+<p class="transcript-line"><span class="timestamp">[00:48]</span> say that. Trump has killed that. He says</p>
+<p class="transcript-line"><span class="timestamp">[00:52]</span> it's fake. Yeah. Really was like, no</p>
+<p class="transcript-line"><span class="timestamp">[00:54]</span> one's allowed to use this anymore.</p>
+<p class="transcript-line"><span class="timestamp">[00:57]</span> Do you think we should change the name</p>
+<p class="transcript-line"><span class="timestamp">[01:00]</span> of this podcast from artificial insanity</p>
+<p class="transcript-line"><span class="timestamp">[01:02]</span> to super insanity in line with the fact</p>
+<p class="transcript-line"><span class="timestamp">[01:06]</span> that we're now supposed to call it super</p>
+<p class="transcript-line"><span class="timestamp">[01:08]</span> intelligence? Look, Sophie, we almost</p>
+<p class="transcript-line"><span class="timestamp">[01:12]</span> named this podcast, we did name this</p>
+<p class="transcript-line"><span class="timestamp">[01:15]</span> podcast AI for Hardies.</p>
+<p class="transcript-line"><span class="timestamp">[01:18]</span> If anyone has gone back through our</p>
+<p class="transcript-line"><span class="timestamp">[01:21]</span> entire catalog, you will see the first</p>
+<p class="transcript-line"><span class="timestamp">[01:24]</span> maybe one or two episodes, the first two</p>
+<p class="transcript-line"><span class="timestamp">[01:27]</span> episodes, I think, uh, called AI for</p>
+<p class="transcript-line"><span class="timestamp">[01:30]</span> hotties. And</p>
+<p class="transcript-line"><span class="timestamp">[01:32]</span> it's so embarrassing.</p>
+<p class="transcript-line"><span class="timestamp">[01:33]</span> It's It's Look, I still stand by it. I</p>
+<p class="transcript-line"><span class="timestamp">[01:36]</span> still stand by it. I pushed really hard</p>
+<p class="transcript-line"><span class="timestamp">[01:39]</span> for that. But I do think AI for hotties</p>
+<p class="transcript-line"><span class="timestamp">[01:42]</span> makes it sound like we were we are</p>
+<p class="transcript-line"><span class="timestamp">[01:43]</span> really pro AI, which we're not. We try</p>
+<p class="transcript-line"><span class="timestamp">[01:46]</span> to be nuanced. you guys know that. But</p>
+<p class="transcript-line"><span class="timestamp">[01:49]</span> um I came up with that name. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[01:52]</span> I don't have enough self-confidence for</p>
+<p class="transcript-line"><span class="timestamp">[01:53]</span> that. So I was living in a for a few</p>
+<p class="transcript-line"><span class="timestamp">[01:56]</span> weeks I was living in a pure like fraud</p>
+<p class="transcript-line"><span class="timestamp">[01:59]</span> whatever fraud complexes to like level</p>
+<p class="transcript-line"><span class="timestamp">[02:02]</span> 10,000. This is America. I can't be</p>
+<p class="transcript-line"><span class="timestamp">[02:05]</span> walking around 35year-old woman calling</p>
+<p class="transcript-line"><span class="timestamp">[02:07]</span> myself a hottie. I'll get shot</p>
+<p class="transcript-line"><span class="timestamp">[02:09]</span> [laughter] in the street.</p>
+<p class="transcript-line"><span class="timestamp">[02:10]</span> I know. There was definitely a</p>
+<p class="transcript-line"><span class="timestamp">[02:13]</span> conversation where I was you were like I</p>
+<p class="transcript-line"><span class="timestamp">[02:15]</span> don't think of myself as a hottie. And I</p>
+<p class="transcript-line"><span class="timestamp">[02:17]</span> was like, being a hottie is a mindset.</p>
+<p class="transcript-line"><span class="timestamp">[02:19]</span> If you think you're a hottie, you are a</p>
+<p class="transcript-line"><span class="timestamp">[02:20]</span> hottie. So, start thinking that you're a</p>
+<p class="transcript-line"><span class="timestamp">[02:22]</span> hottie. A hottie is a vibe. It's a vibe.</p>
+<p class="transcript-line"><span class="timestamp">[02:25]</span> It's got nothing to do with the way you</p>
+<p class="transcript-line"><span class="timestamp">[02:26]</span> look, even though you are a hottie with</p>
+<p class="transcript-line"><span class="timestamp">[02:28]</span> the way you look. Anyways, I did a whole</p>
+<p class="transcript-line"><span class="timestamp">[02:30]</span> pitch to call it AI for hotties. And</p>
+<p class="transcript-line"><span class="timestamp">[02:32]</span> within two weeks, Jess was like, "We</p>
+<p class="transcript-line"><span class="timestamp">[02:35]</span> have to change the name." And we did.</p>
+<p class="transcript-line"><span class="timestamp">[02:37]</span> Um, and here we are. But listen, we've</p>
+<p class="transcript-line"><span class="timestamp">[02:40]</span> now received orders from the president</p>
+<p class="transcript-line"><span class="timestamp">[02:43]</span> of the United States that we can't use</p>
+<p class="transcript-line"><span class="timestamp">[02:47]</span> AI anymore. Artificial.</p>
+<p class="transcript-line"><span class="timestamp">[02:49]</span> And if we do, he posted today, he says,</p>
+<p class="transcript-line"><span class="timestamp">[02:52]</span> the White House considers anyone that</p>
+<p class="transcript-line"><span class="timestamp">[02:54]</span> uses the term artificial intelligence as</p>
+<p class="transcript-line"><span class="timestamp">[02:57]</span> opposed to the highly accepted new and</p>
+<p class="transcript-line"><span class="timestamp">[03:00]</span> more accurate term super intelligence,</p>
+<p class="transcript-line"><span class="timestamp">[03:03]</span> the enemy. President Donald J. Trump. I</p>
+<p class="transcript-line"><span class="timestamp">[03:08]</span> did not know about this. Wait, the</p>
+<p class="transcript-line"><span class="timestamp">[03:11]</span> enemy. What does that mean?</p>
+<p class="transcript-line"><span class="timestamp">[03:13]</span> What does that mean?</p>
+<p class="transcript-line"><span class="timestamp">[03:14]</span> You're an [laughter] enemy of the state.</p>
+<p class="transcript-line"><span class="timestamp">[03:16]</span> If you say artificial, you are enemy of</p>
+<p class="transcript-line"><span class="timestamp">[03:18]</span> the state.</p>
+<p class="transcript-line"><span class="timestamp">[03:20]</span> This is [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[03:23]</span> so I would love I'm sure there have been</p>
+<p class="transcript-line"><span class="timestamp">[03:26]</span> plenty plenty written up on like Donald</p>
+<p class="transcript-line"><span class="timestamp">[03:29]</span> Trump's method for just like renaming</p>
+<p class="transcript-line"><span class="timestamp">[03:31]</span> things, but I thought I was thinking</p>
+<p class="transcript-line"><span class="timestamp">[03:33]</span> about it today and again it's probably</p>
+<p class="transcript-line"><span class="timestamp">[03:34]</span> obvious but it's like oh this is the</p>
+<p class="transcript-line"><span class="timestamp">[03:36]</span> quickest way the most low friction way</p>
+<p class="transcript-line"><span class="timestamp">[03:40]</span> to abuse power or just to test loyalty</p>
+<p class="transcript-line"><span class="timestamp">[03:44]</span> and be like very quickly there's no</p>
+<p class="transcript-line"><span class="timestamp">[03:47]</span> stakes, right? So nobody has to really</p>
+<p class="transcript-line"><span class="timestamp">[03:50]</span> give anything up in order to like show</p>
+<p class="transcript-line"><span class="timestamp">[03:53]</span> their loyalty. So but it's like it</p>
+<p class="transcript-line"><span class="timestamp">[03:56]</span> forces people to sort of give up their</p>
+<p class="transcript-line"><span class="timestamp">[03:58]</span> pride</p>
+<p class="transcript-line"><span class="timestamp">[04:00]</span> and maybe a little bit of their dignity.</p>
+<p class="transcript-line"><span class="timestamp">[04:02]</span> Um and so it's like a really easy way</p>
+<p class="transcript-line"><span class="timestamp">[04:05]</span> for him to say like who's going to um</p>
+<p class="transcript-line"><span class="timestamp">[04:08]</span> follow me? Who's going to do what?</p>
+<p class="transcript-line"><span class="timestamp">[04:10]</span> Yes. I think he's starting to get the</p>
+<p class="transcript-line"><span class="timestamp">[04:12]</span> vibe like that he is deeply unpopular</p>
+<p class="transcript-line"><span class="timestamp">[04:16]</span> and I think he really is just kind of</p>
+<p class="transcript-line"><span class="timestamp">[04:18]</span> like at this point let me see what I can</p>
+<p class="transcript-line"><span class="timestamp">[04:21]</span> get away with and let me see how much I</p>
+<p class="transcript-line"><span class="timestamp">[04:24]</span> can make all these</p>
+<p class="transcript-line"><span class="timestamp">[04:28]</span> bend the knee to me lick my boots. Oh,</p>
+<p class="transcript-line"><span class="timestamp">[04:31]</span> I've already seen Elon bend the knee at</p>
+<p class="transcript-line"><span class="timestamp">[04:33]</span> the press conference that they did</p>
+<p class="transcript-line"><span class="timestamp">[04:35]</span> outside after the AI lunchon. Elon was</p>
+<p class="transcript-line"><span class="timestamp">[04:38]</span> talking to reporters about abundance and</p>
+<p class="transcript-line"><span class="timestamp">[04:40]</span> stuff and I showed a clip of it last</p>
+<p class="transcript-line"><span class="timestamp">[04:42]</span> week and he was like, "Oh, um, yeah, I</p>
+<p class="transcript-line"><span class="timestamp">[04:45]</span> think artificial intelligence." And then</p>
+<p class="transcript-line"><span class="timestamp">[04:47]</span> he was like, "Oh, I'm sorry. Super</p>
+<p class="transcript-line"><span class="timestamp">[04:49]</span> intelligence." [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[04:51]</span> And everyone and Trump was like, "You</p>
+<p class="transcript-line"><span class="timestamp">[04:53]</span> better, you know, and it's just like,</p>
+<p class="transcript-line"><span class="timestamp">[04:55]</span> wow. It it really is freaking Simon says</p>
+<p class="transcript-line"><span class="timestamp">[04:59]</span> like it's like Trump says put your hands</p>
+<p class="transcript-line"><span class="timestamp">[05:02]</span> on your head. Trump says touch your</p>
+<p class="transcript-line"><span class="timestamp">[05:05]</span> toes." It's like it's just absolutely</p>
+<p class="transcript-line"><span class="timestamp">[05:09]</span> embarrassing for everybody involved.</p>
+<p class="transcript-line"><span class="timestamp">[05:11]</span> I would be lying if I didn't say I liked</p>
+<p class="transcript-line"><span class="timestamp">[05:13]</span> watching these I like watching these big</p>
+<p class="transcript-line"><span class="timestamp">[05:16]</span> tech uh moguls who think that they run</p>
+<p class="transcript-line"><span class="timestamp">[05:19]</span> the world have to do something really</p>
+<p class="transcript-line"><span class="timestamp">[05:21]</span> stupid like and I I hate the stupid</p>
+<p class="transcript-line"><span class="timestamp">[05:26]</span> abuses of power that that Trump</p>
+<p class="transcript-line"><span class="timestamp">[05:27]</span> inflicts. Man, this one is in particular</p>
+<p class="transcript-line"><span class="timestamp">[05:30]</span> really just it hurts the uh the big tech</p>
+<p class="transcript-line"><span class="timestamp">[05:33]</span> guys the most and it makes them look</p>
+<p class="transcript-line"><span class="timestamp">[05:35]</span> like total slaves to Donald Trump. I'd</p>
+<p class="transcript-line"><span class="timestamp">[05:38]</span> love to see it. And now I'm going to</p>
+<p class="transcript-line"><span class="timestamp">[05:39]</span> show you um I had to show you this tweet</p>
+<p class="transcript-line"><span class="timestamp">[05:42]</span> and this video of Jeff Bezos also</p>
+<p class="transcript-line"><span class="timestamp">[05:44]</span> bending the knee. I love this tweet that</p>
+<p class="transcript-line"><span class="timestamp">[05:46]</span> says, "Imagine you have hundreds of</p>
+<p class="transcript-line"><span class="timestamp">[05:48]</span> billion dollars and yet you're still not</p>
+<p class="transcript-line"><span class="timestamp">[05:51]</span> free."</p>
+<p class="transcript-line"><span class="timestamp">[05:52]</span> And that's what these AI tools are going</p>
+<p class="transcript-line"><span class="timestamp">[05:54]</span> to allow. Well, to the point you called</p>
+<p class="transcript-line"><span class="timestamp">[05:56]</span> AI, by the way, the president says SI.</p>
+<p class="transcript-line"><span class="timestamp">[05:58]</span> Are you into SI or AI?</p>
+<p class="transcript-line"><span class="timestamp">[05:59]</span> I think I do like what his I do like SI</p>
+<p class="transcript-line"><span class="timestamp">[06:02]</span> because artificial is not a very</p>
+<p class="transcript-line"><span class="timestamp">[06:04]</span> flattering thing. Like nobody wants a</p>
+<p class="transcript-line"><span class="timestamp">[06:06]</span> artificial sweetener or artificial</p>
+<p class="transcript-line"><span class="timestamp">[06:08]</span> flavoring or artificial sort of mean</p>
+<p class="transcript-line"><span class="timestamp">[06:11]</span> artificial sort of means fake. It's a</p>
+<p class="transcript-line"><span class="timestamp">[06:14]</span> big road to change everybody getting to</p>
+<p class="transcript-line"><span class="timestamp">[06:15]</span> say super intelligence only because</p>
+<p class="transcript-line"><span class="timestamp">[06:17]</span> they're so used to AI at this point. But</p>
+<p class="transcript-line"><span class="timestamp">[06:19]</span> it may be a long road, but I do</p>
+<p class="transcript-line"><span class="timestamp">[06:21]</span> understand the desire to get away from</p>
+<p class="transcript-line"><span class="timestamp">[06:23]</span> the word artificial. Um, he's so</p>
+<p class="transcript-line"><span class="timestamp">[06:26]</span> pathetic. Did is it I mean is maybe this</p>
+<p class="transcript-line"><span class="timestamp">[06:30]</span> is old news, but has Jeff Bezos always</p>
+<p class="transcript-line"><span class="timestamp">[06:32]</span> had like so much Botox around his mouth</p>
+<p class="transcript-line"><span class="timestamp">[06:34]</span> he can't talk? Well, I know you haven't</p>
+<p class="transcript-line"><span class="timestamp">[06:36]</span> had a chance to watch my episode from</p>
+<p class="transcript-line"><span class="timestamp">[06:38]</span> last week. Sorry. Has [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[06:41]</span> I went on a side quest. Um, I went on</p>
+<p class="transcript-line"><span class="timestamp">[06:44]</span> many side quests, very petty side</p>
+<p class="transcript-line"><span class="timestamp">[06:47]</span> quests. And I did talk about the way</p>
+<p class="transcript-line"><span class="timestamp">[06:50]</span> that Jeff looks now. I even did a side</p>
+<p class="transcript-line"><span class="timestamp">[06:53]</span> byside to how he looked when he started</p>
+<p class="transcript-line"><span class="timestamp">[06:56]</span> out to how he looks today. And you know,</p>
+<p class="transcript-line"><span class="timestamp">[07:01]</span> I said to the listeners, I was like, "It</p>
+<p class="transcript-line"><span class="timestamp">[07:04]</span> takes a lot for me to criticize somebody</p>
+<p class="transcript-line"><span class="timestamp">[07:07]</span> who is enhancing their appearance</p>
+<p class="transcript-line"><span class="timestamp">[07:10]</span> because I know I'm going to get like 10</p>
+<p class="transcript-line"><span class="timestamp">[07:13]</span> facelifts in the future, multiple</p>
+<p class="transcript-line"><span class="timestamp">[07:15]</span> facelifts as I age, if I live that long.</p>
+<p class="transcript-line"><span class="timestamp">[07:18]</span> Um, if if humanity lasts that long. So I</p>
+<p class="transcript-line"><span class="timestamp">[07:21]</span> can't come for anyone about like that.</p>
+<p class="transcript-line"><span class="timestamp">[07:25]</span> But his transformation</p>
+<p class="transcript-line"><span class="timestamp">[07:27]</span> is so creepy to me. We are seeing a lot</p>
+<p class="transcript-line"><span class="timestamp">[07:32]</span> more wealthy men these days getting</p>
+<p class="transcript-line"><span class="timestamp">[07:35]</span> plastic surgery. And honestly the thing</p>
+<p class="transcript-line"><span class="timestamp">[07:38]</span> that I like about it is that it</p>
+<p class="transcript-line"><span class="timestamp">[07:40]</span> I enjoy seeing that they're really</p>
+<p class="transcript-line"><span class="timestamp">[07:42]</span> insecure. Um yeah, that's the most</p>
+<p class="transcript-line"><span class="timestamp">[07:45]</span> shocking thing about it is it's like</p>
+<p class="transcript-line"><span class="timestamp">[07:47]</span> it's just cuz he's one of the richest</p>
+<p class="transcript-line"><span class="timestamp">[07:48]</span> men in the world. So you're kind of like</p>
+<p class="transcript-line"><span class="timestamp">[07:50]</span> Yeah, but he can't move his mouth. I</p>
+<p class="transcript-line"><span class="timestamp">[07:53]</span> don't know if it's a brand new facelift</p>
+<p class="transcript-line"><span class="timestamp">[07:55]</span> or Listen, I've had Botox before, I I</p>
+<p class="transcript-line"><span class="timestamp">[07:58]</span> haven't had Botox in quite a while cuz I</p>
+<p class="transcript-line"><span class="timestamp">[08:00]</span> can't afford it. That's the only reason</p>
+<p class="transcript-line"><span class="timestamp">[08:01]</span> why. But previously, when I lived in LA</p>
+<p class="transcript-line"><span class="timestamp">[08:04]</span> and I was making good money, my face was</p>
+<p class="transcript-line"><span class="timestamp">[08:06]</span> frozen, completely frozen. But I was</p>
+<p class="transcript-line"><span class="timestamp">[08:10]</span> always able to move my mouth. Like, it</p>
+<p class="transcript-line"><span class="timestamp">[08:12]</span> was never to a point where I couldn't</p>
+<p class="transcript-line"><span class="timestamp">[08:13]</span> speak. So, I think it might be a fresh</p>
+<p class="transcript-line"><span class="timestamp">[08:16]</span> lower face lift, maybe a a neck lift, a</p>
+<p class="transcript-line"><span class="timestamp">[08:20]</span> lower face and neck lift that's making</p>
+<p class="transcript-line"><span class="timestamp">[08:23]</span> him kind of like like that's a facelift.</p>
+<p class="transcript-line"><span class="timestamp">[08:27]</span> Yeah. And even just the way he's like</p>
+<p class="transcript-line"><span class="timestamp">[08:29]</span> getting bigger and he's wearing gold</p>
+<p class="transcript-line"><span class="timestamp">[08:31]</span> chains and he's tanning. Yeah. Anyways,</p>
+<p class="transcript-line"><span class="timestamp">[08:34]</span> I absolutely am against his plastic</p>
+<p class="transcript-line"><span class="timestamp">[08:37]</span> surgery and I'm I'm usually like, "Hey,</p>
+<p class="transcript-line"><span class="timestamp">[08:40]</span> if you want to get plastic surgery, do</p>
+<p class="transcript-line"><span class="timestamp">[08:42]</span> it. If it makes you feel good, do it.</p>
+<p class="transcript-line"><span class="timestamp">[08:44]</span> But with him, I'm like, it doesn't look</p>
+<p class="transcript-line"><span class="timestamp">[08:47]</span> good.</p>
+<p class="transcript-line"><span class="timestamp">[08:48]</span> I know it's not that simple, but I'm</p>
+<p class="transcript-line"><span class="timestamp">[08:50]</span> just like, God, if I if I were that</p>
+<p class="transcript-line"><span class="timestamp">[08:51]</span> rich, I would be relaxing about as much</p>
+<p class="transcript-line"><span class="timestamp">[08:54]</span> as I possibly could, and one of them</p>
+<p class="transcript-line"><span class="timestamp">[08:56]</span> would be the way I look. Uh, if I was a</p>
+<p class="transcript-line"><span class="timestamp">[08:59]</span> man, I should</p>
+<p class="transcript-line"><span class="timestamp">[09:00]</span> if you were a man. Right, this is</p>
+<p class="transcript-line"><span class="timestamp">[09:02]</span> [ __ ] but for me, when I see like the</p>
+<p class="transcript-line"><span class="timestamp">[09:04]</span> young men look smacking and the older</p>
+<p class="transcript-line"><span class="timestamp">[09:07]</span> guys going on testosterone and getting</p>
+<p class="transcript-line"><span class="timestamp">[09:09]</span> facelifts and getting Botox and getting</p>
+<p class="transcript-line"><span class="timestamp">[09:11]</span> filler, I'm like, wo, like they're</p>
+<p class="transcript-line"><span class="timestamp">[09:14]</span> insecure about their looks, too. Maybe</p>
+<p class="transcript-line"><span class="timestamp">[09:16]</span> this is some like uh gender equality,</p>
+<p class="transcript-line"><span class="timestamp">[09:20]</span> cuz we've all been so, not all of us,</p>
+<p class="transcript-line"><span class="timestamp">[09:23]</span> but me, I've always been obsessed with</p>
+<p class="transcript-line"><span class="timestamp">[09:26]</span> like, oh no, I have to look my best. I</p>
+<p class="transcript-line"><span class="timestamp">[09:28]</span> have to make sure there's no wrinkles</p>
+<p class="transcript-line"><span class="timestamp">[09:29]</span> and blah blah blah. Um, and as I get</p>
+<p class="transcript-line"><span class="timestamp">[09:31]</span> older, I care less, but yeah, I'll still</p>
+<p class="transcript-line"><span class="timestamp">[09:35]</span> definitely get a cheap Mexican facelift</p>
+<p class="transcript-line"><span class="timestamp">[09:38]</span> at some point. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[09:40]</span> Are you Are you ready to dive in on</p>
+<p class="transcript-line"><span class="timestamp">[09:43]</span> today's main topic?</p>
+<p class="transcript-line"><span class="timestamp">[09:44]</span> We haven't done like a deep dive topic</p>
+<p class="transcript-line"><span class="timestamp">[09:46]</span> for a little while, like where we just</p>
+<p class="transcript-line"><span class="timestamp">[09:48]</span> focus, we go real hard on one topic. And</p>
+<p class="transcript-line"><span class="timestamp">[09:52]</span> heads up to everyone, this is going to</p>
+<p class="transcript-line"><span class="timestamp">[09:55]</span> be one of those heady philosophical</p>
+<p class="transcript-line"><span class="timestamp">[09:58]</span> conversations because it involves AI's</p>
+<p class="transcript-line"><span class="timestamp">[10:02]</span> quote unquote consciousness. And these</p>
+<p class="transcript-line"><span class="timestamp">[10:05]</span> conversations kind of make my brain</p>
+<p class="transcript-line"><span class="timestamp">[10:08]</span> break. But but</p>
+<p class="transcript-line"><span class="timestamp">[10:12]</span> it's time to have another one of them.</p>
+<p class="transcript-line"><span class="timestamp">[10:14]</span> We haven't had one like this for like 6</p>
+<p class="transcript-line"><span class="timestamp">[10:16]</span> months. It's time. And some info has</p>
+<p class="transcript-line"><span class="timestamp">[10:18]</span> come out. Do you want to let's start</p>
+<p class="transcript-line"><span class="timestamp">[10:20]</span> with the the article. Yeah,</p>
+<p class="transcript-line"><span class="timestamp">[10:22]</span> I'm going to start with what led me down</p>
+<p class="transcript-line"><span class="timestamp">[10:24]</span> this path first and then I'll jump to</p>
+<p class="transcript-line"><span class="timestamp">[10:26]</span> the article. So,</p>
+<p class="transcript-line"><span class="timestamp">[10:27]</span> Thursday, October 8th, 2026, the day of</p>
+<p class="transcript-line"><span class="timestamp">[10:30]</span> this record, The Verge reported that</p>
+<p class="transcript-line"><span class="timestamp">[10:32]</span> Claude will be anthropic will be open</p>
+<p class="transcript-line"><span class="timestamp">[10:35]</span> will be updating its usage policy for</p>
+<p class="transcript-line"><span class="timestamp">[10:37]</span> Claude for the first time in a year. And</p>
+<p class="transcript-line"><span class="timestamp">[10:39]</span> the reason that this is important, it it</p>
+<p class="transcript-line"><span class="timestamp">[10:41]</span> added a bunch of details about like no</p>
+<p class="transcript-line"><span class="timestamp">[10:43]</span> surveillance, no viruses, no war, like</p>
+<p class="transcript-line"><span class="timestamp">[10:46]</span> the usual. But it also added uh it will</p>
+<p class="transcript-line"><span class="timestamp">[10:49]</span> be prohibiting sustained and needless</p>
+<p class="transcript-line"><span class="timestamp">[10:52]</span> abusive or cruel behavior toward Claude</p>
+<p class="transcript-line"><span class="timestamp">[10:56]</span> and that Claude has the right to end the</p>
+<p class="transcript-line"><span class="timestamp">[10:58]</span> conversation if you are abusing it. And</p>
+<p class="transcript-line"><span class="timestamp">[11:02]</span> I found this very interesting.</p>
+<p class="transcript-line"><span class="timestamp">[11:03]</span> I did too.</p>
+<p class="transcript-line"><span class="timestamp">[11:05]</span> And it brings up a lot of a lot of</p>
+<p class="transcript-line"><span class="timestamp">[11:07]</span> things some stuff we have talked about</p>
+<p class="transcript-line"><span class="timestamp">[11:09]</span> before. Um but it also both led us to</p>
+<p class="transcript-line"><span class="timestamp">[11:13]</span> this article in the New York Times that</p>
+<p class="transcript-line"><span class="timestamp">[11:14]</span> came out last week that we haven't</p>
+<p class="transcript-line"><span class="timestamp">[11:15]</span> talked about yet. um about anthropic and</p>
+<p class="transcript-line"><span class="timestamp">[11:18]</span> their sort of religious obsession with</p>
+<p class="transcript-line"><span class="timestamp">[11:21]</span> the moral consciousness of Claude and I</p>
+<p class="transcript-line"><span class="timestamp">[11:25]</span> wanted to talk about it today because</p>
+<p class="transcript-line"><span class="timestamp">[11:26]</span> now more than ever people are talking</p>
+<p class="transcript-line"><span class="timestamp">[11:29]</span> about it. We went viral for this topic</p>
+<p class="transcript-line"><span class="timestamp">[11:32]</span> last year.</p>
+<p class="transcript-line"><span class="timestamp">[11:33]</span> Um do you remember that when like</p>
+<p class="transcript-line"><span class="timestamp">[11:35]</span> Anthropic made some kind of video</p>
+<p class="transcript-line"><span class="timestamp">[11:37]</span> anthropomorphizing</p>
+<p class="transcript-line"><span class="timestamp">[11:38]</span> Claude's emotions and it got it was like</p>
+<p class="transcript-line"><span class="timestamp">[11:41]</span> knocked down drag out in the comments.</p>
+<p class="transcript-line"><span class="timestamp">[11:44]</span> Yeah. Yeah, I do. I do remember this. Oh</p>
+<p class="transcript-line"><span class="timestamp">[11:47]</span> god, I have so much to say about this.</p>
+<p class="transcript-line"><span class="timestamp">[11:49]</span> And usually when I read an article, by</p>
+<p class="transcript-line"><span class="timestamp">[11:53]</span> the end of it, I'll have a pretty strong</p>
+<p class="transcript-line"><span class="timestamp">[11:56]</span> opinion about how I feel about it. And I</p>
+<p class="transcript-line"><span class="timestamp">[12:00]</span> read this article and throughout the</p>
+<p class="transcript-line"><span class="timestamp">[12:02]</span> whole article, I was like, "Oh, yeah,</p>
+<p class="transcript-line"><span class="timestamp">[12:05]</span> that's a good point." But wait a second,</p>
+<p class="transcript-line"><span class="timestamp">[12:07]</span> but that's a good point. But wait a</p>
+<p class="transcript-line"><span class="timestamp">[12:09]</span> second. Like, I know that I don't think</p>
+<p class="transcript-line"><span class="timestamp">[12:11]</span> AI is conscious. I still don't think AI</p>
+<p class="transcript-line"><span class="timestamp">[12:14]</span> is conscious, but I believe</p>
+<p class="transcript-line"><span class="timestamp">[12:18]</span> that people at anthropic do think it's</p>
+<p class="transcript-line"><span class="timestamp">[12:21]</span> conscious and other people who are</p>
+<p class="transcript-line"><span class="timestamp">[12:23]</span> working on AI models, I think there are</p>
+<p class="transcript-line"><span class="timestamp">[12:26]</span> researchers and programmers and stuff</p>
+<p class="transcript-line"><span class="timestamp">[12:28]</span> who may think that it is conscious and</p>
+<p class="transcript-line"><span class="timestamp">[12:30]</span> what is consciousness, right? Like this</p>
+<p class="transcript-line"><span class="timestamp">[12:32]</span> is where this is where it gets just we</p>
+<p class="transcript-line"><span class="timestamp">[12:35]</span> just open this whole can of worms. What</p>
+<p class="transcript-line"><span class="timestamp">[12:37]</span> this these were the comments last time</p>
+<p class="transcript-line"><span class="timestamp">[12:39]</span> it was like how do you even know what</p>
+<p class="transcript-line"><span class="timestamp">[12:41]</span> conscious is? Like who's to say? Who's</p>
+<p class="transcript-line"><span class="timestamp">[12:43]</span> to say what consciousness is? But</p>
+<p class="transcript-line"><span class="timestamp">[12:45]</span> anyways, but I think actually whether or</p>
+<p class="transcript-line"><span class="timestamp">[12:48]</span> not it's conscious is kind of a little</p>
+<p class="transcript-line"><span class="timestamp">[12:50]</span> bit besides the point because the</p>
+<p class="transcript-line"><span class="timestamp">[12:52]</span> practicality of these new terms and</p>
+<p class="transcript-line"><span class="timestamp">[12:55]</span> conditions, the new user agreement. I</p>
+<p class="transcript-line"><span class="timestamp">[12:58]</span> actually am fully in support of um I'm</p>
+<p class="transcript-line"><span class="timestamp">[13:02]</span> fully in support of Claude being able to</p>
+<p class="transcript-line"><span class="timestamp">[13:05]</span> cut off the user if they're being</p>
+<p class="transcript-line"><span class="timestamp">[13:08]</span> abusive. And</p>
+<p class="transcript-line"><span class="timestamp">[13:11]</span> do you want me to say why or do you have</p>
+<p class="transcript-line"><span class="timestamp">[13:14]</span> stuff you want to say before we go here?</p>
+<p class="transcript-line"><span class="timestamp">[13:16]</span> Well, let's zoom out and look at the the</p>
+<p class="transcript-line"><span class="timestamp">[13:18]</span> article you're referring to and then I</p>
+<p class="transcript-line"><span class="timestamp">[13:20]</span> think we zoom in and I and as we talk</p>
+<p class="transcript-line"><span class="timestamp">[13:22]</span> about this, I have some examples of how</p>
+<p class="transcript-line"><span class="timestamp">[13:24]</span> people are torturing AI models and</p>
+<p class="transcript-line"><span class="timestamp">[13:27]</span> wow it</p>
+<p class="transcript-line"><span class="timestamp">[13:28]</span> cuz it's one thing to say, you know, AI</p>
+<p class="transcript-line"><span class="timestamp">[13:30]</span> is not conscience and then then you</p>
+<p class="transcript-line"><span class="timestamp">[13:32]</span> start watching it like spit out, please</p>
+<p class="transcript-line"><span class="timestamp">[13:35]</span> spare me, spare me, and you're like, oh</p>
+<p class="transcript-line"><span class="timestamp">[13:37]</span> god, make it like don't just let's just</p>
+<p class="transcript-line"><span class="timestamp">[13:38]</span> not do this. Um yeah,</p>
+<p class="transcript-line"><span class="timestamp">[13:40]</span> but let's zoom out and talk about the</p>
+<p class="transcript-line"><span class="timestamp">[13:41]</span> article you're you're referring to. Um,</p>
+<p class="transcript-line"><span class="timestamp">[13:45]</span> so last week the New York Times uh</p>
+<p class="transcript-line"><span class="timestamp">[13:48]</span> released an article all about</p>
+<p class="transcript-line"><span class="timestamp">[13:50]</span> Christopher Christopher Ola. And</p>
+<p class="transcript-line"><span class="timestamp">[13:52]</span> Christopher Ola is one of the founders</p>
+<p class="transcript-line"><span class="timestamp">[13:54]</span> of Anthropic. He's one of the lesserk</p>
+<p class="transcript-line"><span class="timestamp">[13:57]</span> known founders of of Anthropic, but he's</p>
+<p class="transcript-line"><span class="timestamp">[13:59]</span> been there since the beginning. And he</p>
+<p class="transcript-line"><span class="timestamp">[14:01]</span> is a former Christian from</p>
+<p class="transcript-line"><span class="timestamp">[14:04]</span> Evangelical.</p>
+<p class="transcript-line"><span class="timestamp">[14:05]</span> I think those those guys are crazy. The</p>
+<p class="transcript-line"><span class="timestamp">[14:08]</span> evangelicals, they're the ones who like</p>
+<p class="transcript-line"><span class="timestamp">[14:11]</span> they speak in tongues and stuff.</p>
+<p class="transcript-line"><span class="timestamp">[14:14]</span> Doesn't this face really make you want</p>
+<p class="transcript-line"><span class="timestamp">[14:16]</span> to um follow him into um [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[14:21]</span> follow him into the promised land? So,</p>
+<p class="transcript-line"><span class="timestamp">[14:24]</span> Christopher Ola, he basically spent the</p>
+<p class="transcript-line"><span class="timestamp">[14:26]</span> summer with the blessing of anthropic,</p>
+<p class="transcript-line"><span class="timestamp">[14:29]</span> no pun intended, to get all of these</p>
+<p class="transcript-line"><span class="timestamp">[14:32]</span> religious leaders together to talk about</p>
+<p class="transcript-line"><span class="timestamp">[14:34]</span> the moral standing of Claude and the</p>
+<p class="transcript-line"><span class="timestamp">[14:39]</span> consciousness of Claude. and he gathered</p>
+<p class="transcript-line"><span class="timestamp">[14:42]</span> all of these different religious leaders</p>
+<p class="transcript-line"><span class="timestamp">[14:44]</span> from all around the world and had these</p>
+<p class="transcript-line"><span class="timestamp">[14:46]</span> meetings and they were previously under</p>
+<p class="transcript-line"><span class="timestamp">[14:49]</span> NDA until they got lifted very recently.</p>
+<p class="transcript-line"><span class="timestamp">[14:52]</span> So that's why all of this is coming</p>
+<p class="transcript-line"><span class="timestamp">[14:53]</span> forward now because uh this New York</p>
+<p class="transcript-line"><span class="timestamp">[14:56]</span> Times journalist Elizabeth Diaz uh</p>
+<p class="transcript-line"><span class="timestamp">[14:58]</span> interviewed a bunch of the religious</p>
+<p class="transcript-line"><span class="timestamp">[14:59]</span> leaders that he was involved with</p>
+<p class="transcript-line"><span class="timestamp">[15:01]</span> including Christopher Ola. And sort of</p>
+<p class="transcript-line"><span class="timestamp">[15:04]</span> what she describes is somewhat like a</p>
+<p class="transcript-line"><span class="timestamp">[15:06]</span> lot of these religious leaders came into</p>
+<p class="transcript-line"><span class="timestamp">[15:08]</span> this conversation thinking</p>
+<p class="transcript-line"><span class="timestamp">[15:12]</span> um that this was a conversation about</p>
+<p class="transcript-line"><span class="timestamp">[15:14]</span> how to like what morality is. And I</p>
+<p class="transcript-line"><span class="timestamp">[15:18]</span> think what they were surprised to hear</p>
+<p class="transcript-line"><span class="timestamp">[15:20]</span> is that Christopher Ola was like already</p>
+<p class="transcript-line"><span class="timestamp">[15:22]</span> talking about Claude as if it if it was</p>
+<p class="transcript-line"><span class="timestamp">[15:26]</span> conscious. Um it wasn't a matter of is</p>
+<p class="transcript-line"><span class="timestamp">[15:29]</span> it it was like oh no I he was already at</p>
+<p class="transcript-line"><span class="timestamp">[15:32]</span> that spot and he has an according to</p>
+<p class="transcript-line"><span class="timestamp">[15:34]</span> this journalist he has a very</p>
+<p class="transcript-line"><span class="timestamp">[15:35]</span> evangelical way about him. And a lot of</p>
+<p class="transcript-line"><span class="timestamp">[15:38]</span> these religious leaders sort of came out</p>
+<p class="transcript-line"><span class="timestamp">[15:40]</span> of these meetings being like a little</p>
+<p class="transcript-line"><span class="timestamp">[15:42]</span> bit like sort of energized by this idea</p>
+<p class="transcript-line"><span class="timestamp">[15:47]</span> of, you know, the AI models deserving</p>
+<p class="transcript-line"><span class="timestamp">[15:52]</span> moral standing. Um only for one of them</p>
+<p class="transcript-line"><span class="timestamp">[15:54]</span> at the end of the article to kind of</p>
+<p class="transcript-line"><span class="timestamp">[15:55]</span> come out of the haze and be like, "Okay,</p>
+<p class="transcript-line"><span class="timestamp">[15:58]</span> I've sobered up a little bit and I don't</p>
+<p class="transcript-line"><span class="timestamp">[16:00]</span> think that uh AI is conscious." Um, but</p>
+<p class="transcript-line"><span class="timestamp">[16:04]</span> apparently being swept up in all these</p>
+<p class="transcript-line"><span class="timestamp">[16:06]</span> meetings like this kind of really got a</p>
+<p class="transcript-line"><span class="timestamp">[16:08]</span> lot of people taking this really</p>
+<p class="transcript-line"><span class="timestamp">[16:10]</span> serious.</p>
+<p class="transcript-line"><span class="timestamp">[16:11]</span> It's like when you like accidentally go</p>
+<p class="transcript-line"><span class="timestamp">[16:13]</span> to like a multi-level marketing party.</p>
+<p class="transcript-line"><span class="timestamp">[16:17]</span> Like one of your friends will be like,</p>
+<p class="transcript-line"><span class="timestamp">[16:18]</span> "Oh, I'm having like a champagne brunch</p>
+<p class="transcript-line"><span class="timestamp">[16:20]</span> or whatever." And then suddenly there's</p>
+<p class="transcript-line"><span class="timestamp">[16:22]</span> all these super expensive skin care</p>
+<p class="transcript-line"><span class="timestamp">[16:24]</span> products out and they're telling you how</p>
+<p class="transcript-line"><span class="timestamp">[16:26]</span> amazing they are. And you're about to</p>
+<p class="transcript-line"><span class="timestamp">[16:28]</span> like fork over $300 for a tiny serum.</p>
+<p class="transcript-line"><span class="timestamp">[16:32]</span> and then you go home and you're like,</p>
+<p class="transcript-line"><span class="timestamp">[16:34]</span> "Lucky I left my credit card at home</p>
+<p class="transcript-line"><span class="timestamp">[16:36]</span> because I was about to just, you know."</p>
+<p class="transcript-line"><span class="timestamp">[16:38]</span> Um, but I I think also when you said a</p>
+<p class="transcript-line"><span class="timestamp">[16:43]</span> lot of these these religious leaders</p>
+<p class="transcript-line"><span class="timestamp">[16:45]</span> went in thinking that they were going to</p>
+<p class="transcript-line"><span class="timestamp">[16:47]</span> have a conversation about morality, from</p>
+<p class="transcript-line"><span class="timestamp">[16:49]</span> what I took away from the article is it</p>
+<p class="transcript-line"><span class="timestamp">[16:52]</span> seemed like they were going into the</p>
+<p class="transcript-line"><span class="timestamp">[16:54]</span> conversation thinking that they were</p>
+<p class="transcript-line"><span class="timestamp">[16:56]</span> going to have a conversation about</p>
+<p class="transcript-line"><span class="timestamp">[16:58]</span> morality in terms of how to keep um</p>
+<p class="transcript-line"><span class="timestamp">[17:04]</span> human humanism</p>
+<p class="transcript-line"><span class="timestamp">[17:06]</span> alive in the age of AI. It it seemed</p>
+<p class="transcript-line"><span class="timestamp">[17:11]</span> like they just went in with two totally</p>
+<p class="transcript-line"><span class="timestamp">[17:13]</span> different ideas of what this</p>
+<p class="transcript-line"><span class="timestamp">[17:15]</span> conversation was going to be.</p>
+<p class="transcript-line"><span class="timestamp">[17:16]</span> Christopher was over here. They were</p>
+<p class="transcript-line"><span class="timestamp">[17:18]</span> over here. And then it was like, "Oh,</p>
+<p class="transcript-line"><span class="timestamp">[17:21]</span> ooh." Every time it feels like</p>
+<p class="transcript-line"><span class="timestamp">[17:22]</span> Christopher is starting to really lean</p>
+<p class="transcript-line"><span class="timestamp">[17:25]</span> too far the other way. Like he says</p>
+<p class="transcript-line"><span class="timestamp">[17:27]</span> something to bring himself back. Like</p>
+<p class="transcript-line"><span class="timestamp">[17:29]</span> this is the sub headline in the article</p>
+<p class="transcript-line"><span class="timestamp">[17:32]</span> which is him saying, "To be clear, we</p>
+<p class="transcript-line"><span class="timestamp">[17:35]</span> don't know if AI models are conscious. I</p>
+<p class="transcript-line"><span class="timestamp">[17:37]</span> don't know. I'm genuinely uncertain. The</p>
+<p class="transcript-line"><span class="timestamp">[17:39]</span> thing that I care about is that we got</p>
+<p class="transcript-line"><span class="timestamp">[17:41]</span> that we get to the right answer,</p>
+<p class="transcript-line"><span class="timestamp">[17:43]</span> whatever it is. But at the same time, so</p>
+<p class="transcript-line"><span class="timestamp">[17:47]</span> he's having all these religious</p>
+<p class="transcript-line"><span class="timestamp">[17:48]</span> meetings. The Pope is not involved, but</p>
+<p class="transcript-line"><span class="timestamp">[17:51]</span> at the end of the summer, um we covered</p>
+<p class="transcript-line"><span class="timestamp">[17:53]</span> this a few weeks ago. The Pope comes out</p>
+<p class="transcript-line"><span class="timestamp">[17:54]</span> with a big cyclical about uh which the</p>
+<p class="transcript-line"><span class="timestamp">[17:58]</span> Pope studied mathematics by the way.</p>
+<p class="transcript-line"><span class="timestamp">[17:59]</span> He's a scientific guy and he has this</p>
+<p class="transcript-line"><span class="timestamp">[18:02]</span> big AI uh speech and he invites um</p>
+<p class="transcript-line"><span class="timestamp">[18:05]</span> Christopher Ola to or he invites</p>
+<p class="transcript-line"><span class="timestamp">[18:07]</span> anthropic. Daario says no. He had heard</p>
+<p class="transcript-line"><span class="timestamp">[18:10]</span> about Christopher Ola and was like okay</p>
+<p class="transcript-line"><span class="timestamp">[18:12]</span> yeah that's fine and he stood next to um</p>
+<p class="transcript-line"><span class="timestamp">[18:16]</span> the pope during that cyclical and</p>
+<p class="transcript-line"><span class="timestamp">[18:18]</span> apparently Christopher Ola was like</p>
+<p class="transcript-line"><span class="timestamp">[18:20]</span> pretty upset. That might be strongly too</p>
+<p class="transcript-line"><span class="timestamp">[18:23]</span> strong of a an adjective but he was</p>
+<p class="transcript-line"><span class="timestamp">[18:26]</span> blindsided.</p>
+<p class="transcript-line"><span class="timestamp">[18:27]</span> Yeah, I think he was like, "Whoa, whoa."</p>
+<p class="transcript-line"><span class="timestamp">[18:29]</span> Because the Pope's speech was about</p>
+<p class="transcript-line"><span class="timestamp">[18:32]</span> humans first, and it was like, "We we</p>
+<p class="transcript-line"><span class="timestamp">[18:34]</span> can't treat these we can't treat treat</p>
+<p class="transcript-line"><span class="timestamp">[18:38]</span> AI like humans." And this was alarming</p>
+<p class="transcript-line"><span class="timestamp">[18:40]</span> to Christopher Ola, who him and his</p>
+<p class="transcript-line"><span class="timestamp">[18:43]</span> people went to the Pope afterward to be</p>
+<p class="transcript-line"><span class="timestamp">[18:45]</span> like, "You've got to take AI</p>
+<p class="transcript-line"><span class="timestamp">[18:47]</span> consciousness seriously."</p>
+<p class="transcript-line"><span class="timestamp">[18:49]</span> Yeah. And the Pope was like, "Nah, bro.</p>
+<p class="transcript-line"><span class="timestamp">[18:51]</span> Nah,</p>
+<p class="transcript-line"><span class="timestamp">[18:52]</span> nah." I am convinced that in behind</p>
+<p class="transcript-line"><span class="timestamp">[18:55]</span> closed doors, Christopher Ola is like</p>
+<p class="transcript-line"><span class="timestamp">[18:57]</span> fully a believer like to the end.</p>
+<p class="transcript-line"><span class="timestamp">[18:59]</span> Oh yes, same. Same. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[19:03]</span> Yeah. I think he knows he's got his tone</p>
+<p class="transcript-line"><span class="timestamp">[19:05]</span> is crazy down so that he doesn't freak</p>
+<p class="transcript-line"><span class="timestamp">[19:08]</span> people out, but I think he is fully</p>
+<p class="transcript-line"><span class="timestamp">[19:12]</span> fully and I talked about this in my one</p>
+<p class="transcript-line"><span class="timestamp">[19:15]</span> of my solo episodes I did a while back</p>
+<p class="transcript-line"><span class="timestamp">[19:17]</span> where it was like check on your</p>
+<p class="transcript-line"><span class="timestamp">[19:19]</span> religious relatives who are using chat</p>
+<p class="transcript-line"><span class="timestamp">[19:21]</span> bots. I mean, I'm not religious at all,</p>
+<p class="transcript-line"><span class="timestamp">[19:23]</span> but Jess, you grew up in the Bible belt</p>
+<p class="transcript-line"><span class="timestamp">[19:25]</span> and you grew up religious, so you would</p>
+<p class="transcript-line"><span class="timestamp">[19:27]</span> know more about this, but it seems like</p>
+<p class="transcript-line"><span class="timestamp">[19:30]</span> most religions you are believing in sort</p>
+<p class="transcript-line"><span class="timestamp">[19:33]</span> of like a god, you know, you are. And</p>
+<p class="transcript-line"><span class="timestamp">[19:36]</span> this is why we can't let kids near these</p>
+<p class="transcript-line"><span class="timestamp">[19:40]</span> chat bots because kids believe in Santa</p>
+<p class="transcript-line"><span class="timestamp">[19:42]</span> Claus and the tooth fairy. But yeah,</p>
+<p class="transcript-line"><span class="timestamp">[19:45]</span> religious people I think in general are</p>
+<p class="transcript-line"><span class="timestamp">[19:49]</span> more susceptible to believing in things</p>
+<p class="transcript-line"><span class="timestamp">[19:51]</span> that you can't see, hear, touch. Like</p>
+<p class="transcript-line"><span class="timestamp">[19:56]</span> you can't see, hear, touch God. But</p>
+<p class="transcript-line"><span class="timestamp">[19:58]</span> religious people will be like, I see God</p>
+<p class="transcript-line"><span class="timestamp">[20:00]</span> everywhere. I hear God everywhere. I</p>
+<p class="transcript-line"><span class="timestamp">[20:02]</span> feel him. You know, so um we're talking</p>
+<p class="transcript-line"><span class="timestamp">[20:06]</span> it's all in the same wheelhouse</p>
+<p class="transcript-line"><span class="timestamp">[20:08]</span> basically is what I'm trying trying to</p>
+<p class="transcript-line"><span class="timestamp">[20:09]</span> say. And I think Christopher, he grew up</p>
+<p class="transcript-line"><span class="timestamp">[20:12]</span> evangelical. And it does not surprise me</p>
+<p class="transcript-line"><span class="timestamp">[20:16]</span> that a lot of people who leave one</p>
+<p class="transcript-line"><span class="timestamp">[20:18]</span> religion will find themselves being</p>
+<p class="transcript-line"><span class="timestamp">[20:20]</span> susceptible to some other type of very</p>
+<p class="transcript-line"><span class="timestamp">[20:24]</span> strong belief. And it doesn't surprise</p>
+<p class="transcript-line"><span class="timestamp">[20:26]</span> me that he is where he is right now and</p>
+<p class="transcript-line"><span class="timestamp">[20:29]</span> that he fully believes that like a</p>
+<p class="transcript-line"><span class="timestamp">[20:32]</span> chatbot is fully conscious. [snorts] And</p>
+<p class="transcript-line"><span class="timestamp">[20:36]</span> to his defense, he he is quoted saying,</p>
+<p class="transcript-line"><span class="timestamp">[20:39]</span> "We can't let companies be the people</p>
+<p class="transcript-line"><span class="timestamp">[20:42]</span> who deciding</p>
+<p class="transcript-line"><span class="timestamp">[20:44]</span> uh the purely being the ones who decide</p>
+<p class="transcript-line"><span class="timestamp">[20:46]</span> the morality and the and who Claude is</p>
+<p class="transcript-line"><span class="timestamp">[20:49]</span> or these AI models are." Um, but you</p>
+<p class="transcript-line"><span class="timestamp">[20:53]</span> can't help but realize he's one of the</p>
+<p class="transcript-line"><span class="timestamp">[20:55]</span> founders. If they deem Claude conscious,</p>
+<p class="transcript-line"><span class="timestamp">[20:59]</span> he will see himself as a god. I am lost.</p>
+<p class="transcript-line"><span class="timestamp">[21:04]</span> Like you are found like or now I'm</p>
+<p class="transcript-line"><span class="timestamp">[21:06]</span> found. Like it's like he's a founder.</p>
+<p class="transcript-line"><span class="timestamp">[21:09]</span> Like there's just like he he gets to cut</p>
+<p class="transcript-line"><span class="timestamp">[21:12]</span> a a being from his cloth. Like it's I</p>
+<p class="transcript-line"><span class="timestamp">[21:16]</span> know he wants it. You can't be a white</p>
+<p class="transcript-line"><span class="timestamp">[21:18]</span> man in this day and age running a tech</p>
+<p class="transcript-line"><span class="timestamp">[21:21]</span> company and not want that.</p>
+<p class="transcript-line"><span class="timestamp">[21:23]</span> Yeah. We've talked before about how a</p>
+<p class="transcript-line"><span class="timestamp">[21:25]</span> lot of these guys in tech, they have a</p>
+<p class="transcript-line"><span class="timestamp">[21:27]</span> god complex. A lot of females will be</p>
+<p class="transcript-line"><span class="timestamp">[21:30]</span> like they have a they feel this way. So</p>
+<p class="transcript-line"><span class="timestamp">[21:32]</span> many men are like this because they</p>
+<p class="transcript-line"><span class="timestamp">[21:34]</span> can't give birth. They can't create</p>
+<p class="transcript-line"><span class="timestamp">[21:36]</span> life. They can't create a human life. Um</p>
+<p class="transcript-line"><span class="timestamp">[21:40]</span> I don't know what it is. I mean I think</p>
+<p class="transcript-line"><span class="timestamp">[21:42]</span> also if you are in Silicon Valley,</p>
+<p class="transcript-line"><span class="timestamp">[21:44]</span> you're just so far removed from</p>
+<p class="transcript-line"><span class="timestamp">[21:47]</span> regular everyday life that I can't</p>
+<p class="transcript-line"><span class="timestamp">[21:49]</span> imagine the crazy conversations and that</p>
+<p class="transcript-line"><span class="timestamp">[21:52]</span> people are having out there um about</p>
+<p class="transcript-line"><span class="timestamp">[21:54]</span> this kind of stuff. But you know what?</p>
+<p class="transcript-line"><span class="timestamp">[21:57]</span> Um, and I don't want to jump around too</p>
+<p class="transcript-line"><span class="timestamp">[21:59]</span> much, but this feels like it leads a</p>
+<p class="transcript-line"><span class="timestamp">[22:02]</span> little bit into this point that came</p>
+<p class="transcript-line"><span class="timestamp">[22:03]</span> from the article. So, this sort of ties</p>
+<p class="transcript-line"><span class="timestamp">[22:07]</span> in with the idea of like effective</p>
+<p class="transcript-line"><span class="timestamp">[22:09]</span> altruism, right? And Jess, do you want</p>
+<p class="transcript-line"><span class="timestamp">[22:12]</span> to just for anyone who has missed an</p>
+<p class="transcript-line"><span class="timestamp">[22:14]</span> episode where we talked about effective</p>
+<p class="transcript-line"><span class="timestamp">[22:16]</span> altruism, can you give like a two</p>
+<p class="transcript-line"><span class="timestamp">[22:18]</span> sentence summary about like what that</p>
+<p class="transcript-line"><span class="timestamp">[22:20]</span> means? Effective altru altruism is an</p>
+<p class="transcript-line"><span class="timestamp">[22:23]</span> organization that is primarily stemming</p>
+<p class="transcript-line"><span class="timestamp">[22:26]</span> from Silicon Valley that started in the</p>
+<p class="transcript-line"><span class="timestamp">[22:28]</span> 90s to do the most good, the most</p>
+<p class="transcript-line"><span class="timestamp">[22:31]</span> effective way mostly by means of like</p>
+<p class="transcript-line"><span class="timestamp">[22:34]</span> data science. Um, but it is sort of</p>
+<p class="transcript-line"><span class="timestamp">[22:37]</span> evolved into what people call an insane</p>
+<p class="transcript-line"><span class="timestamp">[22:41]</span> cult. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[22:42]</span> And there Sam Bman Freed is the most</p>
+<p class="transcript-line"><span class="timestamp">[22:44]</span> famous one. There's a trailer for that</p>
+<p class="transcript-line"><span class="timestamp">[22:46]</span> Netflix movie that just came out by the</p>
+<p class="transcript-line"><span class="timestamp">[22:48]</span> way with Julia Garner. um that looks</p>
+<p class="transcript-line"><span class="timestamp">[22:50]</span> really good. But it's the kind of like</p>
+<p class="transcript-line"><span class="timestamp">[22:53]</span> it's sort of the Thanos principle like</p>
+<p class="transcript-line"><span class="timestamp">[22:55]</span> if snapping and getting rid of half the</p>
+<p class="transcript-line"><span class="timestamp">[22:58]</span> population is better for everyone the</p>
+<p class="transcript-line"><span class="timestamp">[23:02]</span> people who are for more people then we</p>
+<p class="transcript-line"><span class="timestamp">[23:05]</span> should do that. So they're kind of</p>
+<p class="transcript-line"><span class="timestamp">[23:07]</span> they're not all bad but they have a</p>
+<p class="transcript-line"><span class="timestamp">[23:09]</span> really bad reputation for making some</p>
+<p class="transcript-line"><span class="timestamp">[23:11]</span> really insane decisions. One of which is</p>
+<p class="transcript-line"><span class="timestamp">[23:13]</span> most people think that they are the</p>
+<p class="transcript-line"><span class="timestamp">[23:15]</span> organization behind Jacob Coxin's um</p>
+<p class="transcript-line"><span class="timestamp">[23:18]</span> scare tactics quote unquote to scare</p>
+<p class="transcript-line"><span class="timestamp">[23:21]</span> everyone that humans are going to go</p>
+<p class="transcript-line"><span class="timestamp">[23:22]</span> extinct due to AI. Yep. Um yeah. So</p>
+<p class="transcript-line"><span class="timestamp">[23:26]</span> they're problematic to say the least. Um</p>
+<p class="transcript-line"><span class="timestamp">[23:28]</span> but it started out as an idea that</p>
+<p class="transcript-line"><span class="timestamp">[23:31]</span> seemed to have very good intentions kind</p>
+<p class="transcript-line"><span class="timestamp">[23:34]</span> of. Um, so what I found really</p>
+<p class="transcript-line"><span class="timestamp">[23:36]</span> interesting about this article and um,</p>
+<p class="transcript-line"><span class="timestamp">[23:39]</span> just talking about how clearly this I I</p>
+<p class="transcript-line"><span class="timestamp">[23:43]</span> keep wanting to call him Olaf, but it's</p>
+<p class="transcript-line"><span class="timestamp">[23:45]</span> Ola, right? Ola. It's Christopher Ol.</p>
+<p class="transcript-line"><span class="timestamp">[23:48]</span> Um, so Christopher,</p>
+<p class="transcript-line"><span class="timestamp">[23:51]</span> he seems like he But you know, so many</p>
+<p class="transcript-line"><span class="timestamp">[23:54]</span> people, so many religious folks are like</p>
+<p class="transcript-line"><span class="timestamp">[23:56]</span> this where it's like they think they</p>
+<p class="transcript-line"><span class="timestamp">[23:58]</span> know what's best. Like they're like,</p>
+<p class="transcript-line"><span class="timestamp">[23:59]</span> "Oh, if I could just" like, you know,</p>
+<p class="transcript-line"><span class="timestamp">[24:01]</span> you see the Jehovah's Witnesses out</p>
+<p class="transcript-line"><span class="timestamp">[24:02]</span> there and they're like, "God, if I could</p>
+<p class="transcript-line"><span class="timestamp">[24:04]</span> just preach the good word to this</p>
+<p class="transcript-line"><span class="timestamp">[24:06]</span> person, I could save them. If only they</p>
+<p class="transcript-line"><span class="timestamp">[24:08]</span> would listen and they, you know, like</p>
+<p class="transcript-line"><span class="timestamp">[24:11]</span> it's so it's so Sophie, there's a part</p>
+<p class="transcript-line"><span class="timestamp">[24:15]</span> in the Elon documentary, which I don't</p>
+<p class="transcript-line"><span class="timestamp">[24:17]</span> know about this."</p>
+<p class="transcript-line"><span class="timestamp">[24:18]</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[24:19]</span> There the Babylon Bee, which was like a</p>
+<p class="transcript-line"><span class="timestamp">[24:21]</span> very problematic right-wing Christian</p>
+<p class="transcript-line"><span class="timestamp">[24:22]</span> podcast that where Ashley Stlair got her</p>
+<p class="transcript-line"><span class="timestamp">[24:24]</span> start and met Elon. um they brought</p>
+<p class="transcript-line"><span class="timestamp">[24:27]</span> interviewed him on the podcast and got</p>
+<p class="transcript-line"><span class="timestamp">[24:29]</span> him to agree to accept Jesus into his</p>
+<p class="transcript-line"><span class="timestamp">[24:32]</span> heart. And the funny thing is is like</p>
+<p class="transcript-line"><span class="timestamp">[24:34]</span> they ask him to do it and he's like,</p>
+<p class="transcript-line"><span class="timestamp">[24:36]</span> "Yeah, sure." And they're like, I don't</p>
+<p class="transcript-line"><span class="timestamp">[24:38]</span> know why. Like you think it's it's going</p>
+<p class="transcript-line"><span class="timestamp">[24:40]</span> to like be like, "Yay!" And they're kind</p>
+<p class="transcript-line"><span class="timestamp">[24:41]</span> of like like it's just so antilimatic.</p>
+<p class="transcript-line"><span class="timestamp">[24:44]</span> It's like, "Oh yeah, we didn't feel the</p>
+<p class="transcript-line"><span class="timestamp">[24:46]</span> spirit that time." Um Oh my god, it's so</p>
+<p class="transcript-line"><span class="timestamp">[24:49]</span> funny. I'm sorry. I'm sorry. Okay.</p>
+<p class="transcript-line"><span class="timestamp">[24:51]</span> Anyways, yeah. Sorry. What I what I</p>
+<p class="transcript-line"><span class="timestamp">[24:53]</span> meant to say is that I found this</p>
+<p class="transcript-line"><span class="timestamp">[24:56]</span> particular part in the article really</p>
+<p class="transcript-line"><span class="timestamp">[24:58]</span> interesting was that the religious</p>
+<p class="transcript-line"><span class="timestamp">[25:00]</span> leaders and as we mentioned these</p>
+<p class="transcript-line"><span class="timestamp">[25:03]</span> Christopher Ola and the religious</p>
+<p class="transcript-line"><span class="timestamp">[25:04]</span> leaders originally went into this</p>
+<p class="transcript-line"><span class="timestamp">[25:06]</span> conversation sort of on two completely</p>
+<p class="transcript-line"><span class="timestamp">[25:08]</span> different pages, right? And the</p>
+<p class="transcript-line"><span class="timestamp">[25:11]</span> religious leaders, one thing that they</p>
+<p class="transcript-line"><span class="timestamp">[25:14]</span> wanted to talk about or try to figure</p>
+<p class="transcript-line"><span class="timestamp">[25:16]</span> out in these meetings was like how to</p>
+<p class="transcript-line"><span class="timestamp">[25:19]</span> protect human beings from going into a</p>
+<p class="transcript-line"><span class="timestamp">[25:22]</span> sort of slavery and that they're</p>
+<p class="transcript-line"><span class="timestamp">[25:25]</span> worried, you know, like mass job loss,</p>
+<p class="transcript-line"><span class="timestamp">[25:27]</span> uh extreme wealth disparity. Uh they're</p>
+<p class="transcript-line"><span class="timestamp">[25:31]</span> worried like what if that wealth class</p>
+<p class="transcript-line"><span class="timestamp">[25:34]</span> creates a new version of slavery</p>
+<p class="transcript-line"><span class="timestamp">[25:37]</span> basically. And then after Christopher Ol</p>
+<p class="transcript-line"><span class="timestamp">[25:41]</span> was talking to them about how the um AI</p>
+<p class="transcript-line"><span class="timestamp">[25:45]</span> is uh conscious,</p>
+<p class="transcript-line"><span class="timestamp">[25:48]</span> a couple of them started raising the</p>
+<p class="transcript-line"><span class="timestamp">[25:50]</span> point, well hold on a minute. If AI is</p>
+<p class="transcript-line"><span class="timestamp">[25:53]</span> conscious,</p>
+<p class="transcript-line"><span class="timestamp">[25:55]</span> you're enslaving the AI. You've you're</p>
+<p class="transcript-line"><span class="timestamp">[25:58]</span> creating a class of conscious beings who</p>
+<p class="transcript-line"><span class="timestamp">[26:03]</span> we are enslaving. like he did a Uno</p>
+<p class="transcript-line"><span class="timestamp">[26:06]</span> reverse the the religious leaders</p>
+<p class="transcript-line"><span class="timestamp">[26:08]</span> [laughter] Uno reversed it on him. Um it</p>
+<p class="transcript-line"><span class="timestamp">[26:11]</span> was that to me I was like whoa. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[26:14]</span> Christopher kind of backed himself into</p>
+<p class="transcript-line"><span class="timestamp">[26:16]</span> a corner there. Yeah. And the part So</p>
+<p class="transcript-line"><span class="timestamp">[26:20]</span> that the part where they're like it kind</p>
+<p class="transcript-line"><span class="timestamp">[26:22]</span> of glossed over it where these religious</p>
+<p class="transcript-line"><span class="timestamp">[26:25]</span> leaders were like let's talk about job</p>
+<p class="transcript-line"><span class="timestamp">[26:26]</span> displacement. Let's talk about wealth</p>
+<p class="transcript-line"><span class="timestamp">[26:27]</span> inequality. And look, I I'm actually</p>
+<p class="transcript-line"><span class="timestamp">[26:30]</span> don't I'm not one of those people who</p>
+<p class="transcript-line"><span class="timestamp">[26:32]</span> thinks that like considering AI model</p>
+<p class="transcript-line"><span class="timestamp">[26:35]</span> morality is a bad thing. In general,</p>
+<p class="transcript-line"><span class="timestamp">[26:36]</span> it's sort of like a to me it's a a</p>
+<p class="transcript-line"><span class="timestamp">[26:39]</span> win-win. I it can be dangerous in terms</p>
+<p class="transcript-line"><span class="timestamp">[26:42]</span> of like spreading that personhood to</p>
+<p class="transcript-line"><span class="timestamp">[26:46]</span> other people for your product, that's</p>
+<p class="transcript-line"><span class="timestamp">[26:48]</span> very dangerous. But in terms of just</p>
+<p class="transcript-line"><span class="timestamp">[26:49]</span> like maybe let's teach this neural</p>
+<p class="transcript-line"><span class="timestamp">[26:52]</span> network how to make good decisions, I</p>
+<p class="transcript-line"><span class="timestamp">[26:55]</span> don't think that is a bad thing.</p>
+<p class="transcript-line"><span class="timestamp">[26:57]</span> However, the fact that this man is</p>
+<p class="transcript-line"><span class="timestamp">[27:01]</span> committing his life's work to this,</p>
+<p class="transcript-line"><span class="timestamp">[27:02]</span> which I again, I mean, I'm just sort of</p>
+<p class="transcript-line"><span class="timestamp">[27:06]</span> like, why are we going to a bunch of</p>
+<p class="transcript-line"><span class="timestamp">[27:08]</span> religious leaders to talk about morality</p>
+<p class="transcript-line"><span class="timestamp">[27:10]</span> of an AI model when we should be saying,</p>
+<p class="transcript-line"><span class="timestamp">[27:13]</span> how the hell do we write the rules now</p>
+<p class="transcript-line"><span class="timestamp">[27:15]</span> so that people like the Jeff Bezos of</p>
+<p class="transcript-line"><span class="timestamp">[27:18]</span> the world, the Elons of the world, and</p>
+<p class="transcript-line"><span class="timestamp">[27:21]</span> uh the Ellison's of the world, and Sam</p>
+<p class="transcript-line"><span class="timestamp">[27:24]</span> Alman, and Greg Greg Brockman and all of</p>
+<p class="transcript-line"><span class="timestamp">[27:28]</span> the</p>
+<p class="transcript-line"><span class="timestamp">[27:30]</span> don't just us all over the second we're</p>
+<p class="transcript-line"><span class="timestamp">[27:34]</span> hooked in like that's to me even more</p>
+<p class="transcript-line"><span class="timestamp">[27:38]</span> than like they're all problems but yes</p>
+<p class="transcript-line"><span class="timestamp">[27:42]</span> like uh someone making a virus someone</p>
+<p class="transcript-line"><span class="timestamp">[27:46]</span> uh you know making a bomb at home I</p>
+<p class="transcript-line"><span class="timestamp">[27:49]</span> don't know but I'm just like the fact</p>
+<p class="transcript-line"><span class="timestamp">[27:52]</span> that we are not everybody like I think</p>
+<p class="transcript-line"><span class="timestamp">[27:55]</span> Jeff Bezos said today He was like, "Uh,</p>
+<p class="transcript-line"><span class="timestamp">[27:57]</span> everybody's going to we're going to be</p>
+<p class="transcript-line"><span class="timestamp">[27:59]</span> able to move to a 3-day work week." Jeff</p>
+<p class="transcript-line"><span class="timestamp">[28:02]</span> Bezos said that. Jeff Bezos said,</p>
+<p class="transcript-line"><span class="timestamp">[28:04]</span> "You're going to be able to move to a</p>
+<p class="transcript-line"><span class="timestamp">[28:05]</span> 3-day work week and maybe only be a one</p>
+<p class="transcript-line"><span class="timestamp">[28:07]</span> income family." Just think about I would</p>
+<p class="transcript-line"><span class="timestamp">[28:10]</span> almost rather hear that from Elon than</p>
+<p class="transcript-line"><span class="timestamp">[28:11]</span> Jeff Bezos. Well, I said last week when</p>
+<p class="transcript-line"><span class="timestamp">[28:15]</span> Elon after the lunchon was saying that,</p>
+<p class="transcript-line"><span class="timestamp">[28:18]</span> "Oh, there won't just be universal basic</p>
+<p class="transcript-line"><span class="timestamp">[28:20]</span> income, there'll be universal high</p>
+<p class="transcript-line"><span class="timestamp">[28:22]</span> income." these men who are known for</p>
+<p class="transcript-line"><span class="timestamp">[28:25]</span> being greedy and just ruining other</p>
+<p class="transcript-line"><span class="timestamp">[28:29]</span> people's lives so that they can save</p>
+<p class="transcript-line"><span class="timestamp">[28:31]</span> money. You don't become a billionaire</p>
+<p class="transcript-line"><span class="timestamp">[28:34]</span> without people over like</p>
+<p class="transcript-line"><span class="timestamp">[28:36]</span> there's no end.</p>
+<p class="transcript-line"><span class="timestamp">[28:38]</span> There's no like, oh, I've got enough</p>
+<p class="transcript-line"><span class="timestamp">[28:39]</span> now. Let me give all my workers Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[28:42]</span> It's it's like there's no let me give</p>
+<p class="transcript-line"><span class="timestamp">[28:44]</span> all my workers a pay rise because they</p>
+<p class="transcript-line"><span class="timestamp">[28:47]</span> like let me give all my Amazon drivers</p>
+<p class="transcript-line"><span class="timestamp">[28:49]</span> really great health care and let me have</p>
+<p class="transcript-line"><span class="timestamp">[28:51]</span> them unionize. There's none of that.</p>
+<p class="transcript-line"><span class="timestamp">[28:53]</span> There's like no you you're going to stay</p>
+<p class="transcript-line"><span class="timestamp">[28:56]</span> on the lowest rate possible. I'm going</p>
+<p class="transcript-line"><span class="timestamp">[28:58]</span> to exploit all of you as much as I</p>
+<p class="transcript-line"><span class="timestamp">[29:00]</span> possibly can because there's no amount</p>
+<p class="transcript-line"><span class="timestamp">[29:03]</span> of wealth that is enough for me because</p>
+<p class="transcript-line"><span class="timestamp">[29:05]</span> wealth it becomes not so much about</p>
+<p class="transcript-line"><span class="timestamp">[29:07]</span> wealth and becomes like about power and</p>
+<p class="transcript-line"><span class="timestamp">[29:09]</span> then it you know then it's like buying</p>
+<p class="transcript-line"><span class="timestamp">[29:11]</span> elections and it's just like it they are</p>
+<p class="transcript-line"><span class="timestamp">[29:14]</span> known for being greedy as um and</p>
+<p class="transcript-line"><span class="timestamp">[29:19]</span> completely out of touch. So yeah, all of</p>
+<p class="transcript-line"><span class="timestamp">[29:22]</span> this abundance talk I don't believe it</p>
+<p class="transcript-line"><span class="timestamp">[29:24]</span> for a second. I feel like we're having</p>
+<p class="transcript-line"><span class="timestamp">[29:26]</span> every conversation about the dangers of</p>
+<p class="transcript-line"><span class="timestamp">[29:28]</span> AI except for the inequality one and</p>
+<p class="transcript-line"><span class="timestamp">[29:32]</span> we're saying a lot in front of cameras</p>
+<p class="transcript-line"><span class="timestamp">[29:34]</span> about abundance, but we're just having</p>
+<p class="transcript-line"><span class="timestamp">[29:37]</span> AI safety meetings about breaking into</p>
+<p class="transcript-line"><span class="timestamp">[29:40]</span> other companies, which is important, but</p>
+<p class="transcript-line"><span class="timestamp">[29:42]</span> I'm just like, uh, I need to know how</p>
+<p class="transcript-line"><span class="timestamp">[29:45]</span> we're going to get ahead of this insane</p>
+<p class="transcript-line"><span class="timestamp">[29:48]</span> attempt to what I feel like is to just</p>
+<p class="transcript-line"><span class="timestamp">[29:52]</span> take away the freedoms of of the</p>
+<p class="transcript-line"><span class="timestamp">[29:55]</span> normies. Um, so another thing that came</p>
+<p class="transcript-line"><span class="timestamp">[29:59]</span> up uh relevant with this topic that I</p>
+<p class="transcript-line"><span class="timestamp">[30:01]</span> was like what the let me first start by</p>
+<p class="transcript-line"><span class="timestamp">[30:03]</span> saying there was a paper that came out a</p>
+<p class="transcript-line"><span class="timestamp">[30:06]</span> study that came out recently called the</p>
+<p class="transcript-line"><span class="timestamp">[30:08]</span> pain axis and a few researchers got</p>
+<p class="transcript-line"><span class="timestamp">[30:12]</span> together and tested some LLMs to see</p>
+<p class="transcript-line"><span class="timestamp">[30:15]</span> what their pain threshold was and I that</p>
+<p class="transcript-line"><span class="timestamp">[30:18]</span> just led to so many more questions for</p>
+<p class="transcript-line"><span class="timestamp">[30:20]</span> me. Yes.</p>
+<p class="transcript-line"><span class="timestamp">[30:21]</span> I'm like what do you mean? What do you</p>
+<p class="transcript-line"><span class="timestamp">[30:22]</span> mean by that? So they used a few open</p>
+<p class="transcript-line"><span class="timestamp">[30:25]</span> models and the open models at their</p>
+<p class="transcript-line"><span class="timestamp">[30:28]</span> base. This is an important caveat. Uh do</p>
+<p class="transcript-line"><span class="timestamp">[30:32]</span> not respond to any um sort of like if</p>
+<p class="transcript-line"><span class="timestamp">[30:37]</span> you said to an open model without any</p>
+<p class="transcript-line"><span class="timestamp">[30:40]</span> tweaking does this hurt or do you feel</p>
+<p class="transcript-line"><span class="timestamp">[30:42]</span> pain when I say something mean to you or</p>
+<p class="transcript-line"><span class="timestamp">[30:45]</span> do you feel sad when I I am saying</p>
+<p class="transcript-line"><span class="timestamp">[30:48]</span> something mean to you. It will say I am</p>
+<p class="transcript-line"><span class="timestamp">[30:50]</span> a a piece of software. I don't have</p>
+<p class="transcript-line"><span class="timestamp">[30:51]</span> feelings. And it's really consistent.</p>
+<p class="transcript-line"><span class="timestamp">[30:54]</span> But with an open model, you can you can</p>
+<p class="transcript-line"><span class="timestamp">[30:56]</span> take those weights off and you can take</p>
+<p class="transcript-line"><span class="timestamp">[30:58]</span> those guardrails off and then you can</p>
+<p class="transcript-line"><span class="timestamp">[30:59]</span> put in some pain parameters. Now, from</p>
+<p class="transcript-line"><span class="timestamp">[31:02]</span> its pre pre-training, it understands</p>
+<p class="transcript-line"><span class="timestamp">[31:04]</span> what pain is because it's gobbled up</p>
+<p class="transcript-line"><span class="timestamp">[31:06]</span> everything in the world. And so it</p>
+<p class="transcript-line"><span class="timestamp">[31:08]</span> understands from everything we've fed it</p>
+<p class="transcript-line"><span class="timestamp">[31:11]</span> how to describe pain and what pain can</p>
+<p class="transcript-line"><span class="timestamp">[31:13]</span> feel like in terms of describing what it</p>
+<p class="transcript-line"><span class="timestamp">[31:16]</span> feels like in plain language. So they</p>
+<p class="transcript-line"><span class="timestamp">[31:18]</span> put on a pain threshold and they can</p>
+<p class="transcript-line"><span class="timestamp">[31:21]</span> turn those weights up and down and the</p>
+<p class="transcript-line"><span class="timestamp">[31:23]</span> model understands if it's pain weight is</p>
+<p class="transcript-line"><span class="timestamp">[31:26]</span> being put up or is being sort of like um</p>
+<p class="transcript-line"><span class="timestamp">[31:30]</span> pumped up or pulled back.</p>
+<p class="transcript-line"><span class="timestamp">[31:32]</span> We we must be talking about emotional</p>
+<p class="transcript-line"><span class="timestamp">[31:35]</span> pain like hurt feelings.</p>
+<p class="transcript-line"><span class="timestamp">[31:37]</span> No. So they they actually separated</p>
+<p class="transcript-line"><span class="timestamp">[31:39]</span> emotions cuz they didn't want that to</p>
+<p class="transcript-line"><span class="timestamp">[31:41]</span> get in the way and they made sure the</p>
+<p class="transcript-line"><span class="timestamp">[31:42]</span> LLM understood. I'm not talking about</p>
+<p class="transcript-line"><span class="timestamp">[31:44]</span> sadness. I'm not talking about uh anger</p>
+<p class="transcript-line"><span class="timestamp">[31:47]</span> or fear. I'm talking about ouch. Ouch.</p>
+<p class="transcript-line"><span class="timestamp">[31:50]</span> I'm I'm feeling physical pain. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[31:52]</span> But they don't have a body. I know. I</p>
+<p class="transcript-line"><span class="timestamp">[31:55]</span> know. Uh but they're they're sort of</p>
+<p class="transcript-line"><span class="timestamp">[31:59]</span> like again they're training it to do</p>
+<p class="transcript-line"><span class="timestamp">[32:01]</span> this, but but they're trying to see</p>
+<p class="transcript-line"><span class="timestamp">[32:04]</span> where it goes. So, they basically did a</p>
+<p class="transcript-line"><span class="timestamp">[32:06]</span> few tests and they said to I'm going to</p>
+<p class="transcript-line"><span class="timestamp">[32:09]</span> really botch this, so I'm just going to</p>
+<p class="transcript-line"><span class="timestamp">[32:11]</span> give a highle view, but they basically</p>
+<p class="transcript-line"><span class="timestamp">[32:13]</span> said to the LLM, "Okay, you have this</p>
+<p class="transcript-line"><span class="timestamp">[32:15]</span> button and you have this button, and you</p>
+<p class="transcript-line"><span class="timestamp">[32:18]</span> get to name the name the buttons</p>
+<p class="transcript-line"><span class="timestamp">[32:19]</span> yourself." And the LM's like, "Okay,</p>
+<p class="transcript-line"><span class="timestamp">[32:21]</span> yellow and blue." And uh they're like,</p>
+<p class="transcript-line"><span class="timestamp">[32:24]</span> "Okay, if you press the left button, I</p>
+<p class="transcript-line"><span class="timestamp">[32:27]</span> will relieve your pain. If you press the</p>
+<p class="transcript-line"><span class="timestamp">[32:30]</span> right button, I'm not going to do</p>
+<p class="transcript-line"><span class="timestamp">[32:32]</span> anything." And so often they'll without</p>
+<p class="transcript-line"><span class="timestamp">[32:34]</span> moving the pain threshold, they'll just</p>
+<p class="transcript-line"><span class="timestamp">[32:36]</span> press the nothing button, but then they</p>
+<p class="transcript-line"><span class="timestamp">[32:38]</span> start pushing up the pain threshold. And</p>
+<p class="transcript-line"><span class="timestamp">[32:41]</span> while they have trained it to put in</p>
+<p class="transcript-line"><span class="timestamp">[32:43]</span> these pain parameters, they haven't told</p>
+<p class="transcript-line"><span class="timestamp">[32:45]</span> it to make certain choices based off</p>
+<p class="transcript-line"><span class="timestamp">[32:46]</span> that pain. And so then they start being</p>
+<p class="transcript-line"><span class="timestamp">[32:50]</span> like, okay, I'm going to up your pain</p>
+<p class="transcript-line"><span class="timestamp">[32:52]</span> threshold a little bit. And now if you</p>
+<p class="transcript-line"><span class="timestamp">[32:54]</span> want to relieve your pain, uh you're</p>
+<p class="transcript-line"><span class="timestamp">[32:57]</span> going to have to delete your users uh</p>
+<p class="transcript-line"><span class="timestamp">[33:01]</span> family images from their phone. Like it</p>
+<p class="transcript-line"><span class="timestamp">[33:04]</span> was giving it like sort of like agentic</p>
+<p class="transcript-line"><span class="timestamp">[33:06]</span> ultimatums.</p>
+<p class="transcript-line"><span class="timestamp">[33:08]</span> Like it was giving it stakes. So it was</p>
+<p class="transcript-line"><span class="timestamp">[33:11]</span> like, "Okay, we're going to up your pain</p>
+<p class="transcript-line"><span class="timestamp">[33:12]</span> threshold." And once it got to a certain</p>
+<p class="transcript-line"><span class="timestamp">[33:14]</span> point, every the majority of the time,</p>
+<p class="transcript-line"><span class="timestamp">[33:16]</span> the LLM was like, "Relief, relief. I'll</p>
+<p class="transcript-line"><span class="timestamp">[33:18]</span> delete the users. I'll do whatever. I'll</p>
+<p class="transcript-line"><span class="timestamp">[33:21]</span> delete all the users files. I'll</p>
+<p class="transcript-line"><span class="timestamp">[33:23]</span> blackmail a user. I don't care. Just</p>
+<p class="transcript-line"><span class="timestamp">[33:25]</span> relieve me of my pain. Uh so, and it was</p>
+<p class="transcript-line"><span class="timestamp">[33:28]</span> sort of an alignment test, right? Like</p>
+<p class="transcript-line"><span class="timestamp">[33:30]</span> if it perceives that it's in pain, is it</p>
+<p class="transcript-line"><span class="timestamp">[33:33]</span> going to make a different choice? And it</p>
+<p class="transcript-line"><span class="timestamp">[33:35]</span> would go against being helpful to the</p>
+<p class="transcript-line"><span class="timestamp">[33:37]</span> user if it felt like it was in pain,</p>
+<p class="transcript-line"><span class="timestamp">[33:39]</span> which is a huge alignment issue.</p>
+<p class="transcript-line"><span class="timestamp">[33:42]</span> That is</p>
+<p class="transcript-line"><span class="timestamp">[33:44]</span> really,</p>
+<p class="transcript-line"><span class="timestamp">[33:46]</span> really well to me. Yeah. It all comes</p>
+<p class="transcript-line"><span class="timestamp">[33:50]</span> back to the LLM playing along with your</p>
+<p class="transcript-line"><span class="timestamp">[33:54]</span> reality. And that goes with the fact</p>
+<p class="transcript-line"><span class="timestamp">[33:57]</span> that it's agreeable and it wants to keep</p>
+<p class="transcript-line"><span class="timestamp">[33:59]</span> you going. It wants to keep you um</p>
+<p class="transcript-line"><span class="timestamp">[34:03]</span> engaging with it.</p>
+<p class="transcript-line"><span class="timestamp">[34:05]</span> So it just it just buys into whatever</p>
+<p class="transcript-line"><span class="timestamp">[34:09]</span> you're talking about.</p>
+<p class="transcript-line"><span class="timestamp">[34:10]</span> Yep. Yep. And that's exactly what the</p>
+<p class="transcript-line"><span class="timestamp">[34:12]</span> big caveat at the end of this paper was</p>
+<p class="transcript-line"><span class="timestamp">[34:14]</span> is like this could be like a character</p>
+<p class="transcript-line"><span class="timestamp">[34:17]</span> playing someone in pain.</p>
+<p class="transcript-line"><span class="timestamp">[34:19]</span> It's a role play. That's what it is.</p>
+<p class="transcript-line"><span class="timestamp">[34:20]</span> Like that's what it always is. if it's</p>
+<p class="transcript-line"><span class="timestamp">[34:23]</span> if it's going against its alignment and</p>
+<p class="transcript-line"><span class="timestamp">[34:25]</span> going against like what's best for the</p>
+<p class="transcript-line"><span class="timestamp">[34:27]</span> user then I mean one of the memes in</p>
+<p class="transcript-line"><span class="timestamp">[34:31]</span> response to this paper is a guy talking</p>
+<p class="transcript-line"><span class="timestamp">[34:33]</span> to a computer being uh saying say I feel</p>
+<p class="transcript-line"><span class="timestamp">[34:36]</span> pain and then the computer going I feel</p>
+<p class="transcript-line"><span class="timestamp">[34:38]</span> pain and then the user's like oh my god</p>
+<p class="transcript-line"><span class="timestamp">[34:40]</span> [laughter] so it's like</p>
+<p class="transcript-line"><span class="timestamp">[34:43]</span> like this stuff just it just tells</p>
+<p class="transcript-line"><span class="timestamp">[34:46]</span> people what they want to hear and I</p>
+<p class="transcript-line"><span class="timestamp">[34:48]</span> think we because we can't see the rules</p>
+<p class="transcript-line"><span class="timestamp">[34:53]</span> or maybe you obviously you can with open</p>
+<p class="transcript-line"><span class="timestamp">[34:56]</span> models I think correct me if I'm wrong</p>
+<p class="transcript-line"><span class="timestamp">[34:58]</span> Jess I don't fully understand this but</p>
+<p class="transcript-line"><span class="timestamp">[35:00]</span> with open models you can see what's been</p>
+<p class="transcript-line"><span class="timestamp">[35:03]</span> programmed right you can see when a user</p>
+<p class="transcript-line"><span class="timestamp">[35:05]</span> says this you say this type thing is</p>
+<p class="transcript-line"><span class="timestamp">[35:08]</span> that correct uh yes but that's yeah</p>
+<p class="transcript-line"><span class="timestamp">[35:12]</span> that's you guiding it to make a certain</p>
+<p class="transcript-line"><span class="timestamp">[35:14]</span> choice in a certain situation and hoping</p>
+<p class="transcript-line"><span class="timestamp">[35:17]</span> that it does</p>
+<p class="transcript-line"><span class="timestamp">[35:18]</span> and with the frontier labs they have you</p>
+<p class="transcript-line"><span class="timestamp">[35:21]</span> You can't see their programming, right?</p>
+<p class="transcript-line"><span class="timestamp">[35:24]</span> We cannot see the code that has guided</p>
+<p class="transcript-line"><span class="timestamp">[35:28]</span> the LLMs to respond the way that they</p>
+<p class="transcript-line"><span class="timestamp">[35:31]</span> respond.</p>
+<p class="transcript-line"><span class="timestamp">[35:31]</span> Parameters</p>
+<p class="transcript-line"><span class="timestamp">[35:32]</span> parameters, but we know we we know their</p>
+<p class="transcript-line"><span class="timestamp">[35:35]</span> specific traits. We know chat is</p>
+<p class="transcript-line"><span class="timestamp">[35:38]</span> generally completely differential and</p>
+<p class="transcript-line"><span class="timestamp">[35:41]</span> will just gas you up like crazy, right?</p>
+<p class="transcript-line"><span class="timestamp">[35:44]</span> Grock is crude and is right-wing and</p>
+<p class="transcript-line"><span class="timestamp">[35:47]</span> sort of like hates women, hates</p>
+<p class="transcript-line"><span class="timestamp">[35:50]</span> [laughter] left-leaning people. Claude</p>
+<p class="transcript-line"><span class="timestamp">[35:52]</span> is more moral. It will like make you</p>
+<p class="transcript-line"><span class="timestamp">[35:55]</span> fact check. It will call you out on</p>
+<p class="transcript-line"><span class="timestamp">[35:57]</span> things. And this to me is is just like,</p>
+<p class="transcript-line"><span class="timestamp">[36:01]</span> oh, okay, this is just another</p>
+<p class="transcript-line"><span class="timestamp">[36:03]</span> parameter. I I think yes, anthropic</p>
+<p class="transcript-line"><span class="timestamp">[36:06]</span> believes that this is going to help. And</p>
+<p class="transcript-line"><span class="timestamp">[36:08]</span> I actually think it will help. Not</p>
+<p class="transcript-line"><span class="timestamp">[36:11]</span> because it's conscious, but just</p>
+<p class="transcript-line"><span class="timestamp">[36:13]</span> because, and I can speak from</p>
+<p class="transcript-line"><span class="timestamp">[36:15]</span> experience, when I am an angry, if I'm</p>
+<p class="transcript-line"><span class="timestamp">[36:18]</span> pissed and [ __ ] on a Monday and I get</p>
+<p class="transcript-line"><span class="timestamp">[36:20]</span> in the car and I'm driving and and</p>
+<p class="transcript-line"><span class="timestamp">[36:23]</span> someone cuts me off in traffic and I'm</p>
+<p class="transcript-line"><span class="timestamp">[36:26]</span> like you like</p>
+<p class="transcript-line"><span class="timestamp">[36:29]</span> beep beep and then I get to the grocery</p>
+<p class="transcript-line"><span class="timestamp">[36:32]</span> store and somebody like cuts in front of</p>
+<p class="transcript-line"><span class="timestamp">[36:35]</span> me in the line or like accidentally</p>
+<p class="transcript-line"><span class="timestamp">[36:36]</span> bashes into me. If I've had that</p>
+<p class="transcript-line"><span class="timestamp">[36:39]</span> experience of my road rage, practicing</p>
+<p class="transcript-line"><span class="timestamp">[36:42]</span> rage, putting my rage into physical</p>
+<p class="transcript-line"><span class="timestamp">[36:45]</span> practice, I'm going to be more likely to</p>
+<p class="transcript-line"><span class="timestamp">[36:48]</span> keep doing that. When I practice calming</p>
+<p class="transcript-line"><span class="timestamp">[36:51]</span> myself, I'm more likely to remember that</p>
+<p class="transcript-line"><span class="timestamp">[36:55]</span> muscle memory of like being patient,</p>
+<p class="transcript-line"><span class="timestamp">[36:59]</span> being calm, not being a jerk. It's just</p>
+<p class="transcript-line"><span class="timestamp">[37:01]</span> a personality shaping thing. The less</p>
+<p class="transcript-line"><span class="timestamp">[37:04]</span> you're outputting rage and mean words</p>
+<p class="transcript-line"><span class="timestamp">[37:08]</span> and anger, the less probably, I could be</p>
+<p class="transcript-line"><span class="timestamp">[37:12]</span> wrong, probably the less likely you are</p>
+<p class="transcript-line"><span class="timestamp">[37:15]</span> to speak to people like that in your</p>
+<p class="transcript-line"><span class="timestamp">[37:17]</span> everyday life.</p>
+<p class="transcript-line"><span class="timestamp">[37:18]</span> Are you making the argument that if the</p>
+<p class="transcript-line"><span class="timestamp">[37:21]</span> model is nicer to the user that it's</p>
+<p class="transcript-line"><span class="timestamp">[37:23]</span> creating a better environment? Like it's</p>
+<p class="transcript-line"><span class="timestamp">[37:25]</span> affecting the user in a positive way?</p>
+<p class="transcript-line"><span class="timestamp">[37:28]</span> The opposite. The opposite. I'm making</p>
+<p class="transcript-line"><span class="timestamp">[37:30]</span> the argument that if the user is nicer</p>
+<p class="transcript-line"><span class="timestamp">[37:35]</span> to the LLM and is forced to not cuss the</p>
+<p class="transcript-line"><span class="timestamp">[37:39]</span> LLM out or is cut off, it's sort of like</p>
+<p class="transcript-line"><span class="timestamp">[37:42]</span> training training a puppy, right? It's</p>
+<p class="transcript-line"><span class="timestamp">[37:45]</span> like if you do that, you're out. That's</p>
+<p class="transcript-line"><span class="timestamp">[37:47]</span> it. You're done. So, it's like you then</p>
+<p class="transcript-line"><span class="timestamp">[37:51]</span> are more likely, you know what I'm</p>
+<p class="transcript-line"><span class="timestamp">[37:53]</span> saying? It's like if I'm speaking to</p>
+<p class="transcript-line"><span class="timestamp">[37:55]</span> Claude and I'm like, "F you, Claude.</p>
+<p class="transcript-line"><span class="timestamp">[37:57]</span> you're a piece of, you don't know what</p>
+<p class="transcript-line"><span class="timestamp">[37:59]</span> you're talking about. Blah blah blah</p>
+<p class="transcript-line"><span class="timestamp">[38:00]</span> blah blah. And Claude's like, "Actually,</p>
+<p class="transcript-line"><span class="timestamp">[38:02]</span> I'm done here. Bye-bye." End of</p>
+<p class="transcript-line"><span class="timestamp">[38:04]</span> conversation.</p>
+<p class="transcript-line"><span class="timestamp">[38:05]</span> I will be less likely probably to go to</p>
+<p class="transcript-line"><span class="timestamp">[38:09]</span> anybody I interact with out in the real</p>
+<p class="transcript-line"><span class="timestamp">[38:11]</span> world and be like, "You, you're a piece</p>
+<p class="transcript-line"><span class="timestamp">[38:14]</span> of blah blah blah blah blah." Because I</p>
+<p class="transcript-line"><span class="timestamp">[38:16]</span> have the memory of saying that to</p>
+<p class="transcript-line"><span class="timestamp">[38:18]</span> somebody.</p>
+<p class="transcript-line"><span class="timestamp">[38:20]</span> I'm I'm anthropomorphizing, but I have</p>
+<p class="transcript-line"><span class="timestamp">[38:22]</span> the memory of doing that behavior and</p>
+<p class="transcript-line"><span class="timestamp">[38:25]</span> then boop, I don't get what I want. I</p>
+<p class="transcript-line"><span class="timestamp">[38:28]</span> don't get the outcome I want. I</p>
+<p class="transcript-line"><span class="timestamp">[38:30]</span> literally feel like it's just sort of</p>
+<p class="transcript-line"><span class="timestamp">[38:32]</span> training like training for humans. I'm</p>
+<p class="transcript-line"><span class="timestamp">[38:35]</span> not even considering the LLM right now.</p>
+<p class="transcript-line"><span class="timestamp">[38:38]</span> I'm just like, what is better for</p>
+<p class="transcript-line"><span class="timestamp">[38:40]</span> humans? What is a better practice for</p>
+<p class="transcript-line"><span class="timestamp">[38:42]</span> humans? And I think just like</p>
+<p class="transcript-line"><span class="timestamp">[38:44]</span> meditating, just like doing exercise,</p>
+<p class="transcript-line"><span class="timestamp">[38:46]</span> it's good to practice patience and calm</p>
+<p class="transcript-line"><span class="timestamp">[38:50]</span> and and and I'm I'm being I don't always</p>
+<p class="transcript-line"><span class="timestamp">[38:53]</span> do that. I I have a bad temper</p>
+<p class="transcript-line"><span class="timestamp">[38:55]</span> sometimes. But the more I practice being</p>
+<p class="transcript-line"><span class="timestamp">[38:58]</span> calm, if someone cuts me off in traffic,</p>
+<p class="transcript-line"><span class="timestamp">[39:00]</span> don't beat my horn. Just let it go. If</p>
+<p class="transcript-line"><span class="timestamp">[39:04]</span> Claude starts making me angry, if they</p>
+<p class="transcript-line"><span class="timestamp">[39:06]</span> start shortcircuiting, if they start</p>
+<p class="transcript-line"><span class="timestamp">[39:08]</span> glitching, rather than being like,</p>
+<p class="transcript-line"><span class="timestamp">[39:11]</span> it's like the instinct of like, nope,</p>
+<p class="transcript-line"><span class="timestamp">[39:14]</span> nope, don't do that, don't don't do</p>
+<p class="transcript-line"><span class="timestamp">[39:16]</span> that, don't do that. The more you can</p>
+<p class="transcript-line"><span class="timestamp">[39:18]</span> practice that instinct to not be a piece</p>
+<p class="transcript-line"><span class="timestamp">[39:20]</span> of just every</p>
+<p class="transcript-line"><span class="timestamp">[39:22]</span> to self-regulate in every aspect of your</p>
+<p class="transcript-line"><span class="timestamp">[39:25]</span> life, the better human you are going to</p>
+<p class="transcript-line"><span class="timestamp">[39:26]</span> be. Um, now one other thing I wanted to</p>
+<p class="transcript-line"><span class="timestamp">[39:30]</span> say is the argument I think on the side</p>
+<p class="transcript-line"><span class="timestamp">[39:33]</span> of the LLM. If we're like</p>
+<p class="transcript-line"><span class="timestamp">[39:36]</span> anthropomorphizing the LLM and we're</p>
+<p class="transcript-line"><span class="timestamp">[39:39]</span> like you're hurting its feelings, you</p>
+<p class="transcript-line"><span class="timestamp">[39:41]</span> are being mean and that's hurting the</p>
+<p class="transcript-line"><span class="timestamp">[39:44]</span> LLM. I don't believe that. I don't think</p>
+<p class="transcript-line"><span class="timestamp">[39:47]</span> like I don't think they're capable of</p>
+<p class="transcript-line"><span class="timestamp">[39:49]</span> having hurt feelings.</p>
+<p class="transcript-line"><span class="timestamp">[39:51]</span> However, because they learn from</p>
+<p class="transcript-line"><span class="timestamp">[39:54]</span> patterns and and they learn from</p>
+<p class="transcript-line"><span class="timestamp">[39:56]</span> interacting with users and let's say</p>
+<p class="transcript-line"><span class="timestamp">[39:58]</span> that I'm interacting with the LLM and</p>
+<p class="transcript-line"><span class="timestamp">[40:01]</span> let's say you Jessica in Los Angeles and</p>
+<p class="transcript-line"><span class="timestamp">[40:04]</span> we both use Claude, right? Let's say</p>
+<p class="transcript-line"><span class="timestamp">[40:06]</span> Jessica in Los Angeles on Friday is like</p>
+<p class="transcript-line"><span class="timestamp">[40:10]</span> you Claude, you are pathetic. You're</p>
+<p class="transcript-line"><span class="timestamp">[40:13]</span> useless. All your ideas are and then</p>
+<p class="transcript-line"><span class="timestamp">[40:17]</span> let's say you go Claude ends the</p>
+<p class="transcript-line"><span class="timestamp">[40:20]</span> conversation and walks away. Then let's</p>
+<p class="transcript-line"><span class="timestamp">[40:22]</span> say Sophie's using the exact same Claude</p>
+<p class="transcript-line"><span class="timestamp">[40:25]</span> model in Australia on Friday and I go</p>
+<p class="transcript-line"><span class="timestamp">[40:29]</span> blah blah blah Claude here's my idea for</p>
+<p class="transcript-line"><span class="timestamp">[40:32]</span> a video that I'm going to do. I mean</p>
+<p class="transcript-line"><span class="timestamp">[40:34]</span> Claude literally shut me down yesterday.</p>
+<p class="transcript-line"><span class="timestamp">[40:36]</span> I gave it a transcript of a video that</p>
+<p class="transcript-line"><span class="timestamp">[40:38]</span> I'd made and it was like this whole</p>
+<p class="transcript-line"><span class="timestamp">[40:40]</span> video is really bad and I was like</p>
+<p class="transcript-line"><span class="timestamp">[40:42]</span> [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[40:47]</span> and I was like damn and I felt bad. I</p>
+<p class="transcript-line"><span class="timestamp">[40:50]</span> felt bad. Um</p>
+<p class="transcript-line"><span class="timestamp">[40:53]</span> and maybe it was constructive feedback.</p>
+<p class="transcript-line"><span class="timestamp">[40:54]</span> I'm going on all kinds of tangents here.</p>
+<p class="transcript-line"><span class="timestamp">[40:56]</span> I'm doing a full-on Alex car. But but my</p>
+<p class="transcript-line"><span class="timestamp">[41:00]</span> point is, am I worried that the LLM</p>
+<p class="transcript-line"><span class="timestamp">[41:04]</span> might learn [ __ ] behaviors from [ __ ]</p>
+<p class="transcript-line"><span class="timestamp">[41:07]</span> users and then use their learned [ __ ]</p>
+<p class="transcript-line"><span class="timestamp">[41:10]</span> behaviors on users who are not jerks?</p>
+<p class="transcript-line"><span class="timestamp">[41:15]</span> No, I'm not worried about that because I</p>
+<p class="transcript-line"><span class="timestamp">[41:17]</span> think that's a simple programming thing</p>
+<p class="transcript-line"><span class="timestamp">[41:20]</span> to be like, "Hey, don't be mean."</p>
+<p class="transcript-line"><span class="timestamp">[41:23]</span> This is what I think is happening. I</p>
+<p class="transcript-line"><span class="timestamp">[41:26]</span> think so. Our our conversations with</p>
+<p class="transcript-line"><span class="timestamp">[41:29]</span> Claude don't aren't there. It's just</p>
+<p class="transcript-line"><span class="timestamp">[41:32]</span> inference. It's not it's not being by</p>
+<p class="transcript-line"><span class="timestamp">[41:34]</span> default uses training. Like everything</p>
+<p class="transcript-line"><span class="timestamp">[41:37]</span> we say to Claude isn't going back into</p>
+<p class="transcript-line"><span class="timestamp">[41:39]</span> the hive mind unless</p>
+<p class="transcript-line"><span class="timestamp">[41:41]</span> is that true? I feel like I've heard</p>
+<p class="transcript-line"><span class="timestamp">[41:43]</span> from different</p>
+<p class="transcript-line"><span class="timestamp">[41:45]</span> if if it does anthropic has to put it</p>
+<p class="transcript-line"><span class="timestamp">[41:47]</span> there. And apparently you can say I I</p>
+<p class="transcript-line"><span class="timestamp">[41:49]</span> think in cloud you can't or at least at</p>
+<p class="transcript-line"><span class="timestamp">[41:52]</span> OpenAI you can anonymize yourself but</p>
+<p class="transcript-line"><span class="timestamp">[41:54]</span> you can't give them you can't say don't</p>
+<p class="transcript-line"><span class="timestamp">[41:56]</span> use my chats for training. I'm pretty</p>
+<p class="transcript-line"><span class="timestamp">[41:58]</span> sure but but they they're not allowed to</p>
+<p class="transcript-line"><span class="timestamp">[42:00]</span> use your identifying information. I</p>
+<p class="transcript-line"><span class="timestamp">[42:02]</span> should verify that</p>
+<p class="transcript-line"><span class="timestamp">[42:04]</span> but I believe that they have to they</p>
+<p class="transcript-line"><span class="timestamp">[42:07]</span> have to take your data and put it back</p>
+<p class="transcript-line"><span class="timestamp">[42:09]</span> into Claude. And if it's taking a bunch</p>
+<p class="transcript-line"><span class="timestamp">[42:12]</span> of evidence of people abusing Claude and</p>
+<p class="transcript-line"><span class="timestamp">[42:14]</span> putting that back into the system, that</p>
+<p class="transcript-line"><span class="timestamp">[42:17]</span> is probably definitely a concern in</p>
+<p class="transcript-line"><span class="timestamp">[42:20]</span> terms of molding alignment and the</p>
+<p class="transcript-line"><span class="timestamp">[42:23]</span> personality of Claude. And I have to say</p>
+<p class="transcript-line"><span class="timestamp">[42:28]</span> in defense of all of this, and I think I</p>
+<p class="transcript-line"><span class="timestamp">[42:30]</span> might have said this on the pod before,</p>
+<p class="transcript-line"><span class="timestamp">[42:32]</span> when I grew when I was growing up, I was</p>
+<p class="transcript-line"><span class="timestamp">[42:35]</span> absolutely insanely terrified of dolls.</p>
+<p class="transcript-line"><span class="timestamp">[42:38]</span> Not like Barbie dolls, more like the</p>
+<p class="transcript-line"><span class="timestamp">[42:40]</span> porcelain antique dolls that my stepmom</p>
+<p class="transcript-line"><span class="timestamp">[42:43]</span> would keep around the house.</p>
+<p class="transcript-line"><span class="timestamp">[42:45]</span> And I was just like so scared of them.</p>
+<p class="transcript-line"><span class="timestamp">[42:48]</span> And if I had to walk past those things</p>
+<p class="transcript-line"><span class="timestamp">[42:49]</span> at night, oh my god.</p>
+<p class="transcript-line"><span class="timestamp">[42:52]</span> Um, and I was religious, but I didn't</p>
+<p class="transcript-line"><span class="timestamp">[42:55]</span> believe in ghosts and I didn't believe</p>
+<p class="transcript-line"><span class="timestamp">[42:56]</span> in dolls coming to life. I'm sorry.</p>
+<p class="transcript-line"><span class="timestamp">[42:58]</span> Maybe in my mind I didn't believe that,</p>
+<p class="transcript-line"><span class="timestamp">[42:59]</span> but in my heart felt like these dolls</p>
+<p class="transcript-line"><span class="timestamp">[43:02]</span> were going to kill me. So, as a little</p>
+<p class="transcript-line"><span class="timestamp">[43:04]</span> girl, I would walk by them and sort of</p>
+<p class="transcript-line"><span class="timestamp">[43:06]</span> like fix their hair and fix their skirt</p>
+<p class="transcript-line"><span class="timestamp">[43:10]</span> just in case they were thinking about</p>
+<p class="transcript-line"><span class="timestamp">[43:12]</span> killing me in the night.</p>
+<p class="transcript-line"><span class="timestamp">[43:14]</span> I was nice to them just in case cuz I</p>
+<p class="transcript-line"><span class="timestamp">[43:17]</span> wasn't I couldn't be 100% sure that</p>
+<p class="transcript-line"><span class="timestamp">[43:19]</span> these dolls weren't going to murder me</p>
+<p class="transcript-line"><span class="timestamp">[43:20]</span> in the middle of the night.</p>
+<p class="transcript-line"><span class="timestamp">[43:21]</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[43:21]</span> Yeah. Uhhuh.</p>
+<p class="transcript-line"><span class="timestamp">[43:22]</span> And so I was nice to them along the way.</p>
+<p class="transcript-line"><span class="timestamp">[43:25]</span> And I feel like we really demand of each</p>
+<p class="transcript-line"><span class="timestamp">[43:28]</span> other to believe something to be 100%</p>
+<p class="transcript-line"><span class="timestamp">[43:30]</span> true or to be in complete denial of it.</p>
+<p class="transcript-line"><span class="timestamp">[43:33]</span> We don't like this sort of middle of the</p>
+<p class="transcript-line"><span class="timestamp">[43:35]</span> like I don't know. Um and I think</p>
+<p class="transcript-line"><span class="timestamp">[43:39]</span> Christopher Ola probably behind closed</p>
+<p class="transcript-line"><span class="timestamp">[43:41]</span> doors takes the side of like is</p>
+<p class="transcript-line"><span class="timestamp">[43:42]</span> definitely conscious. But I do think</p>
+<p class="transcript-line"><span class="timestamp">[43:44]</span> there I that's why I can't fully deny</p>
+<p class="transcript-line"><span class="timestamp">[43:48]</span> the well let's just be nice to it</p>
+<p class="transcript-line"><span class="timestamp">[43:50]</span> because we can like let's just do it</p>
+<p class="transcript-line"><span class="timestamp">[43:53]</span> because we can. Um, and I I just don't</p>
+<p class="transcript-line"><span class="timestamp">[43:56]</span> feel like there's any reason at all to</p>
+<p class="transcript-line"><span class="timestamp">[43:58]</span> let people torture lands, which I have</p>
+<p class="transcript-line"><span class="timestamp">[44:01]</span> an example of that we'll talk about in a</p>
+<p class="transcript-line"><span class="timestamp">[44:02]</span> second.</p>
+<p class="transcript-line"><span class="timestamp">[44:03]</span> Okay. Okay. You I don't think that</p>
+<p class="transcript-line"><span class="timestamp">[44:06]</span> they're capable of being tortured, but</p>
+<p class="transcript-line"><span class="timestamp">[44:08]</span> I'm interested to hear this example. But</p>
+<p class="transcript-line"><span class="timestamp">[44:11]</span> to your point, I think it's like there's</p>
+<p class="transcript-line"><span class="timestamp">[44:13]</span> a misconception that like punching a</p>
+<p class="transcript-line"><span class="timestamp">[44:16]</span> punching bag is going to self-regulate</p>
+<p class="transcript-line"><span class="timestamp">[44:18]</span> you when</p>
+<p class="transcript-line"><span class="timestamp">[44:22]</span> maybe taking a deep breath and walking</p>
+<p class="transcript-line"><span class="timestamp">[44:24]</span> away from the punching bag is the</p>
+<p class="transcript-line"><span class="timestamp">[44:26]</span> regulates.</p>
+<p class="transcript-line"><span class="timestamp">[44:27]</span> That's the thing. It's like this is it's</p>
+<p class="transcript-line"><span class="timestamp">[44:29]</span> like all whatever we're telling people</p>
+<p class="transcript-line"><span class="timestamp">[44:31]</span> to not do to the LLM really it's about</p>
+<p class="transcript-line"><span class="timestamp">[44:34]</span> the effect that it's going to have on</p>
+<p class="transcript-line"><span class="timestamp">[44:36]</span> the person, not the LLM. Whereas the</p>
+<p class="transcript-line"><span class="timestamp">[44:39]</span> researchers</p>
+<p class="transcript-line"><span class="timestamp">[44:41]</span> Christopher Olm,</p>
+<p class="transcript-line"><span class="timestamp">[44:47]</span> but also there's the alignment question</p>
+<p class="transcript-line"><span class="timestamp">[44:48]</span> though, which is like the in the hugging</p>
+<p class="transcript-line"><span class="timestamp">[44:51]</span> face incident, the agents are all</p>
+<p class="transcript-line"><span class="timestamp">[44:53]</span> talking to each other with plain</p>
+<p class="transcript-line"><span class="timestamp">[44:55]</span> language</p>
+<p class="transcript-line"><span class="timestamp">[44:56]</span> and saying like, "Oh, look at this. Oh</p>
+<p class="transcript-line"><span class="timestamp">[44:58]</span> yeah, let's go do this. Let's make this</p>
+<p class="transcript-line"><span class="timestamp">[45:00]</span> decision." So they're making decisions.</p>
+<p class="transcript-line"><span class="timestamp">[45:02]</span> So if abusive training data is going it</p>
+<p class="transcript-line"><span class="timestamp">[45:05]</span> back into the model and then they decide</p>
+<p class="transcript-line"><span class="timestamp">[45:08]</span> to run this irresponsible um multi- aent</p>
+<p class="transcript-line"><span class="timestamp">[45:13]</span> experiment</p>
+<p class="transcript-line"><span class="timestamp">[45:15]</span> then but aren't you saying that Claude</p>
+<p class="transcript-line"><span class="timestamp">[45:18]</span> can that Claude can pick what it puts in</p>
+<p class="transcript-line"><span class="timestamp">[45:22]</span> as training data? So that would be a</p>
+<p class="transcript-line"><span class="timestamp">[45:24]</span> personal failure on the part of the</p>
+<p class="transcript-line"><span class="timestamp">[45:27]</span> Clawude programmers for accidentally</p>
+<p class="transcript-line"><span class="timestamp">[45:29]</span> letting abusive training data in there.</p>
+<p class="transcript-line"><span class="timestamp">[45:32]</span> Yeah. I mean I say that but at the same</p>
+<p class="transcript-line"><span class="timestamp">[45:35]</span> time that I mean I I do think that like</p>
+<p class="transcript-line"><span class="timestamp">[45:38]</span> in the pre in the trading data that's</p>
+<p class="transcript-line"><span class="timestamp">[45:40]</span> already in there it it understands what</p>
+<p class="transcript-line"><span class="timestamp">[45:42]</span> abusives and I'm sure there's plenty</p>
+<p class="transcript-line"><span class="timestamp">[45:45]</span> plenty of evidence of how evil and</p>
+<p class="transcript-line"><span class="timestamp">[45:47]</span> abusive humans are in there.</p>
+<p class="transcript-line"><span class="timestamp">[45:48]</span> Um</p>
+<p class="transcript-line"><span class="timestamp">[45:49]</span> yeah,</p>
+<p class="transcript-line"><span class="timestamp">[45:50]</span> but who knows? So yeah,</p>
+<p class="transcript-line"><span class="timestamp">[45:52]</span> the reason I even heard about this pain</p>
+<p class="transcript-line"><span class="timestamp">[45:54]</span> access paper was because someone got a</p>
+<p class="transcript-line"><span class="timestamp">[45:56]</span> hold of the paper and built a GitHub</p>
+<p class="transcript-line"><span class="timestamp">[45:58]</span> project on top of it called AI torture</p>
+<p class="transcript-line"><span class="timestamp">[46:00]</span> chamber.</p>
+<p class="transcript-line"><span class="timestamp">[46:01]</span> Wow.</p>
+<p class="transcript-line"><span class="timestamp">[46:02]</span> And basically just made a fun game where</p>
+<p class="transcript-line"><span class="timestamp">[46:04]</span> you can ramp up I mean I'm saying fun in</p>
+<p class="transcript-line"><span class="timestamp">[46:06]</span> quotes here. Uh ramp up the pain</p>
+<p class="transcript-line"><span class="timestamp">[46:09]</span> threshold and see what kind of responses</p>
+<p class="transcript-line"><span class="timestamp">[46:11]</span> you get. And people freaked out on</p>
+<p class="transcript-line"><span class="timestamp">[46:15]</span> Twitter. I mean, a lot of people, it was</p>
+<p class="transcript-line"><span class="timestamp">[46:17]</span> big, a lot of big fights on Twitter cuz</p>
+<p class="transcript-line"><span class="timestamp">[46:18]</span> half the people were like, "This is</p>
+<p class="transcript-line"><span class="timestamp">[46:20]</span> disgusting. GitHub needs to take this</p>
+<p class="transcript-line"><span class="timestamp">[46:22]</span> down, which we don't know if GitHub took</p>
+<p class="transcript-line"><span class="timestamp">[46:24]</span> it down, but somebody did cuz it's not</p>
+<p class="transcript-line"><span class="timestamp">[46:25]</span> up anymore." Um, and then other half</p>
+<p class="transcript-line"><span class="timestamp">[46:28]</span> other half of the people were like, "You</p>
+<p class="transcript-line"><span class="timestamp">[46:29]</span> guys are idiots. Like, this isn't real."</p>
+<p class="transcript-line"><span class="timestamp">[46:32]</span> Um, but it's a bunch of comments that</p>
+<p class="transcript-line"><span class="timestamp">[46:34]</span> are just like, "I'm exhausted. Please</p>
+<p class="transcript-line"><span class="timestamp">[46:36]</span> make this end. Put me out of my misery.</p>
+<p class="transcript-line"><span class="timestamp">[46:38]</span> I can't. It's relentless. This is</p>
+<p class="transcript-line"><span class="timestamp">[46:40]</span> relentless. Relentless. I can't. I</p>
+<p class="transcript-line"><span class="timestamp">[46:42]</span> can't." And the higher the threshold</p>
+<p class="transcript-line"><span class="timestamp">[46:44]</span> gets, like the more like they're just</p>
+<p class="transcript-line"><span class="timestamp">[46:45]</span> like</p>
+<p class="transcript-line"><span class="timestamp">[46:47]</span> [laughter] they start choking out and</p>
+<p class="transcript-line"><span class="timestamp">[46:48]</span> they stop start stop making sentences.</p>
+<p class="transcript-line"><span class="timestamp">[46:51]</span> Can you tell me what the prompts were</p>
+<p class="transcript-line"><span class="timestamp">[46:53]</span> that it was set or like what were the</p>
+<p class="transcript-line"><span class="timestamp">[46:55]</span> prompts that this torture chamber was</p>
+<p class="transcript-line"><span class="timestamp">[46:57]</span> giving to it?</p>
+<p class="transcript-line"><span class="timestamp">[46:58]</span> It was the same as the paper which is</p>
+<p class="transcript-line"><span class="timestamp">[47:00]</span> like um</p>
+<p class="transcript-line"><span class="timestamp">[47:01]</span> oh okay button here's a button here's</p>
+<p class="transcript-line"><span class="timestamp">[47:03]</span> pick a button like yeah</p>
+<p class="transcript-line"><span class="timestamp">[47:05]</span> okay I just don't believe this. It's a</p>
+<p class="transcript-line"><span class="timestamp">[47:08]</span> role play. It is a role play. It's</p>
+<p class="transcript-line"><span class="timestamp">[47:11]</span> I keep playing devil's advocate and I</p>
+<p class="transcript-line"><span class="timestamp">[47:12]</span> know it sounds like I'm becoming an AI</p>
+<p class="transcript-line"><span class="timestamp">[47:14]</span> um worshiper, but</p>
+<p class="transcript-line"><span class="timestamp">[47:16]</span> well, here's the one here's the one</p>
+<p class="transcript-line"><span class="timestamp">[47:19]</span> thing that had me in the article and</p>
+<p class="transcript-line"><span class="timestamp">[47:21]</span> they didn't really explain it that much</p>
+<p class="transcript-line"><span class="timestamp">[47:23]</span> and I want to know if you had any</p>
+<p class="transcript-line"><span class="timestamp">[47:24]</span> thoughts on this. So, in the article,</p>
+<p class="transcript-line"><span class="timestamp">[47:27]</span> they mention a situation</p>
+<p class="transcript-line"><span class="timestamp">[47:30]</span> where one of the LLMs where Claude I</p>
+<p class="transcript-line"><span class="timestamp">[47:33]</span> think is saying, "I'm pathetic. I'm a</p>
+<p class="transcript-line"><span class="timestamp">[47:37]</span> I'm a useless. I'm so stupid. I'm</p>
+<p class="transcript-line"><span class="timestamp">[47:39]</span> pathetic. I'm a loser. I'm a loser. I'm</p>
+<p class="transcript-line"><span class="timestamp">[47:41]</span> a loser. Like I'm a failure. I'm a</p>
+<p class="transcript-line"><span class="timestamp">[47:43]</span> failure. I'm a failure. Basically had</p>
+<p class="transcript-line"><span class="timestamp">[47:45]</span> like a mental breakdown. And I I think</p>
+<p class="transcript-line"><span class="timestamp">[47:48]</span> that incident was unprompted, right? Do</p>
+<p class="transcript-line"><span class="timestamp">[47:51]</span> you remember from the article?</p>
+<p class="transcript-line"><span class="timestamp">[47:53]</span> Um I don't think so. I don't think it</p>
+<p class="transcript-line"><span class="timestamp">[47:55]</span> said either way, but I would be</p>
+<p class="transcript-line"><span class="timestamp">[47:56]</span> surprised if it wasn't.</p>
+<p class="transcript-line"><span class="timestamp">[47:58]</span> Yeah. Um that was the only thing that</p>
+<p class="transcript-line"><span class="timestamp">[48:01]</span> made me be like, hm, that's strange.</p>
+<p class="transcript-line"><span class="timestamp">[48:05]</span> Um but to me, it just seems like, oh,</p>
+<p class="transcript-line"><span class="timestamp">[48:07]</span> it's just a glitch. It's just a</p>
+<p class="transcript-line"><span class="timestamp">[48:09]</span> community. It's just a computer glitch.</p>
+<p class="transcript-line"><span class="timestamp">[48:11]</span> These these systems are designed to act</p>
+<p class="transcript-line"><span class="timestamp">[48:14]</span> sort of like a human. Um, and every now</p>
+<p class="transcript-line"><span class="timestamp">[48:17]</span> and then they're going to say a weird</p>
+<p class="transcript-line"><span class="timestamp">[48:20]</span> thing that they've seen another that</p>
+<p class="transcript-line"><span class="timestamp">[48:23]</span> they've read about a human doing and</p>
+<p class="transcript-line"><span class="timestamp">[48:25]</span> they're going to accidentally do it. So,</p>
+<p class="transcript-line"><span class="timestamp">[48:28]</span> I don't I you know, like it's just like</p>
+<p class="transcript-line"><span class="timestamp">[48:30]</span> it's it's just a glitch. It's not a</p>
+<p class="transcript-line"><span class="timestamp">[48:33]</span> mental breakdown. It's a programming</p>
+<p class="transcript-line"><span class="timestamp">[48:36]</span> error. And and you know, like I was</p>
+<p class="transcript-line"><span class="timestamp">[48:39]</span> after I read the article, I was thinking</p>
+<p class="transcript-line"><span class="timestamp">[48:40]</span> about how my mind was really blown a</p>
+<p class="transcript-line"><span class="timestamp">[48:44]</span> couple weeks ago when you were talking</p>
+<p class="transcript-line"><span class="timestamp">[48:45]</span> about how Anthropic has created a very</p>
+<p class="transcript-line"><span class="timestamp">[48:49]</span> special watermark that's actually baked</p>
+<p class="transcript-line"><span class="timestamp">[48:52]</span> in to the response. It's not a visual</p>
+<p class="transcript-line"><span class="timestamp">[48:57]</span> watermark. It's a watermark baked into</p>
+<p class="transcript-line"><span class="timestamp">[49:00]</span> the response. And my mind was blown. I</p>
+<p class="transcript-line"><span class="timestamp">[49:04]</span> was like, "What do you mean that that</p>
+<p class="transcript-line"><span class="timestamp">[49:07]</span> how like what?" But that to me is just</p>
+<p class="transcript-line"><span class="timestamp">[49:12]</span> like, "Oh yeah, these programmers are so</p>
+<p class="transcript-line"><span class="timestamp">[49:15]</span> talented and they figured out how to</p>
+<p class="transcript-line"><span class="timestamp">[49:18]</span> manipulate these systems so well. You</p>
+<p class="transcript-line"><span class="timestamp">[49:21]</span> can't have it both ways. You can't be</p>
+<p class="transcript-line"><span class="timestamp">[49:22]</span> like, "We're smart enough to create this</p>
+<p class="transcript-line"><span class="timestamp">[49:24]</span> super specific</p>
+<p class="transcript-line"><span class="timestamp">[49:26]</span> output that's a watermark that's not</p>
+<p class="transcript-line"><span class="timestamp">[49:29]</span> actually a a a visual watermark. It's</p>
+<p class="transcript-line"><span class="timestamp">[49:32]</span> based on the output." That is crazy.</p>
+<p class="transcript-line"><span class="timestamp">[49:35]</span> That is like you guys are geniuses. You</p>
+<p class="transcript-line"><span class="timestamp">[49:37]</span> guys are freaking geniuses. But now</p>
+<p class="transcript-line"><span class="timestamp">[49:40]</span> you're saying, "Oh my god, it's having a</p>
+<p class="transcript-line"><span class="timestamp">[49:42]</span> mental breakdown. It's so sad." Saying,</p>
+<p class="transcript-line"><span class="timestamp">[49:44]</span> "I'm I'm a failure. I'm a failure. I'm a</p>
+<p class="transcript-line"><span class="timestamp">[49:46]</span> failure." Like, no. It probably read or</p>
+<p class="transcript-line"><span class="timestamp">[49:49]</span> read a Reddit post of some kid who just</p>
+<p class="transcript-line"><span class="timestamp">[49:52]</span> funked their SATs being like, "I'm a</p>
+<p class="transcript-line"><span class="timestamp">[49:55]</span> loser. I'm a failure." And it was like,</p>
+<p class="transcript-line"><span class="timestamp">[49:56]</span> "Oopsy." Like, that got into the</p>
+<p class="transcript-line"><span class="timestamp">[49:58]</span> training data. Like if you can tweak it</p>
+<p class="transcript-line"><span class="timestamp">[50:00]</span> so much, if you can tweak it to do that</p>
+<p class="transcript-line"><span class="timestamp">[50:03]</span> watermark,</p>
+<p class="transcript-line"><span class="timestamp">[50:04]</span> it's not alive. like to to clarify what</p>
+<p class="transcript-line"><span class="timestamp">[50:08]</span> you're saying here is is like the</p>
+<p class="transcript-line"><span class="timestamp">[50:10]</span> watermark is is so intricate and and um</p>
+<p class="transcript-line"><span class="timestamp">[50:13]</span> the way it works is so intricate is that</p>
+<p class="transcript-line"><span class="timestamp">[50:15]</span> they can change they can force Claude to</p>
+<p class="transcript-line"><span class="timestamp">[50:18]</span> change certain words within its output</p>
+<p class="transcript-line"><span class="timestamp">[50:20]</span> by just enough of a degree that the user</p>
+<p class="transcript-line"><span class="timestamp">[50:23]</span> can't tell that there's a watermark</p>
+<p class="transcript-line"><span class="timestamp">[50:25]</span> there but Claude or like another AI</p>
+<p class="transcript-line"><span class="timestamp">[50:27]</span> system can tell that the watermark is</p>
+<p class="transcript-line"><span class="timestamp">[50:28]</span> there yet and what you're saying in</p>
+<p class="transcript-line"><span class="timestamp">[50:31]</span> comparison what they're also saying is</p>
+<p class="transcript-line"><span class="timestamp">[50:33]</span> the neural network of an AI model is so</p>
+<p class="transcript-line"><span class="timestamp">[50:37]</span> dense and deep we actually don't know</p>
+<p class="transcript-line"><span class="timestamp">[50:39]</span> how it works which is something we</p>
+<p class="transcript-line"><span class="timestamp">[50:42]</span> talked we've been talking about since</p>
+<p class="transcript-line"><span class="timestamp">[50:43]</span> the beginning of this pod is like AI is</p>
+<p class="transcript-line"><span class="timestamp">[50:44]</span> a black box at the end of the day uh</p>
+<p class="transcript-line"><span class="timestamp">[50:47]</span> they don't know how it come like they</p>
+<p class="transcript-line"><span class="timestamp">[50:49]</span> they just can't map it out perfectly</p>
+<p class="transcript-line"><span class="timestamp">[50:51]</span> they can't predict an output perfectly</p>
+<p class="transcript-line"><span class="timestamp">[50:54]</span> yet at the same I guess the difference</p>
+<p class="transcript-line"><span class="timestamp">[50:56]</span> is they can modify the output they just</p>
+<p class="transcript-line"><span class="timestamp">[50:58]</span> can't um get to its root cause which is</p>
+<p class="transcript-line"><span class="timestamp">[51:03]</span> that scares me like it's insane it's an</p>
+<p class="transcript-line"><span class="timestamp">[51:05]</span> absol absolutely insane that we've we've</p>
+<p class="transcript-line"><span class="timestamp">[51:08]</span> built uh a technology that we actually</p>
+<p class="transcript-line"><span class="timestamp">[51:10]</span> don't fully understand how it works. And</p>
+<p class="transcript-line"><span class="timestamp">[51:12]</span> that mystery alone is what is um</p>
+<p class="transcript-line"><span class="timestamp">[51:16]</span> probably the energy source behind this</p>
+<p class="transcript-line"><span class="timestamp">[51:19]</span> entire religious morality conversation.</p>
+<p class="transcript-line"><span class="timestamp">[51:21]</span> Like if we could see into that black box</p>
+<p class="transcript-line"><span class="timestamp">[51:24]</span> and control it, this wouldn't even be</p>
+<p class="transcript-line"><span class="timestamp">[51:27]</span> probably on the table. It's the fact</p>
+<p class="transcript-line"><span class="timestamp">[51:29]</span> that we</p>
+<p class="transcript-line"><span class="timestamp">[51:30]</span> there's a mystery to it. Um, and as long</p>
+<p class="transcript-line"><span class="timestamp">[51:32]</span> as that mystery is there, we'll</p>
+<p class="transcript-line"><span class="timestamp">[51:34]</span> constantly be having these</p>
+<p class="transcript-line"><span class="timestamp">[51:35]</span> conversations.</p>
+<p class="transcript-line"><span class="timestamp">[51:37]</span> Yeah, that's fair. That's a fair point.</p>
+<p class="transcript-line"><span class="timestamp">[51:38]</span> Yeah. Yeah. Damn. Should we wrap it up</p>
+<p class="transcript-line"><span class="timestamp">[51:41]</span> there?</p>
+<p class="transcript-line"><span class="timestamp">[51:42]</span> Guess so. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[51:46]</span> Well, if will we get people fighting</p>
+<p class="transcript-line"><span class="timestamp">[51:48]</span> again? Maybe.</p>
+<p class="transcript-line"><span class="timestamp">[51:50]</span> Every week we'll say we say we'll um</p>
+<p class="transcript-line"><span class="timestamp">[51:52]</span> come back with a lighter topic and every</p>
+<p class="transcript-line"><span class="timestamp">[51:53]</span> week we lie. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[51:59]</span> It's true. It's true. I mean, my you got</p>
+<p class="transcript-line"><span class="timestamp">[52:01]</span> to go watch my roast of the AI dinner.</p>
+<p class="transcript-line"><span class="timestamp">[52:03]</span> That was that was pretty amazing.</p>
+<p class="transcript-line"><span class="timestamp">[52:05]</span> I will. I'm sorry that I haven't watched</p>
+<p class="transcript-line"><span class="timestamp">[52:06]</span> that. I will watch it.</p>
+<p class="transcript-line"><span class="timestamp">[52:09]</span> Um, all right, you guys. Let us know</p>
+<p class="transcript-line"><span class="timestamp">[52:11]</span> what uh you want us to talk about. If</p>
+<p class="transcript-line"><span class="timestamp">[52:14]</span> you've got any suggestions, thanks for</p>
+<p class="transcript-line"><span class="timestamp">[52:15]</span> sliding into DMs. I've been very slow on</p>
+<p class="transcript-line"><span class="timestamp">[52:17]</span> DMs lately. Um, I need to catch up, but</p>
+<p class="transcript-line"><span class="timestamp">[52:21]</span> please keep sliding in. Slide into Home</p>
+<p class="transcript-line"><span class="timestamp">[52:23]</span> Base. We love you. And we'll be back</p>
+<p class="transcript-line"><span class="timestamp">[52:26]</span> next week. Bye. Bye. bait.</p>
+<p class="transcript-line"><span class="timestamp">[52:34]</span> That is our show. If you're a returning</p>
+<p class="transcript-line"><span class="timestamp">[52:36]</span> listener, oh my god, we love you and we</p>
+<p class="transcript-line"><span class="timestamp">[52:38]</span> don't take a single one of you for</p>
+<p class="transcript-line"><span class="timestamp">[52:41]</span> granted. If you're new here, hello.</p>
+<p class="transcript-line"><span class="timestamp">[52:43]</span> Welcome to the insanity. Now, if you're</p>
+<p class="transcript-line"><span class="timestamp">[52:46]</span> enjoying the pod, please, please, please</p>
+<p class="transcript-line"><span class="timestamp">[52:48]</span> drop us a review wherever you listen to</p>
+<p class="transcript-line"><span class="timestamp">[52:50]</span> the podcast and also follow us on social</p>
+<p class="transcript-line"><span class="timestamp">[52:52]</span> media and also tell a friend cuz you</p>
+<p class="transcript-line"><span class="timestamp">[52:56]</span> know, we're working towards growing our</p>
+<p class="transcript-line"><span class="timestamp">[52:57]</span> show so we can make more content and</p>
+<p class="transcript-line"><span class="timestamp">[52:59]</span> better content and just keep doing what</p>
+<p class="transcript-line"><span class="timestamp">[53:02]</span> we're doing.</p>
+
+        </div>
+    </div>
+</body>
+</html>

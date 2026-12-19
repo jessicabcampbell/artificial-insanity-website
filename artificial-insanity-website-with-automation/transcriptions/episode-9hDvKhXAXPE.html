@@ -1,0 +1,1958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI IN HOLLYWOOD: Interview with Mosharaf Chowdhury - AI Energy Expert - Transcript | Artificial Insanity Podcast</title>
+    <meta name="description" content="Full transcript of AI IN HOLLYWOOD: Interview with Mosharaf Chowdhury - AI Energy Expert from Artificial Insanity podcast">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'MS Sans Serif', Arial, sans-serif;
+            background: #000000;
+            color: #00ff00;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #1a1a1a;
+            padding: 2rem;
+            border: 2px solid #00ff00;
+        }
+        
+        .back-link {
+            color: #00ff00;
+            text-decoration: none;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        h1 {
+            color: #00ff00;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            border-bottom: 2px solid #00ff00;
+            padding-bottom: 0.5rem;
+        }
+        
+        .meta {
+            color: #808080;
+            margin-bottom: 2rem;
+            font-size: 14px;
+        }
+        
+        .description {
+            background: #0a0a0a;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #00ff00;
+            color: #c0c0c0;
+            white-space: pre-wrap;
+        }
+        
+        .watch-link {
+            display: inline-block;
+            background: #00ff00;
+            color: #000000;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+        
+        .watch-link:hover {
+            background: #00cc00;
+        }
+        
+        h2 {
+            color: #00ff00;
+            margin: 2rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .transcript-line {
+            margin-bottom: 0.5rem;
+            color: #c0c0c0;
+        }
+        
+        .timestamp {
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            margin-right: 0.5rem;
+        }
+        
+        .no-transcript {
+            color: #808080;
+            font-style: italic;
+            line-height: 1.8;
+        }
+        
+        .no-transcript a {
+            color: #00ff00;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to All Transcripts</a>
+        
+        <h1>AI IN HOLLYWOOD: Interview with Mosharaf Chowdhury - AI Energy Expert</h1>
+        
+        <div class="meta">
+            Published: October 15, 2026
+        </div>
+        
+        <div class="description">Dr. Mosharaf Chowdhury is an associate professor of computer science and engineering at the University of Michigan, where he leads SymbioticLab and the ML.ENERGY Initiative, the group behind the ML.ENERGY Leaderboard. He explains to Jessica and Sophie why AI uses energy at all (every token, image and video frame is computation on a GPU), and says his group's recent benchmarking found some video models using far more energy than generating a single image, depending on how long the video is. He gives three reasons AI labs do not publish their energy numbers, explains why running a model locally is not automatically more sustainable than a data center, and says his group has shown large models can be trained with up to 50% less energy with no slowdown or accuracy loss. He also covers Jevons paradox, why he wants apps to show joules per prompt, when a small model is enough, and what Google's August 2025 Gemini energy paper does and does not tell you.
+
+Chapters
+0:00 Intro
+1:46 The energy question on every AI post
+3:08 ML.ENERGY: measuring how much energy AI uses
+5:21 Why AI uses energy: tokens and GPUs
+6:47 How much more energy does video use?
+9:18 Why AI labs keep energy numbers private
+12:28 Disclosure laws and the CIVIC Forum
+18:08 Is an AI data center a different thing?
+21:42 Is running AI locally more sustainable?
+31:18 Do AI companies care about energy efficiency?
+36:40 Jevons paradox: efficiency means more use
+38:39 Model routing and a joule count per prompt
+42:46 Are small models catching up to big ones?
+47:06 Which prompts don't need a big model?
+49:05 Answering "AI is destroying the environment"
+53:32 Hardware, model or software: what matters most?
+58:05 Would you wait longer for a greener answer?
+1:05:18 Google's Gemini energy paper and its limits
+1:08:17 Fast, good, cheap and sustainable
+
+Links
+The ML.ENERGY Initiative (Mosharaf's research): https://ml.energy
+ML.ENERGY Leaderboard: https://ml.energy/leaderboard
+The CIVIC Forum: https://thecivic.forum
+Mosharaf Chowdhury's website: https://www.mosharaf.com
+SymbioticLab at the University of Michigan: https://symbioticlab.org
+Google: Measuring the environmental impact of delivering AI at Google Scale: https://arxiv.org/abs/2508.15734
+Sara Hooker: On the Slow Death of Scaling: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5877662
+
+Part of AI IN HOLLYWOOD, our interview series with people working where AI meets film and TV.
+
+Artificial Insanity is an independent podcast about AI from two people with no stake in the hype. Subscribe, and tell us what you want covered.</div>
+        
+        <a href="https://www.youtube.com/watch?v=9hDvKhXAXPE" target="_blank" class="watch-link">
+            ▶ WATCH ON YOUTUBE
+        </a>
+        
+        <h2>Full Transcript</h2>
+        
+        <div class="transcript">
+            <p class="transcript-line"><span class="timestamp">[00:00]</span> We hear it over and over again, the</p>
+<p class="transcript-line"><span class="timestamp">[00:02]</span> arguing about whether generating a chat</p>
+<p class="transcript-line"><span class="timestamp">[00:04]</span> message with an LLM is destroying the</p>
+<p class="transcript-line"><span class="timestamp">[00:06]</span> environment. Well, if that's the case,</p>
+<p class="transcript-line"><span class="timestamp">[00:09]</span> it's exponentially worse to generate a</p>
+<p class="transcript-line"><span class="timestamp">[00:12]</span> video. And if we're talking about AI in</p>
+<p class="transcript-line"><span class="timestamp">[00:14]</span> Hollywood, that means generating</p>
+<p class="transcript-line"><span class="timestamp">[00:16]</span> thousands and thousands and thousands,</p>
+<p class="transcript-line"><span class="timestamp">[00:17]</span> millions of videos to support a Gen AI</p>
+<p class="transcript-line"><span class="timestamp">[00:21]</span> Hollywood pipeline. We wanted to</p>
+<p class="transcript-line"><span class="timestamp">[00:23]</span> understand the truth behind the energy</p>
+<p class="transcript-line"><span class="timestamp">[00:26]</span> use of AI video. So we found the world's</p>
+<p class="transcript-line"><span class="timestamp">[00:30]</span> leading expert. Dr. Masharov Chadri is</p>
+<p class="transcript-line"><span class="timestamp">[00:32]</span> the world's leading expert on AI energy</p>
+<p class="transcript-line"><span class="timestamp">[00:35]</span> and associate professor of computer</p>
+<p class="transcript-line"><span class="timestamp">[00:37]</span> science and engineering at the</p>
+<p class="transcript-line"><span class="timestamp">[00:38]</span> University of Michigan. He leads</p>
+<p class="transcript-line"><span class="timestamp">[00:40]</span> Symbiotic lab and the ML energy</p>
+<p class="transcript-line"><span class="timestamp">[00:43]</span> initiative working to tame AI's enormous</p>
+<p class="transcript-line"><span class="timestamp">[00:46]</span> and growing appetite for power. His team</p>
+<p class="transcript-line"><span class="timestamp">[00:49]</span> maintains the ML energy leaderboard and</p>
+<p class="transcript-line"><span class="timestamp">[00:51]</span> reduces AI energy consumption with</p>
+<p class="transcript-line"><span class="timestamp">[00:53]</span> techniques that have cut it by as much</p>
+<p class="transcript-line"><span class="timestamp">[00:55]</span> as half. We go over the ML energy</p>
+<p class="transcript-line"><span class="timestamp">[00:57]</span> leaderboard in this interview and it's</p>
+<p class="transcript-line"><span class="timestamp">[00:59]</span> genuinely the best resource for</p>
+<p class="transcript-line"><span class="timestamp">[01:02]</span> understanding how much energy frontier</p>
+<p class="transcript-line"><span class="timestamp">[01:03]</span> models are using when paired with</p>
+<p class="transcript-line"><span class="timestamp">[01:06]</span> specific chips. So if you want to know</p>
+<p class="transcript-line"><span class="timestamp">[01:08]</span> how much you're really using when you</p>
+<p class="transcript-line"><span class="timestamp">[01:10]</span> are working with AI, this is the guy to</p>
+<p class="transcript-line"><span class="timestamp">[01:12]</span> go to. Earlier in his career, he</p>
+<p class="transcript-line"><span class="timestamp">[01:14]</span> co-created Apache Spark, now a</p>
+<p class="transcript-line"><span class="timestamp">[01:16]</span> foundational framework for big data</p>
+<p class="transcript-line"><span class="timestamp">[01:18]</span> processing worldwide. This is the guy.</p>
+<p class="transcript-line"><span class="timestamp">[01:21]</span> His work has been recognized with</p>
+<p class="transcript-line"><span class="timestamp">[01:22]</span> numerous paper awards and individual</p>
+<p class="transcript-line"><span class="timestamp">[01:24]</span> accolades. NSF Career Award, Google</p>
+<p class="transcript-line"><span class="timestamp">[01:26]</span> Research Scholar Award, and the David E.</p>
+<p class="transcript-line"><span class="timestamp">[01:29]</span> Little Research Excellent Award. And</p>
+<p class="transcript-line"><span class="timestamp">[01:31]</span> today, he's on a mission to build energy</p>
+<p class="transcript-line"><span class="timestamp">[01:34]</span> optimal AI and is actually making a</p>
+<p class="transcript-line"><span class="timestamp">[01:37]</span> difference in this space. It was a great</p>
+<p class="transcript-line"><span class="timestamp">[01:39]</span> convo. We're super excited to share it</p>
+<p class="transcript-line"><span class="timestamp">[01:41]</span> with you. Let's get into it.</p>
+<p class="transcript-line"><span class="timestamp">[01:44]</span> [music]</p>
+<p class="transcript-line"><span class="timestamp">[01:47]</span> Dr. Chad, we're so grateful to have you</p>
+<p class="transcript-line"><span class="timestamp">[01:49]</span> on the podcast today.</p>
+<p class="transcript-line"><span class="timestamp">[01:51]</span> Yeah, thank you for inviting me. I'm</p>
+<p class="transcript-line"><span class="timestamp">[01:53]</span> excited to be here. Great. Um, we're</p>
+<p class="transcript-line"><span class="timestamp">[01:55]</span> really excited to chat because we were</p>
+<p class="transcript-line"><span class="timestamp">[01:57]</span> talking about this a little bit before,</p>
+<p class="transcript-line"><span class="timestamp">[02:00]</span> but we are gearing up for this AI and</p>
+<p class="transcript-line"><span class="timestamp">[02:02]</span> Hollywood series and the question and</p>
+<p class="transcript-line"><span class="timestamp">[02:05]</span> the comment we always get is about</p>
+<p class="transcript-line"><span class="timestamp">[02:08]</span> energy. I mean there's a lot of</p>
+<p class="transcript-line"><span class="timestamp">[02:09]</span> questions but energy always comes up and</p>
+<p class="transcript-line"><span class="timestamp">[02:12]</span> sometimes even if you mention that you</p>
+<p class="transcript-line"><span class="timestamp">[02:14]</span> touched AI or that any movie studio</p>
+<p class="transcript-line"><span class="timestamp">[02:16]</span> touched AI or or any or any filmmaker or</p>
+<p class="transcript-line"><span class="timestamp">[02:19]</span> creative that an a top comment you'll</p>
+<p class="transcript-line"><span class="timestamp">[02:22]</span> always see is like gh but the energy</p>
+<p class="transcript-line"><span class="timestamp">[02:24]</span> demand what are you doing to the</p>
+<p class="transcript-line"><span class="timestamp">[02:25]</span> environment you're using so much energy</p>
+<p class="transcript-line"><span class="timestamp">[02:27]</span> and the electric these locals are having</p>
+<p class="transcript-line"><span class="timestamp">[02:29]</span> to pay for the electricity I mean a</p>
+<p class="transcript-line"><span class="timestamp">[02:31]</span> million questions around it come up and</p>
+<p class="transcript-line"><span class="timestamp">[02:34]</span> it made us realize we really want to</p>
+<p class="transcript-line"><span class="timestamp">[02:36]</span> understand the energy use of AI models,</p>
+<p class="transcript-line"><span class="timestamp">[02:39]</span> but video models in particular, because</p>
+<p class="transcript-line"><span class="timestamp">[02:42]</span> Sophie and I have heard quite a bit how</p>
+<p class="transcript-line"><span class="timestamp">[02:45]</span> much more significant the energy draw of</p>
+<p class="transcript-line"><span class="timestamp">[02:47]</span> a video model is, which makes sense.</p>
+<p class="transcript-line"><span class="timestamp">[02:49]</span> You're generating a bunch of still</p>
+<p class="transcript-line"><span class="timestamp">[02:51]</span> images versus language. But we wanted to</p>
+<p class="transcript-line"><span class="timestamp">[02:54]</span> find someone like you, an expert in the</p>
+<p class="transcript-line"><span class="timestamp">[02:56]</span> field to help just walk us through your</p>
+<p class="transcript-line"><span class="timestamp">[02:59]</span> work, your research and just get even</p>
+<p class="transcript-line"><span class="timestamp">[03:01]</span> just some understanding of how energy</p>
+<p class="transcript-line"><span class="timestamp">[03:06]</span> and AI even works.</p>
+<p class="transcript-line"><span class="timestamp">[03:08]</span> Sure. And yeah, thank you for the</p>
+<p class="transcript-line"><span class="timestamp">[03:10]</span> question. So just to give a sort of</p>
+<p class="transcript-line"><span class="timestamp">[03:12]</span> background on uh what we do um I run and</p>
+<p class="transcript-line"><span class="timestamp">[03:17]</span> lead the ML energy initiative uh where</p>
+<p class="transcript-line"><span class="timestamp">[03:20]</span> for last more than 5 years now before</p>
+<p class="transcript-line"><span class="timestamp">[03:22]</span> anybody was thinking about uh what is</p>
+<p class="transcript-line"><span class="timestamp">[03:25]</span> the relationship of AI and energy uh</p>
+<p class="transcript-line"><span class="timestamp">[03:27]</span> we've been working on understanding how</p>
+<p class="transcript-line"><span class="timestamp">[03:30]</span> much energy does machine learning and AI</p>
+<p class="transcript-line"><span class="timestamp">[03:32]</span> actually consume and uh we've been</p>
+<p class="transcript-line"><span class="timestamp">[03:35]</span> maintaining this ML energy leaderboard</p>
+<p class="transcript-line"><span class="timestamp">[03:38]</span> for almost four years now more than 3</p>
+<p class="transcript-line"><span class="timestamp">[03:40]</span> years. It'll be four soon. Uh where</p>
+<p class="transcript-line"><span class="timestamp">[03:43]</span> we've been measuring all of the frontier</p>
+<p class="transcript-line"><span class="timestamp">[03:47]</span> over time it changes of course. Uh open</p>
+<p class="transcript-line"><span class="timestamp">[03:49]</span> source or open weights models and we</p>
+<p class="transcript-line"><span class="timestamp">[03:52]</span> created workloads. We run them and then</p>
+<p class="transcript-line"><span class="timestamp">[03:54]</span> we measure how much energy they are</p>
+<p class="transcript-line"><span class="timestamp">[03:56]</span> consuming across different hardware and</p>
+<p class="transcript-line"><span class="timestamp">[03:59]</span> different generations of hardware um to</p>
+<p class="transcript-line"><span class="timestamp">[04:02]</span> understand how much energy different</p>
+<p class="transcript-line"><span class="timestamp">[04:05]</span> tasks consume, how it's evolving over</p>
+<p class="transcript-line"><span class="timestamp">[04:07]</span> time. And so when we first started it,</p>
+<p class="transcript-line"><span class="timestamp">[04:10]</span> it was just uh very tiny models that uh</p>
+<p class="transcript-line"><span class="timestamp">[04:14]</span> may not even be related to the kind of</p>
+<p class="transcript-line"><span class="timestamp">[04:17]</span> AI we think about today. And then soon</p>
+<p class="transcript-line"><span class="timestamp">[04:20]</span> it became uh LLM related that we wanted</p>
+<p class="transcript-line"><span class="timestamp">[04:23]</span> to get some chat response. Most of the</p>
+<p class="transcript-line"><span class="timestamp">[04:26]</span> questions and answers were shorter</p>
+<p class="transcript-line"><span class="timestamp">[04:28]</span> because model 3 four years ago at least</p>
+<p class="transcript-line"><span class="timestamp">[04:30]</span> the open weights one couldn't really</p>
+<p class="transcript-line"><span class="timestamp">[04:32]</span> handle very large and complex requests</p>
+<p class="transcript-line"><span class="timestamp">[04:34]</span> which is of course has been changing</p>
+<p class="transcript-line"><span class="timestamp">[04:37]</span> rapidly both in the commercial services</p>
+<p class="transcript-line"><span class="timestamp">[04:40]</span> and also in the open world and uh when</p>
+<p class="transcript-line"><span class="timestamp">[04:43]</span> we started as I said we were looking at</p>
+<p class="transcript-line"><span class="timestamp">[04:45]</span> this short chat prompts back and forth</p>
+<p class="transcript-line"><span class="timestamp">[04:48]</span> and now if you go to ML energy</p>
+<p class="transcript-line"><span class="timestamp">[04:50]</span> leaderboard you will see there is a</p>
+<p class="transcript-line"><span class="timestamp">[04:52]</span> bunch of tasks that goes from chatting</p>
+<p class="transcript-line"><span class="timestamp">[04:55]</span> and code generation and image generation</p>
+<p class="transcript-line"><span class="timestamp">[04:57]</span> and image understanding and also video</p>
+<p class="transcript-line"><span class="timestamp">[05:00]</span> generation which uh brings us to the</p>
+<p class="transcript-line"><span class="timestamp">[05:03]</span> question that you ask sort of where um</p>
+<p class="transcript-line"><span class="timestamp">[05:06]</span> so how much energy does video consume</p>
+<p class="transcript-line"><span class="timestamp">[05:08]</span> and even before getting into how much</p>
+<p class="transcript-line"><span class="timestamp">[05:10]</span> energy video consumes I want to make</p>
+<p class="transcript-line"><span class="timestamp">[05:12]</span> sure that everybody um are on the same</p>
+<p class="transcript-line"><span class="timestamp">[05:15]</span> page in terms of why they are consuming</p>
+<p class="transcript-line"><span class="timestamp">[05:17]</span> uh all this energy so essentially what</p>
+<p class="transcript-line"><span class="timestamp">[05:20]</span> happens is that you have these models</p>
+<p class="transcript-line"><span class="timestamp">[05:22]</span> and models are trained I'm going to</p>
+<p class="transcript-line"><span class="timestamp">[05:24]</span> ignore the details somehow train them</p>
+<p class="transcript-line"><span class="timestamp">[05:26]</span> and now models know to do something uh</p>
+<p class="transcript-line"><span class="timestamp">[05:30]</span> for a text model typically large</p>
+<p class="transcript-line"><span class="timestamp">[05:32]</span> language model LLMs they know how to</p>
+<p class="transcript-line"><span class="timestamp">[05:35]</span> produce one single token which is</p>
+<p class="transcript-line"><span class="timestamp">[05:37]</span> sometimes not even a whole word and they</p>
+<p class="transcript-line"><span class="timestamp">[05:40]</span> produce another token and another token</p>
+<p class="transcript-line"><span class="timestamp">[05:42]</span> and whatever response you get and given</p>
+<p class="transcript-line"><span class="timestamp">[05:45]</span> your input it processed all of the input</p>
+<p class="transcript-line"><span class="timestamp">[05:47]</span> and starts producing the first token and</p>
+<p class="transcript-line"><span class="timestamp">[05:50]</span> produces more and more and eventually it</p>
+<p class="transcript-line"><span class="timestamp">[05:52]</span> gets to a point where it feels like this</p>
+<p class="transcript-line"><span class="timestamp">[05:54]</span> is the end of my response uh through</p>
+<p class="transcript-line"><span class="timestamp">[05:57]</span> some mechanism which is a special token</p>
+<p class="transcript-line"><span class="timestamp">[05:59]</span> that says this means conversation has</p>
+<p class="transcript-line"><span class="timestamp">[06:02]</span> ended or for this query and when it ends</p>
+<p class="transcript-line"><span class="timestamp">[06:05]</span> and so we measure from the beginning to</p>
+<p class="transcript-line"><span class="timestamp">[06:07]</span> the end for all this token generation</p>
+<p class="transcript-line"><span class="timestamp">[06:09]</span> how much energy was consumed. Energy is</p>
+<p class="transcript-line"><span class="timestamp">[06:12]</span> being consumed because to generate the</p>
+<p class="transcript-line"><span class="timestamp">[06:14]</span> token the model has to perform some</p>
+<p class="transcript-line"><span class="timestamp">[06:17]</span> computation often on accelerators and</p>
+<p class="transcript-line"><span class="timestamp">[06:20]</span> most common one being a GPU. It's called</p>
+<p class="transcript-line"><span class="timestamp">[06:24]</span> graphics processing unit uh because it</p>
+<p class="transcript-line"><span class="timestamp">[06:27]</span> was originally designed to I know do</p>
+<p class="transcript-line"><span class="timestamp">[06:29]</span> video games and other things but over</p>
+<p class="transcript-line"><span class="timestamp">[06:31]</span> time people have figured out internally</p>
+<p class="transcript-line"><span class="timestamp">[06:34]</span> they do large matrix multiplication and</p>
+<p class="transcript-line"><span class="timestamp">[06:37]</span> other computation which is the same kind</p>
+<p class="transcript-line"><span class="timestamp">[06:39]</span> of computation you need for AI. And so</p>
+<p class="transcript-line"><span class="timestamp">[06:41]</span> we ended up producing uh this kind of um</p>
+<p class="transcript-line"><span class="timestamp">[06:45]</span> computations and image generation video</p>
+<p class="transcript-line"><span class="timestamp">[06:48]</span> generation from 10,000 ft are similar in</p>
+<p class="transcript-line"><span class="timestamp">[06:51]</span> that they also do a similar kind of</p>
+<p class="transcript-line"><span class="timestamp">[06:53]</span> computation that there is matrix</p>
+<p class="transcript-line"><span class="timestamp">[06:55]</span> operation happening and they may need</p>
+<p class="transcript-line"><span class="timestamp">[06:57]</span> one GPU many GPUs and uh the reason from</p>
+<p class="transcript-line"><span class="timestamp">[07:03]</span> text to image you have sort of can</p>
+<p class="transcript-line"><span class="timestamp">[07:05]</span> potentially have more energy consumption</p>
+<p class="transcript-line"><span class="timestamp">[07:08]</span> is because the nature of the computation</p>
+<p class="transcript-line"><span class="timestamp">[07:10]</span> is somewhat different in case of image</p>
+<p class="transcript-line"><span class="timestamp">[07:13]</span> generation it's very computebound so all</p>
+<p class="transcript-line"><span class="timestamp">[07:15]</span> of the computation power all the</p>
+<p class="transcript-line"><span class="timestamp">[07:18]</span> horsepower of a GPU they are engaged and</p>
+<p class="transcript-line"><span class="timestamp">[07:20]</span> for video it's even more because it's</p>
+<p class="transcript-line"><span class="timestamp">[07:23]</span> not just one image but there are many</p>
+<p class="transcript-line"><span class="timestamp">[07:25]</span> many frames per second and then however</p>
+<p class="transcript-line"><span class="timestamp">[07:28]</span> long your video is so that many images</p>
+<p class="transcript-line"><span class="timestamp">[07:30]</span> have to be generated to put it simply</p>
+<p class="transcript-line"><span class="timestamp">[07:32]</span> and then you end up doing more work so</p>
+<p class="transcript-line"><span class="timestamp">[07:35]</span> the relationship between energy and uh</p>
+<p class="transcript-line"><span class="timestamp">[07:39]</span> sort of whatever ever AI model and task</p>
+<p class="transcript-line"><span class="timestamp">[07:40]</span> you are doing boils down to how much</p>
+<p class="transcript-line"><span class="timestamp">[07:42]</span> computation you have to do and how much</p>
+<p class="transcript-line"><span class="timestamp">[07:44]</span> of the GPU's computing power they are</p>
+<p class="transcript-line"><span class="timestamp">[07:47]</span> exercising and so video models typically</p>
+<p class="transcript-line"><span class="timestamp">[07:50]</span> uh would do or need more computation as</p>
+<p class="transcript-line"><span class="timestamp">[07:53]</span> you can imagine a lot of frames longer</p>
+<p class="transcript-line"><span class="timestamp">[07:55]</span> duration perhaps and so they end up</p>
+<p class="transcript-line"><span class="timestamp">[07:57]</span> consuming more energy um and uh what we</p>
+<p class="transcript-line"><span class="timestamp">[08:01]</span> have found in some of our recent</p>
+<p class="transcript-line"><span class="timestamp">[08:03]</span> benchmarking uh in the models that we</p>
+<p class="transcript-line"><span class="timestamp">[08:06]</span> have considered that some video models</p>
+<p class="transcript-line"><span class="timestamp">[08:09]</span> can consume um two order of magnitude</p>
+<p class="transcript-line"><span class="timestamp">[08:12]</span> more energy than generating a single</p>
+<p class="transcript-line"><span class="timestamp">[08:14]</span> image. Uh but then again I will add the</p>
+<p class="transcript-line"><span class="timestamp">[08:17]</span> caveat that uh it depends on how long</p>
+<p class="transcript-line"><span class="timestamp">[08:19]</span> the video is. You could actually have</p>
+<p class="transcript-line"><span class="timestamp">[08:22]</span> LLM output taking more energy than a</p>
+<p class="transcript-line"><span class="timestamp">[08:25]</span> video where the video is just a single</p>
+<p class="transcript-line"><span class="timestamp">[08:26]</span> frame or like couple frames and LLM</p>
+<p class="transcript-line"><span class="timestamp">[08:29]</span> output is processing like entire</p>
+<p class="transcript-line"><span class="timestamp">[08:30]</span> Shakespeare and writing know three</p>
+<p class="transcript-line"><span class="timestamp">[08:32]</span> Shakespeare's worth of things and</p>
+<p class="transcript-line"><span class="timestamp">[08:34]</span> generating other things. So it's a long</p>
+<p class="transcript-line"><span class="timestamp">[08:37]</span> story short is it's a very difficult</p>
+<p class="transcript-line"><span class="timestamp">[08:40]</span> question to answer exactly what's going</p>
+<p class="transcript-line"><span class="timestamp">[08:42]</span> on but a lot of computation leads to a</p>
+<p class="transcript-line"><span class="timestamp">[08:45]</span> lot of energy usage. The more some model</p>
+<p class="transcript-line"><span class="timestamp">[08:47]</span> computes the more energy they consumes.</p>
+<p class="transcript-line"><span class="timestamp">[08:51]</span> Yeah, that's really interesting and I</p>
+<p class="transcript-line"><span class="timestamp">[08:52]</span> think it makes a good point because I</p>
+<p class="transcript-line"><span class="timestamp">[08:54]</span> think there's some people who are like,</p>
+<p class="transcript-line"><span class="timestamp">[08:55]</span> "Oh, it's okay. I'm just using LLM. It's</p>
+<p class="transcript-line"><span class="timestamp">[08:58]</span> not like I'm generating lots of video,</p>
+<p class="transcript-line"><span class="timestamp">[09:00]</span> but maybe in your when you're using your</p>
+<p class="transcript-line"><span class="timestamp">[09:02]</span> LLM, you like you said you're just</p>
+<p class="transcript-line"><span class="timestamp">[09:05]</span> generating entire fantasy novels and</p>
+<p class="transcript-line"><span class="timestamp">[09:07]</span> then then it's over."</p>
+<p class="transcript-line"><span class="timestamp">[09:09]</span> I know some people having some pretty</p>
+<p class="transcript-line"><span class="timestamp">[09:11]</span> long intense conversations with their</p>
+<p class="transcript-line"><span class="timestamp">[09:14]</span> LLM, so they've probably got like a high</p>
+<p class="transcript-line"><span class="timestamp">[09:16]</span> energy consumption. Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[09:18]</span> Yeah. You mentioned that the</p>
+<p class="transcript-line"><span class="timestamp">[09:21]</span> um the models that you're studying are</p>
+<p class="transcript-line"><span class="timestamp">[09:23]</span> open source and I've I've heard you say</p>
+<p class="transcript-line"><span class="timestamp">[09:25]</span> this before that Frontier Labs um keep</p>
+<p class="transcript-line"><span class="timestamp">[09:29]</span> that behind closed door. They keep their</p>
+<p class="transcript-line"><span class="timestamp">[09:31]</span> own energy use behind closed doors.</p>
+<p class="transcript-line"><span class="timestamp">[09:34]</span> Do you think that's is that to keep an</p>
+<p class="transcript-line"><span class="timestamp">[09:37]</span> competitive edge or is that because</p>
+<p class="transcript-line"><span class="timestamp">[09:39]</span> they're afraid of people</p>
+<p class="transcript-line"><span class="timestamp">[09:42]</span> understanding how much energy they're</p>
+<p class="transcript-line"><span class="timestamp">[09:45]</span> actually using?</p>
+<p class="transcript-line"><span class="timestamp">[09:47]</span> I can't speak for them, but uh from my</p>
+<p class="transcript-line"><span class="timestamp">[09:50]</span> understanding um it's a combination of</p>
+<p class="transcript-line"><span class="timestamp">[09:53]</span> three things. One is uh when you talk</p>
+<p class="transcript-line"><span class="timestamp">[09:57]</span> about energy it sort of leaks some</p>
+<p class="transcript-line"><span class="timestamp">[09:59]</span> information about your overall setup and</p>
+<p class="transcript-line"><span class="timestamp">[10:03]</span> process and what kind of uh system you</p>
+<p class="transcript-line"><span class="timestamp">[10:07]</span> have built up. So it is clearly one of</p>
+<p class="transcript-line"><span class="timestamp">[10:09]</span> the reason would be sort of hiding from</p>
+<p class="transcript-line"><span class="timestamp">[10:12]</span> their competition not necessarily from</p>
+<p class="transcript-line"><span class="timestamp">[10:15]</span> everyone else because people who are</p>
+<p class="transcript-line"><span class="timestamp">[10:16]</span> competing at that level they are also</p>
+<p class="transcript-line"><span class="timestamp">[10:18]</span> equally competent and uh everybody has</p>
+<p class="transcript-line"><span class="timestamp">[10:20]</span> their own sort of advantages and</p>
+<p class="transcript-line"><span class="timestamp">[10:23]</span> disadvantages in how to do things and</p>
+<p class="transcript-line"><span class="timestamp">[10:25]</span> they don't want to disclose unless they</p>
+<p class="transcript-line"><span class="timestamp">[10:27]</span> have to which brings to the second point</p>
+<p class="transcript-line"><span class="timestamp">[10:29]</span> there is no external requirement or</p>
+<p class="transcript-line"><span class="timestamp">[10:31]</span> pressure for them to sort of give out</p>
+<p class="transcript-line"><span class="timestamp">[10:33]</span> any information. For example, there are</p>
+<p class="transcript-line"><span class="timestamp">[10:36]</span> requirements about uh releasing</p>
+<p class="transcript-line"><span class="timestamp">[10:38]</span> different kind of emissions that these</p>
+<p class="transcript-line"><span class="timestamp">[10:41]</span> large cloud data centers do. So they</p>
+<p class="transcript-line"><span class="timestamp">[10:42]</span> have their yearly report and they talk</p>
+<p class="transcript-line"><span class="timestamp">[10:44]</span> about okay this is how much carbon</p>
+<p class="transcript-line"><span class="timestamp">[10:46]</span> emissions they have done and where they</p>
+<p class="transcript-line"><span class="timestamp">[10:48]</span> are. Regarding energy there is no sort</p>
+<p class="transcript-line"><span class="timestamp">[10:51]</span> of such requirement and they are not</p>
+<p class="transcript-line"><span class="timestamp">[10:54]</span> sort of uh incentivized to do it on</p>
+<p class="transcript-line"><span class="timestamp">[10:56]</span> their own which leads to the third</p>
+<p class="transcript-line"><span class="timestamp">[10:58]</span> point. if they do want to report</p>
+<p class="transcript-line"><span class="timestamp">[11:01]</span> something there is this risk I</p>
+<p class="transcript-line"><span class="timestamp">[11:03]</span> personally believe is that because I've</p>
+<p class="transcript-line"><span class="timestamp">[11:06]</span> been measuring it and my students have</p>
+<p class="transcript-line"><span class="timestamp">[11:08]</span> been working on it for so long it's very</p>
+<p class="transcript-line"><span class="timestamp">[11:10]</span> difficult to measure and uh there are</p>
+<p class="transcript-line"><span class="timestamp">[11:14]</span> many different um assumptions that you</p>
+<p class="transcript-line"><span class="timestamp">[11:17]</span> have to make that okay this is how we</p>
+<p class="transcript-line"><span class="timestamp">[11:19]</span> are going to measure and maybe you want</p>
+<p class="transcript-line"><span class="timestamp">[11:21]</span> to follow a protocol but there is no</p>
+<p class="transcript-line"><span class="timestamp">[11:23]</span> standardized protocol so someone might</p>
+<p class="transcript-line"><span class="timestamp">[11:25]</span> measure in a particular way and their</p>
+<p class="transcript-line"><span class="timestamp">[11:27]</span> number if comes out to be the smallest</p>
+<p class="transcript-line"><span class="timestamp">[11:30]</span> among all the other their peers then</p>
+<p class="transcript-line"><span class="timestamp">[11:32]</span> it's great but if it turns out that</p>
+<p class="transcript-line"><span class="timestamp">[11:34]</span> somehow is bigger than their peers then</p>
+<p class="transcript-line"><span class="timestamp">[11:36]</span> next morning there will be news articles</p>
+<p class="transcript-line"><span class="timestamp">[11:38]</span> everywhere okay company X's energy</p>
+<p class="transcript-line"><span class="timestamp">[11:40]</span> consumption is so much higher than I</p>
+<p class="transcript-line"><span class="timestamp">[11:42]</span> know somebody else but they might be</p>
+<p class="transcript-line"><span class="timestamp">[11:44]</span> doing different variations of the same</p>
+<p class="transcript-line"><span class="timestamp">[11:46]</span> protocol or doing measuring in very</p>
+<p class="transcript-line"><span class="timestamp">[11:49]</span> different ways under different</p>
+<p class="transcript-line"><span class="timestamp">[11:51]</span> assumptions a lot of things and a lot of</p>
+<p class="transcript-line"><span class="timestamp">[11:53]</span> moving pieces so it further</p>
+<p class="transcript-line"><span class="timestamp">[11:57]</span> disincentivizes is them trying to do</p>
+<p class="transcript-line"><span class="timestamp">[12:00]</span> good and then uh falling behind a</p>
+<p class="transcript-line"><span class="timestamp">[12:03]</span> barrage of questions like why this is so</p>
+<p class="transcript-line"><span class="timestamp">[12:05]</span> much higher than somebody else and it's</p>
+<p class="transcript-line"><span class="timestamp">[12:07]</span> very hard to get all of the nuances</p>
+<p class="transcript-line"><span class="timestamp">[12:09]</span> across that okay this is similar but</p>
+<p class="transcript-line"><span class="timestamp">[12:12]</span> this different on that like 13th</p>
+<p class="transcript-line"><span class="timestamp">[12:14]</span> parameter in some way and that led to</p>
+<p class="transcript-line"><span class="timestamp">[12:16]</span> this and that because I think um in our</p>
+<p class="transcript-line"><span class="timestamp">[12:19]</span> current world like we don't really have</p>
+<p class="transcript-line"><span class="timestamp">[12:21]</span> uh patience</p>
+<p class="transcript-line"><span class="timestamp">[12:22]</span> room for nuance yeah we talk about that</p>
+<p class="transcript-line"><span class="timestamp">[12:24]</span> a lot</p>
+<p class="transcript-line"><span class="timestamp">[12:25]</span> we've learned that lesson hard in the</p>
+<p class="transcript-line"><span class="timestamp">[12:27]</span> social media Yeah. Um, I just wanted to</p>
+<p class="transcript-line"><span class="timestamp">[12:30]</span> ask a follow-up question to that with</p>
+<p class="transcript-line"><span class="timestamp">[12:33]</span> people sort of becoming more aware of AI</p>
+<p class="transcript-line"><span class="timestamp">[12:37]</span> and who in their political um, you know,</p>
+<p class="transcript-line"><span class="timestamp">[12:41]</span> their local politics is sort of keeping</p>
+<p class="transcript-line"><span class="timestamp">[12:45]</span> tabs on AI. Obviously, data centers have</p>
+<p class="transcript-line"><span class="timestamp">[12:49]</span> sort of become a big political hot topic</p>
+<p class="transcript-line"><span class="timestamp">[12:51]</span> at the moment. Do you ever see a world</p>
+<p class="transcript-line"><span class="timestamp">[12:55]</span> in which you think there might be some</p>
+<p class="transcript-line"><span class="timestamp">[12:57]</span> legislation put forward about AI</p>
+<p class="transcript-line"><span class="timestamp">[13:01]</span> companies having to disclose those</p>
+<p class="transcript-line"><span class="timestamp">[13:03]</span> numbers?</p>
+<p class="transcript-line"><span class="timestamp">[13:05]</span> I'm not a policy expert so I can't</p>
+<p class="transcript-line"><span class="timestamp">[13:08]</span> really comment on that and I wouldn't</p>
+<p class="transcript-line"><span class="timestamp">[13:10]</span> pretend to be but uh what we've been</p>
+<p class="transcript-line"><span class="timestamp">[13:13]</span> doing at the University of Michigan me</p>
+<p class="transcript-line"><span class="timestamp">[13:16]</span> and many of my colleagues in different</p>
+<p class="transcript-line"><span class="timestamp">[13:19]</span> fields electrical engineering power grid</p>
+<p class="transcript-line"><span class="timestamp">[13:21]</span> law um public policy school of</p>
+<p class="transcript-line"><span class="timestamp">[13:24]</span> sustainability and environment and so</p>
+<p class="transcript-line"><span class="timestamp">[13:27]</span> on. So we have put together this group</p>
+<p class="transcript-line"><span class="timestamp">[13:29]</span> of people which uh we sort of currently</p>
+<p class="transcript-line"><span class="timestamp">[13:32]</span> the working title is the civic forum.</p>
+<p class="transcript-line"><span class="timestamp">[13:35]</span> Civic stands for center for informed</p>
+<p class="transcript-line"><span class="timestamp">[13:38]</span> voices in infrastructure choices. Um and</p>
+<p class="transcript-line"><span class="timestamp">[13:43]</span> so what we want to do uh is um take um</p>
+<p class="transcript-line"><span class="timestamp">[13:48]</span> datadriven approach toward answering</p>
+<p class="transcript-line"><span class="timestamp">[13:51]</span> this question. So our goal is all of</p>
+<p class="transcript-line"><span class="timestamp">[13:53]</span> these measurements uh my students have</p>
+<p class="transcript-line"><span class="timestamp">[13:56]</span> been doing combining them with all of my</p>
+<p class="transcript-line"><span class="timestamp">[13:59]</span> other colleagues and they're working on</p>
+<p class="transcript-line"><span class="timestamp">[14:01]</span> some of them working on how power grid</p>
+<p class="transcript-line"><span class="timestamp">[14:03]</span> interacts with a data center. someone</p>
+<p class="transcript-line"><span class="timestamp">[14:05]</span> works on how uh data centers water</p>
+<p class="transcript-line"><span class="timestamp">[14:08]</span> requirement looks like. And we want to</p>
+<p class="transcript-line"><span class="timestamp">[14:10]</span> combine all of this information to build</p>
+<p class="transcript-line"><span class="timestamp">[14:13]</span> a system where um different stakeholders</p>
+<p class="transcript-line"><span class="timestamp">[14:17]</span> can go ask questions where uh sort of</p>
+<p class="transcript-line"><span class="timestamp">[14:21]</span> normal lay person could ask something</p>
+<p class="transcript-line"><span class="timestamp">[14:23]</span> very simple whereas an operator might</p>
+<p class="transcript-line"><span class="timestamp">[14:25]</span> ask something whereas uh someone who is</p>
+<p class="transcript-line"><span class="timestamp">[14:28]</span> making the policies in the state</p>
+<p class="transcript-line"><span class="timestamp">[14:30]</span> legislature they might ask question in a</p>
+<p class="transcript-line"><span class="timestamp">[14:32]</span> different way. And uh we are trying to</p>
+<p class="transcript-line"><span class="timestamp">[14:35]</span> build this system that will give or</p>
+<p class="transcript-line"><span class="timestamp">[14:38]</span> rather inform people instead of giving</p>
+<p class="transcript-line"><span class="timestamp">[14:40]</span> decision to them because it's a very</p>
+<p class="transcript-line"><span class="timestamp">[14:43]</span> difficult question to answer what is</p>
+<p class="transcript-line"><span class="timestamp">[14:46]</span> right and wrong because we believe that</p>
+<p class="transcript-line"><span class="timestamp">[14:47]</span> there is no black and white uh depending</p>
+<p class="transcript-line"><span class="timestamp">[14:50]</span> on how you look at it and short-term</p>
+<p class="transcript-line"><span class="timestamp">[14:53]</span> versus long-term there are just many</p>
+<p class="transcript-line"><span class="timestamp">[14:55]</span> shades of gray. Um and what we want to</p>
+<p class="transcript-line"><span class="timestamp">[14:58]</span> do is to give all of the information uh</p>
+<p class="transcript-line"><span class="timestamp">[15:02]</span> to people. So there is some informed</p>
+<p class="transcript-line"><span class="timestamp">[15:05]</span> public discourse as opposed to people</p>
+<p class="transcript-line"><span class="timestamp">[15:07]</span> shouting at each other uh without having</p>
+<p class="transcript-line"><span class="timestamp">[15:10]</span> know all the information and already</p>
+<p class="transcript-line"><span class="timestamp">[15:12]</span> making up their mind. But what we are</p>
+<p class="transcript-line"><span class="timestamp">[15:14]</span> finding is that it is very complex is</p>
+<p class="transcript-line"><span class="timestamp">[15:17]</span> much more complex than even measuring</p>
+<p class="transcript-line"><span class="timestamp">[15:19]</span> like models synergy which is still</p>
+<p class="transcript-line"><span class="timestamp">[15:21]</span> contained. Whereas when you think about</p>
+<p class="transcript-line"><span class="timestamp">[15:23]</span> like all these stakeholders and</p>
+<p class="transcript-line"><span class="timestamp">[15:25]</span> different data sources and what are the</p>
+<p class="transcript-line"><span class="timestamp">[15:28]</span> fallouts that are not even immediate but</p>
+<p class="transcript-line"><span class="timestamp">[15:30]</span> may happen because one system affects</p>
+<p class="transcript-line"><span class="timestamp">[15:33]</span> another one that affects something else</p>
+<p class="transcript-line"><span class="timestamp">[15:35]</span> and something might have happened seven</p>
+<p class="transcript-line"><span class="timestamp">[15:37]</span> years later. These are very difficult</p>
+<p class="transcript-line"><span class="timestamp">[15:39]</span> problems. So we are trying to put</p>
+<p class="transcript-line"><span class="timestamp">[15:41]</span> together this uh experts at the</p>
+<p class="transcript-line"><span class="timestamp">[15:43]</span> University of Michigan to figure out how</p>
+<p class="transcript-line"><span class="timestamp">[15:45]</span> we can make a dent at the problem not</p>
+<p class="transcript-line"><span class="timestamp">[15:47]</span> even solve the problem. It feels that</p>
+<p class="transcript-line"><span class="timestamp">[15:50]</span> feels so needed and necessary right now.</p>
+<p class="transcript-line"><span class="timestamp">[15:53]</span> And I [snorts] got Oh, sorry. I I just</p>
+<p class="transcript-line"><span class="timestamp">[15:57]</span> feel like a lot of people think that</p>
+<p class="transcript-line"><span class="timestamp">[15:58]</span> this</p>
+<p class="transcript-line"><span class="timestamp">[15:59]</span> exists already. I feel like I think that</p>
+<p class="transcript-line"><span class="timestamp">[16:02]</span> people think that this information like</p>
+<p class="transcript-line"><span class="timestamp">[16:04]</span> this there's comp comprehensive</p>
+<p class="transcript-line"><span class="timestamp">[16:05]</span> information out there and this was</p>
+<p class="transcript-line"><span class="timestamp">[16:07]</span> reflected in in a lecture you gave when</p>
+<p class="transcript-line"><span class="timestamp">[16:09]</span> you showed a bunch of headlines that had</p>
+<p class="transcript-line"><span class="timestamp">[16:11]</span> come out about energy demand and the</p>
+<p class="transcript-line"><span class="timestamp">[16:14]</span> environment and you had made a point</p>
+<p class="transcript-line"><span class="timestamp">[16:17]</span> that like people are kind of operating</p>
+<p class="transcript-line"><span class="timestamp">[16:19]</span> on their own system from all different</p>
+<p class="transcript-line"><span class="timestamp">[16:22]</span> kinds of information. Uh, and to your</p>
+<p class="transcript-line"><span class="timestamp">[16:26]</span> point about creating a system, it's sort</p>
+<p class="transcript-line"><span class="timestamp">[16:28]</span> of like you kind of need a baseline. And</p>
+<p class="transcript-line"><span class="timestamp">[16:30]</span> it sounds like what your team is doing</p>
+<p class="transcript-line"><span class="timestamp">[16:32]</span> is hopefully creating some sort of</p>
+<p class="transcript-line"><span class="timestamp">[16:34]</span> baseline for us to measure from versus</p>
+<p class="transcript-line"><span class="timestamp">[16:38]</span> all of the sort of skewed information</p>
+<p class="transcript-line"><span class="timestamp">[16:40]</span> we're getting right now. It's so hard so</p>
+<p class="transcript-line"><span class="timestamp">[16:43]</span> hard to get a grip on what's going on</p>
+<p class="transcript-line"><span class="timestamp">[16:46]</span> with the impact of data centers right</p>
+<p class="transcript-line"><span class="timestamp">[16:48]</span> now. Other than people are mad. We know</p>
+<p class="transcript-line"><span class="timestamp">[16:50]</span> that.</p>
+<p class="transcript-line"><span class="timestamp">[16:51]</span> Yes.</p>
+<p class="transcript-line"><span class="timestamp">[16:51]</span> Yeah. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[16:53]</span> Yeah. Yeah. Yeah, I mean I would um sort</p>
+<p class="transcript-line"><span class="timestamp">[16:56]</span> of want to add that like just creating a</p>
+<p class="transcript-line"><span class="timestamp">[16:59]</span> simple baseline is also very difficult.</p>
+<p class="transcript-line"><span class="timestamp">[17:02]</span> We've been working on it like this</p>
+<p class="transcript-line"><span class="timestamp">[17:04]</span> combined the idea of the civic forum</p>
+<p class="transcript-line"><span class="timestamp">[17:06]</span> which by the way is uh we have a simple</p>
+<p class="transcript-line"><span class="timestamp">[17:08]</span> website is the civic.forum. So we we</p>
+<p class="transcript-line"><span class="timestamp">[17:11]</span> sort of every now and then update like</p>
+<p class="transcript-line"><span class="timestamp">[17:13]</span> when there is something worthy of</p>
+<p class="transcript-line"><span class="timestamp">[17:15]</span> sharing. But um what we are finding is</p>
+<p class="transcript-line"><span class="timestamp">[17:18]</span> that</p>
+<p class="transcript-line"><span class="timestamp">[17:20]</span> figuring out a baseline and even among</p>
+<p class="transcript-line"><span class="timestamp">[17:22]</span> us all of us agreeing that okay this</p>
+<p class="transcript-line"><span class="timestamp">[17:25]</span> baseline makes sense is already</p>
+<p class="transcript-line"><span class="timestamp">[17:26]</span> difficult even before going and talking</p>
+<p class="transcript-line"><span class="timestamp">[17:28]</span> to outsiders like different experts have</p>
+<p class="transcript-line"><span class="timestamp">[17:31]</span> different opinions and um it's u but</p>
+<p class="transcript-line"><span class="timestamp">[17:34]</span> it's been fun like trying to understand</p>
+<p class="transcript-line"><span class="timestamp">[17:36]</span> everybody else's perspectives and and</p>
+<p class="transcript-line"><span class="timestamp">[17:38]</span> and sort of starting from a point where</p>
+<p class="transcript-line"><span class="timestamp">[17:40]</span> understanding that everybody is coming</p>
+<p class="transcript-line"><span class="timestamp">[17:42]</span> from a good place and then people are</p>
+<p class="transcript-line"><span class="timestamp">[17:45]</span> not inherently malicious uh and they</p>
+<p class="transcript-line"><span class="timestamp">[17:48]</span> have different information and different</p>
+<p class="transcript-line"><span class="timestamp">[17:50]</span> prior that leads to I don't know leads</p>
+<p class="transcript-line"><span class="timestamp">[17:52]</span> to different uh outcomes and everybody</p>
+<p class="transcript-line"><span class="timestamp">[17:54]</span> has different bias uh which also affects</p>
+<p class="transcript-line"><span class="timestamp">[17:57]</span> and so um trying to normalize everything</p>
+<p class="transcript-line"><span class="timestamp">[18:01]</span> uh yeah I will not promise it'll be</p>
+<p class="transcript-line"><span class="timestamp">[18:03]</span> solved tomorrow let's just [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[18:04]</span> put it that way</p>
+<p class="transcript-line"><span class="timestamp">[18:06]</span> yeah it's a big research problem</p>
+<p class="transcript-line"><span class="timestamp">[18:08]</span> so one thing that Sophie and I hear a</p>
+<p class="transcript-line"><span class="timestamp">[18:10]</span> lot is uh an argument you often hear is</p>
+<p class="transcript-line"><span class="timestamp">[18:14]</span> you know for people protesting data</p>
+<p class="transcript-line"><span class="timestamp">[18:16]</span> centers and and the high energy demand</p>
+<p class="transcript-line"><span class="timestamp">[18:18]</span> of AI, you'll often hear them say,</p>
+<p class="transcript-line"><span class="timestamp">[18:20]</span> "Well, used a data center when you</p>
+<p class="transcript-line"><span class="timestamp">[18:23]</span> scrolled on TikTok this morning." Or</p>
+<p class="transcript-line"><span class="timestamp">[18:26]</span> actually, you know, we're using a data</p>
+<p class="transcript-line"><span class="timestamp">[18:28]</span> center right now because Riverside, our</p>
+<p class="transcript-line"><span class="timestamp">[18:29]</span> podcast recording program, uses cloud</p>
+<p class="transcript-line"><span class="timestamp">[18:31]</span> services. So is there</p>
+<p class="transcript-line"><span class="timestamp">[18:35]</span> uh you know a data center that that is</p>
+<p class="transcript-line"><span class="timestamp">[18:39]</span> focused around AI versus a data center</p>
+<p class="transcript-line"><span class="timestamp">[18:41]</span> that might be focused around something</p>
+<p class="transcript-line"><span class="timestamp">[18:44]</span> else or just different types of</p>
+<p class="transcript-line"><span class="timestamp">[18:45]</span> services. Are those completely two</p>
+<p class="transcript-line"><span class="timestamp">[18:48]</span> different are we having two big diff two</p>
+<p class="transcript-line"><span class="timestamp">[18:51]</span> different conversations here with an a</p>
+<p class="transcript-line"><span class="timestamp">[18:53]</span> data center that supports AI versus a a</p>
+<p class="transcript-line"><span class="timestamp">[18:56]</span> data center that supports other</p>
+<p class="transcript-line"><span class="timestamp">[18:58]</span> technologies from an energy standpoint</p>
+<p class="transcript-line"><span class="timestamp">[19:00]</span> or are they all really under the same</p>
+<p class="transcript-line"><span class="timestamp">[19:02]</span> umbrella?</p>
+<p class="transcript-line"><span class="timestamp">[19:03]</span> I mean from a technical point of view</p>
+<p class="transcript-line"><span class="timestamp">[19:06]</span> they are all data centers. They have</p>
+<p class="transcript-line"><span class="timestamp">[19:08]</span> compute and they have memory and they</p>
+<p class="transcript-line"><span class="timestamp">[19:09]</span> have uh communication capability. So our</p>
+<p class="transcript-line"><span class="timestamp">[19:12]</span> requests can go in and some computation</p>
+<p class="transcript-line"><span class="timestamp">[19:14]</span> happens and then the response has come</p>
+<p class="transcript-line"><span class="timestamp">[19:17]</span> back and then we see something even this</p>
+<p class="transcript-line"><span class="timestamp">[19:20]</span> the video call we are having is going</p>
+<p class="transcript-line"><span class="timestamp">[19:21]</span> through some data center or maybe</p>
+<p class="transcript-line"><span class="timestamp">[19:22]</span> multiple even. So like how much energy a</p>
+<p class="transcript-line"><span class="timestamp">[19:27]</span> data center would need it sort of</p>
+<p class="transcript-line"><span class="timestamp">[19:29]</span> depends on uh what kind of computation</p>
+<p class="transcript-line"><span class="timestamp">[19:34]</span> people expect it to run. say a data</p>
+<p class="transcript-line"><span class="timestamp">[19:36]</span> center that was built before and do not</p>
+<p class="transcript-line"><span class="timestamp">[19:38]</span> have enough power then it might not be</p>
+<p class="transcript-line"><span class="timestamp">[19:42]</span> able to run too much of AI because uh AI</p>
+<p class="transcript-line"><span class="timestamp">[19:45]</span> computations uh can consume a lot of</p>
+<p class="transcript-line"><span class="timestamp">[19:47]</span> energy and many of the newer demands for</p>
+<p class="transcript-line"><span class="timestamp">[19:51]</span> data center are uh driven by not all but</p>
+<p class="transcript-line"><span class="timestamp">[19:55]</span> many are driven by set of people trying</p>
+<p class="transcript-line"><span class="timestamp">[19:58]</span> to do inference in the data center or</p>
+<p class="transcript-line"><span class="timestamp">[20:01]</span> people want to train large models. So</p>
+<p class="transcript-line"><span class="timestamp">[20:03]</span> they are provisioned to have a lot of</p>
+<p class="transcript-line"><span class="timestamp">[20:05]</span> power and so those are typically people</p>
+<p class="transcript-line"><span class="timestamp">[20:08]</span> are nowadays referring to as AI data</p>
+<p class="transcript-line"><span class="timestamp">[20:10]</span> centers. Um and uh the others they are</p>
+<p class="transcript-line"><span class="timestamp">[20:13]</span> calling data centers but fundamentally</p>
+<p class="transcript-line"><span class="timestamp">[20:15]</span> inside they are very similar but the</p>
+<p class="transcript-line"><span class="timestamp">[20:18]</span> more power you consume more energy you</p>
+<p class="transcript-line"><span class="timestamp">[20:20]</span> consume then you generate more heat. So</p>
+<p class="transcript-line"><span class="timestamp">[20:23]</span> they have more cooling and other</p>
+<p class="transcript-line"><span class="timestamp">[20:24]</span> requirements and so they are just bigger</p>
+<p class="transcript-line"><span class="timestamp">[20:27]</span> in scale. But all of the things we do,</p>
+<p class="transcript-line"><span class="timestamp">[20:30]</span> all the websites we browse, everywhere</p>
+<p class="transcript-line"><span class="timestamp">[20:32]</span> we go, they're in some data center</p>
+<p class="transcript-line"><span class="timestamp">[20:33]</span> somewhere and they are uh distributed</p>
+<p class="transcript-line"><span class="timestamp">[20:36]</span> all over the world because when we go to</p>
+<p class="transcript-line"><span class="timestamp">[20:38]</span> a website, none of us want to wait</p>
+<p class="transcript-line"><span class="timestamp">[20:40]</span> forever to go to a data center far away</p>
+<p class="transcript-line"><span class="timestamp">[20:43]</span> that will be very green and clean. We</p>
+<p class="transcript-line"><span class="timestamp">[20:45]</span> want it immediately. So they have to set</p>
+<p class="transcript-line"><span class="timestamp">[20:47]</span> up data centers nearby for simple sort</p>
+<p class="transcript-line"><span class="timestamp">[20:50]</span> of visiting even my website say so that</p>
+<p class="transcript-line"><span class="timestamp">[20:53]</span> it's located somewhere people can have</p>
+<p class="transcript-line"><span class="timestamp">[20:55]</span> low latency when they go to the website</p>
+<p class="transcript-line"><span class="timestamp">[20:57]</span> it shows up instantly and doesn't like</p>
+<p class="transcript-line"><span class="timestamp">[21:00]</span> load forever for AI is similar thing</p>
+<p class="transcript-line"><span class="timestamp">[21:02]</span> like you want inference to be</p>
+<p class="transcript-line"><span class="timestamp">[21:05]</span> distributed so when you are talking to a</p>
+<p class="transcript-line"><span class="timestamp">[21:07]</span> AI chatbot or agent or whatnot everybody</p>
+<p class="transcript-line"><span class="timestamp">[21:11]</span> wants responses to be um sort of prompt</p>
+<p class="transcript-line"><span class="timestamp">[21:14]</span> and nobody wants to weight um and uh</p>
+<p class="transcript-line"><span class="timestamp">[21:18]</span> that also leads to this distribution and</p>
+<p class="transcript-line"><span class="timestamp">[21:21]</span> also like many other factors that affect</p>
+<p class="transcript-line"><span class="timestamp">[21:23]</span> sighting in terms of whether it's</p>
+<p class="transcript-line"><span class="timestamp">[21:24]</span> permitted and whether it's easy to get</p>
+<p class="transcript-line"><span class="timestamp">[21:26]</span> power and whether it's easy to get uh</p>
+<p class="transcript-line"><span class="timestamp">[21:28]</span> whatever cooling requirements they have</p>
+<p class="transcript-line"><span class="timestamp">[21:30]</span> and different kind of local and federal</p>
+<p class="transcript-line"><span class="timestamp">[21:33]</span> regulations in different parts of the</p>
+<p class="transcript-line"><span class="timestamp">[21:35]</span> world. So there's a variety of uh angles</p>
+<p class="transcript-line"><span class="timestamp">[21:37]</span> all of these uh data center builders</p>
+<p class="transcript-line"><span class="timestamp">[21:40]</span> they have to consider and they are</p>
+<p class="transcript-line"><span class="timestamp">[21:41]</span> putting them in.</p>
+<p class="transcript-line"><span class="timestamp">[21:43]</span> Yes.</p>
+<p class="transcript-line"><span class="timestamp">[21:44]</span> So, we we spoke with somebody who</p>
+<p class="transcript-line"><span class="timestamp">[21:48]</span> uh worked at a company that uses AI to</p>
+<p class="transcript-line"><span class="timestamp">[21:52]</span> they're like a sort of a fledgling AI</p>
+<p class="transcript-line"><span class="timestamp">[21:56]</span> film studio</p>
+<p class="transcript-line"><span class="timestamp">[21:58]</span> and they kind of tout like we have we</p>
+<p class="transcript-line"><span class="timestamp">[22:01]</span> train our models locally and we run our</p>
+<p class="transcript-line"><span class="timestamp">[22:03]</span> models locally. Um we don't access a</p>
+<p class="transcript-line"><span class="timestamp">[22:08]</span> data center, we have our own servers. I</p>
+<p class="transcript-line"><span class="timestamp">[22:11]</span> think what people will be interested in</p>
+<p class="transcript-line"><span class="timestamp">[22:15]</span> from a film making standpoint because</p>
+<p class="transcript-line"><span class="timestamp">[22:18]</span> like Jess said so many people are just</p>
+<p class="transcript-line"><span class="timestamp">[22:20]</span> we see them in the comments. We saw them</p>
+<p class="transcript-line"><span class="timestamp">[22:23]</span> you know there was just I don't know if</p>
+<p class="transcript-line"><span class="timestamp">[22:25]</span> you you're a film buff at all Dr. Shri</p>
+<p class="transcript-line"><span class="timestamp">[22:28]</span> but like there's a lot of deals that</p>
+<p class="transcript-line"><span class="timestamp">[22:30]</span> have been happening recently. There was</p>
+<p class="transcript-line"><span class="timestamp">[22:32]</span> just one with Google and an indie film</p>
+<p class="transcript-line"><span class="timestamp">[22:34]</span> studio uh production company and</p>
+<p class="transcript-line"><span class="timestamp">[22:36]</span> distributor called A24 and the comment</p>
+<p class="transcript-line"><span class="timestamp">[22:39]</span> section was just filled with people that</p>
+<p class="transcript-line"><span class="timestamp">[22:42]</span> was so angry saying A24 doesn't care</p>
+<p class="transcript-line"><span class="timestamp">[22:45]</span> about the environment and blah blah</p>
+<p class="transcript-line"><span class="timestamp">[22:47]</span> blah. But when we um spoke to this</p>
+<p class="transcript-line"><span class="timestamp">[22:49]</span> creative director at this AI film</p>
+<p class="transcript-line"><span class="timestamp">[22:52]</span> studio, yeah, we were sort of surprised</p>
+<p class="transcript-line"><span class="timestamp">[22:55]</span> and impressed to hear that the work that</p>
+<p class="transcript-line"><span class="timestamp">[22:58]</span> they're doing right now is all sort of</p>
+<p class="transcript-line"><span class="timestamp">[23:00]</span> run on their in-house machine. So</p>
+<p class="transcript-line"><span class="timestamp">[23:02]</span> they're not really sort of the layman</p>
+<p class="transcript-line"><span class="timestamp">[23:05]</span> term question I think that people are</p>
+<p class="transcript-line"><span class="timestamp">[23:07]</span> going to want to know is is it going to</p>
+<p class="transcript-line"><span class="timestamp">[23:10]</span> be possible? Does it seem like it's</p>
+<p class="transcript-line"><span class="timestamp">[23:12]</span> going to be possible to run AI and</p>
+<p class="transcript-line"><span class="timestamp">[23:16]</span> potentially get to the point where you</p>
+<p class="transcript-line"><span class="timestamp">[23:17]</span> can make a whole movie without hurting</p>
+<p class="transcript-line"><span class="timestamp">[23:20]</span> the environment? I guess that's a sort</p>
+<p class="transcript-line"><span class="timestamp">[23:22]</span> of dumb way of saying it, but like does</p>
+<p class="transcript-line"><span class="timestamp">[23:25]</span> it seem like we're headed that way? Is</p>
+<p class="transcript-line"><span class="timestamp">[23:26]</span> there technology that doesn't hurt the</p>
+<p class="transcript-line"><span class="timestamp">[23:29]</span> environment and uh where you can use AI</p>
+<p class="transcript-line"><span class="timestamp">[23:33]</span> for big big projects like video</p>
+<p class="transcript-line"><span class="timestamp">[23:36]</span> generation</p>
+<p class="transcript-line"><span class="timestamp">[23:38]</span> without and adding to that I I think we</p>
+<p class="transcript-line"><span class="timestamp">[23:41]</span> Sophie and I saw somebody generate an</p>
+<p class="transcript-line"><span class="timestamp">[23:43]</span> image on their phone in airplane mode</p>
+<p class="transcript-line"><span class="timestamp">[23:45]</span> like they had just touting how this</p>
+<p class="transcript-line"><span class="timestamp">[23:46]</span> model had gotten efficient enough to do</p>
+<p class="transcript-line"><span class="timestamp">[23:48]</span> that. Are we going to get to the point</p>
+<p class="transcript-line"><span class="timestamp">[23:50]</span> where you can run things locally without</p>
+<p class="transcript-line"><span class="timestamp">[23:53]</span> access accessing the cloud and you can</p>
+<p class="transcript-line"><span class="timestamp">[23:55]</span> take personal responsibility for the</p>
+<p class="transcript-line"><span class="timestamp">[23:57]</span> energy you're using and maybe not feel</p>
+<p class="transcript-line"><span class="timestamp">[23:59]</span> so guilty about it?</p>
+<p class="transcript-line"><span class="timestamp">[24:02]</span> Okay. Uh there was a [laughter] there</p>
+<p class="transcript-line"><span class="timestamp">[24:04]</span> were a lot of questions.</p>
+<p class="transcript-line"><span class="timestamp">[24:06]</span> Yeah, we asked you like giant</p>
+<p class="transcript-line"><span class="timestamp">[24:08]</span> question. It's okay. Let me try to I</p>
+<p class="transcript-line"><span class="timestamp">[24:10]</span> don't know see if I can at least carve</p>
+<p class="transcript-line"><span class="timestamp">[24:12]</span> out a few out of there. So first thing I</p>
+<p class="transcript-line"><span class="timestamp">[24:15]</span> would say going to the very top of uh</p>
+<p class="transcript-line"><span class="timestamp">[24:17]</span> this the whole the question prompt</p>
+<p class="transcript-line"><span class="timestamp">[24:20]</span> [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[24:21]</span> is um the like the relationship between</p>
+<p class="transcript-line"><span class="timestamp">[24:24]</span> local and sustainable. So local and</p>
+<p class="transcript-line"><span class="timestamp">[24:26]</span> sustainable doesn't necessarily mean</p>
+<p class="transcript-line"><span class="timestamp">[24:28]</span> they are like equivalent. Something</p>
+<p class="transcript-line"><span class="timestamp">[24:30]</span> being local is not automatically</p>
+<p class="transcript-line"><span class="timestamp">[24:32]</span> sustainable and something sustainable</p>
+<p class="transcript-line"><span class="timestamp">[24:34]</span> doesn't have to be automatically local.</p>
+<p class="transcript-line"><span class="timestamp">[24:36]</span> Local would mean that uh and then and</p>
+<p class="transcript-line"><span class="timestamp">[24:38]</span> local also there are degrees of uh</p>
+<p class="transcript-line"><span class="timestamp">[24:41]</span> locality like what do you mean by local?</p>
+<p class="transcript-line"><span class="timestamp">[24:43]</span> It could be as you said on a phone. It</p>
+<p class="transcript-line"><span class="timestamp">[24:45]</span> could be on the laptop. There are people</p>
+<p class="transcript-line"><span class="timestamp">[24:47]</span> uh you can uh go to um I don't know on</p>
+<p class="transcript-line"><span class="timestamp">[24:51]</span> Reddit. There's a subreddit called Local</p>
+<p class="transcript-line"><span class="timestamp">[24:53]</span> Lama. So there's a bunch of folks there</p>
+<p class="transcript-line"><span class="timestamp">[24:56]</span> like trying to figure out how to run</p>
+<p class="transcript-line"><span class="timestamp">[24:58]</span> like LLMs on their laptops or all their</p>
+<p class="transcript-line"><span class="timestamp">[25:01]</span> video gaming GPUs they have and many</p>
+<p class="transcript-line"><span class="timestamp">[25:03]</span> people have rigs of GPUs where they run</p>
+<p class="transcript-line"><span class="timestamp">[25:06]</span> locally and they don't want to run on</p>
+<p class="transcript-line"><span class="timestamp">[25:07]</span> the cloud and they're doing fantastic</p>
+<p class="transcript-line"><span class="timestamp">[25:09]</span> jobs. There are some startups who are</p>
+<p class="transcript-line"><span class="timestamp">[25:10]</span> supporting uh this kind of software</p>
+<p class="transcript-line"><span class="timestamp">[25:12]</span> where you can easily run on your MacBook</p>
+<p class="transcript-line"><span class="timestamp">[25:14]</span> and like just click click click download</p>
+<p class="transcript-line"><span class="timestamp">[25:17]</span> things and run like Llama CPP or Lama</p>
+<p class="transcript-line"><span class="timestamp">[25:20]</span> and so on. And it could be local in the</p>
+<p class="transcript-line"><span class="timestamp">[25:22]</span> sense that a larger company they have a</p>
+<p class="transcript-line"><span class="timestamp">[25:24]</span> local uh set of servers. Uh they are</p>
+<p class="transcript-line"><span class="timestamp">[25:27]</span> just not located in a data center per se</p>
+<p class="transcript-line"><span class="timestamp">[25:30]</span> but they are still sort of data center</p>
+<p class="transcript-line"><span class="timestamp">[25:32]</span> grade server but much fewer of them.</p>
+<p class="transcript-line"><span class="timestamp">[25:35]</span> they have kept them locally and then you</p>
+<p class="transcript-line"><span class="timestamp">[25:37]</span> sort of go to these aggregates where</p>
+<p class="transcript-line"><span class="timestamp">[25:39]</span> multiple people they don't want to deal</p>
+<p class="transcript-line"><span class="timestamp">[25:41]</span> with these things they give it somebody</p>
+<p class="transcript-line"><span class="timestamp">[25:42]</span> else to take care of it. So cloud was</p>
+<p class="transcript-line"><span class="timestamp">[25:45]</span> sort of born out of addressing or trying</p>
+<p class="transcript-line"><span class="timestamp">[25:47]</span> to address the problem that managing</p>
+<p class="transcript-line"><span class="timestamp">[25:49]</span> these servers as they keeps growing is</p>
+<p class="transcript-line"><span class="timestamp">[25:51]</span> very difficult and sometimes you don't</p>
+<p class="transcript-line"><span class="timestamp">[25:54]</span> need all of them and so you want</p>
+<p class="transcript-line"><span class="timestamp">[25:56]</span> elasticity and so having in the cloud is</p>
+<p class="transcript-line"><span class="timestamp">[25:59]</span> that you use what you need the other one</p>
+<p class="transcript-line"><span class="timestamp">[26:01]</span> you are not using. So they are thinking</p>
+<p class="transcript-line"><span class="timestamp">[26:03]</span> in terms of paying so you don't pay but</p>
+<p class="transcript-line"><span class="timestamp">[26:06]</span> somebody else might be needing more at</p>
+<p class="transcript-line"><span class="timestamp">[26:08]</span> that time and so from cloud pe providers</p>
+<p class="transcript-line"><span class="timestamp">[26:10]</span> point of view it works out and your</p>
+<p class="transcript-line"><span class="timestamp">[26:12]</span> point of view also works out you use 10</p>
+<p class="transcript-line"><span class="timestamp">[26:14]</span> now five later and zero maybe an</p>
+<p class="transcript-line"><span class="timestamp">[26:17]</span> overnight and so on regarding AI running</p>
+<p class="transcript-line"><span class="timestamp">[26:20]</span> locally versus like uh data center if</p>
+<p class="transcript-line"><span class="timestamp">[26:23]</span> anything and it might sound somewhat</p>
+<p class="transcript-line"><span class="timestamp">[26:25]</span> counterintuitive like when you pack more</p>
+<p class="transcript-line"><span class="timestamp">[26:28]</span> things together you actually can get</p>
+<p class="transcript-line"><span class="timestamp">[26:31]</span> more efficiency Y because uh when you</p>
+<p class="transcript-line"><span class="timestamp">[26:34]</span> have distributed resource and each three</p>
+<p class="transcript-line"><span class="timestamp">[26:36]</span> of us we have 10 servers and when we</p>
+<p class="transcript-line"><span class="timestamp">[26:39]</span> each of us don't use all 10 servers at</p>
+<p class="transcript-line"><span class="timestamp">[26:41]</span> the same time there's a lot of resource</p>
+<p class="transcript-line"><span class="timestamp">[26:43]</span> that we have bought the machines are</p>
+<p class="transcript-line"><span class="timestamp">[26:45]</span> probably on but we are not really using</p>
+<p class="transcript-line"><span class="timestamp">[26:47]</span> them for any useful work and so cloud</p>
+<p class="transcript-line"><span class="timestamp">[26:50]</span> was started to aggregate our pool our</p>
+<p class="transcript-line"><span class="timestamp">[26:52]</span> resources and so when you need 20 you</p>
+<p class="transcript-line"><span class="timestamp">[26:55]</span> don't have to buy 20 you can get five</p>
+<p class="transcript-line"><span class="timestamp">[26:57]</span> from me and five from Sophie Jessica and</p>
+<p class="transcript-line"><span class="timestamp">[26:59]</span> then you run your 20 thingy and you go</p>
+<p class="transcript-line"><span class="timestamp">[27:01]</span> and So that is the sort of the local</p>
+<p class="transcript-line"><span class="timestamp">[27:04]</span> versus like uh data center and local has</p>
+<p class="transcript-line"><span class="timestamp">[27:06]</span> another benefit and many companies</p>
+<p class="transcript-line"><span class="timestamp">[27:09]</span> especially like in the financial</p>
+<p class="transcript-line"><span class="timestamp">[27:10]</span> industry hospitals they want local</p>
+<p class="transcript-line"><span class="timestamp">[27:13]</span> cluster uh even without sustainability</p>
+<p class="transcript-line"><span class="timestamp">[27:16]</span> for security of the data privacy of the</p>
+<p class="transcript-line"><span class="timestamp">[27:18]</span> data for example uh film industry maybe</p>
+<p class="transcript-line"><span class="timestamp">[27:20]</span> they are worried about like know who</p>
+<p class="transcript-line"><span class="timestamp">[27:22]</span> else is I don't know getting access even</p>
+<p class="transcript-line"><span class="timestamp">[27:24]</span> though typically these clouds today the</p>
+<p class="transcript-line"><span class="timestamp">[27:26]</span> commercial clouds they provide very</p>
+<p class="transcript-line"><span class="timestamp">[27:28]</span> strict guarantees on who else can access</p>
+<p class="transcript-line"><span class="timestamp">[27:31]</span> which is no one. So that's why people</p>
+<p class="transcript-line"><span class="timestamp">[27:33]</span> end up there. So in terms of sustainable</p>
+<p class="transcript-line"><span class="timestamp">[27:36]</span> or not, it depends rather on like where</p>
+<p class="transcript-line"><span class="timestamp">[27:39]</span> you are located. No, you could have the</p>
+<p class="transcript-line"><span class="timestamp">[27:43]</span> biggest section of I know servers and</p>
+<p class="transcript-line"><span class="timestamp">[27:47]</span> then you have a a very clean source of</p>
+<p class="transcript-line"><span class="timestamp">[27:49]</span> energy like nuclear reactor or whatever</p>
+<p class="transcript-line"><span class="timestamp">[27:52]</span> uh what have you, solar, wind if you can</p>
+<p class="transcript-line"><span class="timestamp">[27:54]</span> make it work. Uh and then you could have</p>
+<p class="transcript-line"><span class="timestamp">[27:56]</span> like you could run all of these things.</p>
+<p class="transcript-line"><span class="timestamp">[27:58]</span> the LD energy are clean and better than</p>
+<p class="transcript-line"><span class="timestamp">[28:01]</span> other kinds of energy. On the other</p>
+<p class="transcript-line"><span class="timestamp">[28:02]</span> hand, you could be have the best of</p>
+<p class="transcript-line"><span class="timestamp">[28:06]</span> intentions and you just don't have like</p>
+<p class="transcript-line"><span class="timestamp">[28:08]</span> clean power nearby. You're connected to</p>
+<p class="transcript-line"><span class="timestamp">[28:10]</span> some local power grid and wherever they</p>
+<p class="transcript-line"><span class="timestamp">[28:12]</span> get the power from, you're using that.</p>
+<p class="transcript-line"><span class="timestamp">[28:14]</span> So is very hard to um sort of know and</p>
+<p class="transcript-line"><span class="timestamp">[28:19]</span> more and more I will I think like we</p>
+<p class="transcript-line"><span class="timestamp">[28:21]</span> will see some of these what some people</p>
+<p class="transcript-line"><span class="timestamp">[28:24]</span> call micro data centers. this local</p>
+<p class="transcript-line"><span class="timestamp">[28:27]</span> cluster of servers that different</p>
+<p class="transcript-line"><span class="timestamp">[28:29]</span> companies are putting up they will</p>
+<p class="transcript-line"><span class="timestamp">[28:30]</span> become more common because as you can</p>
+<p class="transcript-line"><span class="timestamp">[28:32]</span> see data centers are facing a lot of</p>
+<p class="transcript-line"><span class="timestamp">[28:33]</span> challenge when they say I want one</p>
+<p class="transcript-line"><span class="timestamp">[28:35]</span> gawatt and everybody is mad because this</p>
+<p class="transcript-line"><span class="timestamp">[28:37]</span> and that whereas like uh people might be</p>
+<p class="transcript-line"><span class="timestamp">[28:41]</span> fine because like they want one megawatt</p>
+<p class="transcript-line"><span class="timestamp">[28:44]</span> here or maybe 100 kilowatt there and you</p>
+<p class="transcript-line"><span class="timestamp">[28:46]</span> just distribute them all over and then</p>
+<p class="transcript-line"><span class="timestamp">[28:48]</span> uh they can also get access to that much</p>
+<p class="transcript-line"><span class="timestamp">[28:50]</span> power because currently the problem with</p>
+<p class="transcript-line"><span class="timestamp">[28:52]</span> data center buildout is that getting</p>
+<p class="transcript-line"><span class="timestamp">[28:54]</span> access to power is the bottleneck. they</p>
+<p class="transcript-line"><span class="timestamp">[28:56]</span> just don't have enough power to build</p>
+<p class="transcript-line"><span class="timestamp">[28:57]</span> more. Otherwise, they would be building</p>
+<p class="transcript-line"><span class="timestamp">[28:59]</span> more.</p>
+<p class="transcript-line"><span class="timestamp">[28:59]</span> Um, and making it smaller at scale and</p>
+<p class="transcript-line"><span class="timestamp">[29:03]</span> distributing allows whoever is the</p>
+<p class="transcript-line"><span class="timestamp">[29:05]</span> actual user, them finding whatever power</p>
+<p class="transcript-line"><span class="timestamp">[29:08]</span> they need and then do their work if it's</p>
+<p class="transcript-line"><span class="timestamp">[29:11]</span> feasible. Now, going to the part about</p>
+<p class="transcript-line"><span class="timestamp">[29:13]</span> like uh whether it allows people to run</p>
+<p class="transcript-line"><span class="timestamp">[29:17]</span> their own thing and be responsible about</p>
+<p class="transcript-line"><span class="timestamp">[29:19]</span> their usage. As I said like</p>
+<p class="transcript-line"><span class="timestamp">[29:20]</span> sustainability depends on where you get</p>
+<p class="transcript-line"><span class="timestamp">[29:22]</span> your power and energy from. you could</p>
+<p class="transcript-line"><span class="timestamp">[29:24]</span> decide that okay I don't need to</p>
+<p class="transcript-line"><span class="timestamp">[29:26]</span> generate my image with two cat ears and</p>
+<p class="transcript-line"><span class="timestamp">[29:28]</span> then uh that could be something but I</p>
+<p class="transcript-line"><span class="timestamp">[29:30]</span> wouldn't put all of it onto individual</p>
+<p class="transcript-line"><span class="timestamp">[29:32]</span> users because that was has happened in</p>
+<p class="transcript-line"><span class="timestamp">[29:34]</span> many different iterations of similar</p>
+<p class="transcript-line"><span class="timestamp">[29:36]</span> discussion is that oh people should be</p>
+<p class="transcript-line"><span class="timestamp">[29:38]</span> doing that and people should be doing</p>
+<p class="transcript-line"><span class="timestamp">[29:39]</span> this and then everything will be fine</p>
+<p class="transcript-line"><span class="timestamp">[29:41]</span> whereas there are uh sort of other ways</p>
+<p class="transcript-line"><span class="timestamp">[29:44]</span> perhaps to fix the problem excuse me so</p>
+<p class="transcript-line"><span class="timestamp">[29:47]</span> when uh it gets down to people and them</p>
+<p class="transcript-line"><span class="timestamp">[29:50]</span> running models on their phones laptops</p>
+<p class="transcript-line"><span class="timestamp">[29:53]</span> local server server or local collection</p>
+<p class="transcript-line"><span class="timestamp">[29:55]</span> of servers. It depends on what kind of</p>
+<p class="transcript-line"><span class="timestamp">[29:58]</span> task they are trying to do and sort of</p>
+<p class="transcript-line"><span class="timestamp">[30:00]</span> whether there are models that are</p>
+<p class="transcript-line"><span class="timestamp">[30:01]</span> capable. Typically when you want to run</p>
+<p class="transcript-line"><span class="timestamp">[30:05]</span> on smaller and smaller devices that may</p>
+<p class="transcript-line"><span class="timestamp">[30:08]</span> take consume less and less energy or</p>
+<p class="transcript-line"><span class="timestamp">[30:10]</span> take longer u you have to make the model</p>
+<p class="transcript-line"><span class="timestamp">[30:14]</span> smaller so they fit and the computation</p>
+<p class="transcript-line"><span class="timestamp">[30:17]</span> can be performed and there is no free</p>
+<p class="transcript-line"><span class="timestamp">[30:19]</span> lunch. So when you make the model</p>
+<p class="transcript-line"><span class="timestamp">[30:20]</span> smaller either by quantization, pruning,</p>
+<p class="transcript-line"><span class="timestamp">[30:23]</span> their quality slowly goes down. For a</p>
+<p class="transcript-line"><span class="timestamp">[30:26]</span> bunch of different kind of tasks, it may</p>
+<p class="transcript-line"><span class="timestamp">[30:28]</span> be fine that the model is still</p>
+<p class="transcript-line"><span class="timestamp">[30:29]</span> performing well that on my phone it can</p>
+<p class="transcript-line"><span class="timestamp">[30:32]</span> put some cat ears on my head. Uh but uh</p>
+<p class="transcript-line"><span class="timestamp">[30:35]</span> for other tasks, it may not be able to</p>
+<p class="transcript-line"><span class="timestamp">[30:38]</span> do that. And like without naming like</p>
+<p class="transcript-line"><span class="timestamp">[30:41]</span> phone names like different kinds of</p>
+<p class="transcript-line"><span class="timestamp">[30:43]</span> phone, you will see okay, they will say</p>
+<p class="transcript-line"><span class="timestamp">[30:44]</span> this cannot be done sort of locally. do</p>
+<p class="transcript-line"><span class="timestamp">[30:47]</span> you want to send it to the cloud</p>
+<p class="transcript-line"><span class="timestamp">[30:48]</span> otherwise like they cannot run it</p>
+<p class="transcript-line"><span class="timestamp">[30:50]</span> locally. So not all models or or all</p>
+<p class="transcript-line"><span class="timestamp">[30:52]</span> tasks can be performed on the model. So</p>
+<p class="transcript-line"><span class="timestamp">[30:55]</span> it's sort of again um there is no short</p>
+<p class="transcript-line"><span class="timestamp">[30:58]</span> answer that yes or no. Uh but uh it's</p>
+<p class="transcript-line"><span class="timestamp">[31:02]</span> again a lot of nuance thing happening</p>
+<p class="transcript-line"><span class="timestamp">[31:05]</span> but the short part is local does not</p>
+<p class="transcript-line"><span class="timestamp">[31:07]</span> automatically make something sustainable</p>
+<p class="transcript-line"><span class="timestamp">[31:09]</span> and data center also</p>
+<p class="transcript-line"><span class="timestamp">[31:11]</span> automatically doesn't make something</p>
+<p class="transcript-line"><span class="timestamp">[31:12]</span> unsustainable. Um</p>
+<p class="transcript-line"><span class="timestamp">[31:14]</span> it's it depends on the sources of power</p>
+<p class="transcript-line"><span class="timestamp">[31:16]</span> and energy</p>
+<p class="transcript-line"><span class="timestamp">[31:18]</span> but in a way</p>
+<p class="transcript-line"><span class="timestamp">[31:20]</span> companies</p>
+<p class="transcript-line"><span class="timestamp">[31:21]</span> individuals are clearly you know like</p>
+<p class="transcript-line"><span class="timestamp">[31:25]</span> you said I think Sophie and I have</p>
+<p class="transcript-line"><span class="timestamp">[31:27]</span> talked about this a lot we don't really</p>
+<p class="transcript-line"><span class="timestamp">[31:29]</span> believe that it should be the individual</p>
+<p class="transcript-line"><span class="timestamp">[31:31]</span> the individuals should take</p>
+<p class="transcript-line"><span class="timestamp">[31:32]</span> responsibility to find sustainable ways</p>
+<p class="transcript-line"><span class="timestamp">[31:35]</span> to use AI and I I think that they will</p>
+<p class="transcript-line"><span class="timestamp">[31:37]</span> and it's not wrong to to seek that out</p>
+<p class="transcript-line"><span class="timestamp">[31:40]</span> but I think you know it's a slippery</p>
+<p class="transcript-line"><span class="timestamp">[31:43]</span> slope to just leave it to individual</p>
+<p class="transcript-line"><span class="timestamp">[31:45]</span> users to try to understand all the</p>
+<p class="transcript-line"><span class="timestamp">[31:48]</span> models and the size of all the models to</p>
+<p class="transcript-line"><span class="timestamp">[31:50]</span> decide which one is more efficient to</p>
+<p class="transcript-line"><span class="timestamp">[31:52]</span> use in a given task. It's very hard for</p>
+<p class="transcript-line"><span class="timestamp">[31:54]</span> the individual to do that. But at the</p>
+<p class="transcript-line"><span class="timestamp">[31:56]</span> same time, it feels like companies</p>
+<p class="transcript-line"><span class="timestamp">[31:59]</span> should also be in would be incentivized</p>
+<p class="transcript-line"><span class="timestamp">[32:01]</span> to get down or like improve energy</p>
+<p class="transcript-line"><span class="timestamp">[32:04]</span> efficiency because it would cost less.</p>
+<p class="transcript-line"><span class="timestamp">[32:07]</span> But the kind of speed and scale that</p>
+<p class="transcript-line"><span class="timestamp">[32:10]</span> they're moving at seems like that's not</p>
+<p class="transcript-line"><span class="timestamp">[32:13]</span> their top priority. It's like we'll</p>
+<p class="transcript-line"><span class="timestamp">[32:16]</span> leave it to the researchers like Dr.</p>
+<p class="transcript-line"><span class="timestamp">[32:17]</span> Chowy to figure that out for us and</p>
+<p class="transcript-line"><span class="timestamp">[32:19]</span> he'll call us when he's got a got a</p>
+<p class="transcript-line"><span class="timestamp">[32:21]</span> solution. Meanwhile, we've got to build</p>
+<p class="transcript-line"><span class="timestamp">[32:22]</span> and build and build as fast as we can.</p>
+<p class="transcript-line"><span class="timestamp">[32:25]</span> Is is this a s is this a case when</p>
+<p class="transcript-line"><span class="timestamp">[32:27]</span> they're dep prioritizing energy</p>
+<p class="transcript-line"><span class="timestamp">[32:31]</span> efficiency</p>
+<p class="transcript-line"><span class="timestamp">[32:32]</span> uh simply to</p>
+<p class="transcript-line"><span class="timestamp">[32:35]</span> just try and catch up as much as</p>
+<p class="transcript-line"><span class="timestamp">[32:37]</span> possible?</p>
+<p class="transcript-line"><span class="timestamp">[32:38]</span> I I just want to jump in because I don't</p>
+<p class="transcript-line"><span class="timestamp">[32:40]</span> know if either of you Dr. Chowra, you</p>
+<p class="transcript-line"><span class="timestamp">[32:43]</span> sound very busy, so you're probably not</p>
+<p class="transcript-line"><span class="timestamp">[32:45]</span> on social media [laughter] very much.</p>
+<p class="transcript-line"><span class="timestamp">[32:47]</span> But there's a there's a real there's a</p>
+<p class="transcript-line"><span class="timestamp">[32:50]</span> real that's going viral at the moment</p>
+<p class="transcript-line"><span class="timestamp">[32:53]</span> that a couple of my friends have sent to</p>
+<p class="transcript-line"><span class="timestamp">[32:54]</span> me in my DM saying, "Is this true?" And</p>
+<p class="transcript-line"><span class="timestamp">[32:57]</span> I said, "I think maybe, but I don't</p>
+<p class="transcript-line"><span class="timestamp">[33:00]</span> know." Anyway, the real is a girl. It's</p>
+<p class="transcript-line"><span class="timestamp">[33:03]</span> a just a just a girl saying the reason</p>
+<p class="transcript-line"><span class="timestamp">[33:07]</span> why data centers use so much energy is</p>
+<p class="transcript-line"><span class="timestamp">[33:12]</span> because they are use or so much water</p>
+<p class="transcript-line"><span class="timestamp">[33:15]</span> sorry the reason why data centers use so</p>
+<p class="transcript-line"><span class="timestamp">[33:17]</span> much water is for cooling and they could</p>
+<p class="transcript-line"><span class="timestamp">[33:21]</span> do this a different way but this is the</p>
+<p class="transcript-line"><span class="timestamp">[33:24]</span> fastest way to do it essentially the</p>
+<p class="transcript-line"><span class="timestamp">[33:26]</span> real has sort of gone viral because</p>
+<p class="transcript-line"><span class="timestamp">[33:27]</span> she's you know it's all about getting</p>
+<p class="transcript-line"><span class="timestamp">[33:29]</span> clicks and stuff but it's sort of she's</p>
+<p class="transcript-line"><span class="timestamp">[33:32]</span> sort of saying they could do this</p>
+<p class="transcript-line"><span class="timestamp">[33:34]</span> without using so much water, but it</p>
+<p class="transcript-line"><span class="timestamp">[33:36]</span> would be it would take more time. It</p>
+<p class="transcript-line"><span class="timestamp">[33:39]</span> would be harder to do it that way. So</p>
+<p class="transcript-line"><span class="timestamp">[33:41]</span> instead, these, you know, oluts are just</p>
+<p class="transcript-line"><span class="timestamp">[33:44]</span> destroying our environment because it's</p>
+<p class="transcript-line"><span class="timestamp">[33:45]</span> the fastest, easiest way is by using</p>
+<p class="transcript-line"><span class="timestamp">[33:48]</span> water to cool the data centers. Is that</p>
+<p class="transcript-line"><span class="timestamp">[33:53]</span> true?</p>
+<p class="transcript-line"><span class="timestamp">[33:56]</span> Yeah. So there there's a lot of</p>
+<p class="transcript-line"><span class="timestamp">[33:58]</span> questions. Again, there are at least two</p>
+<p class="transcript-line"><span class="timestamp">[33:59]</span> different questions. No, it's okay.</p>
+<p class="transcript-line"><span class="timestamp">[34:01]</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[34:01]</span> So one about energy and I will come to</p>
+<p class="transcript-line"><span class="timestamp">[34:03]</span> water. I'm not a water expert but I will</p>
+<p class="transcript-line"><span class="timestamp">[34:05]</span> come there.</p>
+<p class="transcript-line"><span class="timestamp">[34:06]</span> Um</p>
+<p class="transcript-line"><span class="timestamp">[34:07]</span> on the energy side now I have to go back</p>
+<p class="transcript-line"><span class="timestamp">[34:11]</span> inside my head. See what was the</p>
+<p class="transcript-line"><span class="timestamp">[34:12]</span> question?</p>
+<p class="transcript-line"><span class="timestamp">[34:13]</span> Sorry. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[34:15]</span> Oh yeah yeah yeah. I remembered now. Um</p>
+<p class="transcript-line"><span class="timestamp">[34:18]</span> like are these companies uh like not</p>
+<p class="transcript-line"><span class="timestamp">[34:20]</span> caring about energy and just building</p>
+<p class="transcript-line"><span class="timestamp">[34:21]</span> out fast? So energy efficiency is</p>
+<p class="transcript-line"><span class="timestamp">[34:24]</span> perfectly aligned with all of their</p>
+<p class="transcript-line"><span class="timestamp">[34:26]</span> incentives because uh because uh they</p>
+<p class="transcript-line"><span class="timestamp">[34:29]</span> have to pay for electricity and even if</p>
+<p class="transcript-line"><span class="timestamp">[34:31]</span> even if they are not really worried</p>
+<p class="transcript-line"><span class="timestamp">[34:33]</span> about electricity honestly uh because uh</p>
+<p class="transcript-line"><span class="timestamp">[34:36]</span> they have to worry about electricity</p>
+<p class="transcript-line"><span class="timestamp">[34:38]</span> because or how much energy they are</p>
+<p class="transcript-line"><span class="timestamp">[34:40]</span> consuming because they don't have enough</p>
+<p class="transcript-line"><span class="timestamp">[34:41]</span> power to build more or as much as they</p>
+<p class="transcript-line"><span class="timestamp">[34:44]</span> want to. So if things are more energy</p>
+<p class="transcript-line"><span class="timestamp">[34:46]</span> efficient and say two times energy</p>
+<p class="transcript-line"><span class="timestamp">[34:48]</span> efficient they could do two times the</p>
+<p class="transcript-line"><span class="timestamp">[34:50]</span> work within the same power that they</p>
+<p class="transcript-line"><span class="timestamp">[34:53]</span> have allocated. So uh like one way of</p>
+<p class="transcript-line"><span class="timestamp">[34:56]</span> think about some of our optimization</p>
+<p class="transcript-line"><span class="timestamp">[34:58]</span> work that we do I talked about the ML</p>
+<p class="transcript-line"><span class="timestamp">[35:00]</span> energy benchmark and leaderboard we</p>
+<p class="transcript-line"><span class="timestamp">[35:02]</span> measure but the other part is uh</p>
+<p class="transcript-line"><span class="timestamp">[35:04]</span> optimizing and reducing energy</p>
+<p class="transcript-line"><span class="timestamp">[35:06]</span> consumption. So what we've been doing we</p>
+<p class="transcript-line"><span class="timestamp">[35:08]</span> have shown that you can train these</p>
+<p class="transcript-line"><span class="timestamp">[35:09]</span> gigantic models and and up to like with</p>
+<p class="transcript-line"><span class="timestamp">[35:12]</span> 50% energy I mean it's just you can</p>
+<p class="transcript-line"><span class="timestamp">[35:16]</span> train two things with the same amount of</p>
+<p class="transcript-line"><span class="timestamp">[35:18]</span> energy that you are spending today and</p>
+<p class="transcript-line"><span class="timestamp">[35:21]</span> uh this is aligned with their goal</p>
+<p class="transcript-line"><span class="timestamp">[35:25]</span> because uh if they could build more data</p>
+<p class="transcript-line"><span class="timestamp">[35:27]</span> centers they could train more and do</p>
+<p class="transcript-line"><span class="timestamp">[35:29]</span> inference more but it's the same thing</p>
+<p class="transcript-line"><span class="timestamp">[35:31]</span> is also true if they could put more work</p>
+<p class="transcript-line"><span class="timestamp">[35:33]</span> in the same data centers they could</p>
+<p class="transcript-line"><span class="timestamp">[35:35]</span> still I know do double the work and</p>
+<p class="transcript-line"><span class="timestamp">[35:37]</span> serve double the people and so they are</p>
+<p class="transcript-line"><span class="timestamp">[35:39]</span> perfectly sort of aligned and all of</p>
+<p class="transcript-line"><span class="timestamp">[35:41]</span> these companies as far as I know are</p>
+<p class="transcript-line"><span class="timestamp">[35:43]</span> working very diligently to increase the</p>
+<p class="transcript-line"><span class="timestamp">[35:45]</span> energy efficiency of their whole stack.</p>
+<p class="transcript-line"><span class="timestamp">[35:48]</span> It could be for saving the world but at</p>
+<p class="transcript-line"><span class="timestamp">[35:51]</span> a minimum is to sort of make themselves</p>
+<p class="transcript-line"><span class="timestamp">[35:54]</span> uh more profitable. The good part here</p>
+<p class="transcript-line"><span class="timestamp">[35:56]</span> is that saving the world and making them</p>
+<p class="transcript-line"><span class="timestamp">[35:58]</span> profitable are sort of aligned in the</p>
+<p class="transcript-line"><span class="timestamp">[36:00]</span> sense that if you think reducing energy</p>
+<p class="transcript-line"><span class="timestamp">[36:03]</span> will save the world. Um but when we talk</p>
+<p class="transcript-line"><span class="timestamp">[36:06]</span> about reducing energy we talk about per</p>
+<p class="transcript-line"><span class="timestamp">[36:08]</span> unit basis when I said I can or our work</p>
+<p class="transcript-line"><span class="timestamp">[36:12]</span> can up to 50% reduction provide up to</p>
+<p class="transcript-line"><span class="timestamp">[36:14]</span> 50% reduction of energy it's training of</p>
+<p class="transcript-line"><span class="timestamp">[36:17]</span> one thing but then uh it's very likely</p>
+<p class="transcript-line"><span class="timestamp">[36:20]</span> instead of training one thing then they</p>
+<p class="transcript-line"><span class="timestamp">[36:21]</span> will say okay now I got 50% energy lying</p>
+<p class="transcript-line"><span class="timestamp">[36:23]</span> down let's train two uh and so the</p>
+<p class="transcript-line"><span class="timestamp">[36:26]</span> energy on the aggregate is not really</p>
+<p class="transcript-line"><span class="timestamp">[36:28]</span> saved</p>
+<p class="transcript-line"><span class="timestamp">[36:29]</span> uh but even though par request is</p>
+<p class="transcript-line"><span class="timestamp">[36:31]</span> getting more efficient so energy</p>
+<p class="transcript-line"><span class="timestamp">[36:32]</span> efficiency allows allows people to do</p>
+<p class="transcript-line"><span class="timestamp">[36:35]</span> more or any kind of efficiency allows</p>
+<p class="transcript-line"><span class="timestamp">[36:37]</span> people to do more with the fixed amount</p>
+<p class="transcript-line"><span class="timestamp">[36:39]</span> of resource they have but it doesn't</p>
+<p class="transcript-line"><span class="timestamp">[36:42]</span> necessarily sort of force um or</p>
+<p class="transcript-line"><span class="timestamp">[36:45]</span> guarantee that the total will stay the</p>
+<p class="transcript-line"><span class="timestamp">[36:49]</span> same or total will go down. If anything,</p>
+<p class="transcript-line"><span class="timestamp">[36:51]</span> Jevans paradox, I don't know if you're</p>
+<p class="transcript-line"><span class="timestamp">[36:53]</span> familiar, some guy named Jevans many</p>
+<p class="transcript-line"><span class="timestamp">[36:54]</span> years ago, um, and and he's a famous</p>
+<p class="transcript-line"><span class="timestamp">[36:58]</span> person, he sort of observed this and now</p>
+<p class="transcript-line"><span class="timestamp">[37:00]</span> it's a paradox which says the more</p>
+<p class="transcript-line"><span class="timestamp">[37:01]</span> something become efficient, the more</p>
+<p class="transcript-line"><span class="timestamp">[37:03]</span> people use it. So making things</p>
+<p class="transcript-line"><span class="timestamp">[37:06]</span> efficient will only lead to things</p>
+<p class="transcript-line"><span class="timestamp">[37:08]</span> becoming cheaper and when things get</p>
+<p class="transcript-line"><span class="timestamp">[37:11]</span> cheaper, we buy more of it. So consumers</p>
+<p class="transcript-line"><span class="timestamp">[37:14]</span> will go out and buy and they will feel</p>
+<p class="transcript-line"><span class="timestamp">[37:17]</span> like there is more demand. So we'll back</p>
+<p class="transcript-line"><span class="timestamp">[37:19]</span> to the same thing again. We need to</p>
+<p class="transcript-line"><span class="timestamp">[37:20]</span> build more data centers because now</p>
+<p class="transcript-line"><span class="timestamp">[37:21]</span> demand is even higher. Now should it be</p>
+<p class="transcript-line"><span class="timestamp">[37:24]</span> left out to the users? I want to clarify</p>
+<p class="transcript-line"><span class="timestamp">[37:27]</span> that I meant it shouldn't be only on</p>
+<p class="transcript-line"><span class="timestamp">[37:30]</span> users or also not only on I don't know</p>
+<p class="transcript-line"><span class="timestamp">[37:33]</span> anybody. Everybody has to play their</p>
+<p class="transcript-line"><span class="timestamp">[37:35]</span> part. Data center owners have sort of a</p>
+<p class="transcript-line"><span class="timestamp">[37:38]</span> centralized view of what they can do. On</p>
+<p class="transcript-line"><span class="timestamp">[37:41]</span> the other hand, users have to figure out</p>
+<p class="transcript-line"><span class="timestamp">[37:43]</span> what they want to use. And the</p>
+<p class="transcript-line"><span class="timestamp">[37:45]</span> developers in the middle who are</p>
+<p class="transcript-line"><span class="timestamp">[37:47]</span> building services on top of AI, they</p>
+<p class="transcript-line"><span class="timestamp">[37:48]</span> need to think about sort of when to use</p>
+<p class="transcript-line"><span class="timestamp">[37:52]</span> it and when not to use it and to use it</p>
+<p class="transcript-line"><span class="timestamp">[37:54]</span> in a way that makes sense both</p>
+<p class="transcript-line"><span class="timestamp">[37:56]</span> economically and otherwise. And I think</p>
+<p class="transcript-line"><span class="timestamp">[37:58]</span> people are slowly getting to the</p>
+<p class="transcript-line"><span class="timestamp">[38:00]</span> realization is that even without</p>
+<p class="transcript-line"><span class="timestamp">[38:01]</span> anything if you just throw AI without</p>
+<p class="transcript-line"><span class="timestamp">[38:03]</span> thinking one it doesn't solve any</p>
+<p class="transcript-line"><span class="timestamp">[38:05]</span> problem uh because it has to have a</p>
+<p class="transcript-line"><span class="timestamp">[38:08]</span> well- definfined goal. Uh the other part</p>
+<p class="transcript-line"><span class="timestamp">[38:10]</span> is that uh it also is not cost effective</p>
+<p class="transcript-line"><span class="timestamp">[38:13]</span> because AI is very expensive just from</p>
+<p class="transcript-line"><span class="timestamp">[38:15]</span> sort of dollar point of view and so all</p>
+<p class="transcript-line"><span class="timestamp">[38:18]</span> of these things are in play and I think</p>
+<p class="transcript-line"><span class="timestamp">[38:20]</span> all of these big companies I know some</p>
+<p class="transcript-line"><span class="timestamp">[38:22]</span> of the researchers who are like similar</p>
+<p class="transcript-line"><span class="timestamp">[38:24]</span> researchers as I am but they're just</p>
+<p class="transcript-line"><span class="timestamp">[38:26]</span> inside that they are doing similar work</p>
+<p class="transcript-line"><span class="timestamp">[38:28]</span> as we are trying to do and they are</p>
+<p class="transcript-line"><span class="timestamp">[38:30]</span> trying to make things more efficient.</p>
+<p class="transcript-line"><span class="timestamp">[38:31]</span> It's just that yeah more efficient leads</p>
+<p class="transcript-line"><span class="timestamp">[38:33]</span> to more usage. So there is no way of</p>
+<p class="transcript-line"><span class="timestamp">[38:36]</span> escaping Jeff's paradox. So far</p>
+<p class="transcript-line"><span class="timestamp">[38:39]</span> you would all uh and we also know that</p>
+<p class="transcript-line"><span class="timestamp">[38:41]</span> in some models</p>
+<p class="transcript-line"><span class="timestamp">[38:44]</span> which now I'm realizing I should</p>
+<p class="transcript-line"><span class="timestamp">[38:45]</span> probably be more sustainable but it</p>
+<p class="transcript-line"><span class="timestamp">[38:47]</span> decid you know switching my model and</p>
+<p class="transcript-line"><span class="timestamp">[38:49]</span> claude I'm like I've got it jacked up to</p>
+<p class="transcript-line"><span class="timestamp">[38:52]</span> the highest thing for all prompts I</p>
+<p class="transcript-line"><span class="timestamp">[38:54]</span> should probably fix that at some point.</p>
+<p class="transcript-line"><span class="timestamp">[38:57]</span> Maybe it was Chad GPT was routing my my</p>
+<p class="transcript-line"><span class="timestamp">[39:00]</span> prompts to</p>
+<p class="transcript-line"><span class="timestamp">[39:02]</span> yes</p>
+<p class="transcript-line"><span class="timestamp">[39:02]</span> smaller models if I was asking a simple</p>
+<p class="transcript-line"><span class="timestamp">[39:04]</span> question versus a large question</p>
+<p class="transcript-line"><span class="timestamp">[39:08]</span> and that's I'm sure some people hate</p>
+<p class="transcript-line"><span class="timestamp">[39:11]</span> that right some people are</p>
+<p class="transcript-line"><span class="timestamp">[39:12]</span> some people hate that yeah</p>
+<p class="transcript-line"><span class="timestamp">[39:13]</span> yeah and I'm sure some people are like</p>
+<p class="transcript-line"><span class="timestamp">[39:15]</span> no that's great I would prefer you you</p>
+<p class="transcript-line"><span class="timestamp">[39:18]</span> know use the most efficient model how do</p>
+<p class="transcript-line"><span class="timestamp">[39:20]</span> we what is the it feels like a design</p>
+<p class="transcript-line"><span class="timestamp">[39:23]</span> issue how do we help the user make the</p>
+<p class="transcript-line"><span class="timestamp">[39:26]</span> right decision</p>
+<p class="transcript-line"><span class="timestamp">[39:27]</span> How do we, you know, not just leave it</p>
+<p class="transcript-line"><span class="timestamp">[39:30]</span> up to the company to decide how</p>
+<p class="transcript-line"><span class="timestamp">[39:31]</span> important our prompt is and how much</p>
+<p class="transcript-line"><span class="timestamp">[39:34]</span> power it deserves? Like that's that's</p>
+<p class="transcript-line"><span class="timestamp">[39:36]</span> quite a design problem uh to solve as we</p>
+<p class="transcript-line"><span class="timestamp">[39:39]</span> we explore this.</p>
+<p class="transcript-line"><span class="timestamp">[39:41]</span> It is a difficult problem because yeah,</p>
+<p class="transcript-line"><span class="timestamp">[39:43]</span> everybody would want an automated</p>
+<p class="transcript-line"><span class="timestamp">[39:44]</span> solution that works perfectly all the</p>
+<p class="transcript-line"><span class="timestamp">[39:46]</span> time. Uh but then like uh one time it</p>
+<p class="transcript-line"><span class="timestamp">[39:49]</span> doesn't work then we sort of including</p>
+<p class="transcript-line"><span class="timestamp">[39:51]</span> myself behave like okay it never worked</p>
+<p class="transcript-line"><span class="timestamp">[39:53]</span> well ever [laughter] and then we get</p>
+<p class="transcript-line"><span class="timestamp">[39:55]</span> mad. Uh but it's not the case. No most</p>
+<p class="transcript-line"><span class="timestamp">[39:58]</span> of the time it works very well like that</p>
+<p class="transcript-line"><span class="timestamp">[40:00]</span> one or two responses where it's behaving</p>
+<p class="transcript-line"><span class="timestamp">[40:02]</span> a little bit oddly then we feel like</p>
+<p class="transcript-line"><span class="timestamp">[40:04]</span> okay I need to do it uh manually. I mean</p>
+<p class="transcript-line"><span class="timestamp">[40:06]</span> that could be one okay it doesn't work.</p>
+<p class="transcript-line"><span class="timestamp">[40:08]</span> So you go manually change it and say</p>
+<p class="transcript-line"><span class="timestamp">[40:10]</span> don't do auto I want exactly this model</p>
+<p class="transcript-line"><span class="timestamp">[40:12]</span> to respond that. The other option of</p>
+<p class="transcript-line"><span class="timestamp">[40:14]</span> course is the other extreme. every query</p>
+<p class="transcript-line"><span class="timestamp">[40:16]</span> you think about it okay what do I need</p>
+<p class="transcript-line"><span class="timestamp">[40:18]</span> but the problem here is that even there</p>
+<p class="transcript-line"><span class="timestamp">[40:20]</span> there is no guarantee you pick a model</p>
+<p class="transcript-line"><span class="timestamp">[40:22]</span> and you know it worked I don't know as</p>
+<p class="transcript-line"><span class="timestamp">[40:24]</span> good most of the time there's no</p>
+<p class="transcript-line"><span class="timestamp">[40:26]</span> guarantee it's going to work as good</p>
+<p class="transcript-line"><span class="timestamp">[40:28]</span> this time so because uh AI models like</p>
+<p class="transcript-line"><span class="timestamp">[40:31]</span> the LMS that we have they're</p>
+<p class="transcript-line"><span class="timestamp">[40:32]</span> probabilistic so</p>
+<p class="transcript-line"><span class="timestamp">[40:36]</span> it work 100% of the time when it works</p>
+<p class="transcript-line"><span class="timestamp">[40:39]</span> when it doesn't work uh it doesn't so</p>
+<p class="transcript-line"><span class="timestamp">[40:41]</span> it's it's sort of very as you said</p>
+<p class="transcript-line"><span class="timestamp">[40:43]</span> difficult design problem to fix Um</p>
+<p class="transcript-line"><span class="timestamp">[40:46]</span> but uh I think um if users had a little</p>
+<p class="transcript-line"><span class="timestamp">[40:49]</span> bit more room u and as you said like not</p>
+<p class="transcript-line"><span class="timestamp">[40:53]</span> always jack things up to the highest</p>
+<p class="transcript-line"><span class="timestamp">[40:55]</span> they could get things done. Um but I</p>
+<p class="transcript-line"><span class="timestamp">[40:58]</span> think a good starting point could have</p>
+<p class="transcript-line"><span class="timestamp">[40:59]</span> been sort of giving out which is</p>
+<p class="transcript-line"><span class="timestamp">[41:02]</span> something we hope that eventually people</p>
+<p class="transcript-line"><span class="timestamp">[41:03]</span> will do but hasn't happened yet that</p>
+<p class="transcript-line"><span class="timestamp">[41:05]</span> when you do a like uh interaction or do</p>
+<p class="transcript-line"><span class="timestamp">[41:08]</span> a query you will get some numbers that</p>
+<p class="transcript-line"><span class="timestamp">[41:11]</span> shows okay this consume this many</p>
+<p class="transcript-line"><span class="timestamp">[41:13]</span> jewels. Uh initially people wouldn't</p>
+<p class="transcript-line"><span class="timestamp">[41:15]</span> know like what does jewel even mean or</p>
+<p class="transcript-line"><span class="timestamp">[41:17]</span> how many jewels is too many jewels. But</p>
+<p class="transcript-line"><span class="timestamp">[41:19]</span> then even if you don't do anything just</p>
+<p class="transcript-line"><span class="timestamp">[41:21]</span> let it go they will know okay it used to</p>
+<p class="transcript-line"><span class="timestamp">[41:23]</span> take 60 jewles 60 jewles suddenly 600</p>
+<p class="transcript-line"><span class="timestamp">[41:25]</span> jewles like why is it that no and then</p>
+<p class="transcript-line"><span class="timestamp">[41:28]</span> people will ask questions and I think</p>
+<p class="transcript-line"><span class="timestamp">[41:30]</span> they will do some regulation themselves</p>
+<p class="transcript-line"><span class="timestamp">[41:32]</span> and when that kind of information has to</p>
+<p class="transcript-line"><span class="timestamp">[41:35]</span> be sort of exposed then um the companies</p>
+<p class="transcript-line"><span class="timestamp">[41:40]</span> will also have to think about it but as</p>
+<p class="transcript-line"><span class="timestamp">[41:43]</span> I said at the beginning of um this chat</p>
+<p class="transcript-line"><span class="timestamp">[41:46]</span> we started like uh there's an incentive</p>
+<p class="transcript-line"><span class="timestamp">[41:49]</span> ive mismatch in terms of</p>
+<p class="transcript-line"><span class="timestamp">[41:50]</span> competitiveness, in terms of lack of</p>
+<p class="transcript-line"><span class="timestamp">[41:52]</span> requirements and also this worry that</p>
+<p class="transcript-line"><span class="timestamp">[41:56]</span> people might misconstrue</p>
+<p class="transcript-line"><span class="timestamp">[41:59]</span> the numbers and uh you will think you</p>
+<p class="transcript-line"><span class="timestamp">[42:02]</span> gave the same prompt but maybe couple</p>
+<p class="transcript-line"><span class="timestamp">[42:03]</span> words are different and that led to two</p>
+<p class="transcript-line"><span class="timestamp">[42:06]</span> different models behaving like okay an</p>
+<p class="transcript-line"><span class="timestamp">[42:08]</span> order of magnitude difference in jewel</p>
+<p class="transcript-line"><span class="timestamp">[42:10]</span> then you will just unilaterally say X is</p>
+<p class="transcript-line"><span class="timestamp">[42:12]</span> bad or Y is bad I mean</p>
+<p class="transcript-line"><span class="timestamp">[42:15]</span> Y and Z is bad X is a real name nowadays</p>
+<p class="transcript-line"><span class="timestamp">[42:17]</span> so Y is bad and Z is bad. Um and and and</p>
+<p class="transcript-line"><span class="timestamp">[42:22]</span> it could be um sort of confusing. Um we</p>
+<p class="transcript-line"><span class="timestamp">[42:25]</span> are stuck with where we are. Um</p>
+<p class="transcript-line"><span class="timestamp">[42:27]</span> yeah,</p>
+<p class="transcript-line"><span class="timestamp">[42:28]</span> until someone comes up with a better</p>
+<p class="transcript-line"><span class="timestamp">[42:29]</span> solution.</p>
+<p class="transcript-line"><span class="timestamp">[42:30]</span> I mean Claude does</p>
+<p class="transcript-line"><span class="timestamp">[42:32]</span> have this thing going on where if you</p>
+<p class="transcript-line"><span class="timestamp">[42:34]</span> use use it for too long, it will tell</p>
+<p class="transcript-line"><span class="timestamp">[42:35]</span> you to take a nap. That's been happening</p>
+<p class="transcript-line"><span class="timestamp">[42:37]</span> to users is that Claude will say like</p>
+<p class="transcript-line"><span class="timestamp">[42:39]</span> you need to take a nap. And it's kind of</p>
+<p class="transcript-line"><span class="timestamp">[42:41]</span> a great energy metaphor. Um we all need</p>
+<p class="transcript-line"><span class="timestamp">[42:43]</span> to be more sustainable with our energy.</p>
+<p class="transcript-line"><span class="timestamp">[42:46]</span> We talked about a paper that came out um</p>
+<p class="transcript-line"><span class="timestamp">[42:48]</span> from Sarah Hooker and she kind of talked</p>
+<p class="transcript-line"><span class="timestamp">[42:51]</span> about how models are getting not not</p>
+<p class="transcript-line"><span class="timestamp">[42:53]</span> necessarily in energy use but in um or</p>
+<p class="transcript-line"><span class="timestamp">[42:56]</span> hardware use but the models themselves</p>
+<p class="transcript-line"><span class="timestamp">[42:58]</span> are smaller models are starting to catch</p>
+<p class="transcript-line"><span class="timestamp">[43:00]</span> up with bigger models on several tasks.</p>
+<p class="transcript-line"><span class="timestamp">[43:03]</span> And if you look at the the progress in</p>
+<p class="transcript-line"><span class="timestamp">[43:06]</span> which these open- source model smaller</p>
+<p class="transcript-line"><span class="timestamp">[43:09]</span> models are getting closer and closer to</p>
+<p class="transcript-line"><span class="timestamp">[43:11]</span> these benchmarks of bigger models. Do</p>
+<p class="transcript-line"><span class="timestamp">[43:15]</span> you see as the technology progresses, do</p>
+<p class="transcript-line"><span class="timestamp">[43:18]</span> you see a point where we kind of meet</p>
+<p class="transcript-line"><span class="timestamp">[43:20]</span> this uh point where</p>
+<p class="transcript-line"><span class="timestamp">[43:26]</span> models kind of all start to look the</p>
+<p class="transcript-line"><span class="timestamp">[43:27]</span> same and maybe it's just a matter of</p>
+<p class="transcript-line"><span class="timestamp">[43:30]</span> different companies using different</p>
+<p class="transcript-line"><span class="timestamp">[43:32]</span> models and through that those can get</p>
+<p class="transcript-line"><span class="timestamp">[43:35]</span> smaller and more efficient. Like is</p>
+<p class="transcript-line"><span class="timestamp">[43:36]</span> there a world where</p>
+<p class="transcript-line"><span class="timestamp">[43:39]</span> it's not going to be about picking the</p>
+<p class="transcript-line"><span class="timestamp">[43:41]</span> like the more efficient model or the</p>
+<p class="transcript-line"><span class="timestamp">[43:43]</span> crazy power hungry model, but all models</p>
+<p class="transcript-line"><span class="timestamp">[43:46]</span> will generally just keep getting smaller</p>
+<p class="transcript-line"><span class="timestamp">[43:48]</span> and less energy expensive.</p>
+<p class="transcript-line"><span class="timestamp">[43:51]</span> I mean, that's an idealistic world. Like</p>
+<p class="transcript-line"><span class="timestamp">[43:53]</span> even those companies that you're talking</p>
+<p class="transcript-line"><span class="timestamp">[43:54]</span> about they have big models they would</p>
+<p class="transcript-line"><span class="timestamp">[43:55]</span> also want that future so they could</p>
+<p class="transcript-line"><span class="timestamp">[43:58]</span> serve more users with whatever resources</p>
+<p class="transcript-line"><span class="timestamp">[44:01]</span> they have and uh sort of make their</p>
+<p class="transcript-line"><span class="timestamp">[44:04]</span> operational cost lower. Uh as I said the</p>
+<p class="transcript-line"><span class="timestamp">[44:07]</span> efficiency is energy efficiency is very</p>
+<p class="transcript-line"><span class="timestamp">[44:10]</span> much aligned with their profitability</p>
+<p class="transcript-line"><span class="timestamp">[44:11]</span> goals and if all the models converges I</p>
+<p class="transcript-line"><span class="timestamp">[44:14]</span> think regardless like the main</p>
+<p class="transcript-line"><span class="timestamp">[44:16]</span> difference is the data that are used to</p>
+<p class="transcript-line"><span class="timestamp">[44:19]</span> train the model. I mean models are</p>
+<p class="transcript-line"><span class="timestamp">[44:20]</span> different of course but at a very</p>
+<p class="transcript-line"><span class="timestamp">[44:22]</span> abstract level they are also very</p>
+<p class="transcript-line"><span class="timestamp">[44:24]</span> similar. They are all like based on sort</p>
+<p class="transcript-line"><span class="timestamp">[44:26]</span> of the same seminal research work from</p>
+<p class="transcript-line"><span class="timestamp">[44:29]</span> 10 years ago. I'm sure you have heard of</p>
+<p class="transcript-line"><span class="timestamp">[44:31]</span> like attention is all you need that</p>
+<p class="transcript-line"><span class="timestamp">[44:32]</span> paper that led to all this</p>
+<p class="transcript-line"><span class="timestamp">[44:34]</span> transformer-based model and which led to</p>
+<p class="transcript-line"><span class="timestamp">[44:36]</span> like this boom of all of this AI that</p>
+<p class="transcript-line"><span class="timestamp">[44:38]</span> we've been seeing and there's a lot of</p>
+<p class="transcript-line"><span class="timestamp">[44:40]</span> details of course but like the data</p>
+<p class="transcript-line"><span class="timestamp">[44:42]</span> dictates like and how they train what</p>
+<p class="transcript-line"><span class="timestamp">[44:45]</span> are the processes they are using to make</p>
+<p class="transcript-line"><span class="timestamp">[44:48]</span> uh one model I don't know better than</p>
+<p class="transcript-line"><span class="timestamp">[44:50]</span> the other one than their competitors and</p>
+<p class="transcript-line"><span class="timestamp">[44:52]</span> also in what form factor they sort of</p>
+<p class="transcript-line"><span class="timestamp">[44:55]</span> expose the model for example like uh</p>
+<p class="transcript-line"><span class="timestamp">[44:58]</span> clot code has been very success</p>
+<p class="transcript-line"><span class="timestamp">[45:00]</span> successful because the type of people</p>
+<p class="transcript-line"><span class="timestamp">[45:02]</span> they were targeting coders and such they</p>
+<p class="transcript-line"><span class="timestamp">[45:04]</span> are very comfortable being in the</p>
+<p class="transcript-line"><span class="timestamp">[45:06]</span> terminal and going to a browser and</p>
+<p class="transcript-line"><span class="timestamp">[45:07]</span> typing back and forth and pasting those</p>
+<p class="transcript-line"><span class="timestamp">[45:09]</span> are very annoying whereas like that sort</p>
+<p class="transcript-line"><span class="timestamp">[45:11]</span> of allowed it to grow really quickly. So</p>
+<p class="transcript-line"><span class="timestamp">[45:14]</span> when people come up with these clever</p>
+<p class="transcript-line"><span class="timestamp">[45:15]</span> ways of packaging things and of course</p>
+<p class="transcript-line"><span class="timestamp">[45:18]</span> actually having a good model behind the</p>
+<p class="transcript-line"><span class="timestamp">[45:20]</span> packaging uh all of these things uh</p>
+<p class="transcript-line"><span class="timestamp">[45:22]</span> helps um and and and sort of uh what the</p>
+<p class="transcript-line"><span class="timestamp">[45:26]</span> other uh person you mentioned said that</p>
+<p class="transcript-line"><span class="timestamp">[45:29]</span> uh yeah so many small models are</p>
+<p class="transcript-line"><span class="timestamp">[45:31]</span> performing uh better on specific tasks</p>
+<p class="transcript-line"><span class="timestamp">[45:34]</span> and I have heard of these kind of</p>
+<p class="transcript-line"><span class="timestamp">[45:36]</span> visions where you will have this zoo of</p>
+<p class="transcript-line"><span class="timestamp">[45:38]</span> many many small models and when request</p>
+<p class="transcript-line"><span class="timestamp">[45:41]</span> comes in you will pick that one model</p>
+<p class="transcript-line"><span class="timestamp">[45:43]</span> that is very good at that thing and in</p>
+<p class="transcript-line"><span class="timestamp">[45:45]</span> theory it's a great idea. It should work</p>
+<p class="transcript-line"><span class="timestamp">[45:48]</span> in practice like uh many are focusing on</p>
+<p class="transcript-line"><span class="timestamp">[45:51]</span> this large foundation model because they</p>
+<p class="transcript-line"><span class="timestamp">[45:54]</span> are they can do many things and so</p>
+<p class="transcript-line"><span class="timestamp">[45:56]</span> management is easier. You can have</p>
+<p class="transcript-line"><span class="timestamp">[45:59]</span> copies of the same thing and each one is</p>
+<p class="transcript-line"><span class="timestamp">[46:02]</span> experts on almost everything. Whereas</p>
+<p class="transcript-line"><span class="timestamp">[46:05]</span> the other way around would be you have</p>
+<p class="transcript-line"><span class="timestamp">[46:06]</span> to have this uh big university of like</p>
+<p class="transcript-line"><span class="timestamp">[46:09]</span> models and you go to which one and you</p>
+<p class="transcript-line"><span class="timestamp">[46:12]</span> need to figure out the routing and you</p>
+<p class="transcript-line"><span class="timestamp">[46:14]</span> mis route then they have to go to</p>
+<p class="transcript-line"><span class="timestamp">[46:16]</span> somewhere else and there's a lot of back</p>
+<p class="transcript-line"><span class="timestamp">[46:17]</span> and forth but yeah for specific kind of</p>
+<p class="transcript-line"><span class="timestamp">[46:19]</span> tasks people have found that certain</p>
+<p class="transcript-line"><span class="timestamp">[46:21]</span> tasks small model are as good because</p>
+<p class="transcript-line"><span class="timestamp">[46:23]</span> maybe it doesn't need as complex</p>
+<p class="transcript-line"><span class="timestamp">[46:25]</span> thinking or reasoning and you can just</p>
+<p class="transcript-line"><span class="timestamp">[46:27]</span> get by. So I think the the the the high</p>
+<p class="transcript-line"><span class="timestamp">[46:30]</span> level point should be it's not small or</p>
+<p class="transcript-line"><span class="timestamp">[46:32]</span> big model it's whatever the task</p>
+<p class="transcript-line"><span class="timestamp">[46:34]</span> somebody has knowing what is the model</p>
+<p class="transcript-line"><span class="timestamp">[46:37]</span> that is just enough to do it well that</p>
+<p class="transcript-line"><span class="timestamp">[46:40]</span> will satisfy is the problem but that's</p>
+<p class="transcript-line"><span class="timestamp">[46:42]</span> what we were discussing earlier the UI</p>
+<p class="transcript-line"><span class="timestamp">[46:44]</span> and UX of it is very tricky users also</p>
+<p class="transcript-line"><span class="timestamp">[46:47]</span> don't know what will satisfy them</p>
+<p class="transcript-line"><span class="timestamp">[46:48]</span> sometimes yeah</p>
+<p class="transcript-line"><span class="timestamp">[46:50]</span> so they want to do something and like uh</p>
+<p class="transcript-line"><span class="timestamp">[46:53]</span> and an a group of experts decided that</p>
+<p class="transcript-line"><span class="timestamp">[46:55]</span> okay we know Jessica very well she'll be</p>
+<p class="transcript-line"><span class="timestamp">[46:57]</span> happy with this but that day that time</p>
+<p class="transcript-line"><span class="timestamp">[46:59]</span> you might be like very unhappy maybe you</p>
+<p class="transcript-line"><span class="timestamp">[47:01]</span> had something else in mind so it's very</p>
+<p class="transcript-line"><span class="timestamp">[47:03]</span> difficult to address that problem</p>
+<p class="transcript-line"><span class="timestamp">[47:06]</span> for our our understanding and our</p>
+<p class="transcript-line"><span class="timestamp">[47:08]</span> audience's understanding and this is</p>
+<p class="transcript-line"><span class="timestamp">[47:10]</span> kind of putting you on the spot here but</p>
+<p class="transcript-line"><span class="timestamp">[47:12]</span> can you give an example of a a prompt or</p>
+<p class="transcript-line"><span class="timestamp">[47:15]</span> a query that might</p>
+<p class="transcript-line"><span class="timestamp">[47:18]</span> you know not need a giant model to to</p>
+<p class="transcript-line"><span class="timestamp">[47:20]</span> answer versus I think you know you could</p>
+<p class="transcript-line"><span class="timestamp">[47:22]</span> guess but just to help give users an</p>
+<p class="transcript-line"><span class="timestamp">[47:24]</span> example of the difference between a</p>
+<p class="transcript-line"><span class="timestamp">[47:27]</span> query that wouldn't need a large model</p>
+<p class="transcript-line"><span class="timestamp">[47:28]</span> and a query that would need a large</p>
+<p class="transcript-line"><span class="timestamp">[47:29]</span> model.</p>
+<p class="transcript-line"><span class="timestamp">[47:32]</span> Yeah, I don't really have any example on</p>
+<p class="transcript-line"><span class="timestamp">[47:35]</span> top of my head. you did uh put me on the</p>
+<p class="transcript-line"><span class="timestamp">[47:38]</span> let me</p>
+<p class="transcript-line"><span class="timestamp">[47:38]</span> but I imagine it's a simple question</p>
+<p class="transcript-line"><span class="timestamp">[47:40]</span> that you could pro I mean I know my I</p>
+<p class="transcript-line"><span class="timestamp">[47:43]</span> have certain family members who are</p>
+<p class="transcript-line"><span class="timestamp">[47:45]</span> using cloud as a Google search bar uh</p>
+<p class="transcript-line"><span class="timestamp">[47:48]</span> where they could get a simple you know</p>
+<p class="transcript-line"><span class="timestamp">[47:50]</span> yeah I mean that is actually a good</p>
+<p class="transcript-line"><span class="timestamp">[47:52]</span> example like something that you can</p>
+<p class="transcript-line"><span class="timestamp">[47:54]</span> search on Google I mean Google already</p>
+<p class="transcript-line"><span class="timestamp">[47:56]</span> has a lot of maybe I don't know as</p>
+<p class="transcript-line"><span class="timestamp">[47:57]</span> simple as like duck duck go or something</p>
+<p class="transcript-line"><span class="timestamp">[47:59]</span> like you just want to look up what is</p>
+<p class="transcript-line"><span class="timestamp">[48:01]</span> the weather</p>
+<p class="transcript-line"><span class="timestamp">[48:02]</span> in LA what is the weather in an arbor</p>
+<p class="transcript-line"><span class="timestamp">[48:05]</span> you don't need to ask uh LLM because it</p>
+<p class="transcript-line"><span class="timestamp">[48:07]</span> will think and it will figure out oh</p>
+<p class="transcript-line"><span class="timestamp">[48:09]</span> actually I need to just look up the</p>
+<p class="transcript-line"><span class="timestamp">[48:11]</span> weather service and then they'll do the</p>
+<p class="transcript-line"><span class="timestamp">[48:12]</span> same thing that you could have done</p>
+<p class="transcript-line"><span class="timestamp">[48:14]</span> directly go to weather.com or some other</p>
+<p class="transcript-line"><span class="timestamp">[48:16]</span> like service you like</p>
+<p class="transcript-line"><span class="timestamp">[48:18]</span> um and all of these things uh it's</p>
+<p class="transcript-line"><span class="timestamp">[48:20]</span> convenient so you are talking to one</p>
+<p class="transcript-line"><span class="timestamp">[48:22]</span> person so you have your personal</p>
+<p class="transcript-line"><span class="timestamp">[48:23]</span> assistant and they know everything which</p>
+<p class="transcript-line"><span class="timestamp">[48:25]</span> everybody loves but uh the other thing</p>
+<p class="transcript-line"><span class="timestamp">[48:28]</span> you could know that for these things I</p>
+<p class="transcript-line"><span class="timestamp">[48:30]</span> don't need to bother like if it were a</p>
+<p class="transcript-line"><span class="timestamp">[48:32]</span> human we would think okay I should look</p>
+<p class="transcript-line"><span class="timestamp">[48:34]</span> up the weather myself perhaps Look out</p>
+<p class="transcript-line"><span class="timestamp">[48:35]</span> the window. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[48:37]</span> That's a very good</p>
+<p class="transcript-line"><span class="timestamp">[48:39]</span> That's a very good point. If you need to</p>
+<p class="transcript-line"><span class="timestamp">[48:41]</span> know the weather, just go to Google. Go</p>
+<p class="transcript-line"><span class="timestamp">[48:43]</span> to your weather app. Um, I know we're</p>
+<p class="transcript-line"><span class="timestamp">[48:45]</span> almost out of time. Jess, I have one</p>
+<p class="transcript-line"><span class="timestamp">[48:47]</span> like little bonus question that Dr.</p>
+<p class="transcript-line"><span class="timestamp">[48:51]</span> Chowry, you might not want to answer</p>
+<p class="transcript-line"><span class="timestamp">[48:52]</span> this or you might not have an answer.</p>
+<p class="transcript-line"><span class="timestamp">[48:54]</span> But, um, with Jess, before I do my bonus</p>
+<p class="transcript-line"><span class="timestamp">[48:58]</span> question, was there anything else you</p>
+<p class="transcript-line"><span class="timestamp">[49:00]</span> were dying to ask?</p>
+<p class="transcript-line"><span class="timestamp">[49:02]</span> Uh, yes. But it's not important. you do</p>
+<p class="transcript-line"><span class="timestamp">[49:03]</span> yours and if we have time we can get to</p>
+<p class="transcript-line"><span class="timestamp">[49:05]</span> it but not</p>
+<p class="transcript-line"><span class="timestamp">[49:06]</span> so Dr. Chowry I am wondering if I I'm</p>
+<p class="transcript-line"><span class="timestamp">[49:11]</span> I'm sure I could be wrong but if you</p>
+<p class="transcript-line"><span class="timestamp">[49:14]</span> have encountered people who don't know a</p>
+<p class="transcript-line"><span class="timestamp">[49:18]</span> lot about AI at all just regular people</p>
+<p class="transcript-line"><span class="timestamp">[49:21]</span> out there most of them have heard of</p>
+<p class="transcript-line"><span class="timestamp">[49:23]</span> chat GPT but if you encounter somebody</p>
+<p class="transcript-line"><span class="timestamp">[49:26]</span> who thinks of AI and says if you use AI</p>
+<p class="transcript-line"><span class="timestamp">[49:31]</span> you are destroying the environment and</p>
+<p class="transcript-line"><span class="timestamp">[49:34]</span> we see a ton of that anytime AI has</p>
+<p class="transcript-line"><span class="timestamp">[49:37]</span> mentioned there are so many people I'm</p>
+<p class="transcript-line"><span class="timestamp">[49:40]</span> talking mostly about online right the</p>
+<p class="transcript-line"><span class="timestamp">[49:43]</span> the biggest argument you will see is if</p>
+<p class="transcript-line"><span class="timestamp">[49:45]</span> you go anywhere near AI if you even</p>
+<p class="transcript-line"><span class="timestamp">[49:47]</span> utter the words AI out of your mouth you</p>
+<p class="transcript-line"><span class="timestamp">[49:50]</span> don't care about the environment and</p>
+<p class="transcript-line"><span class="timestamp">[49:53]</span> obviously from this conversation we're</p>
+<p class="transcript-line"><span class="timestamp">[49:55]</span> learning it's a much more nuanced but</p>
+<p class="transcript-line"><span class="timestamp">[49:58]</span> people online love to have black and</p>
+<p class="transcript-line"><span class="timestamp">[49:59]</span> white thinking is there anything as an</p>
+<p class="transcript-line"><span class="timestamp">[50:02]</span> expert that you could share to not</p>
+<p class="transcript-line"><span class="timestamp">[50:06]</span> necessarily put these people's minds at</p>
+<p class="transcript-line"><span class="timestamp">[50:09]</span> ease, but like maybe open their thinking</p>
+<p class="transcript-line"><span class="timestamp">[50:13]</span> up a little more to not be so</p>
+<p class="transcript-line"><span class="timestamp">[50:18]</span> upset, I [laughter] guess.</p>
+<p class="transcript-line"><span class="timestamp">[50:22]</span> No, I think um sort of everyone has</p>
+<p class="transcript-line"><span class="timestamp">[50:25]</span> their reasons and rights to be upset. So</p>
+<p class="transcript-line"><span class="timestamp">[50:27]</span> I mean I don't want to discount</p>
+<p class="transcript-line"><span class="timestamp">[50:28]</span> anybody's</p>
+<p class="transcript-line"><span class="timestamp">[50:29]</span> feelings and emotions and they probably</p>
+<p class="transcript-line"><span class="timestamp">[50:32]</span> have as I said everybody comes with some</p>
+<p class="transcript-line"><span class="timestamp">[50:34]</span> prior these are things that affected and</p>
+<p class="transcript-line"><span class="timestamp">[50:36]</span> like the information they have that led</p>
+<p class="transcript-line"><span class="timestamp">[50:38]</span> to uh sort of whatever belief system</p>
+<p class="transcript-line"><span class="timestamp">[50:41]</span> they're at uh at that point of time and</p>
+<p class="transcript-line"><span class="timestamp">[50:44]</span> their lives like uh what I would</p>
+<p class="transcript-line"><span class="timestamp">[50:47]</span> probably say uh is that I think we are</p>
+<p class="transcript-line"><span class="timestamp">[50:50]</span> equating like and using AI as an</p>
+<p class="transcript-line"><span class="timestamp">[50:52]</span> umbrella term for like everything that</p>
+<p class="transcript-line"><span class="timestamp">[50:55]</span> is happening</p>
+<p class="transcript-line"><span class="timestamp">[50:56]</span> And it's not just this funny video</p>
+<p class="transcript-line"><span class="timestamp">[50:59]</span> generation and cat ears and sort of</p>
+<p class="transcript-line"><span class="timestamp">[51:02]</span> random stories made up from LLM or just</p>
+<p class="transcript-line"><span class="timestamp">[51:05]</span> chatting with them. I know I mean I</p>
+<p class="transcript-line"><span class="timestamp">[51:07]</span> don't work on sort of that kind of</p>
+<p class="transcript-line"><span class="timestamp">[51:08]</span> research but I have a university full of</p>
+<p class="transcript-line"><span class="timestamp">[51:11]</span> professors here and their students and</p>
+<p class="transcript-line"><span class="timestamp">[51:13]</span> thousands of them they are using AI to</p>
+<p class="transcript-line"><span class="timestamp">[51:15]</span> build technologies in mechanical</p>
+<p class="transcript-line"><span class="timestamp">[51:18]</span> engineering and in civil engineering and</p>
+<p class="transcript-line"><span class="timestamp">[51:20]</span> medical health and trying to figure out</p>
+<p class="transcript-line"><span class="timestamp">[51:22]</span> like how to predict when your like</p>
+<p class="transcript-line"><span class="timestamp">[51:24]</span> insulin will spike or something will</p>
+<p class="transcript-line"><span class="timestamp">[51:26]</span> happen and when something will happen in</p>
+<p class="transcript-line"><span class="timestamp">[51:27]</span> terms of prenatal care and I know eyes</p>
+<p class="transcript-line"><span class="timestamp">[51:30]</span> and lot of things and so uh there are</p>
+<p class="transcript-line"><span class="timestamp">[51:34]</span> goods to I those things as well. Um and</p>
+<p class="transcript-line"><span class="timestamp">[51:38]</span> I think uh it sort of depends on how</p>
+<p class="transcript-line"><span class="timestamp">[51:41]</span> people use a tool. Um and um there are</p>
+<p class="transcript-line"><span class="timestamp">[51:46]</span> other tools that also have good uses and</p>
+<p class="transcript-line"><span class="timestamp">[51:49]</span> bad usage and uh we should be aware of</p>
+<p class="transcript-line"><span class="timestamp">[51:52]</span> the bad usage of the tool and we need to</p>
+<p class="transcript-line"><span class="timestamp">[51:54]</span> figure out how to reduce that</p>
+<p class="transcript-line"><span class="timestamp">[51:56]</span> personally, communally, socially like I</p>
+<p class="transcript-line"><span class="timestamp">[51:59]</span> don't know federally or worldwide and uh</p>
+<p class="transcript-line"><span class="timestamp">[52:02]</span> as time goes by and people get more</p>
+<p class="transcript-line"><span class="timestamp">[52:04]</span> informed they will be able to</p>
+<p class="transcript-line"><span class="timestamp">[52:05]</span> distinguish that these are necessary</p>
+<p class="transcript-line"><span class="timestamp">[52:07]</span> usage uh at different levels and I don't</p>
+<p class="transcript-line"><span class="timestamp">[52:09]</span> want to again say that okay everybody</p>
+<p class="transcript-line"><span class="timestamp">[52:11]</span> should I know do their part and</p>
+<p class="transcript-line"><span class="timestamp">[52:12]</span> everything will be fine everybody at</p>
+<p class="transcript-line"><span class="timestamp">[52:14]</span> different layers all the stakeholders</p>
+<p class="transcript-line"><span class="timestamp">[52:15]</span> have to play a role but there are other</p>
+<p class="transcript-line"><span class="timestamp">[52:18]</span> sort of many important things that are</p>
+<p class="transcript-line"><span class="timestamp">[52:19]</span> happening many of my friends they are</p>
+<p class="transcript-line"><span class="timestamp">[52:21]</span> doing I don't know more important work</p>
+<p class="transcript-line"><span class="timestamp">[52:23]</span> than talking about this AI energy and uh</p>
+<p class="transcript-line"><span class="timestamp">[52:26]</span> they are not in the limelight no one is</p>
+<p class="transcript-line"><span class="timestamp">[52:28]</span> interviewing them and they are using</p>
+<p class="transcript-line"><span class="timestamp">[52:30]</span> many machine learning models to</p>
+<p class="transcript-line"><span class="timestamp">[52:31]</span> understand data to analyze something to</p>
+<p class="transcript-line"><span class="timestamp">[52:34]</span> predict or like I don't know figure out</p>
+<p class="transcript-line"><span class="timestamp">[52:36]</span> how to address different problems and we</p>
+<p class="transcript-line"><span class="timestamp">[52:39]</span> don't necessarily talk about those use</p>
+<p class="transcript-line"><span class="timestamp">[52:41]</span> cases as often I don't really have any</p>
+<p class="transcript-line"><span class="timestamp">[52:44]</span> answer to that person. If they find me</p>
+<p class="transcript-line"><span class="timestamp">[52:46]</span> on the street, I would uh but I would</p>
+<p class="transcript-line"><span class="timestamp">[52:48]</span> say that like uh you and others as well</p>
+<p class="transcript-line"><span class="timestamp">[52:52]</span> should try to promote all of the other</p>
+<p class="transcript-line"><span class="timestamp">[52:54]</span> use cases that we see beyond sort of</p>
+<p class="transcript-line"><span class="timestamp">[52:56]</span> like just LLMs and videos. But these are</p>
+<p class="transcript-line"><span class="timestamp">[52:59]</span> like valid concerns. Many of them people</p>
+<p class="transcript-line"><span class="timestamp">[53:01]</span> who are angry many of them as you said</p>
+<p class="transcript-line"><span class="timestamp">[53:03]</span> like uh you guys have taken it</p>
+<p class="transcript-line"><span class="timestamp">[53:05]</span> differently but many people who have</p>
+<p class="transcript-line"><span class="timestamp">[53:07]</span> lost their jobs and maybe they thought</p>
+<p class="transcript-line"><span class="timestamp">[53:09]</span> it's because of and then you are just</p>
+<p class="transcript-line"><span class="timestamp">[53:11]</span> angry forever and never sort of thinking</p>
+<p class="transcript-line"><span class="timestamp">[53:13]</span> about how to sort of flip the sort of</p>
+<p class="transcript-line"><span class="timestamp">[53:15]</span> whole story and try to make it an</p>
+<p class="transcript-line"><span class="timestamp">[53:17]</span> advantage instead of fighting it. So it</p>
+<p class="transcript-line"><span class="timestamp">[53:20]</span> sort of depends on individuals but u</p>
+<p class="transcript-line"><span class="timestamp">[53:23]</span> yeah their feelings are also valid. Um</p>
+<p class="transcript-line"><span class="timestamp">[53:26]</span> uh send those guests our way. We'd like</p>
+<p class="transcript-line"><span class="timestamp">[53:30]</span> to interview them.</p>
+<p class="transcript-line"><span class="timestamp">[53:31]</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[53:32]</span> Um sorry I I if you have a second I just</p>
+<p class="transcript-line"><span class="timestamp">[53:34]</span> had one quick question, but I did want</p>
+<p class="transcript-line"><span class="timestamp">[53:37]</span> to ask um and you talked about this in</p>
+<p class="transcript-line"><span class="timestamp">[53:40]</span> your lecture, but I I'm</p>
+<p class="transcript-line"><span class="timestamp">[53:43]</span> sort of forgetting. So there's a there's</p>
+<p class="transcript-line"><span class="timestamp">[53:46]</span> energy the way the hardware is designed</p>
+<p class="transcript-line"><span class="timestamp">[53:48]</span> is a huge part plays a huge part in</p>
+<p class="transcript-line"><span class="timestamp">[53:50]</span> energy efficiency. And if I'm</p>
+<p class="transcript-line"><span class="timestamp">[53:53]</span> understanding correctly, the way the</p>
+<p class="transcript-line"><span class="timestamp">[53:54]</span> model is designed also plays a role in</p>
+<p class="transcript-line"><span class="timestamp">[53:57]</span> energy efficiency.</p>
+<p class="transcript-line"><span class="timestamp">[53:59]</span> Does hardware play a bigger role? How</p>
+<p class="transcript-line"><span class="timestamp">[54:01]</span> how much bigger of a role does one play</p>
+<p class="transcript-line"><span class="timestamp">[54:03]</span> over the other? Are they arguably equal?</p>
+<p class="transcript-line"><span class="timestamp">[54:06]</span> Uh thank you for asking that question.</p>
+<p class="transcript-line"><span class="timestamp">[54:08]</span> Actually, there are at least three</p>
+<p class="transcript-line"><span class="timestamp">[54:09]</span> things. Uh so the one you omitted is the</p>
+<p class="transcript-line"><span class="timestamp">[54:11]</span> one where I work on.</p>
+<p class="transcript-line"><span class="timestamp">[54:13]</span> Oh, sorry.</p>
+<p class="transcript-line"><span class="timestamp">[54:13]</span> So no worries. [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[54:15]</span> So uh so there are hardware uh all the</p>
+<p class="transcript-line"><span class="timestamp">[54:18]</span> hardware folks are building Nvidia and</p>
+<p class="transcript-line"><span class="timestamp">[54:20]</span> AMDs and so on and there are models that</p>
+<p class="transcript-line"><span class="timestamp">[54:24]</span> machine learning engineers and</p>
+<p class="transcript-line"><span class="timestamp">[54:25]</span> developers are building new models like</p>
+<p class="transcript-line"><span class="timestamp">[54:27]</span> dipsseek what have you lama and so on.</p>
+<p class="transcript-line"><span class="timestamp">[54:29]</span> Uh and then you need to have software</p>
+<p class="transcript-line"><span class="timestamp">[54:32]</span> that runs those models on the hardware.</p>
+<p class="transcript-line"><span class="timestamp">[54:36]</span> And there has been a lot of work that</p>
+<p class="transcript-line"><span class="timestamp">[54:38]</span> gone into make the hardware energy</p>
+<p class="transcript-line"><span class="timestamp">[54:39]</span> efficient for decades. And there is of</p>
+<p class="transcript-line"><span class="timestamp">[54:42]</span> course a lot of work going on by saving</p>
+<p class="transcript-line"><span class="timestamp">[54:45]</span> uh or making the model smaller to run on</p>
+<p class="transcript-line"><span class="timestamp">[54:47]</span> a phone and say little bit energy</p>
+<p class="transcript-line"><span class="timestamp">[54:49]</span> wherever you run it can like run by</p>
+<p class="transcript-line"><span class="timestamp">[54:51]</span> giving up some quality you can make</p>
+<p class="transcript-line"><span class="timestamp">[54:53]</span> things more energy efficient. But how</p>
+<p class="transcript-line"><span class="timestamp">[54:56]</span> the models are mapped onto the hardware</p>
+<p class="transcript-line"><span class="timestamp">[54:58]</span> is dictated by software. So our research</p>
+<p class="transcript-line"><span class="timestamp">[55:00]</span> has been focusing on how can you sort of</p>
+<p class="transcript-line"><span class="timestamp">[55:04]</span> improve uh the energy efficiency of this</p>
+<p class="transcript-line"><span class="timestamp">[55:08]</span> mapping. So all my work and my group's</p>
+<p class="transcript-line"><span class="timestamp">[55:10]</span> work for last many years we are focusing</p>
+<p class="transcript-line"><span class="timestamp">[55:12]</span> on sort of working on this mapping so we</p>
+<p class="transcript-line"><span class="timestamp">[55:15]</span> can more effectively use the hardware</p>
+<p class="transcript-line"><span class="timestamp">[55:18]</span> given the model we have to train or do</p>
+<p class="transcript-line"><span class="timestamp">[55:21]</span> inference on</p>
+<p class="transcript-line"><span class="timestamp">[55:22]</span> and so we don't waste and we have this</p>
+<p class="transcript-line"><span class="timestamp">[55:24]</span> term called energy bloat when I said we</p>
+<p class="transcript-line"><span class="timestamp">[55:27]</span> can reduce energy by 50% essentially</p>
+<p class="transcript-line"><span class="timestamp">[55:29]</span> that comes without any slowdown without</p>
+<p class="transcript-line"><span class="timestamp">[55:31]</span> any accuracy loss because we are</p>
+<p class="transcript-line"><span class="timestamp">[55:34]</span> basically cutting the fat that is not</p>
+<p class="transcript-line"><span class="timestamp">[55:35]</span> needed we are going around and figuring</p>
+<p class="transcript-line"><span class="timestamp">[55:37]</span> out these are extra and we are just</p>
+<p class="transcript-line"><span class="timestamp">[55:40]</span> burning uh for nothing and so if we do</p>
+<p class="transcript-line"><span class="timestamp">[55:44]</span> things slightly differently manage</p>
+<p class="transcript-line"><span class="timestamp">[55:46]</span> resources better you can improve. Now</p>
+<p class="transcript-line"><span class="timestamp">[55:48]</span> going back to which one is bigger they</p>
+<p class="transcript-line"><span class="timestamp">[55:51]</span> all have different uh amounts and by now</p>
+<p class="transcript-line"><span class="timestamp">[55:54]</span> you should have figured out like my</p>
+<p class="transcript-line"><span class="timestamp">[55:57]</span> answer is always it depends.</p>
+<p class="transcript-line"><span class="timestamp">[55:59]</span> It depends on what kind of model and</p>
+<p class="transcript-line"><span class="timestamp">[56:01]</span> what kind of hardware you are dealing</p>
+<p class="transcript-line"><span class="timestamp">[56:03]</span> with. Sometimes when your model is large</p>
+<p class="transcript-line"><span class="timestamp">[56:05]</span> and your target accuracy is pretty low,</p>
+<p class="transcript-line"><span class="timestamp">[56:07]</span> so you can uh prune and quantize the</p>
+<p class="transcript-line"><span class="timestamp">[56:09]</span> model significantly and you believe that</p>
+<p class="transcript-line"><span class="timestamp">[56:12]</span> you will be okay with that. So then the</p>
+<p class="transcript-line"><span class="timestamp">[56:14]</span> model level can significantly reduce the</p>
+<p class="transcript-line"><span class="timestamp">[56:16]</span> amount of computation because you cut</p>
+<p class="transcript-line"><span class="timestamp">[56:18]</span> out a lot of parts and it's like you</p>
+<p class="transcript-line"><span class="timestamp">[56:20]</span> take a tree and prune out a lot of</p>
+<p class="transcript-line"><span class="timestamp">[56:22]</span> branches because you feel like I just</p>
+<p class="transcript-line"><span class="timestamp">[56:23]</span> need the center trunk that goes up,</p>
+<p class="transcript-line"><span class="timestamp">[56:24]</span> nothing else is needed and then you can</p>
+<p class="transcript-line"><span class="timestamp">[56:26]</span> save a lot of energy because you don't</p>
+<p class="transcript-line"><span class="timestamp">[56:28]</span> have to sustain all of the leaves that</p>
+<p class="transcript-line"><span class="timestamp">[56:30]</span> you are never going to use. So that way</p>
+<p class="transcript-line"><span class="timestamp">[56:32]</span> depending on how much you prune you save</p>
+<p class="transcript-line"><span class="timestamp">[56:34]</span> a lot of energy hardware wise you cannot</p>
+<p class="transcript-line"><span class="timestamp">[56:36]</span> immediately change the hardware but you</p>
+<p class="transcript-line"><span class="timestamp">[56:38]</span> can pick a hardware I want to pick this</p>
+<p class="transcript-line"><span class="timestamp">[56:40]</span> one versus that one versus another one</p>
+<p class="transcript-line"><span class="timestamp">[56:43]</span> again it's not trivial uh like the</p>
+<p class="transcript-line"><span class="timestamp">[56:45]</span> answer for the hardware again uh I will</p>
+<p class="transcript-line"><span class="timestamp">[56:47]</span> give an example because typically newer</p>
+<p class="transcript-line"><span class="timestamp">[56:49]</span> generation hardwares are more energy</p>
+<p class="transcript-line"><span class="timestamp">[56:51]</span> efficient because people are doing more</p>
+<p class="transcript-line"><span class="timestamp">[56:53]</span> work to make them more energy efficient</p>
+<p class="transcript-line"><span class="timestamp">[56:54]</span> the problem is newer generation</p>
+<p class="transcript-line"><span class="timestamp">[56:56]</span> hardwares are often also very large so</p>
+<p class="transcript-line"><span class="timestamp">[56:59]</span> when you have a model that cannot not</p>
+<p class="transcript-line"><span class="timestamp">[57:01]</span> even saturate or use all of the things</p>
+<p class="transcript-line"><span class="timestamp">[57:03]</span> that comes with the hardware then even</p>
+<p class="transcript-line"><span class="timestamp">[57:05]</span> though it's very energy efficient just</p>
+<p class="transcript-line"><span class="timestamp">[57:07]</span> turning it on you are wasting a lot of</p>
+<p class="transcript-line"><span class="timestamp">[57:09]</span> energy then it makes sense to stick to I</p>
+<p class="transcript-line"><span class="timestamp">[57:12]</span> don't know older less energy efficient</p>
+<p class="transcript-line"><span class="timestamp">[57:14]</span> because your aggregate energy would</p>
+<p class="transcript-line"><span class="timestamp">[57:15]</span> still be low whereas if you have a very</p>
+<p class="transcript-line"><span class="timestamp">[57:18]</span> large model that can use all the</p>
+<p class="transcript-line"><span class="timestamp">[57:20]</span> resources then it makes sense to not run</p>
+<p class="transcript-line"><span class="timestamp">[57:22]</span> on small one and go to the newer bigger</p>
+<p class="transcript-line"><span class="timestamp">[57:24]</span> hardware because they are more energy</p>
+<p class="transcript-line"><span class="timestamp">[57:26]</span> efficient and you need all of those</p>
+<p class="transcript-line"><span class="timestamp">[57:28]</span> capabilities and the software part like</p>
+<p class="transcript-line"><span class="timestamp">[57:31]</span> as I said that we have already figured</p>
+<p class="transcript-line"><span class="timestamp">[57:33]</span> out in some cases how to reduce training</p>
+<p class="transcript-line"><span class="timestamp">[57:34]</span> energy by 50% so it's 2x improvement we</p>
+<p class="transcript-line"><span class="timestamp">[57:37]</span> believe there are several uh factors</p>
+<p class="transcript-line"><span class="timestamp">[57:40]</span> left that we can cut and all of the</p>
+<p class="transcript-line"><span class="timestamp">[57:42]</span> things that we've been doing is without</p>
+<p class="transcript-line"><span class="timestamp">[57:44]</span> giving up or slowing things down or</p>
+<p class="transcript-line"><span class="timestamp">[57:47]</span> changing the model and losing accuracy</p>
+<p class="transcript-line"><span class="timestamp">[57:49]</span> if we allow ourselves that uh we are</p>
+<p class="transcript-line"><span class="timestamp">[57:52]</span> okay with losing some accuracy we're</p>
+<p class="transcript-line"><span class="timestamp">[57:54]</span> okay with running slower we can save</p>
+<p class="transcript-line"><span class="timestamp">[57:56]</span> even more energy in the software side</p>
+<p class="transcript-line"><span class="timestamp">[57:58]</span> and again that depends on uh what kind</p>
+<p class="transcript-line"><span class="timestamp">[58:01]</span> of model you want to run on what type of</p>
+<p class="transcript-line"><span class="timestamp">[58:02]</span> software.</p>
+<p class="transcript-line"><span class="timestamp">[58:05]</span> Sorry. Um you are seeing now how I think</p>
+<p class="transcript-line"><span class="timestamp">[58:08]</span> a lot of people are migrating over to</p>
+<p class="transcript-line"><span class="timestamp">[58:10]</span> claude. I do feel like when I just</p>
+<p class="transcript-line"><span class="timestamp">[58:13]</span> Sophie and I talking to PE to people we</p>
+<p class="transcript-line"><span class="timestamp">[58:15]</span> know and and who are using AI, they're</p>
+<p class="transcript-line"><span class="timestamp">[58:17]</span> using claude now instead of chat GPT.</p>
+<p class="transcript-line"><span class="timestamp">[58:19]</span> When you use chat GPT, it's so fast.</p>
+<p class="transcript-line"><span class="timestamp">[58:23]</span> It's shocking how fast an answer uh long</p>
+<p class="transcript-line"><span class="timestamp">[58:27]</span> answer generates. And in Claude, you're</p>
+<p class="transcript-line"><span class="timestamp">[58:29]</span> still having to wait, which we</p>
+<p class="transcript-line"><span class="timestamp">[58:31]</span> understand that CHPD has a lot more</p>
+<p class="transcript-line"><span class="timestamp">[58:33]</span> resources right now than Claude does</p>
+<p class="transcript-line"><span class="timestamp">[58:35]</span> compared to its its user demand. And but</p>
+<p class="transcript-line"><span class="timestamp">[58:38]</span> I find myself I feel like Claude is a</p>
+<p class="transcript-line"><span class="timestamp">[58:41]</span> better product. I find myself not</p>
+<p class="transcript-line"><span class="timestamp">[58:42]</span> minding the weight. So I'm like I do</p>
+<p class="transcript-line"><span class="timestamp">[58:45]</span> think I mean this is just obvious</p>
+<p class="transcript-line"><span class="timestamp">[58:47]</span> product satisfaction. It's like I think</p>
+<p class="transcript-line"><span class="timestamp">[58:50]</span> a lot of people are willing to wait a</p>
+<p class="transcript-line"><span class="timestamp">[58:54]</span> few seconds, maybe a minute tops</p>
+<p class="transcript-line"><span class="timestamp">[58:57]</span> um for a better product. Uh and maybe</p>
+<p class="transcript-line"><span class="timestamp">[59:00]</span> people will be able be willing to wait a</p>
+<p class="transcript-line"><span class="timestamp">[59:03]</span> minute or two. Maybe there's going to be</p>
+<p class="transcript-line"><span class="timestamp">[59:05]</span> a model option, an eco model option</p>
+<p class="transcript-line"><span class="timestamp">[59:07]</span> where it's like if you're willing to</p>
+<p class="transcript-line"><span class="timestamp">[59:08]</span> just give us an extra 60 seconds, you</p>
+<p class="transcript-line"><span class="timestamp">[59:11]</span> could be more sustainable in your AI</p>
+<p class="transcript-line"><span class="timestamp">[59:13]</span> use. But</p>
+<p class="transcript-line"><span class="timestamp">[59:14]</span> I don't mind waiting either. And I think</p>
+<p class="transcript-line"><span class="timestamp">[59:17]</span> for me it's a similar vibe to like when</p>
+<p class="transcript-line"><span class="timestamp">[59:19]</span> I'm at a restaurant and they bring my</p>
+<p class="transcript-line"><span class="timestamp">[59:21]</span> food out too quickly and I'm like, "Did</p>
+<p class="transcript-line"><span class="timestamp">[59:23]</span> you just put this in the microwave?"</p>
+<p class="transcript-line"><span class="timestamp">[59:25]</span> Like something about something about the</p>
+<p class="transcript-line"><span class="timestamp">[59:27]</span> waiting makes me feel like, "Oh, they're</p>
+<p class="transcript-line"><span class="timestamp">[59:29]</span> really work. They're really like</p>
+<p class="transcript-line"><span class="timestamp">[59:30]</span> Claude's really thinking about this.</p>
+<p class="transcript-line"><span class="timestamp">[59:32]</span> They're really working hard for it."</p>
+<p class="transcript-line"><span class="timestamp">[59:34]</span> Whereas Chachi BT, I type in the period</p>
+<p class="transcript-line"><span class="timestamp">[59:37]</span> at the sentence and suddenly it popped</p>
+<p class="transcript-line"><span class="timestamp">[59:38]</span> up and I'm like, "Did you even consider</p>
+<p class="transcript-line"><span class="timestamp">[59:41]</span> this?" You know, like so I think we</p>
+<p class="transcript-line"><span class="timestamp">[59:44]</span> could get there. I think we could, you</p>
+<p class="transcript-line"><span class="timestamp">[59:46]</span> know, um</p>
+<p class="transcript-line"><span class="timestamp">[59:48]</span> Yeah.</p>
+<p class="transcript-line"><span class="timestamp">[59:49]</span> Yeah. So, I mean, I would first uh start</p>
+<p class="transcript-line"><span class="timestamp">[59:51]</span> by saying that like I'm not saying one</p>
+<p class="transcript-line"><span class="timestamp">[59:53]</span> is better than the other. It's sort of</p>
+<p class="transcript-line"><span class="timestamp">[59:55]</span> um people have their different choices</p>
+<p class="transcript-line"><span class="timestamp">[59:58]</span> and preferences in different domains and</p>
+<p class="transcript-line"><span class="timestamp">[60:01]</span> different settings and enterprises</p>
+<p class="transcript-line"><span class="timestamp">[60:03]</span> versus individual users. And there can</p>
+<p class="transcript-line"><span class="timestamp">[60:06]</span> be a variety of reasons why um your</p>
+<p class="transcript-line"><span class="timestamp">[60:09]</span> responses could be fast or slow because</p>
+<p class="transcript-line"><span class="timestamp">[60:11]</span> it could be slow as you said maybe they</p>
+<p class="transcript-line"><span class="timestamp">[60:13]</span> have more resources less resources so</p>
+<p class="transcript-line"><span class="timestamp">[60:15]</span> your request have to wait behind a queue</p>
+<p class="transcript-line"><span class="timestamp">[60:17]</span> of other people's request it could be</p>
+<p class="transcript-line"><span class="timestamp">[60:19]</span> slow because maybe it's a bigger model</p>
+<p class="transcript-line"><span class="timestamp">[60:21]</span> smaller model issue and in reality it's</p>
+<p class="transcript-line"><span class="timestamp">[60:23]</span> probably a combination of all of it and</p>
+<p class="transcript-line"><span class="timestamp">[60:25]</span> many more factors and um the sort of</p>
+<p class="transcript-line"><span class="timestamp">[60:32]</span> like it's always been a trade-off</p>
+<p class="transcript-line"><span class="timestamp">[60:34]</span> between this quad quality of the answer</p>
+<p class="transcript-line"><span class="timestamp">[60:36]</span> and the time it takes to answer ideally</p>
+<p class="transcript-line"><span class="timestamp">[60:38]</span> you want very high quality and very</p>
+<p class="transcript-line"><span class="timestamp">[60:40]</span> fast. Um and um typically given fixed</p>
+<p class="transcript-line"><span class="timestamp">[60:45]</span> hardware uh given sort of fixed model</p>
+<p class="transcript-line"><span class="timestamp">[60:49]</span> then um to make something fast you have</p>
+<p class="transcript-line"><span class="timestamp">[60:52]</span> to give up something there is no</p>
+<p class="transcript-line"><span class="timestamp">[60:54]</span> freelance. So often times you sort of</p>
+<p class="transcript-line"><span class="timestamp">[60:56]</span> maybe make it less accurate slightly</p>
+<p class="transcript-line"><span class="timestamp">[60:58]</span> smaller model. So then sort of you sort</p>
+<p class="transcript-line"><span class="timestamp">[61:00]</span> of move through this uh what we call a</p>
+<p class="transcript-line"><span class="timestamp">[61:02]</span> parto front of like what are the</p>
+<p class="transcript-line"><span class="timestamp">[61:04]</span> possible choices and to gain in one you</p>
+<p class="transcript-line"><span class="timestamp">[61:07]</span> have to give up in another dimension and</p>
+<p class="transcript-line"><span class="timestamp">[61:10]</span> so when you make it slightly faster you</p>
+<p class="transcript-line"><span class="timestamp">[61:12]</span> lose up some accuracy and vice versa but</p>
+<p class="transcript-line"><span class="timestamp">[61:14]</span> in reality hardware is not fixed they</p>
+<p class="transcript-line"><span class="timestamp">[61:16]</span> also have very different setup your</p>
+<p class="transcript-line"><span class="timestamp">[61:18]</span> request and my request may not even go</p>
+<p class="transcript-line"><span class="timestamp">[61:20]</span> to the same data center uh and um and</p>
+<p class="transcript-line"><span class="timestamp">[61:23]</span> like way too many factors I don't want</p>
+<p class="transcript-line"><span class="timestamp">[61:25]</span> to enumerate all of them and so all of</p>
+<p class="transcript-line"><span class="timestamp">[61:27]</span> those things affect But going back to</p>
+<p class="transcript-line"><span class="timestamp">[61:30]</span> this think about uh the the other thing</p>
+<p class="transcript-line"><span class="timestamp">[61:32]</span> I think Sophie mentioned about thinking</p>
+<p class="transcript-line"><span class="timestamp">[61:36]</span> and not thinking um I mean that sort of</p>
+<p class="transcript-line"><span class="timestamp">[61:39]</span> depends on as I said resource</p>
+<p class="transcript-line"><span class="timestamp">[61:41]</span> availability queuing any of these</p>
+<p class="transcript-line"><span class="timestamp">[61:43]</span> factors um and</p>
+<p class="transcript-line"><span class="timestamp">[61:48]</span> doing things slowly and making it</p>
+<p class="transcript-line"><span class="timestamp">[61:50]</span> eco-friendly as u Jessica was saying um</p>
+<p class="transcript-line"><span class="timestamp">[61:54]</span> is</p>
+<p class="transcript-line"><span class="timestamp">[61:57]</span> it is it it's actually happens today as</p>
+<p class="transcript-line"><span class="timestamp">[62:00]</span> well that uh I mean not in terms of how</p>
+<p class="transcript-line"><span class="timestamp">[62:03]</span> people are interacting but when you</p>
+<p class="transcript-line"><span class="timestamp">[62:05]</span> submit query like especially uh through</p>
+<p class="transcript-line"><span class="timestamp">[62:08]</span> the API you can do batch submission or</p>
+<p class="transcript-line"><span class="timestamp">[62:11]</span> you could have that okay this have like</p>
+<p class="transcript-line"><span class="timestamp">[62:14]</span> some relaxed timeline it can happen when</p>
+<p class="transcript-line"><span class="timestamp">[62:17]</span> it happens or it can happen by 8:00 a.m.</p>
+<p class="transcript-line"><span class="timestamp">[62:19]</span> in the morning I'm fine because I'm not</p>
+<p class="transcript-line"><span class="timestamp">[62:21]</span> doing anything I just submitted a bunch</p>
+<p class="transcript-line"><span class="timestamp">[62:22]</span> of things think about it I will look at</p>
+<p class="transcript-line"><span class="timestamp">[62:25]</span> them 8 a.m. in the morning. So that kind</p>
+<p class="transcript-line"><span class="timestamp">[62:27]</span> of API in many services exist but not</p>
+<p class="transcript-line"><span class="timestamp">[62:30]</span> necessarily in terms of like the way we</p>
+<p class="transcript-line"><span class="timestamp">[62:32]</span> interact with the chatbot. I mean uh I</p>
+<p class="transcript-line"><span class="timestamp">[62:34]</span> mean yeah if many people I guess require</p>
+<p class="transcript-line"><span class="timestamp">[62:36]</span> it they may even create one like okay</p>
+<p class="transcript-line"><span class="timestamp">[62:38]</span> type all of your prompts and then go to</p>
+<p class="transcript-line"><span class="timestamp">[62:41]</span> I think that would be useful I think in</p>
+<p class="transcript-line"><span class="timestamp">[62:43]</span> the just like you said getting a bar</p>
+<p class="transcript-line"><span class="timestamp">[62:45]</span> that shows you how much energy or like a</p>
+<p class="transcript-line"><span class="timestamp">[62:47]</span> just a you know simple popup that's like</p>
+<p class="transcript-line"><span class="timestamp">[62:49]</span> letting you know how much energy you're</p>
+<p class="transcript-line"><span class="timestamp">[62:51]</span> using. I think that alone would just</p>
+<p class="transcript-line"><span class="timestamp">[62:54]</span> soothe some people who really rely on AI</p>
+<p class="transcript-line"><span class="timestamp">[62:57]</span> but want to understand the impact they</p>
+<p class="transcript-line"><span class="timestamp">[62:59]</span> have. I think that alone would do a lot</p>
+<p class="transcript-line"><span class="timestamp">[63:01]</span> and and if there was a way to</p>
+<p class="transcript-line"><span class="timestamp">[63:04]</span> communicate to your chatbot like I'm</p>
+<p class="transcript-line"><span class="timestamp">[63:06]</span> actually going for a walk right now. So</p>
+<p class="transcript-line"><span class="timestamp">[63:08]</span> just like take your time, don't use too</p>
+<p class="transcript-line"><span class="timestamp">[63:10]</span> much energy.</p>
+<p class="transcript-line"><span class="timestamp">[63:11]</span> Um</p>
+<p class="transcript-line"><span class="timestamp">[63:12]</span> I mean it's not always possible. There</p>
+<p class="transcript-line"><span class="timestamp">[63:14]</span> is no like say because you gave it 5</p>
+<p class="transcript-line"><span class="timestamp">[63:16]</span> minutes it may not be able to I don't</p>
+<p class="transcript-line"><span class="timestamp">[63:17]</span> know save energy but sometimes it can. I</p>
+<p class="transcript-line"><span class="timestamp">[63:19]</span> mean when like that kind of opportunity</p>
+<p class="transcript-line"><span class="timestamp">[63:22]</span> arises but I feel like going back to the</p>
+<p class="transcript-line"><span class="timestamp">[63:24]</span> earlier point you make is that many</p>
+<p class="transcript-line"><span class="timestamp">[63:26]</span> people I think are upset and angry not</p>
+<p class="transcript-line"><span class="timestamp">[63:28]</span> about anything just because they don't</p>
+<p class="transcript-line"><span class="timestamp">[63:30]</span> even know what is going on and I think</p>
+<p class="transcript-line"><span class="timestamp">[63:33]</span> information asymmetry is the problem</p>
+<p class="transcript-line"><span class="timestamp">[63:36]</span> like people don't really know what</p>
+<p class="transcript-line"><span class="timestamp">[63:37]</span> they're dealing with and just having</p>
+<p class="transcript-line"><span class="timestamp">[63:39]</span> some information may I don't know make</p>
+<p class="transcript-line"><span class="timestamp">[63:41]</span> them at least compare themselves because</p>
+<p class="transcript-line"><span class="timestamp">[63:43]</span> then people will feel like the power is</p>
+<p class="transcript-line"><span class="timestamp">[63:45]</span> in my hand like I want to do this versus</p>
+<p class="transcript-line"><span class="timestamp">[63:47]</span> that and I have learned something uh and</p>
+<p class="transcript-line"><span class="timestamp">[63:49]</span> I know not to do this and I know how to</p>
+<p class="transcript-line"><span class="timestamp">[63:51]</span> do this and use this model versus the</p>
+<p class="transcript-line"><span class="timestamp">[63:53]</span> other model and so people will everyone</p>
+<p class="transcript-line"><span class="timestamp">[63:56]</span> will have their internal model some may</p>
+<p class="transcript-line"><span class="timestamp">[63:58]</span> not care some may care a lot and some of</p>
+<p class="transcript-line"><span class="timestamp">[64:00]</span> them will even share like okay this is</p>
+<p class="transcript-line"><span class="timestamp">[64:02]</span> how you do things uh when first LLM came</p>
+<p class="transcript-line"><span class="timestamp">[64:04]</span> out there were all this all these</p>
+<p class="transcript-line"><span class="timestamp">[64:06]</span> prompting gurus and like guides on how</p>
+<p class="transcript-line"><span class="timestamp">[64:08]</span> do you prompt to do this and that now</p>
+<p class="transcript-line"><span class="timestamp">[64:10]</span> and similar thing might arise again so</p>
+<p class="transcript-line"><span class="timestamp">[64:12]</span> these are like eco gurus thing okay you</p>
+<p class="transcript-line"><span class="timestamp">[64:14]</span> need to do it this and that way and and</p>
+<p class="transcript-line"><span class="timestamp">[64:17]</span> sometimes you learn a few things and you</p>
+<p class="transcript-line"><span class="timestamp">[64:18]</span> can them. But lack of information is the</p>
+<p class="transcript-line"><span class="timestamp">[64:22]</span> problem like uh where we started like</p>
+<p class="transcript-line"><span class="timestamp">[64:24]</span> with ML energy leaderboard is we wanted</p>
+<p class="transcript-line"><span class="timestamp">[64:26]</span> to make sure that people have one the</p>
+<p class="transcript-line"><span class="timestamp">[64:28]</span> tools and showing that we have built the</p>
+<p class="transcript-line"><span class="timestamp">[64:32]</span> tools and you can use the tools to</p>
+<p class="transcript-line"><span class="timestamp">[64:33]</span> actually measure and get the numbers.</p>
+<p class="transcript-line"><span class="timestamp">[64:35]</span> The problem is for none of the</p>
+<p class="transcript-line"><span class="timestamp">[64:36]</span> commercial models like uh we don't have</p>
+<p class="transcript-line"><span class="timestamp">[64:39]</span> access to the model to actually measure.</p>
+<p class="transcript-line"><span class="timestamp">[64:41]</span> So they have to decide eventually but uh</p>
+<p class="transcript-line"><span class="timestamp">[64:44]</span> to sort of not to make them the uh the</p>
+<p class="transcript-line"><span class="timestamp">[64:48]</span> only ones at fault as I also we also</p>
+<p class="transcript-line"><span class="timestamp">[64:49]</span> discussed that there is a incentive</p>
+<p class="transcript-line"><span class="timestamp">[64:52]</span> problem and there is this worry about</p>
+<p class="transcript-line"><span class="timestamp">[64:54]</span> people misunderstanding the numbers and</p>
+<p class="transcript-line"><span class="timestamp">[64:57]</span> of course the thing about competition</p>
+<p class="transcript-line"><span class="timestamp">[64:59]</span> they are all like</p>
+<p class="transcript-line"><span class="timestamp">[65:00]</span> uh they have very small gaps between</p>
+<p class="transcript-line"><span class="timestamp">[65:02]</span> them and they're competing really hard</p>
+<p class="transcript-line"><span class="timestamp">[65:04]</span> and you don't want to give out any extra</p>
+<p class="transcript-line"><span class="timestamp">[65:07]</span> information that you don't have to</p>
+<p class="transcript-line"><span class="timestamp">[65:09]</span> that your competitors can learn from.</p>
+<p class="transcript-line"><span class="timestamp">[65:11]</span> So, it's very tricky sort of situation</p>
+<p class="transcript-line"><span class="timestamp">[65:14]</span> even for them as well.</p>
+<p class="transcript-line"><span class="timestamp">[65:16]</span> But they also want energy efficient.</p>
+<p class="transcript-line"><span class="timestamp">[65:18]</span> It's almost like we need one of them to</p>
+<p class="transcript-line"><span class="timestamp">[65:20]</span> just rip the band-aid off and come out</p>
+<p class="transcript-line"><span class="timestamp">[65:22]</span> and say this is what we're using and</p>
+<p class="transcript-line"><span class="timestamp">[65:24]</span> then they'll all fight to be lower than</p>
+<p class="transcript-line"><span class="timestamp">[65:26]</span> that and we can just get the party</p>
+<p class="transcript-line"><span class="timestamp">[65:27]</span> started.</p>
+<p class="transcript-line"><span class="timestamp">[65:28]</span> I mean, it's sort of like someone tried.</p>
+<p class="transcript-line"><span class="timestamp">[65:30]</span> So, Google last year in August, they</p>
+<p class="transcript-line"><span class="timestamp">[65:32]</span> released a paper. I mean, the paper had</p>
+<p class="transcript-line"><span class="timestamp">[65:34]</span> like environmental footprint and they</p>
+<p class="transcript-line"><span class="timestamp">[65:35]</span> talked about water and such, but it's</p>
+<p class="transcript-line"><span class="timestamp">[65:37]</span> mostly about energy. And so they they</p>
+<p class="transcript-line"><span class="timestamp">[65:40]</span> they talk about okay like they ran some</p>
+<p class="transcript-line"><span class="timestamp">[65:42]</span> Gemini some model on some data center</p>
+<p class="transcript-line"><span class="timestamp">[65:44]</span> somewhere and then they measured over</p>
+<p class="transcript-line"><span class="timestamp">[65:46]</span> some duration and this is the median</p>
+<p class="transcript-line"><span class="timestamp">[65:48]</span> energy and it sort of got some press.</p>
+<p class="transcript-line"><span class="timestamp">[65:50]</span> The problem is like uh this is where I</p>
+<p class="transcript-line"><span class="timestamp">[65:53]</span> was saying that people might sort of</p>
+<p class="transcript-line"><span class="timestamp">[65:55]</span> misunderstand in terms of how they</p>
+<p class="transcript-line"><span class="timestamp">[65:56]</span> interpret because they could have talked</p>
+<p class="transcript-line"><span class="timestamp">[65:58]</span> about average they could have talked</p>
+<p class="transcript-line"><span class="timestamp">[65:59]</span> about like okay 99% of the requests</p>
+<p class="transcript-line"><span class="timestamp">[66:01]</span> finish within this they said median. So</p>
+<p class="transcript-line"><span class="timestamp">[66:04]</span> median of a distribution doesn't really</p>
+<p class="transcript-line"><span class="timestamp">[66:06]</span> tell much other than okay 50% is lower</p>
+<p class="transcript-line"><span class="timestamp">[66:08]</span> than this but the others could be very</p>
+<p class="transcript-line"><span class="timestamp">[66:10]</span> high very low I mean it's very hard to</p>
+<p class="transcript-line"><span class="timestamp">[66:12]</span> tell and again at least they are not</p>
+<p class="transcript-line"><span class="timestamp">[66:14]</span> produced some information that is more</p>
+<p class="transcript-line"><span class="timestamp">[66:16]</span> than most others</p>
+<p class="transcript-line"><span class="timestamp">[66:17]</span> but that didn't lead to everybody else</p>
+<p class="transcript-line"><span class="timestamp">[66:19]</span> publishing this is our median and this</p>
+<p class="transcript-line"><span class="timestamp">[66:20]</span> is our median um so because there is no</p>
+<p class="transcript-line"><span class="timestamp">[66:24]</span> forcing function that requires them to</p>
+<p class="transcript-line"><span class="timestamp">[66:27]</span> uh neither from like the sort of</p>
+<p class="transcript-line"><span class="timestamp">[66:30]</span> government or state but nor also from</p>
+<p class="transcript-line"><span class="timestamp">[66:32]</span> like the public where public are saying</p>
+<p class="transcript-line"><span class="timestamp">[66:34]</span> okay it has to be there and it's a</p>
+<p class="transcript-line"><span class="timestamp">[66:36]</span> important thing otherwise like it's hard</p>
+<p class="transcript-line"><span class="timestamp">[66:38]</span> to use this service like and also the</p>
+<p class="transcript-line"><span class="timestamp">[66:40]</span> other problem is time is very easy to</p>
+<p class="transcript-line"><span class="timestamp">[66:42]</span> measure you look at the watch okay some</p>
+<p class="transcript-line"><span class="timestamp">[66:45]</span> seconds elapsed like Google search</p>
+<p class="transcript-line"><span class="timestamp">[66:46]</span> engine forever had okay this took this</p>
+<p class="transcript-line"><span class="timestamp">[66:48]</span> many milliseconds and whatever now we</p>
+<p class="transcript-line"><span class="timestamp">[66:50]</span> went through however many documents we</p>
+<p class="transcript-line"><span class="timestamp">[66:52]</span> found this top 10 and such they always</p>
+<p class="transcript-line"><span class="timestamp">[66:54]</span> had some milliseconds 0 whatever</p>
+<p class="transcript-line"><span class="timestamp">[66:57]</span> uh energy is actually like non-trivial</p>
+<p class="transcript-line"><span class="timestamp">[67:00]</span> to measure like and also non-trivial to</p>
+<p class="transcript-line"><span class="timestamp">[67:02]</span> reason about you see something is higher</p>
+<p class="transcript-line"><span class="timestamp">[67:05]</span> but how much energy you will take also</p>
+<p class="transcript-line"><span class="timestamp">[67:07]</span> depends on maybe your energy I mean</p>
+<p class="transcript-line"><span class="timestamp">[67:10]</span> query the same query run alone this time</p>
+<p class="transcript-line"><span class="timestamp">[67:12]</span> the next time it ran with another query</p>
+<p class="transcript-line"><span class="timestamp">[67:14]</span> that me sub I submitted and then and</p>
+<p class="transcript-line"><span class="timestamp">[67:18]</span> another time we two submitted the same</p>
+<p class="transcript-line"><span class="timestamp">[67:20]</span> time but it's still not the second time</p>
+<p class="transcript-line"><span class="timestamp">[67:21]</span> because it went to another data center</p>
+<p class="transcript-line"><span class="timestamp">[67:23]</span> that maybe have a different hardware so</p>
+<p class="transcript-line"><span class="timestamp">[67:26]</span> but people are dealing with these</p>
+<p class="transcript-line"><span class="timestamp">[67:28]</span> numbers and they will start comparing</p>
+<p class="transcript-line"><span class="timestamp">[67:29]</span> and then everybody will be like why is</p>
+<p class="transcript-line"><span class="timestamp">[67:31]</span> it so variable is just high variance and</p>
+<p class="transcript-line"><span class="timestamp">[67:34]</span> they have no idea what they're doing and</p>
+<p class="transcript-line"><span class="timestamp">[67:37]</span> yeah I mean I can I can feel them</p>
+<p class="transcript-line"><span class="timestamp">[67:38]</span> because the people inside they're doing</p>
+<p class="transcript-line"><span class="timestamp">[67:41]</span> similar research as well it's just that</p>
+<p class="transcript-line"><span class="timestamp">[67:43]</span> uh we haven't figured out the best way</p>
+<p class="transcript-line"><span class="timestamp">[67:45]</span> of</p>
+<p class="transcript-line"><span class="timestamp">[67:45]</span> yeah know</p>
+<p class="transcript-line"><span class="timestamp">[67:46]</span> it sounds like such an uphill battle but</p>
+<p class="transcript-line"><span class="timestamp">[67:49]</span> it's why the work you're doing is so</p>
+<p class="transcript-line"><span class="timestamp">[67:52]</span> important and I I'm very excited to</p>
+<p class="transcript-line"><span class="timestamp">[67:54]</span> follow this civic forum civic civic</p>
+<p class="transcript-line"><span class="timestamp">[67:57]</span> forum or the civic forum</p>
+<p class="transcript-line"><span class="timestamp">[67:58]</span> the civic forum</p>
+<p class="transcript-line"><span class="timestamp">[67:59]</span> the civic forum okay well the this</p>
+<p class="transcript-line"><span class="timestamp">[68:02]</span> group. If you guys need two podcasters</p>
+<p class="transcript-line"><span class="timestamp">[68:05]</span> on this on this forum, let us know. But</p>
+<p class="transcript-line"><span class="timestamp">[68:08]</span> otherwise, we're really excited to</p>
+<p class="transcript-line"><span class="timestamp">[68:10]</span> follow it. And I feel like the work</p>
+<p class="transcript-line"><span class="timestamp">[68:12]</span> you're doing is is so important is going</p>
+<p class="transcript-line"><span class="timestamp">[68:14]</span> to become even more important every day.</p>
+<p class="transcript-line"><span class="timestamp">[68:17]</span> So important. And if these big companies</p>
+<p class="transcript-line"><span class="timestamp">[68:19]</span> ever do start being forced to release</p>
+<p class="transcript-line"><span class="timestamp">[68:22]</span> their data, I'm or like their energy</p>
+<p class="transcript-line"><span class="timestamp">[68:24]</span> consumption, I'm sure you guys will need</p>
+<p class="transcript-line"><span class="timestamp">[68:26]</span> to like expand your team massively. But</p>
+<p class="transcript-line"><span class="timestamp">[68:29]</span> last thing I'll say for our people who</p>
+<p class="transcript-line"><span class="timestamp">[68:30]</span> have clearly tuned in to you know learn</p>
+<p class="transcript-line"><span class="timestamp">[68:34]</span> about how this affects the film</p>
+<p class="transcript-line"><span class="timestamp">[68:36]</span> industry. Dr. Chowry, one thing that we</p>
+<p class="transcript-line"><span class="timestamp">[68:39]</span> all say in the film industry, especially</p>
+<p class="transcript-line"><span class="timestamp">[68:41]</span> as producers, you sort of have this</p>
+<p class="transcript-line"><span class="timestamp">[68:43]</span> triangle rule of three things where if</p>
+<p class="transcript-line"><span class="timestamp">[68:46]</span> somebody comes to you wanting to make a</p>
+<p class="transcript-line"><span class="timestamp">[68:48]</span> project, you could say you can have it</p>
+<p class="transcript-line"><span class="timestamp">[68:50]</span> fast, good, or cheap. They're sort of</p>
+<p class="transcript-line"><span class="timestamp">[68:53]</span> the three points of the triangle. Fast,</p>
+<p class="transcript-line"><span class="timestamp">[68:55]</span> good, cheap. and you say to everyone you</p>
+<p class="transcript-line"><span class="timestamp">[68:58]</span> can pick two of those. So maybe maybe as</p>
+<p class="transcript-line"><span class="timestamp">[69:02]</span> we get more data that and if AI keeps</p>
+<p class="transcript-line"><span class="timestamp">[69:05]</span> being implemented in the film industry</p>
+<p class="transcript-line"><span class="timestamp">[69:08]</span> maybe that triangle will turn into a</p>
+<p class="transcript-line"><span class="timestamp">[69:10]</span> square and we could have fast good cheap</p>
+<p class="transcript-line"><span class="timestamp">[69:14]</span> sustainable that's my you know that's</p>
+<p class="transcript-line"><span class="timestamp">[69:17]</span> like my Dr. charity is probably like I</p>
+<p class="transcript-line"><span class="timestamp">[69:19]</span> don't know what you're talking about</p>
+<p class="transcript-line"><span class="timestamp">[69:20]</span> here but anyway that's a little bit of</p>
+<p class="transcript-line"><span class="timestamp">[69:22]</span> inside</p>
+<p class="transcript-line"><span class="timestamp">[69:22]</span> the triangle made sense triangle made</p>
+<p class="transcript-line"><span class="timestamp">[69:24]</span> sense because I was thinking like even</p>
+<p class="transcript-line"><span class="timestamp">[69:26]</span> when we are talking about this ML energy</p>
+<p class="transcript-line"><span class="timestamp">[69:28]</span> you have uh sort of the quality of the</p>
+<p class="transcript-line"><span class="timestamp">[69:30]</span> model how fast the responses come and</p>
+<p class="transcript-line"><span class="timestamp">[69:33]</span> how much energy they consume. So we also</p>
+<p class="transcript-line"><span class="timestamp">[69:35]</span> have a triangle of the three things and</p>
+<p class="transcript-line"><span class="timestamp">[69:36]</span> the way I sort of talk about this</p>
+<p class="transcript-line"><span class="timestamp">[69:39]</span> research is like you basically draw this</p>
+<p class="transcript-line"><span class="timestamp">[69:40]</span> 3D plot and different models will fall</p>
+<p class="transcript-line"><span class="timestamp">[69:43]</span> in different places and so if you want</p>
+<p class="transcript-line"><span class="timestamp">[69:45]</span> to take like just one number and put it</p>
+<p class="transcript-line"><span class="timestamp">[69:47]</span> in there uh you might end up with square</p>
+<p class="transcript-line"><span class="timestamp">[69:49]</span> but you could take all of them and make</p>
+<p class="transcript-line"><span class="timestamp">[69:51]</span> it a hexagon [laughter]</p>
+<p class="transcript-line"><span class="timestamp">[69:53]</span> depending on how you want to go about</p>
+<p class="transcript-line"><span class="timestamp">[69:54]</span> it.</p>
+<p class="transcript-line"><span class="timestamp">[69:55]</span> It's kind of a life philosophy. I think</p>
+<p class="transcript-line"><span class="timestamp">[69:56]</span> it applies to many areas of our lives.</p>
+<p class="transcript-line"><span class="timestamp">[69:59]</span> Yes. Yeah. Totally. Totally. Um okay</p>
+<p class="transcript-line"><span class="timestamp">[70:01]</span> well thank you so so much. Um, we will</p>
+<p class="transcript-line"><span class="timestamp">[70:04]</span> link your website to your research below</p>
+<p class="transcript-line"><span class="timestamp">[70:07]</span> in the show notes. Jess, anything else</p>
+<p class="transcript-line"><span class="timestamp">[70:09]</span> before we let Dr. Chadri go?</p>
+<p class="transcript-line"><span class="timestamp">[70:11]</span> That's it. Dr. Chadri, thank you so much</p>
+<p class="transcript-line"><span class="timestamp">[70:13]</span> for your time.</p>
+<p class="transcript-line"><span class="timestamp">[70:18]</span> What's</p>
+
+        </div>
+    </div>
+</body>
+</html>
