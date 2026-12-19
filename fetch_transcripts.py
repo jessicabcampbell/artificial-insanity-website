@@ -1,107 +1,143 @@
 #!/usr/bin/env python3
 """
 Artificial Insanity Podcast - Automatic Transcript Generator
-Fetches episodes from YouTube and generates SEO-optimized transcript pages
-Uses retry logic to handle intermittent blocking issues
+
+Pulls each episode's captions straight from YouTube through the official
+YouTube Data API, signed in as the channel owner, and writes one transcript
+page per episode into the folder Netlify publishes.
+
+Needs three GitHub secrets (from the "ARTINS YouTube Captions" Google app):
+  YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 """
 
 import os
-import json
-import requests
+import re
 from datetime import datetime
-from youtube_transcript_api import YouTubeTranscriptApi
-from youtube_transcript_api._errors import TranscriptsDisabled, NoTranscriptFound
+from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
-import time
+from googleapiclient.errors import HttpError
 
 # Configuration
-YOUTUBE_API_KEY = os.environ.get('YOUTUBE_API_KEY')
 CHANNEL_ID = 'UC1g-EKfoM_OblzPGBF0N6bQ'
-TRANSCRIPTIONS_DIR = 'transcriptions'
+# The folder Netlify publishes (served at artificialinsanitypod.com/transcriptions/)
+TRANSCRIPTIONS_DIR = os.environ.get(
+    'TRANSCRIPTIONS_DIR', 'artificial-insanity-website-with-automation/transcriptions')
+# Skip Shorts: only videos longer than this many seconds get a transcript page
+MIN_SECONDS = int(os.environ.get('MIN_SECONDS', '180'))
+# Each caption download costs ~250 of YouTube's 10,000 daily API units.
+# Cap downloads per run so one run never uses up the day's quota;
+# older episodes get backfilled over the next few daily runs.
+MAX_DOWNLOADS_PER_RUN = int(os.environ.get('MAX_DOWNLOADS_PER_RUN', '30'))
 
-def get_channel_videos():
-    """Fetch all videos from the YouTube channel"""
-    youtube = build('youtube', 'v3', developerKey=YOUTUBE_API_KEY)
-    
-    videos = []
-    next_page_token = None
-    
+
+def youtube_client():
+    creds = Credentials(
+        token=None,
+        refresh_token=os.environ['YT_REFRESH_TOKEN'],
+        client_id=os.environ['YT_CLIENT_ID'],
+        client_secret=os.environ['YT_CLIENT_SECRET'],
+        token_uri='https://oauth2.googleapis.com/token',
+        scopes=['https://www.googleapis.com/auth/youtube.force-ssl'],
+    )
+    return build('youtube', 'v3', credentials=creds, cache_discovery=False)
+
+
+def parse_duration(iso):
+    """ISO 8601 duration (PT1H2M3S) -> seconds"""
+    m = re.match(r'P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?', iso or '')
+    if not m:
+        return 0
+    d, h, mi, s = (int(x or 0) for x in m.groups())
+    return d * 86400 + h * 3600 + mi * 60 + s
+
+
+def get_channel_videos(youtube):
+    """All public uploads on the channel, newest first, with durations"""
+    channel = youtube.channels().list(part='contentDetails', id=CHANNEL_ID).execute()
+    uploads = channel['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+
+    videos, token = [], None
     while True:
-        # Get uploads playlist
-        channel_response = youtube.channels().list(
-            part='contentDetails',
-            id=CHANNEL_ID
-        ).execute()
-        
-        uploads_playlist_id = channel_response['items'][0]['contentDetails']['relatedPlaylists']['uploads']
-        
-        # Get videos from uploads playlist
-        playlist_response = youtube.playlistItems().list(
-            part='snippet',
-            playlistId=uploads_playlist_id,
-            maxResults=50,
-            pageToken=next_page_token
-        ).execute()
-        
-        for item in playlist_response['items']:
-            video_id = item['snippet']['resourceId']['videoId']
-            title = item['snippet']['title']
-            description = item['snippet']['description']
-            published_at = item['snippet']['publishedAt']
-            thumbnail = item['snippet']['thumbnails']['high']['url']
-            
+        page = youtube.playlistItems().list(
+            part='snippet', playlistId=uploads, maxResults=50, pageToken=token).execute()
+        ids = [it['snippet']['resourceId']['videoId'] for it in page['items']]
+        details = youtube.videos().list(
+            part='contentDetails,status', id=','.join(ids)).execute()
+        info = {v['id']: v for v in details['items']}
+
+        for it in page['items']:
+            sn = it['snippet']
+            vid = sn['resourceId']['videoId']
+            v = info.get(vid)
+            if not v or v['status'].get('privacyStatus') != 'public':
+                continue  # skip private / unlisted / scheduled
+            thumbs = sn.get('thumbnails', {})
             videos.append({
-                'video_id': video_id,
-                'title': title,
-                'description': description,
-                'published_at': published_at,
-                'thumbnail': thumbnail
+                'video_id': vid,
+                'title': sn['title'],
+                'description': sn['description'],
+                'published_at': sn['publishedAt'],
+                'thumbnail': (thumbs.get('high') or thumbs.get('default') or {}).get('url', ''),
+                'seconds': parse_duration(v['contentDetails'].get('duration')),
             })
-        
-        next_page_token = playlist_response.get('nextPageToken')
-        if not next_page_token:
+        token = page.get('nextPageToken')
+        if not token:
             break
-    
     return videos
 
-def get_transcript(video_id, retry_count=2):
-    """
-    Fetch transcript for a video with retry logic
-    to handle intermittent blocking from GitHub Actions
-    """
-    for attempt in range(retry_count):
-        try:
-            if attempt > 0:
-                print(f"  Retry {attempt}/{retry_count - 1} for {video_id}...")
-                time.sleep(3)  # Brief delay between retries
-            
-            # Attempt to get transcript
-            transcript_list = YouTubeTranscriptApi.get_transcript(video_id)
-            
-            if transcript_list:
-                print(f"  ✓ Successfully retrieved transcript ({len(transcript_list)} segments)")
-                return transcript_list
-                
-        except TranscriptsDisabled:
-            print(f"  ⚠ Transcripts are disabled for this video")
-            return None
-        except NoTranscriptFound:
-            print(f"  ⚠ No transcript found (captions may not be enabled yet)")
-            return None
-        except Exception as e:
-            if "Too Many Requests" in str(e) or "429" in str(e):
-                if attempt < retry_count - 1:
-                    print(f"  ⚠ Rate limited, waiting before retry...")
-                    time.sleep(5)
-                    continue
-            if attempt < retry_count - 1:
-                print(f"  ⚠ Error on attempt {attempt + 1}: {str(e)[:100]}")
-                continue
-            else:
-                print(f"  ✗ Failed after {retry_count} attempts")
-                return None
-    
-    return None
+
+def srt_time(t):
+    h, m, rest = t.split(':')
+    s, ms = rest.replace('.', ',').split(',')
+    return int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000
+
+
+def parse_srt(text):
+    """SRT -> [{'start': seconds, 'text': str}]"""
+    lines = []
+    for block in re.split(r'\n\s*\n', text.replace('\r', '').strip()):
+        rows = block.split('\n')
+        for i, row in enumerate(rows):
+            if '-->' in row:
+                start = srt_time(row.split('-->')[0].strip())
+                words = ' '.join(r.strip() for r in rows[i + 1:] if r.strip())
+                if words:
+                    lines.append({'start': start, 'text': words})
+                break
+    return lines
+
+
+def get_transcript(youtube, video_id):
+    """Download the video's English captions as the channel owner.
+    Prefers an uploaded caption track over YouTube's automatic one."""
+    try:
+        tracks = youtube.captions().list(part='snippet', videoId=video_id).execute()['items']
+    except HttpError as e:
+        print(f"  ✗ Could not list captions: {e}")
+        return None
+    english = [t for t in tracks if t['snippet'].get('language', '').startswith('en')] or tracks
+    if not english:
+        print("  ⚠ No caption track yet")
+        return None
+    english.sort(key=lambda t: t['snippet'].get('trackKind') == 'asr')  # uploaded first
+    track = english[0]
+    try:
+        raw = youtube.captions().download(id=track['id'], tfmt='srt').execute()
+    except HttpError as e:
+        print(f"  ✗ Could not download captions: {e}")
+        return None
+    text = raw.decode('utf-8', 'replace') if isinstance(raw, bytes) else raw
+    transcript = parse_srt(text)
+    print(f"  ✓ {len(transcript)} lines ({track['snippet'].get('trackKind')} track)")
+    return transcript or None
+
+
+def has_transcript(path):
+    """True if a page already exists with real transcript text in it"""
+    if not os.path.exists(path):
+        return False
+    with open(path, encoding='utf-8') as f:
+        return 'class="transcript-line"' in f.read()
 
 def format_timestamp(seconds):
     """Convert seconds to MM:SS format"""
@@ -433,59 +469,45 @@ def generate_index_page(videos):
     
     return html
 
+
 def main():
-    """Main execution function"""
     print("🎙️  Fetching Artificial Insanity episodes from YouTube...")
-    
-    # Create transcriptions directory if it doesn't exist
     os.makedirs(TRANSCRIPTIONS_DIR, exist_ok=True)
-    
-    # Get all videos
-    videos = get_channel_videos()
-    print(f"✓ Found {len(videos)} episodes")
-    
-    successful_transcripts = 0
-    failed_transcripts = 0
-    
-    # Process each video
+    youtube = youtube_client()
+
+    videos = [v for v in get_channel_videos(youtube) if v['seconds'] > MIN_SECONDS]
+    print(f"✓ Found {len(videos)} public episodes longer than {MIN_SECONDS}s")
+
+    downloaded = kept = waiting = 0
     for i, video in enumerate(videos, 1):
-        print(f"\n📝 Processing {i}/{len(videos)}: {video['title'][:50]}...")
-        
-        # Get transcript with retry logic
-        transcript = get_transcript(video['video_id'])
-        
-        if transcript:
-            successful_transcripts += 1
-        else:
-            failed_transcripts += 1
-        
-        # Generate episode page
-        episode_html = generate_episode_page(video, transcript)
-        
-        # Save episode page
         filename = f"episode-{video['video_id']}.html"
         filepath = os.path.join(TRANSCRIPTIONS_DIR, filename)
-        
+
+        if has_transcript(filepath):
+            kept += 1
+            continue  # already done, no API quota spent
+
+        if downloaded >= MAX_DOWNLOADS_PER_RUN:
+            waiting += 1
+            if not os.path.exists(filepath):
+                with open(filepath, 'w', encoding='utf-8') as f:
+                    f.write(generate_episode_page(video, None))
+            continue
+
+        print(f"\n📝 {i}/{len(videos)}: {video['title'][:60]}")
+        transcript = get_transcript(youtube, video['video_id'])
+        downloaded += 1
+        if not transcript and os.path.exists(filepath):
+            continue  # leave the existing page alone
         with open(filepath, 'w', encoding='utf-8') as f:
-            f.write(episode_html)
-        
-        print(f"  ✓ Generated: {filename}")
-    
-    # Generate index page
-    print("\n📋 Generating index page...")
-    index_html = generate_index_page(videos)
-    index_path = os.path.join(TRANSCRIPTIONS_DIR, 'index.html')
-    
-    with open(index_path, 'w', encoding='utf-8') as f:
-        f.write(index_html)
-    
-    print(f"✓ Generated: index.html")
-    print(f"\n🎉 Done! Processed {len(videos)} episodes")
-    print(f"   ✓ {successful_transcripts} transcripts retrieved")
-    print(f"   ⚠ {failed_transcripts} transcripts unavailable")
-    print(f"\nAll pages generated in /{TRANSCRIPTIONS_DIR}/")
-    print("\nNote: Some transcripts may be unavailable if captions aren't enabled yet.")
-    print("YouTube usually generates captions within 24-48 hours of upload.")
+            f.write(generate_episode_page(video, transcript))
+
+    with open(os.path.join(TRANSCRIPTIONS_DIR, 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(generate_index_page(videos))
+
+    print(f"\n🎉 Done. {kept} already had transcripts, {downloaded} fetched this run, "
+          f"{waiting} queued for the next run.")
+
 
 if __name__ == "__main__":
     main()
