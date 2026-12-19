@@ -33,7 +33,7 @@ MIN_SECONDS = int(os.environ.get('MIN_SECONDS', '180'))
 # the ARTINS local YouTube tools (a caption upload there costs 400).
 # Cap downloads per run so one run never uses up the day's quota;
 # anything left over waits for the next weekly run.
-MAX_DOWNLOADS_PER_RUN = int(os.environ.get('MAX_DOWNLOADS_PER_RUN', '30'))
+MAX_DOWNLOADS_PER_RUN = int(os.environ.get('MAX_DOWNLOADS_PER_RUN', '40'))
 
 
 def youtube_client():
