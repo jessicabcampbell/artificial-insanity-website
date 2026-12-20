@@ -3,147 +3,324 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>They’re gone… But their AI clone lives on! - Transcript | Artificial Insanity Podcast</title>
-    <meta name="description" content="Full transcript of They’re gone… But their AI clone lives on! from the Artificial Insanity podcast.">
-    <meta property="og:title" content="They’re gone… But their AI clone lives on! - Transcript">
-    <meta property="og:description" content="Full searchable transcript from Artificial Insanity podcast.">
-    <meta property="og:image" content="https://i.ytimg.com/vi/8AzBW97JUmA/hqdefault.jpg">
+    <title>Bringing the dead back to life with AI. - Transcript | Artificial Insanity Podcast</title>
+    
+    
+    <meta name="description" content="Full transcript of Bringing the dead back to life with AI. from Artificial Insanity podcast">
+    
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
         body {
-            font-family: 'MS Sans Serif', 'Segoe UI', Arial, sans-serif;
+            font-family: 'MS Sans Serif', Arial, sans-serif;
             background: #000000;
-            color: #c0c0c0;
+            color: #00ff00;
+            padding: 2rem;
             line-height: 1.6;
         }
-
+        
         .container {
             max-width: 900px;
             margin: 0 auto;
-            padding: 2rem 1.5rem;
+            background: #1a1a1a;
+            padding: 2rem;
+            border: 2px solid #00ff00;
         }
-
+        
         .back-link {
             color: #00ff00;
             text-decoration: none;
             font-size: 14px;
-            font-family: 'Courier New', monospace;
-        }
-        .back-link:hover { text-decoration: underline; }
-
-        h1 {
-            font-family: 'Courier New', monospace;
-            color: #00ff00;
-            font-size: 1.6rem;
-            margin: 1.5rem 0 0.5rem;
-            text-transform: uppercase;
-            line-height: 1.3;
-        }
-
-        .meta {
-            color: #808080;
-            font-size: 13px;
-            margin-bottom: 1rem;
-            font-family: 'Courier New', monospace;
-        }
-
-        .description {
-            color: #a0a0a0;
-            font-size: 14px;
-            margin-bottom: 1.5rem;
-            padding: 1rem;
-            border: 1px solid #333333;
-            background: #0a0a0a;
-            white-space: pre-line;
-            max-height: 200px;
-            overflow-y: auto;
-        }
-
-        .watch-link {
             display: inline-block;
-            background: #c0c0c0;
-            border-style: outset;
-            border-width: 2px;
-            border-color: #ffffff #000000 #000000 #ffffff;
-            padding: 0.5rem 1.2rem;
-            font-family: 'MS Sans Serif', Arial, sans-serif;
-            font-size: 14px;
-            font-weight: bold;
-            color: #000000;
-            text-decoration: none;
-            cursor: pointer;
-            text-transform: uppercase;
-            margin-bottom: 2rem;
+            margin-bottom: 1rem;
         }
-        .watch-link:hover { background: #d0d0d0; }
-        .watch-link:active {
-            border-style: inset;
-            border-color: #000000 #ffffff #ffffff #000000;
+        
+        .back-link:hover {
+            text-decoration: underline;
         }
-
-        h2 {
+        
+        h1 {
             color: #00ff00;
-            font-family: 'Courier New', monospace;
-            font-size: 1.2rem;
-            margin: 2rem 0 1rem;
-            text-transform: uppercase;
-            border-bottom: 1px solid #333;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            border-bottom: 2px solid #00ff00;
             padding-bottom: 0.5rem;
         }
-
-        .transcript {
-            padding: 1rem;
-            background: #0a0a0a;
-            border: 1px solid #333;
-        }
-
-        .transcript-line {
-            margin-bottom: 0.6rem;
+        
+        .meta {
+            color: #808080;
+            margin-bottom: 2rem;
             font-size: 14px;
+        }
+        
+        .description {
+            background: #0a0a0a;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #00ff00;
+            color: #c0c0c0;
+            white-space: pre-wrap;
+        }
+        
+        .watch-link {
+            display: inline-block;
+            background: #00ff00;
+            color: #000000;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+        
+        .watch-link:hover {
+            background: #00cc00;
+        }
+        
+        h2 {
+            color: #00ff00;
+            margin: 2rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .transcript-line {
+            margin-bottom: 0.5rem;
             color: #c0c0c0;
         }
-
+        
         .timestamp {
             color: #00ff00;
             font-family: 'Courier New', monospace;
-            font-size: 12px;
             margin-right: 0.5rem;
+        }
+        
+        a.timestamp {
             text-decoration: none;
         }
-        .timestamp:hover { text-decoration: underline; }
+
+        .speaker {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .section {
+            color: #808080;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            margin: 1.5rem 0 0.75rem;
+        }
 
         .no-transcript {
             color: #808080;
             font-style: italic;
-            padding: 2rem;
-            text-align: center;
+            line-height: 1.8;
         }
-
-        @media (max-width: 600px) {
-            .container { padding: 1rem; }
-            h1 { font-size: 1.2rem; }
+        
+        .no-transcript a {
+            color: #00ff00;
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <a href="index.html" class="back-link">&larr; Back to All Transcripts</a>
-
-        <h1>They’re gone… But their AI clone lives on!</h1>
-
-        <div class="meta">Published: November 02, 2025</div>
-
+        <a href="index.html" class="back-link">← Back to All Transcripts</a>
+        
+        <h1>Bringing the dead back to life with AI.</h1>
+        
+        <div class="meta">
+            Published: November 02, 2025
+        </div>
+        
         <div class="description">Is cloning a deceased loved one ever a good idea? #ai #artificialintelligence #podcast #clones</div>
-
+        
         <a href="https://www.youtube.com/watch?v=8AzBW97JUmA" target="_blank" class="watch-link">
-            &#9654; Watch on YouTube
+            ▶ WATCH ON YOUTUBE
         </a>
-
+        
         <h2>Full Transcript</h2>
-
+        
         <div class="transcript">
-            <p class="no-transcript">Transcript not yet available for this episode. Check back soon!</p>
+            <p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=0s">[00:00]</a> I guess the plastics industry and the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=3s">[00:03]</a> tech industry are going to have to come</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=4s">[00:04]</a> together somehow and figure this out cuz</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=6s">[00:06]</a> that doesn't look like Suzanne Summers.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=8s">[00:08]</a> It looks like he bought a sex doll off</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=11s">[00:11]</a> Teeu and dressed her up in the Britney</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=14s">[00:14]</a> Spears Baby One More Time.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=21s">[00:21]</a> [music]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=23s">[00:23]</a> Some of you, some of you have probably</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=26s">[00:26]</a> seen [snorts] the news that the husband</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=31s">[00:31]</a> of dead sitcom star Suzanne Summers has</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=36s">[00:36]</a> created a clone of her. And the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=40s">[00:40]</a> interesting thing about this is Suzanne,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=43s">[00:43]</a> so I believe she passed from breast</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=44s">[00:44]</a> cancer. And so she knew obviously it was</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=47s">[00:47]</a> stage four. She knew she didn't have a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=49s">[00:49]</a> ton of time left. She was apparently</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=51s">[00:51]</a> according to her hus the husband that</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=54s">[00:54]</a> she has survived by. She apparently was</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=56s">[00:56]</a> quite instrumental in creating this</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=60s">[01:00]</a> clone. She wanted this to happen and she</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=63s">[01:03]</a> they trained the clone, the AI clone on</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=66s">[01:06]</a> a bunch of different conversations. I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=68s">[01:08]</a> don't know exactly how the process went,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=70s">[01:10]</a> but I'm assuming that they uploaded a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=73s">[01:13]</a> lot of conversations with Suzanne and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=75s">[01:15]</a> then that helps um generate the bot so</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=80s">[01:20]</a> that people can interact with her now</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=82s">[01:22]</a> and that and it will give them answers</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=84s">[01:24]</a> that Suzanne would have given.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=86s">[01:26]</a> Essentially, it has Suzanne's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=87s">[01:27]</a> personality.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=89s">[01:29]</a> What I found quite interesting about</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=91s">[01:31]</a> this is um Suzanne was let me see how</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=95s">[01:35]</a> old she was. She She died two years ago.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=98s">[01:38]</a> What was she famous for again?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=100s">[01:40]</a> She was in the sitcom Thre's Company</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=103s">[01:43]</a> back in the day.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=104s">[01:44]</a> Wait, the blonde.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=105s">[01:45]</a> The blonde. And she was in Step by Step.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=108s">[01:48]</a> So, she was a beloved sitcom actress,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=111s">[01:51]</a> but she died at 76 years old. So, you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=114s">[01:54]</a> know, too young, but</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=117s">[01:57]</a> older than</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=120s">[02:00]</a> older than 21 years old, which is what</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=124s">[02:04]</a> her AI clone looks like.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=126s">[02:06]</a> Okay, wait. So, real quick, mo like when</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=128s">[02:08]</a> I hear AI clone, I I for some reason I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=130s">[02:10]</a> think just like a completely digital</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=132s">[02:12]</a> avatar, but he went one step further</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=135s">[02:15]</a> with just it's she's not just digital.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=137s">[02:17]</a> There's a physical representation of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=138s">[02:18]</a> her. Is that right?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=139s">[02:19]</a> That is right. We're going to throw it</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=141s">[02:21]</a> up on the screen. So, this is her. Oh</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=145s">[02:25]</a> yeah.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=146s">[02:26]</a> What is that? She's kind of scary. Is it</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=149s">[02:29]</a> supposed to look like her when she's 21?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=151s">[02:31]</a> So, it looks terrifying. Uh, it looks</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=155s">[02:35]</a> That is crazy.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=156s">[02:36]</a> Yeah, it looks kind of like a sex doll.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=159s">[02:39]</a> And here's the thing. I do think this</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=162s">[02:42]</a> will happen more and more. People will</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=165s">[02:45]</a> start AI cloning their deceased loved</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=169s">[02:49]</a> ones in a variety of different ways. So,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=173s">[02:53]</a> I think one way will be like the avatar</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=176s">[02:56]</a> way where it's digital, right? You can</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=178s">[02:58]</a> go on a screen and it's almost like</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=180s">[03:00]</a> you're having a Zoom call with your</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=182s">[03:02]</a> deceased friend or family member and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=185s">[03:05]</a> you'll see their likeness and I think</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=188s">[03:08]</a> those will look quite realistic, right?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=191s">[03:11]</a> We've already seen stuff like Sora and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=193s">[03:13]</a> things like that. I feel like pretty</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=195s">[03:15]</a> soon that technology is going to be um</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=198s">[03:18]</a> pretty incredible. essentially deep</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=200s">[03:20]</a> fakes of people. Um, these blow up</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=204s">[03:24]</a> dolls. I don't know</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=206s">[03:26]</a> exactly what it is. It's got to be just</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=208s">[03:28]</a> like a cheap doll and somebody put like</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=210s">[03:30]</a> a um a microphone and speaker inside of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=213s">[03:33]</a> the mouth or something that it's like a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=216s">[03:36]</a> LLM with her voice. And listen, her</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=220s">[03:40]</a> husband is obviously going through some</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=222s">[03:42]</a> type of grieving process, and I'm very I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=224s">[03:44]</a> feel very sad for him, but he looks like</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=229s">[03:49]</a> he is 100 years old. And so, if he's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=231s">[03:51]</a> cuddling up in bed with this uh</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=234s">[03:54]</a> 21-year-old Suzanne Summers doll, I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=238s">[03:58]</a> don't think that's healthy for anybody,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=240s">[04:00]</a> you know? Um, who</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=242s">[04:02]</a> created this for them? For him,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=244s">[04:04]</a> I don't know. But they should never be</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=247s">[04:07]</a> allowed to make anything ever again.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=249s">[04:09]</a> You're like, if you're going to do it,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=250s">[04:10]</a> do it good.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=251s">[04:11]</a> If you're going to do it, do it right.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=252s">[04:12]</a> Even if you get a madam to swords, like</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=254s">[04:14]</a> madam to swords are pretty good.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=256s">[04:16]</a> Couldn't you get madam to swords to help</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=258s">[04:18]</a> you out?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=259s">[04:19]</a> It's a good point. I also think that</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=261s">[04:21]</a> those aren't um durable enough for</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=263s">[04:23]</a> whatever this man wants to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=265s">[04:25]</a> be doing. He's like, wax isn't going to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=267s">[04:27]</a> work for me.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=269s">[04:29]</a> He's [laughter] like, I like it hot and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=271s">[04:31]</a> wax don't like hot. Wait, I want to see</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=272s">[04:32]</a> real quick what company</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=276s">[04:36]</a> this</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=277s">[04:37]</a> so that we can all avoid it when we want</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=279s">[04:39]</a> to clone our dead grandma or grandpa.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=282s">[04:42]</a> Apparently, her husband is working hard</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=285s">[04:45]</a> on several projects that will keep her</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=288s">[04:48]</a> legacy alive, including the AI twin. So,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=290s">[04:50]</a> I wonder if he's like trying to exploit</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=293s">[04:53]</a> it. Like in his mind, he's not just for</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=295s">[04:55]</a> his own personal relationship. Is this</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=297s">[04:57]</a> going to be another situation where you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=300s">[05:00]</a> know how in um so in the entertainment</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=302s">[05:02]</a> industry there they had to introduce</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=305s">[05:05]</a> this law called the Kugan law where if</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=308s">[05:08]</a> you're a child actor</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=310s">[05:10]</a> if you're a child actor your parents</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=313s">[05:13]</a> can't um they have to put a certain</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=315s">[05:15]</a> amount of your earnings into a special</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=318s">[05:18]</a> bank account that is held I think it's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=320s">[05:20]</a> held by the government or something</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=321s">[05:21]</a> until you turn 18. and it's designed so</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=324s">[05:24]</a> that parents don't steal their kids'</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=326s">[05:26]</a> money and exploit their kids. So, I'm</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=328s">[05:28]</a> like, are we going to need some type of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=330s">[05:30]</a> law? I feel like this is something</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=333s">[05:33]</a> celebrities should need to maybe put in</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=336s">[05:36]</a> their will whether or not they're okay</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=338s">[05:38]</a> with this. And if they haven't</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=340s">[05:40]</a> specifically signed off on it, being</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=341s">[05:41]</a> like, "Oh, yeah, I'm totally okay with</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=343s">[05:43]</a> this."</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=343s">[05:43]</a> Oh, 100%.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=344s">[05:44]</a> Then it probably shouldn't happen</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=346s">[05:46]</a> because like, God, I mean, I don't know.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=350s">[05:50]</a> What are your thoughts on this?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=351s">[05:51]</a> I totally agree. I mean clearly she gave</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=353s">[05:53]</a> permission. Uh and and for famous people</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=355s">[05:55]</a> that's already a thing like you you have</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=357s">[05:57]</a> to your estate or whatever has to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=360s">[06:00]</a> Yes.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=360s">[06:00]</a> has to agree to that. But for loved</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=362s">[06:02]</a> ones, you know,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=364s">[06:04]</a> I I told the story before. I think we</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=367s">[06:07]</a> might have cut it. But you know, I was</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=368s">[06:08]</a> at a a dinner with friends and I was</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=371s">[06:11]</a> like, "Oh, part of me like wants to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=373s">[06:13]</a> start recording my phone calls with my</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=375s">[06:15]</a> parents um so that I can talk to my</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=378s">[06:18]</a> parents again. Like everybody's going to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=380s">[06:20]</a> be doing that." And my friends were</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=381s">[06:21]</a> like, "You're insane." Like, "That's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=384s">[06:24]</a> terrible. That's terrible." And at first</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=386s">[06:26]</a> I was like, "That is terrible. I can't</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=389s">[06:29]</a> believe I thought that." And then I was</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=391s">[06:31]</a> like, it's the same case for any other</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=393s">[06:33]</a> question and problem with AI, which is</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=395s">[06:35]</a> like just because you can doesn't mean</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=397s">[06:37]</a> you should. Or like certain types of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=398s">[06:38]</a> people can handle that, certain types of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=400s">[06:40]</a> people can't.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=401s">[06:41]</a> Yeah.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=402s">[06:42]</a> Uh but it all comes down to that. It</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=404s">[06:44]</a> always comes back to that argument with</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=406s">[06:46]</a> AI.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=407s">[06:47]</a> Just because you can doesn't mean you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=409s">[06:49]</a> should. And just because some people can</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=411s">[06:51]</a> handle it doesn't mean others can.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=8AzBW97JUmA&t=415s">[06:55]</a> [music]</p>
+
         </div>
     </div>
 </body>

@@ -3,148 +3,514 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sam Altman&#x27;s mask is slipping! - Transcript | Artificial Insanity Podcast</title>
-    <meta name="description" content="Full transcript of Sam Altman&#x27;s mask is slipping! from the Artificial Insanity podcast.">
-    <meta property="og:title" content="Sam Altman&#x27;s mask is slipping! - Transcript">
-    <meta property="og:description" content="Full searchable transcript from Artificial Insanity podcast.">
-    <meta property="og:image" content="https://i.ytimg.com/vi/tD8CAMsr-Oo/hqdefault.jpg">
+    <title>Sam Altman&#39;s gets snappy when asked a simple question. - Transcript | Artificial Insanity Podcast</title>
+    
+    
+    <meta name="description" content="Full transcript of Sam Altman&#39;s gets snappy when asked a simple question. from Artificial Insanity podcast">
+    
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
         body {
-            font-family: 'MS Sans Serif', 'Segoe UI', Arial, sans-serif;
+            font-family: 'MS Sans Serif', Arial, sans-serif;
             background: #000000;
-            color: #c0c0c0;
+            color: #00ff00;
+            padding: 2rem;
             line-height: 1.6;
         }
-
+        
         .container {
             max-width: 900px;
             margin: 0 auto;
-            padding: 2rem 1.5rem;
+            background: #1a1a1a;
+            padding: 2rem;
+            border: 2px solid #00ff00;
         }
-
+        
         .back-link {
             color: #00ff00;
             text-decoration: none;
             font-size: 14px;
-            font-family: 'Courier New', monospace;
-        }
-        .back-link:hover { text-decoration: underline; }
-
-        h1 {
-            font-family: 'Courier New', monospace;
-            color: #00ff00;
-            font-size: 1.6rem;
-            margin: 1.5rem 0 0.5rem;
-            text-transform: uppercase;
-            line-height: 1.3;
-        }
-
-        .meta {
-            color: #808080;
-            font-size: 13px;
-            margin-bottom: 1rem;
-            font-family: 'Courier New', monospace;
-        }
-
-        .description {
-            color: #a0a0a0;
-            font-size: 14px;
-            margin-bottom: 1.5rem;
-            padding: 1rem;
-            border: 1px solid #333333;
-            background: #0a0a0a;
-            white-space: pre-line;
-            max-height: 200px;
-            overflow-y: auto;
-        }
-
-        .watch-link {
             display: inline-block;
-            background: #c0c0c0;
-            border-style: outset;
-            border-width: 2px;
-            border-color: #ffffff #000000 #000000 #ffffff;
-            padding: 0.5rem 1.2rem;
-            font-family: 'MS Sans Serif', Arial, sans-serif;
-            font-size: 14px;
-            font-weight: bold;
-            color: #000000;
-            text-decoration: none;
-            cursor: pointer;
-            text-transform: uppercase;
-            margin-bottom: 2rem;
+            margin-bottom: 1rem;
         }
-        .watch-link:hover { background: #d0d0d0; }
-        .watch-link:active {
-            border-style: inset;
-            border-color: #000000 #ffffff #ffffff #000000;
+        
+        .back-link:hover {
+            text-decoration: underline;
         }
-
-        h2 {
+        
+        h1 {
             color: #00ff00;
-            font-family: 'Courier New', monospace;
-            font-size: 1.2rem;
-            margin: 2rem 0 1rem;
-            text-transform: uppercase;
-            border-bottom: 1px solid #333;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            border-bottom: 2px solid #00ff00;
             padding-bottom: 0.5rem;
         }
-
-        .transcript {
-            padding: 1rem;
-            background: #0a0a0a;
-            border: 1px solid #333;
-        }
-
-        .transcript-line {
-            margin-bottom: 0.6rem;
+        
+        .meta {
+            color: #808080;
+            margin-bottom: 2rem;
             font-size: 14px;
+        }
+        
+        .description {
+            background: #0a0a0a;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #00ff00;
+            color: #c0c0c0;
+            white-space: pre-wrap;
+        }
+        
+        .watch-link {
+            display: inline-block;
+            background: #00ff00;
+            color: #000000;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+        
+        .watch-link:hover {
+            background: #00cc00;
+        }
+        
+        h2 {
+            color: #00ff00;
+            margin: 2rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .transcript-line {
+            margin-bottom: 0.5rem;
             color: #c0c0c0;
         }
-
+        
         .timestamp {
             color: #00ff00;
             font-family: 'Courier New', monospace;
-            font-size: 12px;
             margin-right: 0.5rem;
+        }
+        
+        a.timestamp {
             text-decoration: none;
         }
-        .timestamp:hover { text-decoration: underline; }
+
+        .speaker {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .section {
+            color: #808080;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            margin: 1.5rem 0 0.75rem;
+        }
 
         .no-transcript {
             color: #808080;
             font-style: italic;
-            padding: 2rem;
-            text-align: center;
+            line-height: 1.8;
         }
-
-        @media (max-width: 600px) {
-            .container { padding: 1rem; }
-            h1 { font-size: 1.2rem; }
+        
+        .no-transcript a {
+            color: #00ff00;
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <a href="index.html" class="back-link">&larr; Back to All Transcripts</a>
-
-        <h1>Sam Altman&#x27;s mask is slipping!</h1>
-
-        <div class="meta">Published: November 08, 2025</div>
-
-        <div class="description">Some cracks are starting to show in Sam&#x27;s Mr. Nice Guy appearance. He recently got snappy during a podcast interview when asked about Open AI&#x27;s ability to generate profits. Not a great sign, when the entire US economy is currently being propped up by the AI bubble.
+        <a href="index.html" class="back-link">← Back to All Transcripts</a>
+        
+        <h1>Sam Altman's gets snappy when asked a simple question.</h1>
+        
+        <div class="meta">
+            Published: November 08, 2025
+        </div>
+        
+        <div class="description">Some cracks are starting to show in Sam's Mr. Nice Guy appearance. He recently got snappy during a podcast interview when asked about Open AI's ability to generate profits. Not a great sign, when the entire US economy is currently being propped up by the AI bubble.
 #openai #samaltman #podcast #interview #aibubble</div>
-
+        
         <a href="https://www.youtube.com/watch?v=tD8CAMsr-Oo" target="_blank" class="watch-link">
-            &#9654; Watch on YouTube
+            ▶ WATCH ON YOUTUBE
         </a>
-
+        
         <h2>Full Transcript</h2>
-
+        
         <div class="transcript">
-            <p class="no-transcript">Transcript not yet available for this episode. Check back soon!</p>
+            <p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=0s">[00:00]</a> Sam is now revealing himself to be the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=3s">[00:03]</a> ultimate [music] wolf in sheets clothing</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=5s">[00:05]</a> villain. What we saw right there was him</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=8s">[00:08]</a> beginning to short circuit. [music] A</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=10s">[00:10]</a> researcher who was at OpenAI, he wrote a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=13s">[00:13]</a> like really long document of all of Sam</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=17s">[00:17]</a> Altman's misbehavior and nobody's seen</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=19s">[00:19]</a> it.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=22s">[00:22]</a> [music]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=25s">[00:25]</a> So, I cancelled my chat GPT Pro</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=28s">[00:28]</a> subscription and I am now exclusively</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=32s">[00:32]</a> using Claude, which was kind of annoying</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=34s">[00:34]</a> because all of my chat history was in</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=38s">[00:38]</a> ChatGPT. Um, but I I think I hate Sam</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=43s">[00:43]</a> more than Elon Musk hates Sam, which</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=46s">[00:46]</a> says a lot because their ongoing public</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=49s">[00:49]</a> [ __ ] fight is truly incredible. I I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=52s">[00:52]</a> love it. It's so much fun. That's the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=55s">[00:55]</a> only thing I like about Sam. That is</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=57s">[00:57]</a> Sam's only redeeming quality is that he</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=60s">[01:00]</a> keeps [ __ ] slapping Elon um on the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=64s">[01:04]</a> internet and it's so much fun to watch.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=66s">[01:06]</a> But other than that, I have absolutely</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=69s">[01:09]</a> no respect for the man um Sam I'm</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=71s">[01:11]</a> talking about. Obviously, I have no</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=73s">[01:13]</a> respect for Elon. He's disgusting. But</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=75s">[01:15]</a> [laughter] but Sam, who is the biggest</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=78s">[01:18]</a> wolf in sheep's clothing, and I'm</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=79s">[01:19]</a> telling you all right now, actually, now</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=82s">[01:22]</a> is the perfect time for me to give the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=84s">[01:24]</a> um metaphor that I've wanted to to put</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=87s">[01:27]</a> out in public for so long. I need to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=89s">[01:29]</a> have my moment. Anybody who watches true</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=91s">[01:31]</a> crime or even um scripted crime shows,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=94s">[01:34]</a> so think like Dine, Law and Order, any</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=98s">[01:38]</a> type of procedural where it's like a new</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=100s">[01:40]</a> case each week, you always have one of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=103s">[01:43]</a> these red herring suspicious characters</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=106s">[01:46]</a> that you will follow for I want to say</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=109s">[01:49]</a> twothirds of the episode. the detectives</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=112s">[01:52]</a> will be going after this guy and it's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=114s">[01:54]</a> usually like, okay, let's say the victim</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=117s">[01:57]</a> had an ex-husband who was an alcoholic</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=120s">[02:00]</a> and he has like a history of domestic</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=122s">[02:02]</a> abuse. He's the obvious choice. We're</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=124s">[02:04]</a> all like, "Oh, of course he killed her."</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=127s">[02:07]</a> So, twothirds of the episode, we're</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=129s">[02:09]</a> watching the detectives chase down this</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=131s">[02:11]</a> guy until suddenly in the final act,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=136s">[02:16]</a> it's revealed, wait a second, it wasn't</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=139s">[02:19]</a> the obvious choice. It was the overly</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=142s">[02:22]</a> friendly neighbor who's pretending that</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=144s">[02:24]</a> he's helping the police and like</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=146s">[02:26]</a> organizing the search party before her</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=149s">[02:29]</a> body's found and like baking pies for</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=152s">[02:32]</a> the family. Elon is the ex-husband with</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=157s">[02:37]</a> the history of domestic abuse. And Sam</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=161s">[02:41]</a> is the overly friendly neighbor who is</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=164s">[02:44]</a> actually the real killer. Sam is now</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=167s">[02:47]</a> revealing himself to be the ultimate</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=170s">[02:50]</a> wolf in sheets clothing villain. I will</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=172s">[02:52]</a> trust Anthropic</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=175s">[02:55]</a> every time over Sam. And that's not to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=178s">[02:58]</a> say Anthropic, I'm sure, isn't doing</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=180s">[03:00]</a> some shady [ __ ] too, because they're</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=181s">[03:01]</a> all doing some shady [ __ ] But</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=183s">[03:03]</a> Anthropic, I will trust them every time</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=185s">[03:05]</a> over Sam. Every time. End of end of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=188s">[03:08]</a> rant.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=188s">[03:08]</a> And Sophie, you're someone who you pick</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=190s">[03:10]</a> up on vibes. You have an instinct. and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=192s">[03:12]</a> it's often proven to be right regardless</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=194s">[03:14]</a> of if you have hard evidence or not.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=197s">[03:17]</a> That being said, there is evidence of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=199s">[03:19]</a> this and we've talked about it on</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=200s">[03:20]</a> previous episodes before. There is a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=203s">[03:23]</a> court case going on where they</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=205s">[03:25]</a> interviewed um a researcher who was at</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=208s">[03:28]</a> OpenAI Zkever is his name and uh he</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=212s">[03:32]</a> wrote a like really long document. I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=215s">[03:35]</a> think I want to say it was like 50</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=217s">[03:37]</a> pages, maybe it was not that long, of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=219s">[03:39]</a> all of Sam Altman's misbehavior and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=222s">[03:42]</a> nobody's seen it. He just talks about it</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=224s">[03:44]</a> in this court case, but nobody's seen</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=226s">[03:46]</a> the document and I am dying to see it.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=228s">[03:48]</a> But it's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=230s">[03:50]</a> apparently paints a picture.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=233s">[03:53]</a> It apparently paints a picture of Sam</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=234s">[03:54]</a> Altman being just</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=237s">[03:57]</a> a manipulator and a liar whose goal is</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=240s">[04:00]</a> to sort of get people to buy in on</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=242s">[04:02]</a> something and then scadaddle before they</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=245s">[04:05]</a> realize it's uh not true. Um, and if if</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=249s">[04:09]</a> that comes to fruition with this AI</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=251s">[04:11]</a> bubble that's every everybody's worried</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=253s">[04:13]</a> about, then yeah, we're we're all in</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=255s">[04:15]</a> trouble.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=256s">[04:16]</a> I mean, the entire US economy is riding</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=259s">[04:19]</a> is riding.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=259s">[04:19]</a> Yeah, but now he's too much in the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=261s">[04:21]</a> limelight. Like the last time he did</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=262s">[04:22]</a> this with a company, it was a tiny</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=264s">[04:24]</a> company and nobody noticed. Uh so this</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=267s">[04:27]</a> is different.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=267s">[04:27]</a> All eyes on you, Sam. All eyes on you.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=271s">[04:31]</a> So to your point, Sophie, like Sam Altman</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=275s">[04:35]</a> is pretty calm and collected. He's not</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=278s">[04:38]</a> your typical CEO. I It's interesting</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=280s">[04:40]</a> because when you read about him, if you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=282s">[04:42]</a> haven't seen any videos of him talking,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=284s">[04:44]</a> if you read about him, you think like,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=286s">[04:46]</a> "Oh man, this guy must be full of charm</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=289s">[04:49]</a> and charisma. He must be able to just</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=292s">[04:52]</a> sort of dominate a room when he's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=294s">[04:54]</a> speaking." And then you see a video of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=296s">[04:56]</a> him and you're like, "Made, [snorts]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=298s">[04:58]</a> this guy, I've said this in a previous</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=300s">[05:00]</a> episode, too, but he's been someone</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=302s">[05:02]</a> quoted saying like you could drop him on</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=304s">[05:04]</a> an island with a bunch of cannibals and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=305s">[05:05]</a> come back in a few years and he would be</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=307s">[05:07]</a> their ruler." But yeah, he you hear him</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=309s">[05:09]</a> talk and he's like really just kind of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=311s">[05:11]</a> like really calm and he kind of sits</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=313s">[05:13]</a> like with his shoulders forward and kind</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=315s">[05:15]</a> of hunched over and he's like yeah and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=318s">[05:18]</a> there's this meme that I love and he's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=320s">[05:20]</a> in court and you know uh Sam Altman</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=323s">[05:23]</a> famously doesn't take a salary from</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=325s">[05:25]</a> OpenAI. He gets medical insurance but he</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=327s">[05:27]</a> doesn't get a salary. I don't know if</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=328s">[05:28]</a> that's going to change with the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=330s">[05:30]</a> for-profit structure but previously it's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=332s">[05:32]</a> always been a nonprofit and he doesn't</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=333s">[05:33]</a> take a salary but he also drives a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=336s">[05:36]</a> Ferrari. Yeah. So,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=338s">[05:38]</a> he's an investor. He's been an he's an</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=340s">[05:40]</a> he's been a bu company builder and an</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=342s">[05:42]</a> investor his entire life. So,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=344s">[05:44]</a> it but</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=347s">[05:47]</a> like stock.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=348s">[05:48]</a> No, he doesn't have any equity and and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=351s">[05:51]</a> he probably will now that it's a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=353s">[05:53]</a> for-profit, but he's it's for him.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=355s">[05:55]</a> Where does he get his money from?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=357s">[05:57]</a> He's like an he's an investor. He he's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=360s">[06:00]</a> been he's been in the the VC world</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=362s">[06:02]</a> making million. I mean, he he was way</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=365s">[06:05]</a> super rich before he became CEO of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=367s">[06:07]</a> OpenAI. Um, not to mention probably some</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=370s">[06:10]</a> other dealings he has going on</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=371s">[06:11]</a> now. I hate him even more.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=375s">[06:15]</a> So, he drives a Ferrari and then and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=377s">[06:17]</a> this meme that I'm referring to, he's in</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=379s">[06:19]</a> court. It's like a hearing. He's being</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=380s">[06:20]</a> pressed probably by a senator or</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=382s">[06:22]</a> something. And uh he's goes, "I do it</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=386s">[06:26]</a> because I love it. [laughter]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=389s">[06:29]</a> I do it because I love it." And that's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=392s">[06:32]</a> his energy. So, it was interesting to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=394s">[06:34]</a> see that in the news this week uh he</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=398s">[06:38]</a> made headlines because during a recent</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=400s">[06:40]</a> interview with a podcaster</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=402s">[06:42]</a> um and an someone who invests in OpenAI,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=404s">[06:44]</a> his name is Brad Gersonner. On his</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=407s">[06:47]</a> podcast, he was interviewing Sam Altman</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=409s">[06:49]</a> and Satya Nadella who is the CEO of</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=412s">[06:52]</a> Microsoft um who invests heavily in</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=415s">[06:55]</a> OpenAI since the very beginning. The</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=417s">[06:57]</a> interviewer asked, "How can a company</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=419s">[06:59]</a> with $13 billion in revenue make $1.4</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=423s">[07:03]</a> trillion of spend commitments?" So, the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=426s">[07:06]</a> point is, OpenAI is not making they're</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=429s">[07:09]</a> spending</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=431s">[07:11]</a> so much more than they have. I learned</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=434s">[07:14]</a> this stat today, which I didn't realize.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=436s">[07:16]</a> Last week, we talked about how many</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=437s">[07:17]</a> people use ChatGPT, which are a lot.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=440s">[07:20]</a> Only 5%</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=442s">[07:22]</a> of those users pay for ChatGPT. and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=445s">[07:25]</a> they're they've kind of plateaued on</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=447s">[07:27]</a> their user count. So, they're not seeing</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=449s">[07:29]</a> a ton of revenue growth right now. So,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=453s">[07:33]</a> Sam had quite the reaction. Um, I am</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=457s">[07:37]</a> going to play this one.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=458s">[07:38]</a> I heard about this. I heard he got a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=459s">[07:39]</a> little spicy.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=460s">[07:40]</a> You didn't see the video, right?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=461s">[07:41]</a> I heard about it. I haven't seen it.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=463s">[07:43]</a> I was saving it. I was saving myself for</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=465s">[07:45]</a> you.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=467s">[07:47]</a> Okay, great. Here we go. hanging over</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=469s">[07:49]</a> the market is how you know how can the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=472s">[07:52]</a> company with 13 billion in revenues make</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=475s">[07:55]</a> 1.4 trillion of spend commitments you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=478s">[07:58]</a> know and and and you've heard the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=480s">[08:00]</a> criticism</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=481s">[08:01]</a> first of all we're doing well more</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=482s">[08:02]</a> revenue than that second of all Brad if</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=484s">[08:04]</a> you want to sell your shares I'll find</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=485s">[08:05]</a> you a buyer [laughter]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=488s">[08:08]</a> I just enough like you know people are I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=491s">[08:11]</a> I think there's a lot of people who</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=493s">[08:13]</a> would love to buy open eye shares I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=494s">[08:14]</a> don't I don't think you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=495s">[08:15]</a> including myself including myself</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=498s">[08:18]</a> who talk with a lot of like breathless</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=501s">[08:21]</a> concern about our comput stuff or</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=502s">[08:22]</a> whatever that would be thrilled to buy</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=504s">[08:24]</a> shares. So I think we we could sell you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=506s">[08:26]</a> know your shares or anybody else's to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=507s">[08:27]</a> some of the people who are making the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=508s">[08:28]</a> most noise on Twitter whatever about</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=510s">[08:30]</a> this very quickly. We do plan for</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=512s">[08:32]</a> revenue to grow steeply. Revenue is</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=515s">[08:35]</a> growing steeply. We are taking a forward</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=516s">[08:36]</a> bet that it's going to continue to grow</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=518s">[08:38]</a> grow and that not only will Chhatabt</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=521s">[08:41]</a> keep growing but we will be able to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=523s">[08:43]</a> become one of the important AI clouds</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=525s">[08:45]</a> that our consumer device business will</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=528s">[08:48]</a> be a significant and important thing</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=530s">[08:50]</a> that AI that can automate science will</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=533s">[08:53]</a> create huge value. So, you know, there</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=536s">[08:56]</a> are not many times that I want to be a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=539s">[08:59]</a> public company, but one of the rare</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=540s">[09:00]</a> times it's appealing is when those</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=542s">[09:02]</a> people are writing these ridiculous</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=543s">[09:03]</a> OpenAI is about to go out of business</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=545s">[09:05]</a> and, you know, whatever. I would love to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=547s">[09:07]</a> tell them they could just short the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=548s">[09:08]</a> stock and I would love to see them get</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=549s">[09:09]</a> burned on that. Um, but</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=553s">[09:13]</a> you know, I we carefully plan, we</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=556s">[09:16]</a> understand where the technology, where</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=557s">[09:17]</a> the capability is going to grow, go and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=561s">[09:21]</a> and how the products we can build around</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=562s">[09:22]</a> that and the revenue we can generate. We</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=564s">[09:24]</a> might screw it up. Like this is the bet</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=566s">[09:26]</a> that we're making and we're taking a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=568s">[09:28]</a> risk along with that.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=572s">[09:32]</a> I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=573s">[09:33]</a> love I love watching him get his</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=578s">[09:38]</a> knickers in a knot. Um, first of all,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=580s">[09:40]</a> [laughter]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=582s">[09:42]</a> he's wearing mascara and blush. I just</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=585s">[09:45]</a> have to call that out. He is giving JD</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=588s">[09:48]</a> Vance a run for his money with the eye</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=591s">[09:51]</a> makeup because he is wearing mascara.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=594s">[09:54]</a> Trust me,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=595s">[09:55]</a> he is wearing mascara and blush. He's He</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=599s">[09:59]</a> is Elizabeth Holmes in drag. I'm telling</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=602s">[10:02]</a> you. Totally. I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=603s">[10:03]</a> And he's got Yeah,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=604s">[10:04]</a> it's giving honestly Elizabeth Holmes</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=606s">[10:06]</a> could have done OpenAI.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=608s">[10:08]</a> Elizabeth Holmes could have done Open</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=610s">[10:10]</a> AI. Um I I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=612s">[10:12]</a> well if if you haven't heard Sam Altman</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=615s">[10:15]</a> talk you may think that this was pretty</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=617s">[10:17]</a> mild but for him it's a big deal because</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=620s">[10:20]</a> for him this is huge.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=623s">[10:23]</a> This is huge. And did you see the guy</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=626s">[10:26]</a> did you see the podcasters sort of back</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=628s">[10:28]</a> away from his microphone of like damn</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=633s">[10:33]</a> bro like okay I one let me have one more</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=637s">[10:37]</a> teeny weeny rant. One more teeny weeny</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=638s">[10:38]</a> rant. I also think not only is he</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=642s">[10:42]</a> Elizabeth Holmes in DR Elizabeth Holmes</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=644s">[10:44]</a> in drag, I also do think that he could</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=648s">[10:48]</a> be a robot. And I am willing to go on</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=654s">[10:54]</a> the record today and start the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=656s">[10:56]</a> conspiracy theory that he is a robot and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=661s">[11:01]</a> that what we saw right there was him</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=663s">[11:03]</a> beginning to shortcircuit. I'm telling</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=666s">[11:06]</a> you, I don't care. I'm I'm going to be</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=669s">[11:09]</a> the liberal Candace Owens starting</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=672s">[11:12]</a> conspiracies. If it comes out that he is</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=675s">[11:15]</a> in fact a robot, I want everyone to know</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=678s">[11:18]</a> that I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=680s">[11:20]</a> started this. Okay,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=682s">[11:22]</a> I can't wait to play this clip in 5</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=684s">[11:24]</a> years and and [laughter]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=686s">[11:26]</a> either either just completely make fun</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=688s">[11:28]</a> of you or be like you you called it. I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=691s">[11:31]</a> am gonna I have my next story is a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=694s">[11:34]</a> robotic story and it may uh immediately</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=697s">[11:37]</a> debunk your conspiracy theory, but we'll</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=700s">[11:40]</a> we'll see.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=701s">[11:41]</a> I'll hear the evidence. I'll hear the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=703s">[11:43]</a> evidence. Candace Owens started her</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=705s">[11:45]</a> conspiracy theory about Breijit</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=707s">[11:47]</a> Mcronone, the president of France's</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=709s">[11:49]</a> wife.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=711s">[11:51]</a> Most of you may have heard this. She has</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=713s">[11:53]</a> been saying forever that Breit Mcronone</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=716s">[11:56]</a> is a man and that the man that she is is</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=720s">[12:00]</a> her older brother. Except that brother</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=724s">[12:04]</a> is still alive and Breit and the brother</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=727s">[12:07]</a> have been in many many photos together</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=729s">[12:09]</a> at the same time and in public places</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=732s">[12:12]</a> together. So despite this strong</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=735s">[12:15]</a> evidence, Candace is standing by her</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=737s">[12:17]</a> conspiracy theory and still insisting</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=740s">[12:20]</a> that Breijit is her brother. Um, so no</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=744s">[12:24]</a> matter what evidence you throw at me</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=745s">[12:25]</a> today about robotics, I may just stand</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=748s">[12:28]</a> by my claims. So we we'll see.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=753s">[12:33]</a> Um, okay.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=753s">[12:33]</a> Oh my god. Okay. Okay. Carry on. The</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=756s">[12:36]</a> last thing I want to say, The last thing</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=757s">[12:37]</a> I want to say about Sam Altman is that</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=760s">[12:40]</a> Kara Swisher always says every</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=762s">[12:42]</a> accusation is a confession. And for</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=765s">[12:45]</a> someone like Sam Altman who is very</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=768s">[12:48]</a> usually cool and collected, for him to</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=769s">[12:49]</a> freak out about this,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=772s">[12:52]</a> you're kind of like, why are you</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=774s">[12:54]</a> freaking out about this? Yeah. Like if</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=776s">[12:56]</a> you're I mean, he does say</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=779s">[12:59]</a> he does say at the end of the interview,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=780s">[13:00]</a> look, we're making a bet. Uh but at the</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=783s">[13:03]</a> same time like he totally mishandled it.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=785s">[13:05]</a> This guy asked a fair question that many</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=787s">[13:07]</a> people have which is how are you making</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=790s">[13:10]</a> up for the fact that you're spending a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=791s">[13:11]</a> lot more than you're making. That's just</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=794s">[13:14]</a> like a absolutely black and white fair</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=795s">[13:15]</a> question. People are asking that because</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=797s">[13:17]</a> right now the entire US economy is being</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=800s">[13:20]</a> propped up by AR.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=803s">[13:23]</a> If this crashes and this is all [ __ ]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=806s">[13:26]</a> and this is um what was Elizabeth</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=808s">[13:28]</a> Holmes's company called?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=811s">[13:31]</a> [ __ ] it was a terrible</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=812s">[13:32]</a> I was going to call it um blood drop.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=815s">[13:35]</a> That's not</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=816s">[13:36]</a> blood drop. Oh god. What was it called?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=819s">[13:39]</a> Um</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=820s">[13:40]</a> it was it had like a a Greek god</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=822s">[13:42]</a> mythical like a mythical. It wasn't</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=826s">[13:46]</a> Nexium. That's the sex cult. Um</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=829s">[13:49]</a> we have to look this up.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=830s">[13:50]</a> I'm so bad with names.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=832s">[13:52]</a> Therronos.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=833s">[13:53]</a> Therronos. Isn't that a character from</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=836s">[13:56]</a> Marvel?</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=838s">[13:58]</a> That's Thanos.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=839s">[13:59]</a> Therronos.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=840s">[14:00]</a> Thanos. Thanos. Okay. Sorry, Thanos.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=843s">[14:03]</a> [laughter]</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=844s">[14:04]</a> Okay, we have a 99% male viewership and</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=848s">[14:08]</a> they are going to come for me over that.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=850s">[14:10]</a> I'm sorry, guys. Thanos. My bad.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=853s">[14:13]</a> I mean, the whole the whole Thanos</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=855s">[14:15]</a> Marvel storyline is absolutely a</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=858s">[14:18]</a> metaphor for AI. So, in your homework</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=860s">[14:20]</a> this weekend, after you're done looking</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=862s">[14:22]</a> into that Lavine uh conspiracy theory,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=865s">[14:25]</a> you should watch Avengers Endgame</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=866s">[14:26]</a> because it's totally a metaphor.</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=868s">[14:28]</a> You know, I love a metaphor. You know, I</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=870s">[14:30]</a> can't get enough of the metaphors. Um,</p>
+<p class="transcript-line"><a class="timestamp" href="https://www.youtube.com/watch?v=tD8CAMsr-Oo&t=872s">[14:32]</a> okay.</p>
+
         </div>
     </div>
 </body>
